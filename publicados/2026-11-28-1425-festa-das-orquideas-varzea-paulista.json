@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-11-28T14:25:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Festa das Orquídeas 2026 começa em Várzea Paulista e segue até domingo (29) na Praça CEU",
     "texto": "Várzea Paulista deu início, na sexta-feira (27), à Festa das Orquídeas 2026, em cerimônia realizada na Praça CEU, que reuniu autoridades municipais e representantes de cidades da região.\n\nA abertura foi marcada por música, valorização da cultura e incentivo ao turismo, com uma programação preparada para receber famílias e visitantes durante os três dias de evento. A cerimônia contou com a participação de Débora Lorenti Lupianhe, regente do Coral Adulto Várzea Encanto.\n\nA edição de 2026 reúne a beleza e a exuberância das orquídeas em um ambiente que valoriza o contato com a natureza, a convivência e a experiência dos visitantes. A festa segue até domingo (29), na Praça CEU.",
     "imagem": "2026-11-28-1425-festa-das-orquideas-varzea-paulista-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18106743299160027",
+      "link": "https://www.instagram.com/p/DgSxL1GFE7t/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1798112605652503"
+    },
+    "site": {
+      "id": 11774,
+      "link": "https://arevistamoderna.com.br/festa-das-orquideas-2026-comeca-em-varzea-paulista-e-segue-ate-domingo-29-na-praca-ceu/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-11-28T17:15:50.360005+00:00"
 }
