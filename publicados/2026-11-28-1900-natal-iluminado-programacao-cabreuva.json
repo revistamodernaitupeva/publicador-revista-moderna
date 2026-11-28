@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-11-28T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Natal Iluminado de Cabreúva terá feira da lua, cantata e chegada do Papai Noel de 3 a 18 de dezembro",
     "texto": "A Prefeitura de Cabreúva divulgou a programação do Natal Iluminado 2026. De 3 a 18 de dezembro, a cidade vai ganhar luzes, música, cultura e atrações para toda a família.\n\nEntre os destaques estão uma Feira da Lua especial de Natal, apresentações musicais, a Cantata de Natal e a chegada do Papai Noel.\n\nA programação completa foi divulgada nas redes sociais da Prefeitura de Cabreúva.",
     "imagem": "2026-11-28-1900-natal-iluminado-programacao-cabreuva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17994131949078890",
+      "link": "https://www.instagram.com/p/DgTQr0TCSHa/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1798334828963614"
+    },
+    "site": {
+      "id": 11778,
+      "link": "https://arevistamoderna.com.br/natal-iluminado-de-cabreuva-tera-feira-da-lua-cantata-e-chegada-do-papai-noel-de-3-a-18-de-dezembro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-11-28T21:50:56.152997+00:00"
 }
