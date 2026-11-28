@@ -11,9 +11,15 @@
   "horario": "2026-11-28T19:00:00-03:00",
   "origem": "2026-11-28-1730-altouruguai-pinhal-reforma-igreja-matriz-festa-padroeira.json",
   "titulo": "Reforma da Igreja Matriz de Pinhal avança e comunidade prepara festa da padroeira para 6 de dezembro",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-11-28T18:00:33.761287-03:00",
   "criado_por": "stories_auto",
-  "resultado": {},
-  "tentativas": 1
+  "resultado": {
+    "instagram": {
+      "id": "18473003986137273",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4040649011190707294"
+    }
+  },
+  "tentativas": 1,
+  "movido_em": "2026-11-28T21:55:31.060725+00:00"
 }
