@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/Atlântico",
   "licenca_verificada": false,
   "criado_em": "2026-11-28T10:04:41-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-11-28T16:00:00-03:00",
-  "aprovado_em": "2026-11-28T10:07:43-03:00"
+  "aprovado_em": "2026-11-28T10:07:43-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18159298849475637",
+      "link": "https://www.instagram.com/p/DgS8DqkkQF4/"
+    }
+  },
+  "movido_em": "2026-11-28T18:50:32.139207+00:00"
 }

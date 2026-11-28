@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-11-28T16:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Expressinho de Natal volta em 1º de dezembro com ônibus gratuitos até o Natal Encantado, no Centro de Jundiaí",
     "texto": "A partir de 1º de dezembro, o Expressinho de Natal estará de volta em Jundiaí, com ônibus gratuitos e iluminados para levar moradores e visitantes até o Centro, onde acontece a programação do Natal Encantado 2026.\n\nSerão dois pontos de embarque: o Espaço Expressa (Complexo Fepasa) e o Bolão, novidade deste ano. Em ambos é possível estacionar gratuitamente e seguir de ônibus até o Centro.\n\nO Expressinho de Natal funciona de segunda a sexta-feira, das 18h às 22h30, até 23 de dezembro.\n\nNo Centro, a programação inclui roda-gigante, carrossel, Casinha do Papai Noel e outras atrações para toda a família. O Natal Encantado 2026 é viabilizado por meio de patrocínios de empresas privadas, sem utilização de recursos públicos, segundo a Prefeitura de Jundiaí.",
     "imagem": "2026-11-28-1600-expressinho-natal-encantado-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18437410543150648",
+      "link": "https://www.instagram.com/p/DgS8Ek1Dy1l/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1798198528977244"
+    },
+    "site": {
+      "id": 11776,
+      "link": "https://arevistamoderna.com.br/expressinho-de-natal-volta-em-1o-de-dezembro-com-onibus-gratuitos-ate-o-natal-encantado-no-centro-de-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-11-28T18:50:51.606524+00:00"
 }
