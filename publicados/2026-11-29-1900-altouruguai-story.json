@@ -11,7 +11,14 @@
   "horario": "2026-11-29T19:00:00-03:00",
   "origem": "2026-11-29-1730-altouruguai-doacao-medula-ossea-ametista-do-sul.json",
   "titulo": "Projeto de acadêmicas da URI em Ametista do Sul incentiva cadastro de doadores de medula óssea",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-11-29T18:00:32.601841-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18403098721206151",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041371372974984713"
+    }
+  },
+  "movido_em": "2026-11-29T21:50:38.308774+00:00"
 }
