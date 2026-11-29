@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/Nossa Terra",
   "licenca_verificada": false,
   "criado_em": "2026-11-28T22:16:43-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-11-29T13:00:00-03:00",
-  "aprovado_em": "2026-11-28T22:17:25-03:00"
+  "aprovado_em": "2026-11-28T22:17:25-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18135409402686264",
+      "link": "https://www.instagram.com/p/DgVMP98Egbi/"
+    }
+  },
+  "movido_em": "2026-11-29T15:50:32.562549+00:00"
 }
