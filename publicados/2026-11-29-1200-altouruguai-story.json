@@ -11,7 +11,14 @@
   "horario": "2026-11-29T12:00:00-03:00",
   "origem": "2026-11-29-1000-altouruguai-nova-variante-covid-pj21-rs.json",
   "titulo": "Nova variante da covid-19, a PJ.2.1, é identificada no Rio Grande do Sul e está sob monitoramento da OMS",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-11-29T11:00:34.503368-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18079147853475667",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041159886939014470"
+    }
+  },
+  "movido_em": "2026-11-29T14:50:27.946156+00:00"
 }
