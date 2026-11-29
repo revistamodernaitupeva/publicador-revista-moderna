@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação",
   "licenca_verificada": false,
   "criado_em": "2026-11-28T22:16:43-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-11-29T14:30:00-03:00",
-  "aprovado_em": "2026-11-28T22:17:25-03:00"
+  "aprovado_em": "2026-11-28T22:17:25-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18426077698159570",
+      "link": "https://www.instagram.com/p/DgVWi_9GmGX/"
+    }
+  },
+  "movido_em": "2026-11-29T17:20:30.885515+00:00"
 }
