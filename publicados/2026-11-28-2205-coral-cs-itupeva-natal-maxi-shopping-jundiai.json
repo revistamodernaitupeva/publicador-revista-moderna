@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-11-28T22:05:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Coral CS Itupeva faz show gratuito de Natal no Maxi Shopping Jundiaí neste domingo (29), às 17h",
     "texto": "O espírito natalino chega ao Maxi Shopping Jundiaí neste domingo (29), com a apresentação gratuita do Coral CS Itupeva, que abre uma programação musical especial prevista para todo o mês de dezembro.\n\nO grupo celebra 10 anos de história e reúne 60 vozes, entre jovens, adultos e integrantes da terceira idade, sob a regência do maestro Davi Miranda. O repertório mistura o clássico e o contemporâneo, passando por canções sacras, pop e worship.\n\nPara o show de Natal, o coral preparou clássicos natalinos, canções inéditas e rearranjos que unem a elegância da música erudita com a energia do pop.\n\nServiço: domingo, 29 de novembro de 2026, às 17h, na Praça do Japi (Piso 2) do Maxi Shopping Jundiaí, na Avenida Antônio Frederico Ozanan, 6000, Vila Rio Branco. Informações pelo telefone (11) 4523-3333 ou em www.maxishopping.com.br.",
     "imagem": "2026-11-28-2205-coral-cs-itupeva-natal-maxi-shopping-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18112702010262090",
+      "link": "https://www.instagram.com/p/DgTl0RclaFx/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1798458155617948"
+    },
+    "site": {
+      "id": 11782,
+      "link": "https://arevistamoderna.com.br/coral-cs-itupeva-faz-show-gratuito-de-natal-no-maxi-shopping-jundiai-neste-domingo-29-as-17h/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-11-29T00:55:43.600813+00:00"
 }
