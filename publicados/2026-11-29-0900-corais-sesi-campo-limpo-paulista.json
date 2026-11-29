@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-11-29T09:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Corais infantil, juvenil e adulto do SESI fazem apresentação gratuita em Campo Limpo Paulista na quarta (2)",
     "texto": "O SESI Campo Limpo Paulista recebe, na quarta-feira (2), às 20h, uma apresentação dos três grupos do Projeto Oficinas Culturais: os corais infantil, juvenil e adulto. O espetáculo é gratuito e aberto ao público.\n\nOs corais vão mostrar o resultado dos ensaios realizados ao longo do ano, em um trabalho que combina canto, formação musical e elementos das artes cênicas.\n\nA apresentação será no SESI, na Estrada da Bragantina, 2.197, no Jardim Santa Maria.",
     "imagem": "2026-11-29-0900-corais-sesi-campo-limpo-paulista-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18121060958104456",
+      "link": "https://www.instagram.com/p/DgUwzagDwQd/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1798992095564554"
+    },
+    "site": {
+      "id": 11786,
+      "link": "https://arevistamoderna.com.br/corais-infantil-juvenil-e-adulto-do-sesi-fazem-apresentacao-gratuita-em-campo-limpo-paulista-na-quarta-2/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-11-29T11:50:52.673146+00:00"
 }
