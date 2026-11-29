@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-11-29T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Pluto, cão da Guarda Civil Municipal de Itupeva, faz sucesso em visita à Feirinha Delas, na Prefeitura",
     "texto": "Pluto, parceiro de quatro patas da Guarda Civil Municipal de Itupeva, fez uma visita especial ao Paço Municipal. O cão passou pelo saguão da Prefeitura e fez sucesso entre as empreendedoras e os visitantes da Feirinha Delas.\n\nEntre carinho, fotos e muitos sorrisos, o agente canino mostrou que, além de contribuir com a segurança da cidade, também é especialista em conquistar corações, segundo a Prefeitura de Itupeva.",
     "imagem": "2026-11-29-0700-pluto-guarda-civil-itupeva-feirinha-delas-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17959891752270501",
+      "link": "https://www.instagram.com/p/DgUjE4YDlxV/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1798889938908103"
+    },
+    "site": {
+      "id": 11784,
+      "link": "https://arevistamoderna.com.br/pluto-cao-da-guarda-civil-municipal-de-itupeva-faz-sucesso-em-visita-a-feirinha-delas-na-prefeitura/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-11-29T09:51:01.328535+00:00"
 }
