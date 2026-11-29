@@ -8,11 +8,26 @@
   "foto_credito": "NullReason / Wikimedia Commons (CC BY-SA 4.0), ilustrativa",
   "licenca_verificada": true,
   "horario": "2026-11-28T21:50:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Palmeiras vence o Estudiantes por 1 a 0 em Montevidéu e conquista o tetra da Libertadores",
     "texto": "O Palmeiras é tetracampeão da Libertadores. Neste sábado (28), no Estádio Centenário, em Montevidéu, o time venceu o Estudiantes por 1 a 0 e conquistou o quarto título da competição.\n\nO gol da final foi de Ramón Sosa, no segundo tempo. Ele foi a surpresa de Abel Ferreira na escalação. O Estudiantes, que buscava o quinto título, ficou com o vice.\n\nCom a conquista, o clube soma quatro taças da Libertadores, nas edições de 1999, 2020, 2021 e 2026. É a terceira com o técnico Abel Ferreira.\n\nO Palmeiras volta a campo na quarta-feira (2), às 21h30, contra o Coritiba, no Nubank Parque, pelo Campeonato Brasileiro, e decide a Copa do Brasil contra o Grêmio no domingo (6), às 16h, no Mané Garrincha.",
     "imagem": "2026-11-28-2150-palmeiras-tetra-libertadores-estudiantes-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18134121196839115",
+      "link": "https://www.instagram.com/p/DgTkHBkG_3p/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1798447168952380"
+    },
+    "site": {
+      "id": 11780,
+      "link": "https://arevistamoderna.com.br/palmeiras-vence-o-estudiantes-por-1-a-0-em-montevideu-e-conquista-o-tetra-da-libertadores/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-11-29T00:40:40.239890+00:00"
 }
