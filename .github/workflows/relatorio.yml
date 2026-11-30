@@ -1,0 +1,32 @@
+name: Relatorio de desempenho
+on:
+  schedule:
+    - cron: "15 10 * * 1"   # toda segunda, 07:15 (Brasilia)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["relatorio.py", ".github/workflows/relatorio.yml", "relatorio/PEDIDO"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  relatorio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Coletar metricas
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_TOKEN_ALTOURUGUAI: ${{ secrets.META_TOKEN_ALTOURUGUAI }}
+        run: python3 relatorio.py
+      - name: Salvar
+        run: |
+          git config user.name "publicador-bot"
+          git config user.email "publicador-bot@users.noreply.github.com"
+          git add relatorio/metricas.json
+          git diff --cached --quiet || (git commit -m "Relatorio: atualiza metricas" && git pull --rebase && git push)
