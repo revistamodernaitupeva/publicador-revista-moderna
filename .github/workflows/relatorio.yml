@@ -5,13 +5,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["relatorio.py", ".github/workflows/relatorio.yml", "relatorio/PEDIDO"]
+    paths: ["relatorio/PEDIDO"]
 
 permissions:
   contents: write
 
 concurrency:
-  group: publicar
+  group: relatorio
   cancel-in-progress: false
 
 jobs:
