@@ -11,7 +11,14 @@
   "horario": "2026-11-29T22:00:00-03:00",
   "origem": "2026-11-29-2030-altouruguai-camara-aratiba-reuniao-itinerante-pio-x.json",
   "titulo": "Câmara de Aratiba faz reunião itinerante na comunidade do Pio X no dia 7 de dezembro, aberta aos moradores",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-11-29T21:00:37.218985-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18024653339959004",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041461991029489652"
+    }
+  },
+  "movido_em": "2026-11-30T00:50:40.804272+00:00"
 }
