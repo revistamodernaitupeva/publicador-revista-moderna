@@ -284,6 +284,27 @@ def publicar_site(post):
         corpo["excerpt"] = cfg["resumo"]
     if cfg.get("categorias"):
         corpo["categories"] = cfg["categorias"]
+    if cfg.get("tags"):
+        ids = []
+        for nome_tag in cfg["tags"]:
+            if isinstance(nome_tag, int):
+                ids.append(nome_tag)
+                continue
+            try:
+                achadas = wp("GET", "tags?per_page=100&search=" +
+                             urllib.parse.quote(nome_tag))
+                igual = [t for t in achadas
+                         if t.get("name", "").strip().lower() == nome_tag.strip().lower()]
+                if igual:
+                    ids.append(igual[0]["id"])
+                else:
+                    nova = wp("POST", "tags", json.dumps({"name": nome_tag}).encode(),
+                              {"Content-Type": "application/json"})
+                    ids.append(nova["id"])
+            except MetaError as e:
+                print(f"aviso: tag '{nome_tag}' nao criada ({e}); post segue sem ela")
+        if ids:
+            corpo["tags"] = ids
     r = wp("POST", "posts", json.dumps(corpo).encode(),
            {"Content-Type": "application/json"})
     return {"id": r.get("id"), "link": r.get("link"), "status": r.get("status")}
