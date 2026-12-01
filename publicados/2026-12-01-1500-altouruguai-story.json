@@ -11,7 +11,14 @@
   "horario": "2026-12-01T15:00:00-03:00",
   "origem": "2026-12-01-1300-altouruguai-atlantico-final-serie-ouro-camaqua-hoje.json",
   "titulo": "Atlântico bate o Santiago, garante vaga na final da Série Ouro na prorrogação e joga hoje pela Série A",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-01T14:00:36.402555-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18657968959039331",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4042700121435200895"
+    }
+  },
+  "movido_em": "2026-12-01T17:50:42.214018+00:00"
 }
