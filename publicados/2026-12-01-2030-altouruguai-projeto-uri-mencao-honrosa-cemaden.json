@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/Cemaden Educação",
   "licenca_verificada": false,
   "criado_em": "2026-12-01T11:15:26-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-01T20:30:00-03:00",
-  "aprovado_em": "2026-12-01T11:20:38-03:00"
+  "aprovado_em": "2026-12-01T11:20:38-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18173063347464990",
+      "link": "https://www.instagram.com/p/DgbJV3XCWpy/"
+    }
+  },
+  "movido_em": "2026-12-01T23:20:37.490618+00:00"
 }
