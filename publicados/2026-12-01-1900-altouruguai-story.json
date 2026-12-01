@@ -11,7 +11,14 @@
   "horario": "2026-12-01T19:00:00-03:00",
   "origem": "2026-12-01-1730-altouruguai-musica-cecris-pacientes-hospital-santa-terezinha.json",
   "titulo": "Alunos de música do CECRIS levam canto e violino aos pacientes do Hospital Santa Terezinha de Erechim",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-01T18:00:38.610424-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17872533309663111",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4042821054401539629"
+    }
+  },
+  "movido_em": "2026-12-01T21:50:59.996779+00:00"
 }
