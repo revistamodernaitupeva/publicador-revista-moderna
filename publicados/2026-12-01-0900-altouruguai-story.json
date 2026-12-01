@@ -11,7 +11,14 @@
   "horario": "2026-12-01T09:00:00-03:00",
   "origem": "2026-11-30-2330-altouruguai-sargento-37-bpm-curso-aph-combate.json",
   "titulo": "Sargento da Força Tática do 37º BPM conclui curso e passa a ensinar atendimento pré-hospitalar a policiais",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-01T08:00:38.252612-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18113193917247021",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4042518885778147990"
+    }
+  },
+  "movido_em": "2026-12-01T11:50:32.249045+00:00"
 }
