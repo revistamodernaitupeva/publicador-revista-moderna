@@ -42,6 +42,14 @@ Opcionais: `rosto=0.5`, `tamanho=64`, `alinhar=centro`. Saída 1068x1335. Grade 
 - Não repetir matéria já publicada (ver `publicados/`).
 - Aprovação do dono antes de cada post entrar na fila.
 
+## Linha editorial (Itupeva) – baseada no relatório de desempenho de nov/2026
+Matérias sobre gente e conquistas tiveram ~5x mais interações que as demais; notícias de Itupeva ~2x as de Jundiaí e região e ~6x as de Brasil e mundo.
+- **Todo dia, pelo menos 1 matéria de "gente e conquistas"**: perfil de morador, comerciante ou profissional da cidade, campeão esportivo, formatura, coral/apresentação, concurso/miss, servidor ou personagem conhecido, negócio que abriu. Antes de montar o primeiro rascunho do dia, confira em `publicados/` e `fila/` se já há uma do dia; se não houver, ela é a prioridade.
+- **Prioridade geográfica**: 1º Itupeva; 2º Jundiaí e cidades vizinhas (Louveira, Cabreúva, Várzea Paulista, Campo Limpo Paulista, Jarinu) com ângulo útil para quem mora em Itupeva; 3º Brasil e mundo só quando o assunto for muito grande ou afetar diretamente o leitor (no máximo 1 por dia).
+- **Pelo menos metade dos posts do dia sobre Itupeva.** Fontes locais primeiro: Prefeitura de Itupeva e Câmara de Itupeva, Conexão Itupeva, A Voz da Região (TV Itupeva), Pop TV, Tribuna de Jundiaí, Jornal da Região; depois as agências e grandes portais.
+- **Formato**: para matérias de gente e de cidade, prefira carrossel (capa + 2 a 3 telas) ou Reels quando houver material.
+- No rascunho, informe ao dono o enquadramento da matéria (gente e conquistas / Itupeva / região / Brasil e mundo).
+
 ## Site (arevistamoderna.com.br – WordPress)
 - Todo post aprovado também é publicado direto no site (`site_para_todos: true` em `config.json`), usando a imagem como destaque, com os créditos no fim.
 - Para controlar título e texto da matéria, inclua no JSON: `"titulo": "..."` e/ou `"site": {"titulo": "...", "texto": "parágrafos separados por linha em branco", "status": "publish"}`. Sem `site`, o robô monta a matéria a partir da legenda (sem hashtags e sem a linha de créditos).
