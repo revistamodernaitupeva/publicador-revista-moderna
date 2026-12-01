@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/FHSTE",
   "licenca_verificada": false,
   "criado_em": "2026-12-01T11:15:26-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-01T17:30:00-03:00",
-  "aprovado_em": "2026-12-01T11:20:38-03:00"
+  "aprovado_em": "2026-12-01T11:20:38-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18092402528686893",
+      "link": "https://www.instagram.com/p/Dga0vlzDTaa/"
+    }
+  },
+  "movido_em": "2026-12-01T20:20:40.635206+00:00"
 }
