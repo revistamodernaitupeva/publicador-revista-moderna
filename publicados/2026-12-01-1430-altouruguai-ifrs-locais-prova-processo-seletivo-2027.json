@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/IFRS",
   "licenca_verificada": false,
   "criado_em": "2026-12-01T11:15:26-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-01T14:30:00-03:00",
-  "aprovado_em": "2026-12-01T11:20:38-03:00"
+  "aprovado_em": "2026-12-01T11:20:38-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18120875852092484",
+      "link": "https://www.instagram.com/p/DgagJAyiYiE/"
+    }
+  },
+  "movido_em": "2026-12-01T17:20:34.513430+00:00"
 }
