@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/URI Erechim",
   "licenca_verificada": false,
   "criado_em": "2026-12-01T20:08:37-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-02T20:30:00-03:00",
-  "aprovado_em": "2026-12-01T20:09:31-03:00"
+  "aprovado_em": "2026-12-01T20:09:31-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18145199500617057",
+      "link": "https://www.instagram.com/p/DgduI_vjJs4/"
+    }
+  },
+  "movido_em": "2026-12-02T23:20:40.796119+00:00"
 }
