@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-02T17:40:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Sons da natureza viram ferramenta de aprendizagem em escolas municipais de Jundiaí",
     "texto": "Estudantes da rede municipal de ensino de Jundiaí estão aprendendo sobre a fauna silvestre de um jeito diferente: ouvindo as vocalizações dos animais e tentando descobrir a qual bicho cada som pertence.\n\nA atividade faz parte do Projeto De Olho nos Rios, da Associação Mata Ciliar, realizado em parceria com a Secretaria Municipal de Educação.\n\nPor meio de jogos e recursos didáticos, a iniciativa apresenta às crianças curiosidades sobre os animais, seus hábitos e sua importância para o equilíbrio dos ecossistemas.\n\nNa Escola Municipal Professor Fábio Rodrigues Mendes, alunos de sete e oito anos participaram da atividade, que também aborda os riscos enfrentados pela fauna e as formas de contribuir para a sua proteção.",
     "imagem": "2026-12-02-1740-sons-natureza-escolas-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18096438611708809",
+      "link": "https://www.instagram.com/p/DgdatzIjYNu/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1803282378468859"
+    },
+    "site": {
+      "id": 11907,
+      "link": "https://arevistamoderna.com.br/sons-da-natureza-viram-ferramenta-de-aprendizagem-em-escolas-municipais-de-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-02T20:31:02.975208+00:00"
 }
