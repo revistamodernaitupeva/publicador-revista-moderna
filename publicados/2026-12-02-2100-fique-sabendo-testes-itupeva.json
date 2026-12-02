@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-02T21:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva intensifica testes rápidos gratuitos de HIV e sífilis nas 12 unidades de saúde até 7 de dezembro",
     "texto": "De 1º a 7 de dezembro, a Prefeitura de Itupeva, por meio da Secretaria Municipal de Saúde, intensifica as ações de prevenção e diagnóstico do HIV e da sífilis nas 12 unidades de saúde do município. A campanha Fique Sabendo 2026 integra as ações do Dezembro Vermelho.\n\nA população encontra testes rápidos de HIV e sífilis, orientações sobre prevenção e distribuição gratuita de preservativos.\n\nA Prefeitura reforça que os testes e os preservativos estão disponíveis gratuitamente durante todo o ano, e não apenas durante a campanha.\n\nO diagnóstico precoce é fundamental para iniciar o tratamento adequado, prevenir complicações e reduzir a transmissão das infecções.\n\nNeste ano, a campanha estadual prevê mais de 403 mil exames de HIV e sífilis nos 645 municípios paulistas.",
     "imagem": "2026-12-02-2100-fique-sabendo-testes-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17919869016537334",
+      "link": "https://www.instagram.com/p/DgdxkdoD_5v/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1803421958454901"
+    },
+    "site": {
+      "id": 11911,
+      "link": "https://arevistamoderna.com.br/itupeva-intensifica-testes-rapidos-gratuitos-de-hiv-e-sifilis-nas-12-unidades-de-saude-ate-7-de-dezembro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-02T23:50:40.461537+00:00"
 }
