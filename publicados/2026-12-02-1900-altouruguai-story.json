@@ -11,7 +11,14 @@
   "horario": "2026-12-02T19:00:00-03:00",
   "origem": "2026-12-02-1730-altouruguai-machadinho-primeiro-desfile-de-natal-sabado.json",
   "titulo": "Machadinho faz o primeiro Grande Desfile de Natal neste sábado na Avenida Frei Teófilo",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-02T18:00:37.975447-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18115190927236562",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4043545839125694549"
+    }
+  },
+  "movido_em": "2026-12-02T21:51:00.981254+00:00"
 }
