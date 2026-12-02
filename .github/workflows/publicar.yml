@@ -29,8 +29,14 @@ jobs:
           META_TOKEN_ALTOURUGUAI: ${{ secrets.META_TOKEN_ALTOURUGUAI }}
           WP_USUARIO: ${{ secrets.WP_USUARIO }}
           WP_SENHA: ${{ secrets.WP_SENHA }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_PRIVACIDADE: ${{ vars.TIKTOK_PRIVACIDADE }}
           SIMULACAO: ${{ inputs.simulacao || 'false' }}
-        run: python3 publicar.py
+        run: |
+          python3 -c "import PIL" 2>/dev/null || python3 -m pip install --quiet --user --break-system-packages pillow || python3 -m pip install --quiet --user pillow
+          python3 publicar.py
 
       - name: Preparar stories automaticos
         if: always()

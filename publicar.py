@@ -13,6 +13,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import tiktok
+
 RAIZ = Path(__file__).resolve().parent
 CFG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
 V = CFG.get("versao_api", "v26.0")
@@ -496,6 +498,24 @@ def main():
             except Exception as e:
                 falhou = True
                 print(f"[{jf.name}] ERRO no {nome}: {e}")
+
+        # TikTok: opcional. Falha ou ausencia de segredos nao trava o resto.
+        if ("tiktok" in post and "tiktok" not in resultado and not falhou
+                and post["tipo"] == "feed"):
+            if SIMULACAO:
+                print(f"[{jf.name}] (simulacao) publicaria no tiktok.")
+            elif not tiktok.configurado():
+                print(f"[{jf.name}] tiktok: segredos nao configurados, ignorado.")
+            else:
+                try:
+                    resultado["tiktok"] = tiktok.publicar_tiktok(
+                        post, RAIZ / "fila" / post["imagens"][0])
+                    salvar(jf, post)
+                    print(f"[{jf.name}] publicado no tiktok: {resultado['tiktok']}")
+                except Exception as e:
+                    resultado["tiktok"] = {"erro": str(e)[:300]}
+                    salvar(jf, post)
+                    print(f"[{jf.name}] ERRO no tiktok (nao bloqueia): {e}")
 
         if SIMULACAO:
             continue
