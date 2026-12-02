@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-02T18:55:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Prefeitura de Itupeva apresenta propostas de atualização das leis urbanísticas em audiência pública",
     "texto": "A Prefeitura de Itupeva realizou, nesta quarta-feira (2), uma audiência pública para apresentar e discutir propostas de atualização das leis urbanísticas municipais. O objetivo é modernizar a legislação, ampliar a segurança jurídica e contribuir para o desenvolvimento ordenado da cidade.\n\nO encontro foi realizado no auditório do Paço Municipal e reuniu autoridades, profissionais da Secretaria de Obras, Planejamento e Mobilidade Urbana e moradores, que apresentaram sugestões, tiraram dúvidas e deram opiniões.\n\nEntre os principais assuntos discutidos estão a atualização das regras de uso e ocupação do solo, o aprimoramento das normas de preservação ambiental, soluções sustentáveis de drenagem urbana, diretrizes para condomínios e loteamentos e a regulamentação de atividades comerciais e industriais.\n\nA audiência representa o primeiro passo na construção do projeto de lei, que será encaminhado à Câmara Municipal, onde passará por uma nova audiência pública.\n\nA Prefeitura destaca que o trabalho conjunto entre o poder público, os moradores e as associações é fundamental para construir uma legislação mais clara e adequada às necessidades de Itupeva.",
     "imagem": "2026-12-02-1900-audiencia-leis-urbanisticas-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18004654503041519",
+      "link": "https://www.instagram.com/p/DgdjR74kWrx/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1803335241796906"
+    },
+    "site": {
+      "id": 11909,
+      "link": "https://arevistamoderna.com.br/prefeitura-de-itupeva-apresenta-propostas-de-atualizacao-das-leis-urbanisticas-em-audiencia-publica/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-02T21:45:52.711889+00:00"
 }
