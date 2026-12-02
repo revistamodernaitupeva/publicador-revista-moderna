@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/Cotrifred",
   "licenca_verificada": false,
   "criado_em": "2026-12-01T20:08:37-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-02T14:30:00-03:00",
-  "aprovado_em": "2026-12-01T20:09:31-03:00"
+  "aprovado_em": "2026-12-01T20:09:31-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "17984112219068669",
+      "link": "https://www.instagram.com/p/DgdE81kj4gF/"
+    }
+  },
+  "movido_em": "2026-12-02T17:20:46.928122+00:00"
 }
