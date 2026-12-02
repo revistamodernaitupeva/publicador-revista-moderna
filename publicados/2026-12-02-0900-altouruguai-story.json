@@ -11,7 +11,14 @@
   "horario": "2026-12-02T09:00:00-03:00",
   "origem": "2026-12-02-0700-altouruguai-aratiba-mutirao-limpeza-dengue.json",
   "titulo": "Aratiba faz mutirão de limpeza contra a dengue nesta quarta e quinta-feira com recolhimento nos bairros",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-02T08:00:41.389242-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17875397088645871",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4043243707998255864"
+    }
+  },
+  "movido_em": "2026-12-02T11:50:44.330238+00:00"
 }
