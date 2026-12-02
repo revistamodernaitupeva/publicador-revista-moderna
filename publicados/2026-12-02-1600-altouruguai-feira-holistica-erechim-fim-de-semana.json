@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/Prefeitura de Erechim",
   "licenca_verificada": false,
   "criado_em": "2026-12-01T20:08:37-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-02T16:00:00-03:00",
-  "aprovado_em": "2026-12-01T20:09:31-03:00"
+  "aprovado_em": "2026-12-01T20:09:31-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18442707022176270",
+      "link": "https://www.instagram.com/p/DgdPPpQkXPz/"
+    }
+  },
+  "movido_em": "2026-12-02T18:50:36.736206+00:00"
 }
