@@ -13,7 +13,14 @@
   "foto_credito": "Divulgação/Prefeitura de Aratiba",
   "licenca_verificada": false,
   "criado_em": "2026-12-01T20:08:37-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-02T07:00:00-03:00",
-  "aprovado_em": "2026-12-01T20:09:31-03:00"
+  "aprovado_em": "2026-12-01T20:09:31-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18138334423758703",
+      "link": "https://www.instagram.com/p/DgcRcO3Gm7L/"
+    }
+  },
+  "movido_em": "2026-12-02T09:50:33.266494+00:00"
 }
