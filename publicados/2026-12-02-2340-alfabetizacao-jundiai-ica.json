@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-02T23:35:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Jundiaí é 1º lugar em alfabetização entre os 40 maiores municípios paulistas, com 76% das crianças alfabetizadas",
     "texto": "Jundiaí conquistou o topo do Indicador Criança Alfabetizada (ICA) 2025, com 76% de desempenho, a primeira colocação entre os maiores municípios do estado de São Paulo, segundo a Prefeitura.\n\nO indicador mede a parcela de crianças alfabetizadas na idade certa, ao final do 2º ano do Ensino Fundamental.\n\nA Prefeitura atribui o resultado ao trabalho diário dos profissionais da Educação e ao compromisso com a aprendizagem das crianças desde os primeiros anos escolares, e parabeniza educadores, estudantes e famílias pela conquista.",
     "imagem": "2026-12-02-2340-alfabetizacao-jundiai-ica-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18116627102128356",
+      "link": "https://www.instagram.com/p/DgeDUIaFOqM/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1803546788442418"
+    },
+    "site": {
+      "id": 11913,
+      "link": "https://arevistamoderna.com.br/jundiai-e-1o-lugar-em-alfabetizacao-entre-os-40-maiores-municipios-paulistas-com-76-das-criancas-alfabetizadas/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-03T02:25:52.025042+00:00"
 }
