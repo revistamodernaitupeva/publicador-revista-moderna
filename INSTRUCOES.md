@@ -76,3 +76,10 @@ A imagem vai para `fotos/nome.jpg|png|webp` (aguarde ~1 min e dê `git pull`). S
 - `config.json > stories_auto` define as contas e os horários (Alto Uruguai: 09:00, 12:00, 15:00, 19:00 e 22:00).
 - A cada rodada, depois de publicar, o workflow roda `stories_auto.py`: até 60 min antes de cada horário, ele pega a matéria de feed mais recente já publicada pela conta (que ainda não virou story nas últimas 24 h), monta a arte vertical 1080x1920 (`arte/montar_story_altouruguai.py`) e coloca na fila/ com `"tipo": "story"`. O `publicar.py` publica no horário (API: media_type=STORIES; sem legenda nem figurinhas).
 - Para pausar só os stories, apague a conta de `stories_auto` (ou deixe a lista de horários vazia).
+
+## Buscar notícias pelo robô (sem o computador ligado)
+O workflow **Buscar noticias** lê as fontes do Alto Uruguai direto do GitHub, sem depender do Chrome do dono.
+- Listas recentes de cada fonte: `gh api -X POST repos/revistamodernaitupeva/publicador-revista-moderna/actions/workflows/buscar-noticias.yml/dispatches -f ref=main -f "inputs[modo]=listas"` → gera `noticias/listas.json` (V Boa Vista, A Rádio Aratiba, B Bom Dia, O O Alto Uruguai, C Rádio Comunidade; título, endereço e, nas fontes WordPress, a data).
+- Texto, data e foto de matérias escolhidas: mesmo comando com `-f "inputs[modo]=materias" -f "inputs[urls]=URL1 URL2 ..."` (até 25) → gera `noticias/materias.json`.
+- Espere ~1 minuto, faça `git pull` e leia o arquivo. A foto continua sendo baixada pelo workflow **Baixar foto**.
+- Só acessa os domínios de `config.json` > `dominios_noticias`.
