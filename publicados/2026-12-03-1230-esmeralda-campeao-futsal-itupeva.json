@@ -17,7 +17,22 @@
   "licenca_verificada": false,
   "enquadramento": "gente e conquistas / Itupeva",
   "criado_em": "2026-12-02T23:58:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-03T12:30:00-03:00",
-  "aprovado_em": "2026-12-02T23:56:00-03:00"
+  "aprovado_em": "2026-12-02T23:56:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18420208792093695",
+      "link": "https://www.instagram.com/p/DgfcCVWjSfe/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1804245431705887"
+    },
+    "site": {
+      "id": 11941,
+      "link": "https://arevistamoderna.com.br/popeye-esmeralda-vence-o-bdn-de-virada-e-e-campeao-do-futsal-de-itupeva/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-03T15:21:13.871005+00:00"
 }
