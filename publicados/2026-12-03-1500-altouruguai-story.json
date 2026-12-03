@@ -11,7 +11,14 @@
   "horario": "2026-12-03T15:00:00-03:00",
   "origem": "2026-12-03-1300-altouruguai-recrearte-sesc-campinas-do-sul-ate-sexta.json",
   "titulo": "RecreArte do Sesc leva brinquedos, teatro e feira gratuitos à Praça da Matriz de Campinas do Sul até sexta (4)",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-03T14:00:46.367042-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17917658631284854",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4044149713095738329"
+    }
+  },
+  "movido_em": "2026-12-03T17:50:47.858185+00:00"
 }
