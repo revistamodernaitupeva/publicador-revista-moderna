@@ -11,7 +11,14 @@
   "horario": "2026-12-03T19:00:00-03:00",
   "origem": "2026-12-03-1730-altouruguai-estudantes-ato-transporte-universitario-fw-sexta.json",
   "titulo": "Estudantes da UFSM e do IFFar fazem ato nesta sexta (4) por melhorias no transporte universitário em FW",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-03T18:01:59.628741-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18121744426797784",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4044270616928311402"
+    }
+  },
+  "movido_em": "2026-12-03T21:51:00.764926+00:00"
 }
