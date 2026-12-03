@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-03T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Natal Encantado de Jundiaí vai até 23 de dezembro com roda-gigante, Casa do Papai Noel e ingresso solidário",
     "texto": "O Natal Encantado de Jundiaí já está de portas abertas e vai até 23 de dezembro, com programação gratuita na Praça da Matriz e nas ruas do Centro.\n\nA roda-gigante e o carrossel funcionam todos os dias, das 18h às 22h. O ingresso é solidário: basta doar 1 kg de alimento não perecível ou apresentar nota fiscal de qualquer compra no comércio local. O ponto de troca será divulgado pela organização.\n\nA Casa do Papai Noel recebe as crianças aos sábados e dias de semana, das 14h às 21h30, e aos domingos, das 14h às 16h, com balas de brinde. Há ainda o Papai Noel Sustentável, montado com materiais recicláveis.\n\nNo dia 12 de dezembro, o Centro Histórico recebe a Corrida Boa de Natal. A programação cultural inclui exposição de presépios no Museu e de Papais Noéis na Pinacoteca, além de apresentações musicais e intervenções artísticas.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-03-1930-natal-encantado-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17876024568644888",
+      "link": "https://www.instagram.com/p/DggMEpmjgKF/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1804609555002808"
+    },
+    "site": {
+      "id": 11955,
+      "link": "https://arevistamoderna.com.br/natal-encantado-de-jundiai-vai-ate-23-de-dezembro-com-roda-gigante-casa-do-papai-noel-e-ingresso-solidario/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-03T22:20:48.639485+00:00"
 }
