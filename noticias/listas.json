@@ -1,9 +1,19 @@
 {
- "gerado_em": "2026-12-03T01:57:28.955772+00:00",
+ "gerado_em": "2026-12-03T08:42:32.578779+00:00",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-03T00:15:32",
+     "titulo": "Com requintes de crueldade, Inter leva virada do Cruzeiro e é rebaixado para a Série B",
+     "url": "https://jornalboavista.com.br/com-requintes-de-crueldade-inter-leva-virada-do-cruzeiro-e-e-rebaixado-para-a-serie-b/"
+    },
+    {
+     "data": "2026-12-03T00:01:04",
+     "titulo": "O mínimo foi suficiente: Grêmio vence o Mirassol na Arena e se livra do rebaixamento",
+     "url": "https://jornalboavista.com.br/o-minimo-foi-suficiente-gremio-vence-o-mirassol-na-arena-e-se-livra-do-rebaixamento/"
+    },
     {
      "data": "2026-12-02T20:38:02",
      "titulo": "“Todos tropeçam e caem, mas só os fracos ficam estendidos pelo caminho”, destaca Walmir Badalotti",
@@ -193,16 +203,6 @@
      "data": "2026-11-30T21:52:04",
      "titulo": "Acadêmicos de Enfermagem da URI realizam visita técnica e incentivam a doação de sangue",
      "url": "https://jornalboavista.com.br/academicos-de-enfermagem-da-uri-realizam-visita-tecnica-e-incentivam-a-doacao-de-sangue/"
-    },
-    {
-     "data": "2026-11-30T18:50:46",
-     "titulo": "Erechim registra 1.111 projetos aprovados em 11 meses",
-     "url": "https://jornalboavista.com.br/erechim-registra-1-111-projetos-aprovados-em-11-meses/"
-    },
-    {
-     "data": "2026-11-30T18:04:12",
-     "titulo": "Erechim registra saldo negativo de empregos em todos os setores da economia em outubro",
-     "url": "https://jornalboavista.com.br/erechim-registra-saldo-negativo-de-empregos-em-todos-os-setores-da-economia-em-outubro/"
     }
    ]
   },
@@ -415,6 +415,14 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
+     "titulo": "Inter perde para o Cruzeiro no Mineirão e está rebaixado para a Série B",
+     "url": "https://www.jornalbomdia.com.br/noticia/93879/inter-perde-para-o-cruzeiro-no-mineirao-e-esta-rebaixado-para-a-serie-b"
+    },
+    {
+     "titulo": "Grêmio vence o Mirassol e confirma permanência na Série A",
+     "url": "https://www.jornalbomdia.com.br/noticia/93878/gremio-vence-o-mirassol-e-confirma-permanencia-na-serie-a"
+    },
+    {
      "titulo": "Banrisul ao lado de Tupanciretã na reconstrução",
      "url": "https://www.jornalbomdia.com.br/noticia/93877/banrisul-ao-lado-de-tupancireta-na-reconstrucao"
     },
@@ -511,20 +519,12 @@
      "url": "https://www.jornalbomdia.com.br/noticia/93838/campus-erechim-da-uffs-desenvolve-cimentos-alternativos-a-partir-de-residuos-agroindustriais"
     },
     {
-     "titulo": "Atletas da região representam o Brasil e conquistam 16 medalhas em Mundial de Karatê",
-     "url": "https://www.jornalbomdia.com.br/noticia/93836/atletas-da-regiao-representam-o-brasil-e-conquistam-16-medalhas-em-mundial-de-karate"
-    },
-    {
      "titulo": "ICEC-RS recua em outubro",
      "url": "https://www.jornalbomdia.com.br/noticia/93835/icecrs-recua-em-outubro"
     },
     {
      "titulo": "Arte que une, sonhos que transformam promove inclusão e valoriza talentos por meio da dança",
      "url": "https://www.jornalbomdia.com.br/noticia/93833/arte-que-une-sonhos-que-transformam-promove-inclusao-e-valoriza-talentos-por-meio-da-danca"
-    },
-    {
-     "titulo": "Mais uma final! Atlântico vai decidir título da Série A",
-     "url": "https://www.jornalbomdia.com.br/noticia/93832/mais-uma-final-atlantico-vai-decidir-titulo-da-serie-a"
     },
     {
      "titulo": "URI aprova Política Institucional de Apoio à Saúde Mental, Física e Social dos Estudantes",
@@ -598,6 +598,10 @@
     {
      "titulo": "Panorama Político Marcelo Sikoski pede desfiliação do PDT de FW 02/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/marcelo-sikoski-pede-desfiliacao-do-pdt-de-fw/"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.oaltouruguai.com.br/noticia/o-alto-uruguai-lanca-projeto-agua-limpa-futuro-sustentavel/"
     },
     {
      "titulo": "Geral Educadores encerram ciclo de formação do ProLEEI em Vista Alegre 02/12/2026",
@@ -734,10 +738,6 @@
     {
      "titulo": "Operação Protetor das Divisas cumpre seis mandados de busca e apreensão em … 08/11/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/operacao-protetor-das-divisas-cumpre-seis-mandados-de-busca-e-apreensao-em-erval-seco/"
-    },
-    {
-     "titulo": "Brigada Militar prende homem em flagrante por tráfico de drogas em Erval … 08/11/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-prende-homem-em-flagrante-por-trafico-de-drogas-em-erval-seco/"
     }
    ]
   },
