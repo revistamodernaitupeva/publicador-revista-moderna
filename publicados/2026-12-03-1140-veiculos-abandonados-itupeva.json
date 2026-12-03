@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-03T11:40:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva sanciona lei que permite remover veículos abandonados das ruas; dono será notificado e terá 15 dias",
     "texto": "Veículos abandonados nas ruas de Itupeva poderão ser removidos e encaminhados a um pátio, conforme as regras da Lei Complementar nº 593/2026, sancionada pelo prefeito Rogério Cavalin e publicada no Diário Oficial do Município.\n\nA lei considera em situação de abandono os veículos em evidente estado de deterioração, sem placas, sem identificação de chassi ou motor, ou estacionados no mesmo local por mais de 15 dias, observadas as condições estabelecidas pela legislação.\n\nApós a identificação do abandono, o proprietário será notificado e terá 15 dias para retirar o veículo da via pública.\n\nA legislação autoriza a Prefeitura de Itupeva a contratar empresas para executar os serviços de guincho, transporte e guarda dos veículos.",
     "imagem": "2026-12-03-1140-veiculos-abandonados-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18487067359117035",
+      "link": "https://www.instagram.com/p/DgfWTbHo5-W/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1804197968377300"
+    },
+    "site": {
+      "id": 11932,
+      "link": "https://arevistamoderna.com.br/itupeva-sanciona-lei-que-permite-remover-veiculos-abandonados-das-ruas-dono-sera-notificado-e-tera-15-dias/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-03T14:31:09.820800+00:00"
 }
