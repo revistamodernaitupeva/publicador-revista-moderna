@@ -11,7 +11,14 @@
   "horario": "2026-12-02T22:00:00-03:00",
   "origem": "2026-12-02-2030-altouruguai-uri-erechim-premio-diamante-sustentabilidade.json",
   "titulo": "URI Erechim conquista pela segunda vez seguida o Prêmio Diamante do Prêmio Gaúcho de Sustentabilidade",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-02T21:00:40.722393-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17941715994400098",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4043636467213428424"
+    }
+  },
+  "movido_em": "2026-12-03T00:51:04.310704+00:00"
 }
