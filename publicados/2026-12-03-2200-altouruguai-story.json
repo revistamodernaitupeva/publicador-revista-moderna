@@ -11,7 +11,14 @@
   "horario": "2026-12-03T22:00:00-03:00",
   "origem": "2026-12-03-2030-altouruguai-tres-arroios-concurso-publico-inscricoes.json",
   "titulo": "Prefeitura de Três Arroios abre inscrições para concurso público até 30 de dezembro, pelo site da Fundatec",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-03T21:00:40.473053-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18144451744537059",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4044361114641079076"
+    }
+  },
+  "movido_em": "2026-12-04T00:50:48.882687+00:00"
 }
