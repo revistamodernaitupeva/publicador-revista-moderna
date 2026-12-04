@@ -11,7 +11,14 @@
   "horario": "2026-12-04T19:00:00-03:00",
   "origem": "2026-12-04-1730-altouruguai-chuta-fofo-pinhal-final-estadual-feminino-domingo.json",
   "titulo": "Chuta Fofo, de Pinhal, decide neste domingo (6), em Gramado, o Estadual Feminino de Futebol de Campo e busca 2º título",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-04T18:00:45.239686-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18402570520165666",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4044995395100419026"
+    }
+  },
+  "movido_em": "2026-12-04T21:50:59.647507+00:00"
 }
