@@ -11,7 +11,14 @@
   "horario": "2026-12-04T12:00:00-03:00",
   "origem": "2026-12-04-1000-altouruguai-barao-de-cotegipe-ultima-etapa-gaucho-de-rally.json",
   "titulo": "Barão de Cotegipe recebe a partir desta sexta a última etapa do Gaúcho de Rally, que vai definir os campeões de 2026",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-04T11:00:42.743475-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17893520709619662",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4044783889688455027"
+    }
+  },
+  "movido_em": "2026-12-04T14:50:46.772792+00:00"
 }
