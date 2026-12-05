@@ -11,7 +11,14 @@
   "horario": "2026-12-05T12:00:00-03:00",
   "origem": "2026-12-05-1000-altouruguai-fw-pavimentacao-rua-9-sao-francisco-de-paula-conclusao.json",
   "titulo": "Pavimentação da Rua 9, no bairro São Francisco de Paula, em Frederico Westphalen, deve ser concluída neste sábado",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-05T11:00:48.086592-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18104634659074632",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4045508638751355973"
+    }
+  },
+  "movido_em": "2026-12-05T14:50:43.939722+00:00"
 }
