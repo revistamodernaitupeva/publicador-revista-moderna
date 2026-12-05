@@ -11,7 +11,14 @@
   "horario": "2026-12-05T09:00:00-03:00",
   "origem": "2026-12-05-0700-altouruguai-atlantico-acbf-primeiro-jogo-final-serie-ouro.json",
   "titulo": "Atlântico enfrenta a ACBF neste sábado, em Carlos Barbosa, no primeiro jogo da final da Série Ouro do Gaúcho",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-05T08:00:41.140320-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18117945854138569",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4045418013725182131"
+    }
+  },
+  "movido_em": "2026-12-05T11:50:35.246939+00:00"
 }
