@@ -11,7 +11,14 @@
   "horario": "2026-12-05T19:00:00-03:00",
   "origem": "2026-12-05-1730-altouruguai-ita-trabalhador-morre-corte-eucaliptos.json",
   "titulo": "Trabalhador morre após ser atingido por uma tora durante o corte de eucaliptos em Itá, no Oeste de Santa Catarina",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-05T18:00:47.932451-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18104862080551464",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4045720142847160060"
+    }
+  },
+  "movido_em": "2026-12-05T21:50:56.683550+00:00"
 }
