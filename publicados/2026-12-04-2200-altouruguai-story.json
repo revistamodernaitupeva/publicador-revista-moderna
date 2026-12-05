@@ -11,7 +11,14 @@
   "horario": "2026-12-04T22:00:00-03:00",
   "origem": "2026-12-04-2030-altouruguai-piloto-erechim-lider-formula-truck-final-domingo.json",
   "titulo": "Piloto de Erechim chega à última etapa da Fórmula Truck como líder da Copa Mercosul e disputa o título neste domingo",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-04T21:00:44.318786-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18137484500507308",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4045085962278921574"
+    }
+  },
+  "movido_em": "2026-12-05T00:50:56.613496+00:00"
 }
