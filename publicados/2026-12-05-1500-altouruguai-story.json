@@ -11,7 +11,14 @@
   "horario": "2026-12-05T15:00:00-03:00",
   "origem": "2026-12-05-1300-altouruguai-erebango-atletas-prata-mundial-karate-recife.json",
   "titulo": "Atletas de Erebango defendem a Seleção Brasileira e conquistam medalha de prata no Mundial de Karatê em Recife",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-05T14:00:36.842936-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18134452318873406",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4045599320560349849"
+    }
+  },
+  "movido_em": "2026-12-05T17:50:50.189985+00:00"
 }
