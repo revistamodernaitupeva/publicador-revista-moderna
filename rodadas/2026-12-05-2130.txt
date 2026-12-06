@@ -1,0 +1,4 @@
+Rodada 2026-12-05-2130
+Abertas: WebSearch Itupeva/Jundiai/Tribuna (ok); tribunadejundiai.com.br/cidades/itupeva (ok, sem datas); jundiai.sp.gov.br/noticias (ok, 15 itens 02-05/12); materia IPTU Itupeva (ok, 30/11); materia cameras escolas (ok, resumo, data nao informada, anterior a 30/11 pela ordem da lista); terminal rodoviario (recusada).
+Consideradas: IPTU/ISS prazo Itupeva (30/11, 5 dias mas prazo ate 31/12, util) -> escolhida; cameras escolas Itupeva (mais antiga, descartada); Terminal rodoviario (sem texto); itens Jundiai ja publicados (Polytheama, Natal Encantado, alfabetizacao) ou sensiveis/sem utilidade.
+Enfileirado: 2026-12-05-2200-prazo-iptu-iss-dividas-itupeva (Tribuna de Jundiai), horario 22:00.
