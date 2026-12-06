@@ -11,7 +11,14 @@
   "horario": "2026-12-05T22:00:00-03:00",
   "origem": "2026-12-05-2030-altouruguai-senac-erechim-curso-tecnico-inteligencia-artificial.json",
   "titulo": "Senac Erechim lança curso Técnico em Inteligência Artificial, com início da primeira turma previsto para março de 2027",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-05T21:00:40.200437-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17959853640293893",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4045810692652845712"
+    }
+  },
+  "movido_em": "2026-12-06T00:50:51.227219+00:00"
 }
