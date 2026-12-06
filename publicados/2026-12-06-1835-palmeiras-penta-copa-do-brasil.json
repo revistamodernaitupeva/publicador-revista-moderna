@@ -8,11 +8,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-06T18:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Palmeiras vence o Grêmio por 2 a 1 em Brasília e conquista o pentacampeonato da Copa do Brasil 2026",
     "texto": "O Palmeiras é pentacampeão da Copa do Brasil. Neste domingo (6), o time de Abel Ferreira venceu o Grêmio por 2 a 1, no Mané Garrincha, em Brasília, na primeira final em jogo único da história do torneio.\n\nFlaco López abriu o placar de pênalti, aos 26 minutos do primeiro tempo, e Jhon Arias ampliou aos 40. Na etapa final, o Grêmio diminuiu e pressionou até o fim, mas o Palmeiras segurou a vantagem e garantiu o título.\n\nCom a conquista, o clube chegou ao quinto troféu da competição, igualando Grêmio e Flamengo no ranking de maiores campeões, atrás apenas do Cruzeiro. O Palmeiras também levantou a terceira taça em 2026, somando o Campeonato Paulista e a Libertadores, e voltou a vencer a Copa do Brasil depois de seis temporadas.\n\nFonte: Gazeta Esportiva e Jovem Pan | Texto de Revista Moderna",
     "imagem": "2026-12-06-1835-palmeiras-penta-copa-do-brasil-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17922377532467132",
+      "link": "https://www.instagram.com/p/DgnzmYrjQVN/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1808416521288778"
+    },
+    "site": {
+      "id": 11999,
+      "link": "https://arevistamoderna.com.br/palmeiras-vence-o-gremio-por-2-a-1-em-brasilia-e-conquista-o-pentacampeonato-da-copa-do-brasil-2026/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-06T21:20:52.229792+00:00"
 }
