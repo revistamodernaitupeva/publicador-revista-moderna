@@ -11,7 +11,14 @@
   "horario": "2026-12-07T09:00:00-03:00",
   "origem": "2026-12-07-0700-altouruguai-erechim-330-vagas-sine-semana.json",
   "titulo": "Erechim começa a semana com 330 vagas de emprego no Sine e é a terceira cidade do RS em oportunidades abertas",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-07T08:00:46.133821-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18036554945857931",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4046867591494254710"
+    }
+  },
+  "movido_em": "2026-12-07T11:50:45.282080+00:00"
 }
