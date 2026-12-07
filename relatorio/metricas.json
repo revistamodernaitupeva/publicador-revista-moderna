@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-11-30T17:49:52.393363+00:00",
+ "gerado_em": "2026-12-07T11:23:40.238575+00:00",
  "seguidores_instagram": {
-  "itupeva": 5317,
-  "altouruguai": 12271
+  "itupeva": 5441,
+  "altouruguai": 12265
  },
  "posts": [
   {
@@ -108,7 +108,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -135,7 +135,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -432,7 +432,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -513,7 +513,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -1724,7 +1724,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -2522,7 +2522,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -2620,7 +2620,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -2838,7 +2838,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4tLqO4BHkpIkkQn933KuRr\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AE31RiD4gvGFL3YkhhKosPh\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -2909,7 +2909,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A62a7P6Fg9-UKOMABSTkh-S\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Azu9jiDQX4CPM-QjE1noOEH\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -2936,7 +2936,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AjGuPgWrvLuaoNJn1gM9PLE\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AruiLeq9pCFSujrPaD9UEQE\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -2963,7 +2963,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"APHMgzpgZv-k8PhSUIBdid7\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_qA7fhcHw0oA1AKUVCuvJj\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -3137,7 +3137,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -3482,7 +3482,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AToYOk9g5AUENoHou1ryZIo\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_nlw1f0X3YKjOjV4qM9SB5\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -3686,7 +3686,7 @@
    "titulo": "Jundiaiense de 10 anos é campeão brasileiro interclubes de karatê na categoria sub-12",
    "legenda_chars": 603,
    "instagram": {
-    "like_count": 25,
+    "like_count": 26,
     "comments_count": 6,
     "timestamp": "2026-11-26T21:30:31+0000",
     "media_type": "IMAGE",
@@ -3787,7 +3787,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYgeQ-pf4KA-ehfhjnMJpMu\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzOBeq9h7lgAx6V2JoMp7ux\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -3924,7 +3924,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -3973,7 +3973,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHaxfH81uxzoBWsoh-GQHcE\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AoPp3SXw35pa0NOCphZk8F-\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -4083,7 +4083,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABJ8ePQM_PQm2CeU7sfv4e_\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A15Idk2hPiM9MabdavHKxls\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -4119,7 +4119,7 @@
    "titulo": "Fim da escala 6x1: o que muda a partir de 16 de dezembro?",
    "legenda_chars": 1971,
    "instagram": {
-    "like_count": 24,
+    "like_count": 26,
     "comments_count": 0,
     "timestamp": "2026-11-27T14:40:28+0000",
     "media_type": "IMAGE",
@@ -4193,7 +4193,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfPYBDKxvLkQoCL_pHx67wA\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AnbfW52Vk6j0TAB6uf5tDle\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -4207,8 +4207,8 @@
    "titulo": "Professora da Uergs Erechim apresenta experiência de cooperativa da região em seminário na Espanha",
    "legenda_chars": 623,
    "instagram": {
-    "like_count": 116,
-    "comments_count": 11,
+    "like_count": 168,
+    "comments_count": 15,
     "timestamp": "2026-11-27T17:20:28+0000",
     "media_type": "IMAGE",
     "media_product_type": "FEED",
@@ -4298,7 +4298,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AdAx1OiXAoLZdE6aHvhVBjg\"}}",
+    "erro": "{\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A_UEFLXR3gncyWFnFJMoOPP\"}}",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -4532,7 +4532,7 @@
     "total_interactions": null
    },
    "facebook": {
-    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGE",
     "post_impressions_unique": null,
     "post_clicks": null
    }
@@ -4651,7 +4651,7 @@
    "titulo": "Expressinho de Natal volta em 1º de dezembro com ônibus gratuitos até o Natal Encantado, no Centro de Jundiaí",
    "legenda_chars": 952,
    "instagram": {
-    "like_count": 0,
+    "like_count": 1,
     "comments_count": 0,
     "timestamp": "2026-11-28T18:50:39+0000",
     "media_type": "IMAGE",
@@ -4761,7 +4761,7 @@
    "titulo": "Complexo Hospitalar Unimed Erechim recebe o Prêmio Top Ser Humano ABRH-RS 2026 por modelo de gestão",
    "legenda_chars": 728,
    "instagram": {
-    "like_count": 7,
+    "like_count": 9,
     "comments_count": 0,
     "timestamp": "2026-11-28T23:20:31+0000",
     "media_type": "IMAGE",
@@ -4888,7 +4888,7 @@
    "titulo": "Coral CS Itupeva faz show gratuito de Natal no Maxi Shopping Jundiaí neste domingo (29), às 17h",
    "legenda_chars": 1018,
    "instagram": {
-    "like_count": 19,
+    "like_count": 20,
     "comments_count": 1,
     "timestamp": "2026-11-29T00:55:30+0000",
     "media_type": "IMAGE",
@@ -4959,7 +4959,7 @@
    "titulo": "Pluto, cão da Guarda Civil Municipal de Itupeva, faz sucesso em visita à Feirinha Delas, na Prefeitura",
    "legenda_chars": 707,
    "instagram": {
-    "like_count": 13,
+    "like_count": 15,
     "comments_count": 0,
     "timestamp": "2026-11-29T09:50:47+0000",
     "media_type": "IMAGE",
@@ -5020,8 +5020,8 @@
    "titulo": "Corais infantil, juvenil e adulto do SESI fazem apresentação gratuita em Campo Limpo Paulista na quarta (2)",
    "legenda_chars": 804,
    "instagram": {
-    "like_count": 1,
-    "comments_count": 0,
+    "like_count": 3,
+    "comments_count": 1,
     "timestamp": "2026-11-29T11:50:39+0000",
     "media_type": "IMAGE",
     "media_product_type": "FEED",
@@ -5174,7 +5174,7 @@
    "titulo": "Livro Vó Folhinha, que resgata a vida dos descendentes de italianos no Norte gaúcho, vence o Prêmio Minuano",
    "legenda_chars": 599,
    "instagram": {
-    "like_count": 8,
+    "like_count": 9,
     "comments_count": 0,
     "timestamp": "2026-11-29T17:20:27+0000",
     "media_type": "IMAGE",
@@ -5196,7 +5196,7 @@
    "titulo": "Festa da Uva 2027 será em quatro fins de semana, a partir de 14 de janeiro, no Parque da Uva",
    "legenda_chars": 821,
    "instagram": {
-    "like_count": 1,
+    "like_count": 2,
     "comments_count": 0,
     "timestamp": "2026-11-29T17:20:37+0000",
     "media_type": "IMAGE",
@@ -5223,17 +5223,7 @@
    "titulo": "Cooperativa Nossa Terra encerra Jubileu de 25 anos com livro, homenagens e cápsula do tempo para 2051",
    "legenda_chars": 0,
    "instagram": {
-    "like_count": 0,
-    "comments_count": 0,
-    "timestamp": "2026-11-29T17:50:33+0000",
-    "media_type": "IMAGE",
-    "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041250512276484419",
-    "reach": null,
-    "views": null,
-    "saved": null,
-    "shares": null,
-    "total_interactions": null
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18580871410076138' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
    }
   },
   {
@@ -5338,17 +5328,7 @@
    "titulo": "Projeto de acadêmicas da URI em Ametista do Sul incentiva cadastro de doadores de medula óssea",
    "legenda_chars": 0,
    "instagram": {
-    "like_count": 0,
-    "comments_count": 0,
-    "timestamp": "2026-11-29T21:50:35+0000",
-    "media_type": "IMAGE",
-    "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041371372974984713",
-    "reach": null,
-    "views": null,
-    "saved": null,
-    "shares": null,
-    "total_interactions": null
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18403098721206151' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
    }
   },
   {
@@ -5360,7 +5340,7 @@
    "titulo": "Duoestesia vence a categoria Local do 17º Festival de Música de Itupeva",
    "legenda_chars": 895,
    "instagram": {
-    "like_count": 2,
+    "like_count": 3,
     "comments_count": 1,
     "timestamp": "2026-11-29T22:20:32+0000",
     "media_type": "IMAGE",
@@ -5431,17 +5411,7 @@
    "titulo": "Câmara de Aratiba faz reunião itinerante na comunidade do Pio X no dia 7 de dezembro, aberta aos moradores",
    "legenda_chars": 0,
    "instagram": {
-    "like_count": 0,
-    "comments_count": 0,
-    "timestamp": "2026-11-30T00:50:37+0000",
-    "media_type": "IMAGE",
-    "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041461991029489652",
-    "reach": null,
-    "views": null,
-    "saved": null,
-    "shares": null,
-    "total_interactions": null
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18024653339959004' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
    }
   },
   {
@@ -5519,17 +5489,7 @@
    "titulo": "Inadimplência do crédito bate recorde de 5,1% e novas regras do cartão podem atingir 20 milhões de brasileiros",
    "legenda_chars": 0,
    "instagram": {
-    "like_count": 0,
-    "comments_count": 0,
-    "timestamp": "2026-11-30T11:50:38+0000",
-    "media_type": "IMAGE",
-    "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041794142291721074",
-    "reach": null,
-    "views": null,
-    "saved": null,
-    "shares": null,
-    "total_interactions": null
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18104572445075010' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
    }
   },
   {
@@ -5585,17 +5545,7 @@
    "titulo": "Senac Erechim e Estação avaliam oficinas do tempo integral e apresentam novidades para a escola em 2027",
    "legenda_chars": 0,
    "instagram": {
-    "like_count": 0,
-    "comments_count": 0,
-    "timestamp": "2026-11-30T14:50:31+0000",
-    "media_type": "IMAGE",
-    "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4041884723966330763",
-    "reach": null,
-    "views": null,
-    "saved": null,
-    "shares": null,
-    "total_interactions": null
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18453181513130448' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
    }
   },
   {
@@ -5607,7 +5557,7 @@
    "titulo": "Itupeva: contribuintes têm até 31 de dezembro para regularizar IPTU, ISS e taxas municipais",
    "legenda_chars": 1226,
    "instagram": {
-    "like_count": 0,
+    "like_count": 1,
     "comments_count": 0,
     "timestamp": "2026-11-30T15:05:26+0000",
     "media_type": "IMAGE",
@@ -5656,7 +5606,7 @@
    "titulo": "Moradora de Erechim celebra 100 anos com festa na rua onde mora, cercada por familiares, amigos e vizinhos",
    "legenda_chars": 583,
    "instagram": {
-    "like_count": 0,
+    "like_count": 2,
     "comments_count": 0,
     "timestamp": "2026-11-30T17:20:38+0000",
     "media_type": "IMAGE",
@@ -5678,8 +5628,8 @@
    "titulo": "Conheça a trajetória de Gleybson, o Batista Pintor, referência em pintura de alto padrão em Jundiaí e região",
    "legenda_chars": 1383,
    "instagram": {
-    "like_count": 17,
-    "comments_count": 18,
+    "like_count": 90,
+    "comments_count": 47,
     "timestamp": "2026-11-30T17:21:03+0000",
     "media_type": "CAROUSEL_ALBUM",
     "media_product_type": "FEED",
@@ -5694,6 +5644,2908 @@
     "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
     "post_impressions_unique": null,
     "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1500-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-11-30T15:00:00-03:00",
+   "fonte": null,
+   "titulo": "Justiça interdita parcialmente penitenciárias de Charqueadas por calor excessivo nas celas",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18652126993000246' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1600-altouruguai-psicologia-uri-arteterapia-projeto-ressignificar",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-11-30T16:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Acadêmicos de Psicologia da URI fazem oficinas de arteterapia com mulheres acolhidas pelo Projeto Ressignificar",
+   "legenda_chars": 702,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-11-30T18:50:36+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYFpmajVKn/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1650-altouruguai-erechim-indice-municipal-genero-top-20",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-11-30T16:50:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Erechim fica entre os 20 municípios do país com melhores indicadores de acesso das mulheres a direitos",
+   "legenda_chars": 705,
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0,
+    "timestamp": "2026-11-30T19:43:11+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYLqolHRqp/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1655-presepios-papais-noeis-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-11-30T16:55:00-03:00",
+   "fonte": "Prefeitura de Jundiaí",
+   "titulo": "Exposições de Presépios e de Papais Noéis abrem em 1º de dezembro, com entrada gratuita, em Jundiaí",
+   "legenda_chars": 773,
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0,
+    "timestamp": "2026-11-30T19:45:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYL8WImMBp/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1700-conheca-criadora-conteudo-itu",
+   "conta": "itupeva",
+   "tipo": "carrossel",
+   "horario": "2026-11-30T17:00:00-03:00",
+   "fonte": "Divulgação",
+   "titulo": "De Minas Gerais para Itu, criadora de conteúdo de 36 anos concilia maternidade, faculdade de Publicidade e Propaganda e sucesso nas redes sociais",
+   "legenda_chars": 1274,
+   "instagram": {
+    "like_count": 97,
+    "comments_count": 31,
+    "timestamp": "2026-11-30T19:51:04+0000",
+    "media_type": "CAROUSEL_ALBUM",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYMke-DUKD/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1730-altouruguai-projeto-agua-limpa-futuro-sustentavel-escolas",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-11-30T17:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Projeto Água Limpa, Futuro Sustentável leva oficinas sobre água e saneamento a estudantes da região",
+   "legenda_chars": 691,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-11-30T20:20:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYP9gFm3ER/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1900-altouruguai-oficina-donuts-natal-alunos-aratiba",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-11-30T19:00:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Oficina de donuts reúne mais de 400 alunos das escolas de Aratiba para celebrar o espírito de Natal",
+   "legenda_chars": 571,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-11-30T21:50:32+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYaP3bHTZR/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-1900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-11-30T19:00:00-03:00",
+   "fonte": null,
+   "titulo": "Projeto Água Limpa, Futuro Sustentável leva oficinas sobre água e saneamento a estudantes da região",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18101033303452674' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-11-30-2000-crianca-feliz-itupeva",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-11-30T20:00:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "Programa Criança Feliz de Itupeva encerra 2026 com festa, Papai Noel e retrospectiva",
+   "legenda_chars": 1158,
+   "instagram": {
+    "like_count": 4,
+    "comments_count": 0,
+    "timestamp": "2026-11-30T22:50:27+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYhG_djB1D/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-2030-altouruguai-draco-prende-dupla-roubo-motorista-aplicativo",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-11-30T20:30:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Polícia prende dupla suspeita de roubar e balear motorista de aplicativo em Erechim em setembro",
+   "legenda_chars": 656,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-11-30T23:20:35+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYkjFRjrMi/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-2100-destaque-alyson-itupeva",
+   "conta": "itupeva",
+   "tipo": "carrossel",
+   "horario": "2026-11-30T21:00:00-03:00",
+   "fonte": "Divulgação",
+   "titulo": "Conheça a trajetória de Alyson Freire de Almeida, influenciador de 23 anos apaixonado por música, eventos e conexões",
+   "legenda_chars": 1353,
+   "instagram": {
+    "like_count": 85,
+    "comments_count": 14,
+    "timestamp": "2026-11-30T23:50:54+0000",
+    "media_type": "CAROUSEL_ALBUM",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYoBG0jTBj/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-2200-altouruguai-brigada-militar-prende-casal-trafico-erechim",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-11-30T22:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Brigada Militar prende casal por tráfico de drogas e apreende cocaína e maconha em Erechim",
+   "legenda_chars": 506,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T00:50:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgYu2jQDJit/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-11-30-2200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-11-30T22:00:00-03:00",
+   "fonte": null,
+   "titulo": "Polícia prende dupla suspeita de roubar e balear motorista de aplicativo em Erechim em setembro",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18102984392411622' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-11-30-2330-altouruguai-sargento-37-bpm-curso-aph-combate",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-11-30T23:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Sargento da Força Tática do 37º BPM conclui curso e passa a ensinar atendimento pré-hospitalar a policiais",
+   "legenda_chars": 531,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T02:20:36+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgY5JdrjE5G/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-0900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-01T09:00:00-03:00",
+   "fonte": null,
+   "titulo": "Sargento da Força Tática do 37º BPM conclui curso e passa a ensinar atendimento pré-hospitalar a policiais",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18113193917247021' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1120-story-enquete-panetone",
+   "conta": "itupeva",
+   "tipo": "story",
+   "horario": "2026-12-01T11:20:00-03:00",
+   "fonte": "Revista Moderna",
+   "titulo": "",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18125180680763214' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1130-altouruguai-seberi-audiencias-publicas-plano-diretor",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T11:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Seberi faz audiências públicas para construir o primeiro Plano Diretor do município com a comunidade",
+   "legenda_chars": 676,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T14:25:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgaMHlrkviW/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1130-pizza-beneficente-teia-down-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-01T11:30:00-03:00",
+   "fonte": "Tribuna de Jundiaí",
+   "titulo": "Teia Down faz a 3ª Pizza Beneficente em Jundiaí neste sábado (5)",
+   "legenda_chars": 1011,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T14:20:34+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgaLiofjt-g/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1145-conheca-willian-grelo-jundiai",
+   "conta": "itupeva",
+   "tipo": "carrossel",
+   "horario": "2026-12-01T11:45:00-03:00",
+   "fonte": "Divulgação",
+   "titulo": "Empreendedorismo e bom humor em Jundiaí: Conheça Willian Menezes, dono da Legacy Barbearia que também faz sucesso nas redes como o “Grelo de Jundiaí”",
+   "legenda_chars": 1727,
+   "instagram": {
+    "like_count": 170,
+    "comments_count": 17,
+    "timestamp": "2026-12-01T14:35:44+0000",
+    "media_type": "CAROUSEL_ALBUM",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgaNSXvH4S8/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-01T12:00:00-03:00",
+   "fonte": null,
+   "titulo": "Brigada Militar prende casal por tráfico de drogas e apreende cocaína e maconha em Erechim",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18130652594489151' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1215-altouruguai-erechim-saldo-negativo-empregos-outubro",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T12:15:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Erechim fecha vagas em todos os setores da economia em outubro, mas acumula saldo positivo no ano",
+   "legenda_chars": 644,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T15:05:28+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgaQsF7IKfN/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1300-altouruguai-atlantico-final-serie-ouro-camaqua-hoje",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T13:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Atlântico bate o Santiago, garante vaga na final da Série Ouro na prorrogação e joga hoje pela Série A",
+   "legenda_chars": 644,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T15:50:33+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgaV2T2m54n/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1430-altouruguai-ifrs-locais-prova-processo-seletivo-2027",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T14:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "IFRS divulga locais de prova do Processo Seletivo 2027/1; em Erechim, exames são no domingo, dia 6",
+   "legenda_chars": 630,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T17:20:30+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgagJAyiYiE/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1500-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-01T15:00:00-03:00",
+   "fonte": null,
+   "titulo": "Atlântico bate o Santiago, garante vaga na final da Série Ouro na prorrogação e joga hoje pela Série A",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18657968959039331' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1600-altouruguai-cartinhas-papai-noel-correios-adocao",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T16:00:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Cartinhas do Papai Noel dos Correios podem ser adotadas em Erechim e outras cidades gaúchas até 9 de dezembro",
+   "legenda_chars": 658,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T18:50:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgaqcmwD8v9/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1730-altouruguai-musica-cecris-pacientes-hospital-santa-terezinha",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T17:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Alunos de música do CECRIS levam canto e violino aos pacientes do Hospital Santa Terezinha de Erechim",
+   "legenda_chars": 644,
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T20:20:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dga0vlzDTaa/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1900-altouruguai-master-run-mil-participantes-erechim",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T19:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "2ª Master Run reúne mil corredores de 52 municípios do RS, SC e PR em Erechim",
+   "legenda_chars": 623,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T21:50:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dga_DlLkgKY/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-1900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-01T19:00:00-03:00",
+   "fonte": null,
+   "titulo": "Alunos de música do CECRIS levam canto e violino aos pacientes do Hospital Santa Terezinha de Erechim",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17872533309663111' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-01-2030-altouruguai-projeto-uri-mencao-honrosa-cemaden",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T20:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Projeto da URI que mapeia riscos climáticos com jovens de 41 municípios recebe menção honrosa nacional",
+   "legenda_chars": 717,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-01T23:20:34+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgbJV3XCWpy/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-2100-story-enquete-arroz-uvapassa",
+   "conta": "itupeva",
+   "tipo": "story",
+   "horario": "2026-12-01T21:00:00-03:00",
+   "fonte": "Revista Moderna",
+   "titulo": "",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17996509662025175' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-01-2200-altouruguai-comil-onibus-premios-destaque-economico-top-ser-humano",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T22:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Comil Ônibus, de Erechim, conquista prêmio de Destaque Econômico e o Top Ser Humano 2026",
+   "legenda_chars": 554,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T00:50:33+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgbTo1ekbKO/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-2200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-01T22:00:00-03:00",
+   "fonte": null,
+   "titulo": "Projeto da URI que mapeia riscos climáticos com jovens de 41 municípios recebe menção honrosa nacional",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18099629921693610' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-01-2200-concurso-itupeva-suspenso-tce",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-01T22:00:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "Concurso da Prefeitura de Itupeva é suspenso temporariamente pelo TCE-SP; Prefeitura vai recorrer",
+   "legenda_chars": 1475,
+   "instagram": {
+    "like_count": 5,
+    "comments_count": 1,
+    "timestamp": "2026-12-02T00:51:00+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgbTr-ZETS6/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-01-2330-altouruguai-lions-fw-doa-liga-feminina-cancer",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-01T23:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Lions Clube de Frederico Westphalen destina R$ 10,5 mil à Liga Feminina de Combate ao Câncer",
+   "legenda_chars": 510,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T02:20:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgbd8gqG8Yl/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-0700-altouruguai-aratiba-mutirao-limpeza-dengue",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T07:00:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Aratiba faz mutirão de limpeza contra a dengue nesta quarta e quinta-feira com recolhimento nos bairros",
+   "legenda_chars": 768,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T09:50:30+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgcRcO3Gm7L/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-0830-altouruguai-erechim-dezembro-vermelho-aids-prevencao",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T08:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Erechim abre o Dezembro Vermelho com autotestes de HIV e orientações sobre prevenção nas UBSs",
+   "legenda_chars": 698,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T11:20:31+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgcbvaHGuAX/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-0900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-02T09:00:00-03:00",
+   "fonte": null,
+   "titulo": "Aratiba faz mutirão de limpeza contra a dengue nesta quarta e quinta-feira com recolhimento nos bairros",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17875397088645871' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1000-altouruguai-fw-mutirao-castracao-caes-gatos-quinta",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T10:00:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Frederico Westphalen recebe mutirão de castração de cães e gatos nesta quinta com 114 procedimentos",
+   "legenda_chars": 728,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T12:50:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgcmCuwmvuQ/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1130-altouruguai-uri-politica-saude-mental-estudantes",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T11:30:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "URI aprova política de apoio à saúde mental, física e social dos estudantes em todos os câmpus",
+   "legenda_chars": 643,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T14:20:32+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgcwV92jl6g/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-02T12:00:00-03:00",
+   "fonte": null,
+   "titulo": "Frederico Westphalen recebe mutirão de castração de cães e gatos nesta quinta com 114 procedimentos",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18092370698705673' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1300-altouruguai-humaniza-erechim-ciclovias-boulevard-obras-2027",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T13:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Humaniza Erechim avança com ciclovias e Boulevard na Pedro Pinto de Souza; obras devem começar em janeiro",
+   "legenda_chars": 689,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T15:50:34+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgc6o0WmsY4/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1430-altouruguai-cotrifred-69-anos-campanha-vales-compra",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T14:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Campanha de 69 anos da Cotrifred vai sortear mais de R$ 30 mil em vales-compra entre os clientes",
+   "legenda_chars": 446,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T17:20:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdE81kj4gF/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1450-altouruguai-atlantico-vence-camaqua-duas-finais-futsal",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T14:50:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Atlântico vence o Camaquã por 5 a 2 e vai decidir os dois títulos estaduais de futsal",
+   "legenda_chars": 568,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T17:45:55+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdH1nFm150/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1500-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-02T15:00:00-03:00",
+   "fonte": null,
+   "titulo": "Humaniza Erechim avança com ciclovias e Boulevard na Pedro Pinto de Souza; obras devem começar em janeiro",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18120624776023730' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1500-transito-corrida-encantada-itupeva",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-02T15:00:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "Corrida Encantada interdita ruas do centro de Itupeva no sábado (5); veja os desvios",
+   "legenda_chars": 1061,
+   "instagram": {
+    "like_count": 4,
+    "comments_count": 1,
+    "timestamp": "2026-12-02T17:50:41+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdIYdGGoPE/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1510-story-fundo-social-parceiros",
+   "conta": "itupeva",
+   "tipo": "story",
+   "horario": "2026-12-02T15:10:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18082602236406831' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1600-altouruguai-feira-holistica-erechim-fim-de-semana",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T16:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "4ª Feira Holística de Erechim acontece neste fim de semana no Polo de Cultura com entrada gratuita",
+   "legenda_chars": 633,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T18:50:34+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdPPpQkXPz/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1730-altouruguai-machadinho-primeiro-desfile-de-natal-sabado",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T17:30:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Machadinho faz o primeiro Grande Desfile de Natal neste sábado na Avenida Frei Teófilo",
+   "legenda_chars": 578,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T20:20:39+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdZjhSGy7V/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1740-sons-natureza-escolas-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-02T17:40:00-03:00",
+   "fonte": "Tribuna de Jundiaí",
+   "titulo": "Sons da natureza viram ferramenta de aprendizagem em escolas municipais de Jundiaí",
+   "legenda_chars": 934,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T20:30:53+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdatzIjYNu/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1900-altouruguai-casal-aratiba-75-anos-de-casamento",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T19:00:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Casal de Aratiba celebra 75 anos de casamento, as Bodas de Brilhante, com oito filhos e 26 bisnetos",
+   "legenda_chars": 627,
+   "instagram": {
+    "like_count": 8,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T21:50:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgdj2alGB56/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-02T19:00:00-03:00",
+   "fonte": null,
+   "titulo": "Machadinho faz o primeiro Grande Desfile de Natal neste sábado na Avenida Frei Teófilo",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18115190927236562' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1900-audiencia-leis-urbanisticas-itupeva",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-02T18:55:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "Prefeitura de Itupeva apresenta propostas de atualização das leis urbanísticas em audiência pública",
+   "legenda_chars": 1021,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T21:45:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdjR74kWrx/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-1900-story-crianca-feliz-itupeva",
+   "conta": "itupeva",
+   "tipo": "story",
+   "horario": "2026-12-02T19:00:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17968040556246766' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-02-2030-altouruguai-uri-erechim-premio-diamante-sustentabilidade",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T20:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "URI Erechim conquista pela segunda vez seguida o Prêmio Diamante do Prêmio Gaúcho de Sustentabilidade",
+   "legenda_chars": 594,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T23:20:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgduI_vjJs4/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-2100-fique-sabendo-testes-itupeva",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-02T21:00:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "Itupeva intensifica testes rápidos gratuitos de HIV e sífilis nas 12 unidades de saúde até 7 de dezembro",
+   "legenda_chars": 913,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-02T23:50:31+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgdxkdoD_5v/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-2200-altouruguai-hospital-santa-terezinha-equipamentos-alto-fluxo-oxigenio",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T22:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Hospital Santa Terezinha recebe equipamentos de alto fluxo de oxigênio com apoio de fundo social do Sicredi",
+   "legenda_chars": 673,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T00:50:48+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgd4dn4EkMk/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-2200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-02T22:00:00-03:00",
+   "fonte": null,
+   "titulo": "URI Erechim conquista pela segunda vez seguida o Prêmio Diamante do Prêmio Gaúcho de Sustentabilidade",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17941715994400098' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-02-2330-altouruguai-keep-dance-baile-retro-clube-harmonia",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-02T23:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Keep Dance promove o 1º Baile Retrô no Clube Harmonia, em Frederico Westphalen, com sucessos dos anos 70 a 90",
+   "legenda_chars": 569,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T02:20:39+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgeCvZ0Dfva/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-02-2340-alfabetizacao-jundiai-ica",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-02T23:35:00-03:00",
+   "fonte": "Prefeitura de Jundiaí",
+   "titulo": "Jundiaí é 1º lugar em alfabetização entre os 40 maiores municípios paulistas, com 76% das crianças alfabetizadas",
+   "legenda_chars": 731,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T02:25:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgeDUIaFOqM/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-0700-altouruguai-atlantico-datas-finais-serie-ouro-serie-a",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T07:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Atlântico decide a Série Ouro com a ACBF a partir de sábado (5) e encara o Ibira na final da Série A no dia 12",
+   "legenda_chars": 671,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T09:50:33+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dge2PZXjzrP/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-0830-altouruguai-atleta-erechim-trail-bariloche-55-km",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T08:30:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Atleta de Erechim completa 55 km nas montanhas da Patagônia e fica entre os 20 melhores brasileiros em Bariloche",
+   "legenda_chars": 603,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T11:20:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgfAi8Eo7bM/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-0900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-03T09:00:00-03:00",
+   "fonte": null,
+   "titulo": "Atlântico decide a Série Ouro com a ACBF a partir de sábado (5) e encara o Ibira na final da Série A no dia 12",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18079753790782414' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1000-altouruguai-rustica-natalina-fw-domingo",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T10:00:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "7ª Rústica Natalina deve reunir quase 700 corredores neste domingo (6), no Centro de Frederico Westphalen",
+   "legenda_chars": 620,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T12:50:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgfK1pmm0wy/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1127-altouruguai-inter-rebaixado-gremio-fica-serie-a",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T11:27:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Inter perde de virada para o Cruzeiro e cai para a Série B; Grêmio vence o Mirassol e fica na Série A",
+   "legenda_chars": 757,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T14:24:58+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgfVotfjYAk/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1130-altouruguai-dupla-corrida-aventura-50-km-praca-erechim",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T11:30:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Dupla campeã de corrida de aventura dá cerca de 110 voltas na Praça Daltro Filho e completa 50 km em Erechim",
+   "legenda_chars": 721,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T14:20:33+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgfVI7EEQJt/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1140-veiculos-abandonados-itupeva",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-03T11:40:00-03:00",
+   "fonte": "Tribuna de Jundiaí",
+   "titulo": "Itupeva sanciona lei que permite remover veículos abandonados das ruas; dono será notificado e terá 15 dias",
+   "legenda_chars": 855,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T14:30:50+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgfWTbHo5-W/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-03T12:00:00-03:00",
+   "fonte": null,
+   "titulo": "7ª Rústica Natalina deve reunir quase 700 corredores neste domingo (6), no Centro de Frederico Westphalen",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18097787135178655' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1230-esmeralda-campeao-futsal-itupeva",
+   "conta": "itupeva",
+   "tipo": "carrossel",
+   "horario": "2026-12-03T12:30:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "Popeye/Esmeralda vence o BDN de virada e é campeão do futsal de Itupeva",
+   "legenda_chars": 1170,
+   "instagram": {
+    "like_count": 11,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T15:20:53+0000",
+    "media_type": "CAROUSEL_ALBUM",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgfcCVWjSfe/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1300-altouruguai-recrearte-sesc-campinas-do-sul-ate-sexta",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T13:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "RecreArte do Sesc leva brinquedos, teatro e feira gratuitos à Praça da Matriz de Campinas do Sul até sexta (4)",
+   "legenda_chars": 653,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T15:50:41+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgffcW8I0oE/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1430-altouruguai-nossa-terra-embrapa-trigo-pesquisa-agricultura-familiar",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T14:30:00-03:00",
+   "fonte": "Rádio Comunidade FM 105.9",
+   "titulo": "Cooperativa Nossa Terra inicia conversa com a Embrapa Trigo para levar pesquisa às lavouras da agricultura familiar",
+   "legenda_chars": 613,
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T17:20:35+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgfpva_D0sv/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1500-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-03T15:00:00-03:00",
+   "fonte": null,
+   "titulo": "RecreArte do Sesc leva brinquedos, teatro e feira gratuitos à Praça da Matriz de Campinas do Sul até sexta (4)",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17917658631284854' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1600-altouruguai-navegador-erechim-campeao-sul-americano-rally",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T16:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Navegador de Erechim é campeão sul-americano de rally na principal categoria 4x2, com decisão no Uruguai",
+   "legenda_chars": 609,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T18:50:46+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgf0DXqFfFe/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1730-altouruguai-estudantes-ato-transporte-universitario-fw-sexta",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T17:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Estudantes da UFSM e do IFFar fazem ato nesta sexta (4) por melhorias no transporte universitário em FW",
+   "legenda_chars": 699,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T20:20:42+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgf-WHAjQW6/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1810-natal-encantado-itupeva-programacao",
+   "conta": "itupeva",
+   "tipo": "carrossel",
+   "horario": "2026-12-03T18:10:00-03:00",
+   "fonte": "Prefeitura de Itupeva",
+   "titulo": "Natal Encantado de Itupeva abre sexta-feira (4) no Parque da Cidade e segue até 20 de dezembro com entrada gratuita",
+   "legenda_chars": 1321,
+   "instagram": {
+    "like_count": 8,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T21:01:23+0000",
+    "media_type": "CAROUSEL_ALBUM",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DggDAvriUQE/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1900-altouruguai-expoaurea-volta-dez-anos-cultura-polonesa",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T19:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "ExpoÁurea volta após dez anos, de sexta (4) a domingo (6), com shows, cultura polonesa e entrada gratuita",
+   "legenda_chars": 725,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T21:50:44+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DggIpe4j5tv/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-03T19:00:00-03:00",
+   "fonte": null,
+   "titulo": "Estudantes da UFSM e do IFFar fazem ato nesta sexta (4) por melhorias no transporte universitário em FW",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18121744426797784' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-03-1930-natal-encantado-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-03T19:30:00-03:00",
+   "fonte": "Prefeitura de Jundiaí",
+   "titulo": "Natal Encantado de Jundiaí vai até 23 de dezembro com roda-gigante, Casa do Papai Noel e ingresso solidário",
+   "legenda_chars": 902,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T22:20:34+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DggMEpmjgKF/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-2030-altouruguai-tres-arroios-concurso-publico-inscricoes",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T20:30:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Prefeitura de Três Arroios abre inscrições para concurso público até 30 de dezembro, pelo site da Fundatec",
+   "legenda_chars": 605,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-03T23:20:39+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DggS8EpGpwW/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-2200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-03T22:00:00-03:00",
+   "fonte": null,
+   "titulo": "Prefeitura de Três Arroios abre inscrições para concurso público até 30 de dezembro, pelo site da Fundatec",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18144451744537059' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-03-2200-altouruguai-uffs-erechim-cimento-alternativo-residuos",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T22:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Pesquisa da UFFS em Erechim usa resíduos industriais e agroindustriais para criar alternativas ao cimento Portland",
+   "legenda_chars": 671,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T00:50:58+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DggdRqylXGg/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-2200-maratona-vagas-ciee-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-03T22:00:00-03:00",
+   "fonte": "Tribuna de Jundiaí",
+   "titulo": "Maratona de Vagas do CIEE chega a Jundiaí na terça (8) com mais de 300 oportunidades de estágio e aprendizagem",
+   "legenda_chars": 1051,
+   "instagram": {
+    "like_count": 3,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T00:51:11+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DggdTM0lfed/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-03-2330-altouruguai-3-bpamb-operacao-redes-pesca-rio-uruguai",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-03T23:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Operação do 3º BPAmb fiscaliza seis municípios da região e apreende 380 metros de redes de pesca no Rio Uruguai",
+   "legenda_chars": 708,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T02:20:39+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DggnicCEb9J/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-0700-altouruguai-avenida-julio-anzanello-bloqueio-pavimentacao-paver",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T07:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Avenida Júlio Anzanello, em Erechim, terá 500 metros bloqueados nas próximas semanas para pavimentação em paver",
+   "legenda_chars": 712,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T09:50:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DghbC16jb6r/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-0830-altouruguai-apae-aratiba-acao-solidaria-12-premios",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T08:30:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "APAE de Aratiba lança Ação Solidária com 12 prêmios; cada número custa R$ 5 e o sorteio é em 16 de dezembro",
+   "legenda_chars": 676,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T11:20:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DghlVbcDf-h/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-0900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-04T09:00:00-03:00",
+   "fonte": null,
+   "titulo": "Avenida Júlio Anzanello, em Erechim, terá 500 metros bloqueados nas próximas semanas para pavimentação em paver",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18082619540738737' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1000-altouruguai-barao-de-cotegipe-ultima-etapa-gaucho-de-rally",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T10:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Barão de Cotegipe recebe a partir desta sexta a última etapa do Gaúcho de Rally, que vai definir os campeões de 2026",
+   "legenda_chars": 814,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T12:50:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dghvo2bGunJ/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1130-altouruguai-ametista-do-sul-festival-arroz-de-garimpeiro",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T11:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Ametista do Sul faz na segunda-feira (7) o 1º Festival do Arroz de Garimpeiro, prato típico das famílias do garimpo",
+   "legenda_chars": 712,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T14:20:41+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgh58FSkSQl/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-04T12:00:00-03:00",
+   "fonte": null,
+   "titulo": "Barão de Cotegipe recebe a partir desta sexta a última etapa do Gaúcho de Rally, que vai definir os campeões de 2026",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17893520709619662' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1300-altouruguai-grupo-do-gille-patrimonio-cultural-erechim",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T13:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Grupo do Gillè, que nasceu em 1928 com cantorias sob os parreirais, é reconhecido como patrimônio cultural de Erechim",
+   "legenda_chars": 703,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T15:50:32+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgiEOCKCYwf/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1430-altouruguai-machadinho-seminario-indicacao-geografica-erva-mate",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T14:30:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Machadinho reúne dez municípios em seminário sobre a nova fase da Indicação Geográfica da erva-mate",
+   "legenda_chars": 791,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T17:20:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgiOiLAGutG/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1500-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-04T15:00:00-03:00",
+   "fonte": null,
+   "titulo": "Grupo do Gillè, que nasceu em 1928 com cantorias sob os parreirais, é reconhecido como patrimônio cultural de Erechim",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17929536255440674' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1600-altouruguai-ferias-escolares-tempo-de-tela-rotina-criancas",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T16:00:00-03:00",
+   "fonte": "Rádio Comunidade FM 105.9",
+   "titulo": "Férias escolares pedem atenção ao tempo de tela e à rotina das crianças; psicóloga dá dicas para equilibrar o uso",
+   "legenda_chars": 814,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T18:50:39+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgiY11liTJz/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1730-altouruguai-chuta-fofo-pinhal-final-estadual-feminino-domingo",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T17:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Chuta Fofo, de Pinhal, decide neste domingo (6), em Gramado, o Estadual Feminino de Futebol de Campo e busca 2º título",
+   "legenda_chars": 677,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T20:20:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgijIp-GmpZ/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1900-altouruguai-mariano-moro-natal-luz-2026-praca-da-bandeira",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T19:00:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Natal Luz ilumina a Praça da Bandeira, em Mariano Moro, e programação segue com noite cultural em 17 de dezembro",
+   "legenda_chars": 721,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T21:50:44+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgitcPPDWoK/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-1900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-04T19:00:00-03:00",
+   "fonte": null,
+   "titulo": "Chuta Fofo, de Pinhal, decide neste domingo (6), em Gramado, o Estadual Feminino de Futebol de Campo e busca 2º título",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18402570520165666' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-04-2030-altouruguai-piloto-erechim-lider-formula-truck-final-domingo",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T20:30:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Piloto de Erechim chega à última etapa da Fórmula Truck como líder da Copa Mercosul e disputa o título neste domingo",
+   "legenda_chars": 702,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-04T23:20:44+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgi3vjWjbTw/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-2200-altouruguai-erechim-ouro-cinco-eixos-programa-familia-gaucha",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T22:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Erechim conquista nível ouro nos cinco eixos do Programa Família Gaúcha; só seis de 92 municípios chegaram lá",
+   "legenda_chars": 757,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T00:50:41+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgjCCegDdo2/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-04-2200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-04T22:00:00-03:00",
+   "fonte": null,
+   "titulo": "Piloto de Erechim chega à última etapa da Fórmula Truck como líder da Copa Mercosul e disputa o título neste domingo",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18137484500507308' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-04-2330-altouruguai-rodeio-bonito-abertura-natal-praca",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-04T23:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Rodeio Bonito abre as festividades de Natal com chegada do Papai Noel, show, fogos e decoração feita à mão na praça",
+   "legenda_chars": 621,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T02:20:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgjMVt_jURu/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-0700-altouruguai-atlantico-acbf-primeiro-jogo-final-serie-ouro",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T07:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Atlântico enfrenta a ACBF neste sábado, em Carlos Barbosa, no primeiro jogo da final da Série Ouro do Gaúcho",
+   "legenda_chars": 753,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T09:50:47+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgj_1uEGteb/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-0830-altouruguai-banda-mantovani-sete-titulos-nacionais-erechim",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T08:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Banda Marcial Professor Mantovani conquista sete títulos nacionais e é homenageada na Prefeitura de Erechim",
+   "legenda_chars": 768,
+   "instagram": {
+    "like_count": 3,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T11:20:35+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgkKIaIjlS2/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-0900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-05T09:00:00-03:00",
+   "fonte": null,
+   "titulo": "Atlântico enfrenta a ACBF neste sábado, em Carlos Barbosa, no primeiro jogo da final da Série Ouro do Gaúcho",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18117945854138569' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1000-altouruguai-fw-pavimentacao-rua-9-sao-francisco-de-paula-conclusao",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T10:00:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Pavimentação da Rua 9, no bairro São Francisco de Paula, em Frederico Westphalen, deve ser concluída neste sábado",
+   "legenda_chars": 816,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T12:50:34+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgkUbeYjLEI/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1130-altouruguai-severiano-de-almeida-caminhada-pela-paz-quarta",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T11:30:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Severiano de Almeida realiza Caminhada pela Paz na quarta-feira (9), com plantio de cerejeiras na Igreja Matriz",
+   "legenda_chars": 694,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T14:20:48+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgkevipDM9s/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-05T12:00:00-03:00",
+   "fonte": null,
+   "titulo": "Pavimentação da Rua 9, no bairro São Francisco de Paula, em Frederico Westphalen, deve ser concluída neste sábado",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18104634659074632' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1300-altouruguai-erebango-atletas-prata-mundial-karate-recife",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T13:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Atletas de Erebango defendem a Seleção Brasileira e conquistam medalha de prata no Mundial de Karatê em Recife",
+   "legenda_chars": 628,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T15:50:42+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgkpCM5GJ6G/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1430-altouruguai-hospital-santa-terezinha-99-anos-erechim",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T14:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Hospital Santa Terezinha completa 99 anos de história em Erechim e inicia a contagem regressiva para o centenário",
+   "legenda_chars": 799,
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T17:20:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgkzVI3GmAK/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1500-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-05T15:00:00-03:00",
+   "fonte": null,
+   "titulo": "Atletas de Erebango defendem a Seleção Brasileira e conquistam medalha de prata no Mundial de Karatê em Recife",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18134452318873406' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1600-altouruguai-regional-futsal-seberi-quartas-de-final-segunda",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T16:00:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Regional de Futsal de Seberi define as quartas de final; os quatro jogos serão na segunda-feira (7), no Ginásio Julião",
+   "legenda_chars": 647,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T18:50:32+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgk9oEVFufy/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1730-altouruguai-ita-trabalhador-morre-corte-eucaliptos",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T17:30:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Trabalhador morre após ser atingido por uma tora durante o corte de eucaliptos em Itá, no Oeste de Santa Catarina",
+   "legenda_chars": 687,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T20:20:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DglH7ddFqSx/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1800-requalificacao-teatro-polytheama-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-05T18:00:00-03:00",
+   "fonte": "Prefeitura de Jundiaí",
+   "titulo": "Teatro Polytheama será requalificado com novas poltronas, piso recuperado e novo sistema de som",
+   "legenda_chars": 1041,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T20:50:33+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DglLW7wGove/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1900-altouruguai-reis-das-rodas-60-anos-espetaculo-patinacao",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T19:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Os Reis das Rodas celebra 60 anos com espetáculo de patinação artística nos dias 18, 19 e 20 de dezembro em Erechim",
+   "legenda_chars": 745,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T21:50:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DglSPT8jAnG/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-1900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-05T19:00:00-03:00",
+   "fonte": null,
+   "titulo": "Trabalhador morre após ser atingido por uma tora durante o corte de eucaliptos em Itá, no Oeste de Santa Catarina",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '18104862080551464' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-05-2030-altouruguai-senac-erechim-curso-tecnico-inteligencia-artificial",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T20:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Senac Erechim lança curso Técnico em Inteligência Artificial, com início da primeira turma previsto para março de 2027",
+   "legenda_chars": 706,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-05T23:20:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dglch55GiT0/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-2200-altouruguai-brigada-militar-prende-homem-trafico-fw",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T22:00:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Brigada Militar prende homem de 32 anos por tráfico e apreende cocaína e maconha em Frederico Westphalen",
+   "legenda_chars": 599,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T00:50:37+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dglm06bDGZu/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-2200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-05T22:00:00-03:00",
+   "fonte": null,
+   "titulo": "Senac Erechim lança curso Técnico em Inteligência Artificial, com início da primeira turma previsto para março de 2027",
+   "legenda_chars": 0,
+   "instagram": {
+    "erro": "{\"error\":{\"message\":\"Unsupported get request. Object with ID '17959853640293893' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodE"
+   }
+  },
+  {
+   "arquivo": "2026-12-05-2200-prazo-iptu-iss-dividas-itupeva",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-05T22:00:00-03:00",
+   "fonte": "Tribuna de Jundiaí",
+   "titulo": "Itupeva dá prazo até 31 de dezembro para quitar IPTU, ISS e taxas municipais",
+   "legenda_chars": 965,
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T00:51:00+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dglm3tgDL0t/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-05-2330-altouruguai-sicoob-crediauc-20-posicao-nacional-ativos",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-05T23:30:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Sicoob Crediauc chega a R$ 4,3 bilhões em ativos e alcança a 20ª posição no ranking nacional do Sistema Sicoob",
+   "legenda_chars": 593,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T02:20:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DglxIRgID43/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-0630-pacto-pessoa-idosa-imposto-renda-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-06T06:30:00-03:00",
+   "fonte": "Prefeitura de Jundiaí",
+   "titulo": "Jundiaí firma pacto para incentivar a destinação de parte do Imposto de Renda ao Fundo da Pessoa Idosa",
+   "legenda_chars": 975,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T09:20:41+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgmhMlVjktl/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-0700-altouruguai-bombeira-luana-mello-primeira-erechinense",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T07:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Aos 25 anos, Luana Mello se torna a primeira mulher natural de Erechim a ingressar no Corpo de Bombeiros Militar do RS",
+   "legenda_chars": 653,
+   "instagram": {
+    "like_count": 5,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T09:50:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgmkohwn_6K/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-0830-altouruguai-erechim-escola-maria-clara-horta-educativa",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T08:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Escola Maria Clara inaugura horta educativa em Erechim, irrigada com água da chuva e dos aparelhos de ar-condicionado",
+   "legenda_chars": 740,
+   "instagram": {
+    "like_count": 2,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T11:20:39+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgmu7W0DGtP/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-0900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-06T09:00:00-03:00",
+   "fonte": null,
+   "titulo": "Aos 25 anos, Luana Mello se torna a primeira mulher natural de Erechim a ingressar no Corpo de Bombeiros Militar do RS",
+   "legenda_chars": 0,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T11:50:44+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "STORY",
+    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4046142837229379097",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1000-altouruguai-escoteiros-tupinambas-natal-charrua-capo-ere",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T10:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Natal Charrua do Grupo Escoteiro Tupinambás leva brinquedos e o Papai Noel a 70 crianças da comunidade do Capo-Erê",
+   "legenda_chars": 674,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T12:50:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgm5Ol-jh6R/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1130-altouruguai-novembro-2026-mes-mais-quente-da-historia",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T11:30:00-03:00",
+   "fonte": "Rádio Aratiba",
+   "titulo": "Novembro de 2026 foi o mês mais quente já registrado na Terra e o primeiro com média 2 °C acima da era pré-industrial",
+   "legenda_chars": 716,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T14:20:46+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgnDii_DQgg/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-06T12:00:00-03:00",
+   "fonte": null,
+   "titulo": "Natal Charrua do Grupo Escoteiro Tupinambás leva brinquedos e o Papai Noel a 70 crianças da comunidade do Capo-Erê",
+   "legenda_chars": 0,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T14:50:47+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "STORY",
+    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4046233459856723803",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1300-altouruguai-cdl-erechim-60-anos-campanha-natal-sorteio-28",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T13:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Campanha dos 60 anos da CDL Erechim segue até 27 de dezembro e sorteia mais um carro elétrico zero km no dia 28",
+   "legenda_chars": 699,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T15:50:42+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgnN1I5GmG1/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1430-altouruguai-rodeio-bonito-policia-civil-recebe-notebook",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T14:30:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Delegacia da Polícia Civil de Rodeio Bonito recebe notebook avançado para dar mais agilidade às investigações",
+   "legenda_chars": 578,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T17:20:48+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgnYJFTD5H1/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1500-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-06T15:00:00-03:00",
+   "fonte": null,
+   "titulo": "Campanha dos 60 anos da CDL Erechim segue até 27 de dezembro e sorteia mais um carro elétrico zero km no dia 28",
+   "legenda_chars": 0,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T17:50:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "STORY",
+    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4046324011239262223",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1600-altouruguai-escola-da-uri-intercambio-virtual-chipre",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T16:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Alunos do 4º ano da Escola da URI trocam cartas e vídeos em inglês com estudantes de uma escola do Chipre",
+   "legenda_chars": 687,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T18:50:41+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgnibmnDMS9/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1730-altouruguai-erechim-comite-populacao-situacao-de-rua",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T17:30:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Comitê de Erechim une saúde, assistência social e polícias em estratégias para ajudar a população em situação de rua",
+   "legenda_chars": 760,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T20:20:40+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgnsultmueV/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1800-proerd-formatura-itupeva",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-06T18:00:00-03:00",
+   "fonte": "Tribuna de Jundiaí",
+   "titulo": "Itupeva forma 363 alunos do 5º ano no Proerd, programa que ensina a dizer não às drogas e à violência",
+   "legenda_chars": 956,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T20:50:38+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgnwKNCjCQi/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1835-palmeiras-penta-copa-do-brasil",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-06T18:30:00-03:00",
+   "fonte": "Gazeta Esportiva e Jovem Pan",
+   "titulo": "Palmeiras vence o Grêmio por 2 a 1 em Brasília e conquista o pentacampeonato da Copa do Brasil 2026",
+   "legenda_chars": 865,
+   "instagram": {
+    "like_count": 5,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T21:20:39+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgnzmYrjQVN/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1900-altouruguai-erechim-palestra-reforma-tributaria-quarta-9",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T19:00:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Reforma Tributária é tema de palestra nesta quarta-feira (9), às 19h30, no Polo de Cultura da ACCIE, em Erechim",
+   "legenda_chars": 717,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T21:50:35+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/Dgn3BlvGKqB/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-1900-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-06T19:00:00-03:00",
+   "fonte": null,
+   "titulo": "Comitê de Erechim une saúde, assistência social e polícias em estratégias para ajudar a população em situação de rua",
+   "legenda_chars": 0,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T21:50:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "STORY",
+    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4046444871317576142",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-2030-altouruguai-sutraf-alto-uruguai-formacao-de-liderancas",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T20:30:00-03:00",
+   "fonte": "Rádio Comunidade FM 105.9",
+   "titulo": "Mais de 60 integrantes do SUTRAF Alto Uruguai concluem formação de lideranças da agricultura familiar com a FETRAF-RS",
+   "legenda_chars": 688,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-06T23:20:35+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgoBU2cGtNH/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-2200-altouruguai-fw-condenado-por-homicidio-se-apresenta-policia",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T22:00:00-03:00",
+   "fonte": "O Alto Uruguai",
+   "titulo": "Homem condenado por homicídio se apresenta à Polícia Civil em Frederico Westphalen e é levado ao Presídio Estadual",
+   "legenda_chars": 702,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-07T00:50:49+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgoLpFEj13s/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-2200-altouruguai-story",
+   "conta": "altouruguai",
+   "tipo": "story",
+   "horario": "2026-12-06T22:00:00-03:00",
+   "fonte": null,
+   "titulo": "Mais de 60 integrantes do SUTRAF Alto Uruguai concluem formação de lideranças da agricultura familiar com a FETRAF-RS",
+   "legenda_chars": 0,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-07T00:51:03+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "STORY",
+    "permalink": "https://www.instagram.com/stories/revistamoderna.altouruguai/4046535579994657199",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-2200-voucher-uniformes-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-06T22:00:00-03:00",
+   "fonte": "Prefeitura de Jundiaí",
+   "titulo": "Jundiaí lança voucher de uniforme escolar: famílias de 28.250 alunos escolhem onde comprar a partir de 2027",
+   "legenda_chars": 944,
+   "instagram": {
+    "like_count": 1,
+    "comments_count": 0,
+    "timestamp": "2026-12-07T00:51:19+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgoLsheDzKz/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-06-2330-altouruguai-erval-grande-operacao-enxurrada-trafico",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-06T23:30:00-03:00",
+   "fonte": "Jornal Bom Dia",
+   "titulo": "Operação Enxurrada, da Polícia Civil, apreende drogas e arma em Erval Grande; mulher de 32 anos é presa em flagrante",
+   "legenda_chars": 772,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-07T02:20:41+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgoV7WfDZC_/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   }
+  },
+  {
+   "arquivo": "2026-12-07-0630-sala-gloria-rocha-inscricoes-jundiai",
+   "conta": "itupeva",
+   "tipo": "feed",
+   "horario": "2026-12-07T06:30:00-03:00",
+   "fonte": "Prefeitura de Jundiaí",
+   "titulo": "Sala Glória Rocha abre inscrições até 29 de dezembro para artistas integrarem a programação cultural de 2027",
+   "legenda_chars": 968,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-07T09:20:43+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgpF_ulF8aE/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
+   },
+   "facebook": {
+    "erro": "{\"error\":{\"message\":\"(#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/login-permissions#manage-pages and https:\\/\\/developers.facebook.com\\/docs\\/apps\\/review\\/feature#re",
+    "post_impressions_unique": null,
+    "post_clicks": null
+   }
+  },
+  {
+   "arquivo": "2026-12-07-0700-altouruguai-erechim-330-vagas-sine-semana",
+   "conta": "altouruguai",
+   "tipo": "feed",
+   "horario": "2026-12-07T07:00:00-03:00",
+   "fonte": "Jornal Boa Vista",
+   "titulo": "Erechim começa a semana com 330 vagas de emprego no Sine e é a terceira cidade do RS em oportunidades abertas",
+   "legenda_chars": 655,
+   "instagram": {
+    "like_count": 0,
+    "comments_count": 0,
+    "timestamp": "2026-12-07T09:50:35+0000",
+    "media_type": "IMAGE",
+    "media_product_type": "FEED",
+    "permalink": "https://www.instagram.com/p/DgpJbK5jniv/",
+    "reach": null,
+    "views": null,
+    "saved": null,
+    "shares": null,
+    "total_interactions": null
    }
   },
   {
