@@ -1,9 +1,39 @@
 {
- "gerado_em": "2026-12-06T08:42:10.690246+00:00",
+ "gerado_em": "2026-12-07T08:42:27.645106+00:00",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-06T21:20:21",
+     "titulo": "Noite de domingo com muitas atrações no Natal de Erechim",
+     "url": "https://jornalboavista.com.br/noite-de-domingo-com-muitas-atracoes-no-natal-de-erechim/"
+    },
+    {
+     "data": "2026-12-06T21:12:48",
+     "titulo": "4ª Feira Holística de Erechim reúne expositores e visitantes em dois dias de conexão e bem-estar",
+     "url": "https://jornalboavista.com.br/4a-feira-holistica-de-erechim-reune-expositores-e-visitantes-em-dois-dias-de-conexao-e-bem-estar/"
+    },
+    {
+     "data": "2026-12-06T19:29:17",
+     "titulo": "O mínimo não foi suficiente: Grêmio reage no fim, mas perde para o Palmeiras e fica com o vice da Copa do Brasil",
+     "url": "https://jornalboavista.com.br/o-minimo-nao-foi-suficiente-gremio-reage-no-fim-mas-perde-para-o-palmeiras-e-fica-com-o-vice-da-copa-do-brasil/"
+    },
+    {
+     "data": "2026-12-06T09:04:28",
+     "titulo": "Semana inicia com 330 oportunidades de trabalho em Erechim",
+     "url": "https://jornalboavista.com.br/semana-inicia-com-330-oportunidades-de-trabalho-em-erechim/"
+    },
+    {
+     "data": "2026-12-06T08:53:56",
+     "titulo": "Incêndio de grandes proporções destrói casa em Erechim",
+     "url": "https://jornalboavista.com.br/incendio-de-grandes-proporcoes-destroi-casa-em-erechim/"
+    },
+    {
+     "data": "2026-12-06T08:30:09",
+     "titulo": "A primeira Bombeira Militar erechinense da história",
+     "url": "https://jornalboavista.com.br/a-primeira-bombeira-militar-erechinense-da-historia/"
+    },
     {
      "data": "2026-12-05T12:14:58",
      "titulo": "Zucco reúne futuro secretariado, cobra resultados e inicia preparação da gestão que assumirá o Estado em 2027",
@@ -173,36 +203,6 @@
      "data": "2026-12-03T17:01:00",
      "titulo": "Procap Cresol: um investimento para quem pensa no futuro",
      "url": "https://jornalboavista.com.br/procap-cresol-um-investimento-para-quem-pensa-no-futuro/"
-    },
-    {
-     "data": "2026-12-03T17:00:34",
-     "titulo": "Vereador solicita esclarecimentos sobre investimentos, contratos e serviços públicos municipais",
-     "url": "https://jornalboavista.com.br/vereador-solicita-esclarecimentos-sobre-investimentos-contratos-e-servicos-publicos-municipais/"
-    },
-    {
-     "data": "2026-12-03T16:35:19",
-     "titulo": "PROERD fortalece a prevenção e a formação cidadã de estudantes em Erechim",
-     "url": "https://jornalboavista.com.br/proerd-fortalece-a-prevencao-e-a-formacao-cidada-de-estudantes-em-erechim/"
-    },
-    {
-     "data": "2026-12-03T16:33:22",
-     "titulo": "Trabalhos de Psicologia abordam saúde mental e relações sociais",
-     "url": "https://jornalboavista.com.br/trabalhos-de-psicologia-abordam-saude-mental-e-relacoes-sociais/"
-    },
-    {
-     "data": "2026-12-03T14:38:59",
-     "titulo": "Avenida Júlio Anzanello terá bloqueio para execução da pavimentação em paver",
-     "url": "https://jornalboavista.com.br/avenida-julio-anzanello-tera-bloqueio-para-execucao-da-pavimentacao-em-paver/"
-    },
-    {
-     "data": "2026-12-03T14:06:08",
-     "titulo": "Fábio Vendrusculo assume a presidência do Conselho de Desenvolvimento de Erechim",
-     "url": "https://jornalboavista.com.br/fabio-vendrusculo-assume-a-presidencia-do-conselho-de-desenvolvimento-de-erechim/"
-    },
-    {
-     "data": "2026-12-03T12:24:43",
-     "titulo": "MDB Erechim realiza encontro de avaliação de 2026",
-     "url": "https://jornalboavista.com.br/mdb-erechim-realiza-encontro-de-avaliacao-de-2026/"
     }
    ]
   },
@@ -415,6 +415,10 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
+     "titulo": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil",
+     "url": "https://www.jornalbomdia.com.br/noticia/93982/palmeiras-vence-o-gremio-e-e-campeao-da-copa-do-brasil"
+    },
+    {
      "titulo": "A primeira Bombeira Militar erechinense da história",
      "url": "https://www.jornalbomdia.com.br/noticia/93981/a-primeira-bombeira-militar-erechinense-da-historia"
     },
@@ -485,10 +489,6 @@
     {
      "titulo": "O domingo em que a comunidade se reconheceu",
      "url": "https://www.jornalbomdia.com.br/noticia/93957/o-domingo-em-que-a-comunidade-se-reconheceu"
-    },
-    {
-     "titulo": "Não negocie com a própria verdade",
-     "url": "https://www.jornalbomdia.com.br/noticia/93956/nao-negocie-com-a-propria-verdade"
     },
     {
      "titulo": "Sicoob Crediauc conquista a 20ª posição nacional no Sistema Sicoob",
@@ -580,10 +580,6 @@
    "fonte": "O Alto Uruguai",
    "itens": [
     {
-     "titulo": "O que Grêmio e Inter precisam para escapar do rebaixamento?",
-     "url": "https://www.oaltouruguai.com.br/noticia/o-que-gremio-e-inter-precisam-para-escapar-do-rebaixamento/"
-    },
-    {
      "titulo": "Marcelo Sikoski pede desfiliação do PDT de FW",
      "url": "https://www.oaltouruguai.com.br/noticia/marcelo-sikoski-pede-desfiliacao-do-pdt-de-fw/"
     },
@@ -592,44 +588,44 @@
      "url": "https://www.oaltouruguai.com.br/noticia/pdt-de-fw-se-manifesta-sobre-desfiliacao-de-marcelo-sikoski-e-esclarece-acordo-interno/"
     },
     {
-     "titulo": "Ciclista morre atropelado na BR-386 em Iraí 29/11/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/ciclista-morre-atropelado-na-br-386-em-irai/"
-    },
-    {
      "titulo": "Defesa Civil alerta para tempestades e granizo na região",
      "url": "https://www.oaltouruguai.com.br/noticia/defesa-civil-alerta-para-tempestades-e-granizo-na-regiao/"
     },
     {
-     "titulo": "Panorama Político Prefeito de Ametista do Sul recebe premiação estadual 05/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-recebe-premiacao-estadual/"
-    },
-    {
-     "titulo": "Segurança Pública Polícia Civil cumpre mandado de prisão por homicídio em Frederico Westphalen 05/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-cumpre-mandado-de-prisao-por-homicidio-em-frederico-westphalen/"
-    },
-    {
-     "titulo": "Geral Palmitinho abre Brilho de Natal com praça lotada 05/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/palmitinho-abre-brilho-de-natal-com-praca-lotada/"
-    },
-    {
-     "titulo": "Geral Estudantes vão às ruas por melhorias no transporte universitário em Frederico Westphalen 04/12/2026",
+     "titulo": "educação Estudantes vão às ruas por melhorias no transporte universitário em Frederico Westphalen 04/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/estudantes-vao-as-ruas-por-melhorias-no-transporte-universitario-em-frederico-westphalen/"
     },
     {
-     "titulo": "Segurança Pública Brigada Militar prende homem por tráfico de drogas em Frederico Westphalen 04/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-prende-homem-por-trafico-de-drogas-em-frederico-westphalen-1/"
+     "titulo": "Frederico Westphalen não registra casos de Mpox, informa Secretaria Municipal de Saúde",
+     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-nao-registra-casos-de-mpox-informa-secretaria-municipal-de-saude/"
     },
     {
-     "titulo": "DEZ 06 Hoje Pinhal - Festa da Imaculada Conceição Pinhal",
-     "url": "https://www.oaltouruguai.com.br/noticia/reforma-da-igreja-matriz-imaculada-conceicao-avanca-em-pinhal/"
+     "titulo": "Geral Papai Noel chega a Frederico Westphalen em noite de música e teatro 06/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/papai-noel-chega-a-frederico-westphalen-em-noite-de-musica-e-teatro/"
+    },
+    {
+     "titulo": "Geral Seberi reúne cinco bandas marciais em encontro regional 06/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/seberi-reune-cinco-bandas-marciais-em-encontro-regional/"
+    },
+    {
+     "titulo": "Esporte 7ª Rústica Natalina reúne mais de 560 corredores em Frederico Westphalen 06/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/7a-rustica-natalina-reune-mais-de-560-corredores-em-frederico-westphalen/"
+    },
+    {
+     "titulo": "Segurança Pública Brigada Militar prende homem por receptação e recupera veículo em FW 06/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-prende-homem-por-receptacao-e-recupera-veiculo-em-fw/"
+    },
+    {
+     "titulo": "Panorama Político Prefeito de Alpestre recebe Troféu Mérito Prefeitos em Evidência 06/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-alpestre-recebe-trofeu-merito-prefeitos-em-evidencia/"
     },
     {
      "titulo": "NOV 11 — NOV 15 Expofred 2027 Frederico Westphalen",
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
     },
     {
-     "titulo": "GERAL Pavimentação da Rua 9 entra na reta final em Frederico Westphalen 04/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/pavimentacao-da-rua-9-entra-na-reta-final-em-frederico-westphalen/"
+     "titulo": "Polícia Civil cumpre mandado de prisão por homicídio em Frederico Westphalen 05/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-cumpre-mandado-de-prisao-por-homicidio-em-frederico-westphalen/"
     },
     {
      "titulo": "Reconhecimento Primeira-dama de Seberi recebe homenagem da Polícia Civil 04/12/2026",
@@ -644,10 +640,6 @@
      "url": "https://www.oaltouruguai.com.br/noticia/seberi-realiza-audiencias-publicas-sobre-plano-diretor/"
     },
     {
-     "titulo": "Seberi inicia audiências públicas sobre Plano Diretor 30/11/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/seberi-inicia-audiencias-publicas-sobre-plano-diretor/"
-    },
-    {
      "titulo": "3º BPAmb realiza operação ambiental em municípios da região 02/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/3o-bpamb-realiza-operacao-ambiental-em-municipios-da-regiao/"
     },
@@ -656,8 +648,16 @@
      "url": "https://www.oaltouruguai.com.br/noticia/natal-encantado-das-aguas-leva-magia-as-ruas-no-sabado/"
     },
     {
+     "titulo": "Ciclista morre atropelado na BR-386 em Iraí 29/11/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/ciclista-morre-atropelado-na-br-386-em-irai/"
+    },
+    {
      "titulo": "Presidente da Câmara de Iraí recebe Troféu Presidente Destaque pela segunda vez 28/11/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/presidente-da-camara-de-irai-recebe-trofeu-presidente-destaque-pela-segunda-vez/"
+    },
+    {
+     "titulo": "Polícia Civil prende homem por tráfico de drogas em Planalto 06/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-prende-homem-por-trafico-de-drogas-em-planalto/"
     },
     {
      "titulo": "Proerd forma 99 estudantes em Planalto 30/11/2026",
@@ -670,10 +670,6 @@
     {
      "titulo": "Vice-prefeito de Planalto assume Executivo durante férias do titular 27/11/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/vice-prefeito-de-planalto-assume-executivo-durante-ferias-do-titular/"
-    },
-    {
-     "titulo": "Polícia Civil apreende cinco armas de fogo e mais de 200 munições … 26/11/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-apreende-cinco-armas-de-fogo-e-mais-de-200-municoes-em-planalto/"
     },
     {
      "titulo": "Polícia Civil de Rodeio Bonito recebe investimento para fortalecer investigações 04/12/2026",
@@ -708,7 +704,11 @@
      "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-apreende-duas-armas-e-250-municoes-durante-operacao-em-caicara/"
     },
     {
-     "titulo": "Sicredi Conexão reúne imprensa regional e projeta novos desafios para 2027 04/12/2026",
+     "titulo": "Prefeito de Ametista do Sul recebe premiação estadual 05/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-recebe-premiacao-estadual/"
+    },
+    {
+     "titulo": "Cooperativismo Sicredi Conexão reúne imprensa regional e projeta novos desafios para 2027 04/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/sicredi-conexao-reune-imprensa-regional-e-projeta-novos-desafios-para-2027/"
     },
     {
@@ -728,16 +728,16 @@
      "url": "https://www.oaltouruguai.com.br/noticia/operacao-protetor-das-divisas-cumpre-seis-mandados-de-busca-e-apreensao-em-erval-seco/"
     },
     {
-     "titulo": "Brigada Militar prende homem em flagrante por tráfico de drogas em Erval … 08/11/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-prende-homem-em-flagrante-por-trafico-de-drogas-em-erval-seco/"
-    },
-    {
      "titulo": "04/12/2026 Prestação de contas da construção do Centro Cultural 25 de Julho é aprovada pelo Estado",
      "url": "https://www.oaltouruguai.com.br/noticia/prestacao-de-contas-da-construcao-do-centro-cultural-25-de-julho-e-aprovada-pelo-estado/"
     },
     {
      "titulo": "03/12/2026 4ª Novemberfest reúne público e grupos culturais em FW",
      "url": "https://www.oaltouruguai.com.br/noticia/4a-novemberfest-reune-publico-e-grupos-culturais-em-fw/"
+    },
+    {
+     "titulo": "03/12/2026 Gláucia Pinheiro lança primeira composição autoral e apresenta videoclipe de “Canção das Marés”",
+     "url": "https://www.oaltouruguai.com.br/noticia/glaucia-pinheiro-lanca-primeira-composicao-autoral-e-apresenta-videoclipe-de-cancao-das-mares/"
     }
    ]
   },
