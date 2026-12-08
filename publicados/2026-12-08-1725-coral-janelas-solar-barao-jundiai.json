@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Jundiaí (edição 2025)",
   "licenca_verificada": false,
   "horario": "2026-12-08T17:25:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Coral nas Janelas: música de Natal no Solar do Barão, em Jundiaí",
     "texto": "A tradicional atração do Natal Encantado 2026 acontece de terça (8) a sexta-feira (11), sempre a partir das 18h, nas janelas do Museu Histórico e Cultural – Solar do Barão, em Jundiaí.\n\nSerão 12 apresentações, com 374 coralistas de Jundiaí e região, cada uma com repertório e estilo diferentes. A entrada é gratuita.\n\nServiço: Rua Barão de Jundiaí, 762, Centro, a partir das 18h, até sexta-feira (11). A programação completa está no site da Secretaria Municipal de Cultura.\n\nFoto: Prefeitura de Jundiaí (edição 2025)\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-08-1725-coral-janelas-solar-barao-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17934078306427865",
+      "link": "https://www.instagram.com/p/Dgs1wK_lXSE/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1810939357703161"
+    },
+    "site": {
+      "id": 12096,
+      "link": "https://arevistamoderna.com.br/coral-nas-janelas-musica-de-natal-no-solar-do-barao-em-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-08T20:16:00.010968+00:00"
 }
