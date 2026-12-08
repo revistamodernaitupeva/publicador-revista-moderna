@@ -1,0 +1,38 @@
+{
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-08-1130-falecimento-bernadete-bigardi-jundiai.jpg"
+  ],
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\nNota de falecimento 🕊️\n\nBernadete Aparecida dos Santos Bigardi, de 80 anos, moradora do bairro Cecap, em Jundiaí, foi sepultada no dia 7 de dezembro, no cemitério municipal Nossa Senhora do Montenegro. Ela era viúva e faleceu no dia 6.\n\nNossos sentimentos à família e aos amigos.\n\n#NotaDePesar #Jundiai #Falecimento #Luto #RevistaModerna\n\nFonte: Velório Municipal de Jundiaí, via Tribuna de Jundiaí | Texto de Revista Moderna",
+  "fonte": "Velório Municipal de Jundiaí, via Tribuna de Jundiaí",
+  "foto_credito": "",
+  "licenca_verificada": false,
+  "horario": "2026-12-08T11:30:00-03:00",
+  "status": "publicado",
+  "site": {
+    "titulo": "Nota de falecimento: Bernadete Aparecida dos Santos Bigardi, de 80 anos",
+    "texto": "Bernadete Aparecida dos Santos Bigardi, de 80 anos, moradora do bairro Cecap, em Jundiaí, foi sepultada no dia 7 de dezembro, no cemitério municipal Nossa Senhora do Montenegro. Ela era viúva e faleceu no dia 6.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí, via Tribuna de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-08-1130-falecimento-bernadete-bigardi-jundiai-site.jpg",
+    "status": "publish"
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18122623391086682",
+      "link": "https://www.instagram.com/p/DgsNKKvmm1J/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1810588937738203"
+    },
+    "site": {
+      "id": 12063,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-bernadete-aparecida-dos-santos-bigardi-de-80-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-08T14:21:14.319087+00:00"
+}
