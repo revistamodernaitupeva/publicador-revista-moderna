@@ -28,6 +28,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Buscar nos sites das fontes
+        env:
+          BUSCA_MODO: ${{ inputs.modo }}
           BUSCA_GRUPO: ${{ inputs.grupo }}
           BUSCA_URLS: ${{ inputs.urls }}
         run: python3 buscar_noticias.py
