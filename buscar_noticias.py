@@ -25,6 +25,7 @@ import os
 import re
 import sys
 import urllib.parse
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -33,6 +34,9 @@ cfg = json.load(open("config.json", encoding="utf-8"))
 DOMINIOS = [d.lower() for d in cfg.get("dominios_noticias", [])]
 UA = {"User-Agent": "Mozilla/5.0 (publicador Revista Moderna)"}
 LIMITE = 5 * 1024 * 1024
+UA_NAVEGADOR = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+                "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
+                "Accept-Language": "pt-BR,pt;q=0.9"}
 
 FONTES = {
     # ---- Alto Uruguai
@@ -46,13 +50,14 @@ FONTES = {
           "home": "https://www.comunidadeviadutos.com.br/site/", "padrao": r"/site/noticia/[^\"'#?\s<>]+/(\d+)"},
     # ---- Itupeva, Jundiaí, região e Brasil
     "J": {"grupo": "itupeva", "nome": "Prefeitura de Jundiaí", "tipo": "wp", "base": "https://jundiai.sp.gov.br/noticias"},
-    "TI": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Itupeva", "tipo": "html", "base": "https://tribunadejundiai.com.br",
+    "TI": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Itupeva", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+           "consulta": "&search=Itupeva&orderby=date&order=desc",
            "home": "https://tribunadejundiai.com.br/cidades/itupeva/", "padrao": "generico"},
     "T": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí", "tipo": "wp", "base": "https://tribunadejundiai.com.br"},
-    "P": {"grupo": "itupeva", "nome": "Prefeitura de Itupeva", "tipo": "wp", "base": "https://www.itupeva.sp.gov.br",
-          "home": "https://www.itupeva.sp.gov.br/", "padrao": "generico"},
-    "JJ": {"grupo": "itupeva", "nome": "Jornal de Jundiaí", "tipo": "html", "base": "https://www.jornaldejundiai.com.br",
-           "home": "https://www.jornaldejundiai.com.br/", "padrao": "generico"},
+    "P": {"grupo": "itupeva", "nome": "Prefeitura de Itupeva", "tipo": "wp", "base": "https://itupeva.sp.gov.br",
+          "home": "https://itupeva.sp.gov.br/", "padrao": "generico"},
+    "JJ": {"grupo": "itupeva", "nome": "Jornal de Jundiaí (Sampi)", "tipo": "html", "base": "https://www.sampi.net.br",
+           "home": "https://www.sampi.net.br/jundiai", "padrao": "generico"},
     "G": {"grupo": "itupeva", "nome": "Agência Brasil", "tipo": "html", "base": "https://agenciabrasil.ebc.com.br",
           "home": "https://agenciabrasil.ebc.com.br/ultimas", "padrao": r"/[a-z-]+/noticia/\d{4}-\d{2}/[a-z0-9-]+"},
 }
@@ -70,12 +75,17 @@ def baixar(url):
     p = urllib.parse.urlsplit(url)
     caminho = urllib.parse.quote(urllib.parse.unquote(p.path), safe="/%")
     url = urllib.parse.urlunsplit((p.scheme, p.netloc, caminho, p.query, ""))
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
-        if not autorizado(r.geturl()):
-            raise ValueError(f"redirecionou para domínio não autorizado: {r.geturl()}")
-        dados = r.read(LIMITE + 1)
-        cs = r.headers.get_content_charset() or "utf-8"
-    return dados[:LIMITE].decode(cs, errors="replace")
+    for cab in (UA, UA_NAVEGADOR):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=cab), timeout=40) as r:
+                if not autorizado(r.geturl()):
+                    raise ValueError(f"redirecionou para domínio não autorizado: {r.geturl()}")
+                dados = r.read(LIMITE + 1)
+                cs = r.headers.get_content_charset() or "utf-8"
+            return dados[:LIMITE].decode(cs, errors="replace")
+        except urllib.error.HTTPError as e:
+            if e.code != 403 or cab is UA_NAVEGADOR:
+                raise
 
 
 def limpa(t):
@@ -190,7 +200,7 @@ def listas(grupo):
         try:
             if f["tipo"] == "wp":
                 try:
-                    dados = json.loads(baixar(f["base"] + "/wp-json/wp/v2/posts?per_page=40&_fields=id,date,link,title"))
+                    dados = json.loads(baixar(f["base"] + "/wp-json/wp/v2/posts?per_page=40&_fields=id,date,link,title" + f.get("consulta", "")))
                     itens = [{"data": p["date"], "titulo": limpa(p["title"]["rendered"]), "url": p["link"]} for p in dados]
                 except Exception as e:
                     if not f.get("home"):
