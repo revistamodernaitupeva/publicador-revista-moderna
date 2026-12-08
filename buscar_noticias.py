@@ -73,7 +73,7 @@ def baixar(url):
     if not autorizado(url):
         raise ValueError(f"domínio não autorizado: {url}")
     p = urllib.parse.urlsplit(url)
-    caminho = urllib.parse.quote(urllib.parse.unquote(p.path), safe="/%")
+    caminho = urllib.parse.quote(urllib.parse.unquote(p.path), safe="/%:@,=+")
     url = urllib.parse.urlunsplit((p.scheme, p.netloc, caminho, p.query, ""))
     for cab in (UA, UA_NAVEGADOR):
         try:

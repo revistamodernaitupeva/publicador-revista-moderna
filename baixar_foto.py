@@ -31,7 +31,7 @@ def baixar_uma(url, nome):
     if not any(host == d or host.endswith("." + d) for d in dominios):
         raise ValueError(f"Domínio não autorizado: {host}. Autorizados: {', '.join(dominios)}")
     # Espaços e acentos no caminho precisam ser codificados
-    caminho = urllib.parse.quote(urllib.parse.unquote(partes.path), safe="/%")
+    caminho = urllib.parse.quote(urllib.parse.unquote(partes.path), safe="/%:@,=+")
     url = urllib.parse.urlunsplit((partes.scheme, partes.netloc, caminho, partes.query, ""))
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (publicador Revista Moderna)"})
     with urllib.request.urlopen(req, timeout=60) as r:
