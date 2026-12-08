@@ -1,0 +1,38 @@
+{
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-08-1100-falecimento-priscila-giroto-jundiai.jpg"
+  ],
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\nNota de falecimento 🕊️\n\nPriscila da Cruz Giroto, de 72 anos, moradora do bairro Agapeama, em Jundiaí, foi sepultada no dia 7 de dezembro, no cemitério municipal Nossa Senhora da Piedade, em Várzea Paulista. Ela era viúva e faleceu no dia 6.\n\nNossos sentimentos à família e aos amigos.\n\n#NotaDePesar #Jundiai #Falecimento #Luto #RevistaModerna\n\nFonte: Velório Municipal de Jundiaí, via Tribuna de Jundiaí | Texto de Revista Moderna",
+  "fonte": "Velório Municipal de Jundiaí, via Tribuna de Jundiaí",
+  "foto_credito": "",
+  "licenca_verificada": false,
+  "horario": "2026-12-08T11:00:00-03:00",
+  "status": "publicado",
+  "site": {
+    "titulo": "Nota de falecimento: Priscila da Cruz Giroto, de 72 anos",
+    "texto": "Priscila da Cruz Giroto, de 72 anos, moradora do bairro Agapeama, em Jundiaí, foi sepultada no dia 7 de dezembro, no cemitério municipal Nossa Senhora da Piedade, em Várzea Paulista. Ela era viúva e faleceu no dia 6.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí, via Tribuna de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-08-1100-falecimento-priscila-giroto-jundiai-site.jpg",
+    "status": "publish"
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17968863750078386",
+      "link": "https://www.instagram.com/p/DgsJtpCIY04/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1810553774408386"
+    },
+    "site": {
+      "id": 12058,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-priscila-da-cruz-giroto-de-72-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-08T13:51:09.500599+00:00"
+}
