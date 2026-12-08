@@ -1,0 +1,6 @@
+Rodada 07/12/2026 ~22:20 (rotina diaria; todos os horarios de hoje ja passaram, grade montada para 08/12).
+Robo: listas ok (J Prefeitura Jundiai 40, TI Tribuna Itupeva 40, T Tribuna 40, JJ Jornal de Jundiai 40, G Agencia Brasil 14); P Prefeitura de Itupeva: erro HTTP 403 (WebFetch tambem recusou). materias: ok (15 URLs). fotos: ok (5).
+Considerados: previsao de temporais (Pref. Jundiai 07/12), Miss CCI Itupeva (Tribuna 17/11), golpe do falso advogado (JJ 07/12), ranking empregos Itupeva (Tribuna 18/11), Oculos do Futuro Itupeva (21/11), Wet'n Wild vagas (21/11), habitacao Itupeva (15/11), mamografias Campo Limpo (07/12), chuva Louveira, Natal Azul (era de Itatiba, descartada), Parada Natalina CDL, Paradoxo Maxi Shopping, cata-treco Varzea, Pix recorde, Jovem Aprendiz Sao Vicente.
+Descartes: Itupeva sem noticia nova alem da ja publicada (chuvas/aulas); Natal Azul e de Itatiba; Pix/Brasil nao necessario; demais ficam de reserva.
+Fotos: Miss CCI recortada para excluir autoridade; golpe = arte da campanha do JJ; sem foto de pessoa publica.
+Enfileirado: 07:00 previsao temporais; 12:30 Miss CCI; 19:00 golpe falso advogado; 22:00 empregos Itupeva. Apenas 2 de 4 sobre Itupeva (minimo cumprido); gente e conquistas: Miss CCI.
