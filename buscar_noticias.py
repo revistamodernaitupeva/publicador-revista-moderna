@@ -1,4 +1,4 @@
-"""Busca notícias nas fontes do Alto Uruguai (usado pelo workflow "Buscar noticias").
+"""Busca notícias nas fontes do Alto Uruguai e de Itupeva/região (usado pelo workflow "Buscar noticias").
 
 Assim o Claude consegue montar as matérias sem depender do computador do dono:
 o robô lê os sites e grava o resultado na pasta noticias/.
@@ -7,6 +7,14 @@ Modos (variável BUSCA_MODO):
   listas   -> noticias/listas.json com as matérias mais recentes de cada fonte
   materias -> noticias/materias.json com texto, data e foto de cada endereço em BUSCA_URLS
               (endereços separados por espaço ou quebra de linha, no máximo 25)
+
+Grupos (variável BUSCA_GRUPO):
+  altouruguai (padrão) -> fontes do Alto Uruguai; arquivos listas.json e materias.json
+  itupeva              -> fontes de Itupeva, Jundiaí, região e Brasil; arquivos
+                          listas_itupeva.json e materias_itupeva.json
+
+Pedido por arquivo (alternativa ao disparo por API): se BUSCA_MODO vier vazio, lê
+pedidos/buscar.json -> {"modo": "listas|materias", "grupo": "itupeva", "urls": ["..."]}
 
 Só acessa endereços https dos domínios em config.json ("dominios_noticias").
 Usa apenas a biblioteca padrão do Python.
@@ -27,14 +35,26 @@ UA = {"User-Agent": "Mozilla/5.0 (publicador Revista Moderna)"}
 LIMITE = 5 * 1024 * 1024
 
 FONTES = {
-    "V": {"nome": "Jornal Boa Vista", "tipo": "wp", "base": "https://jornalboavista.com.br"},
-    "A": {"nome": "Rádio Aratiba", "tipo": "wp", "base": "https://www.radioaratiba.com.br"},
-    "B": {"nome": "Jornal Bom Dia", "tipo": "html", "base": "https://www.jornalbomdia.com.br",
+    # ---- Alto Uruguai
+    "V": {"grupo": "altouruguai", "nome": "Jornal Boa Vista", "tipo": "wp", "base": "https://jornalboavista.com.br"},
+    "A": {"grupo": "altouruguai", "nome": "Rádio Aratiba", "tipo": "wp", "base": "https://www.radioaratiba.com.br"},
+    "B": {"grupo": "altouruguai", "nome": "Jornal Bom Dia", "tipo": "html", "base": "https://www.jornalbomdia.com.br",
           "home": "https://www.jornalbomdia.com.br/", "padrao": r"/noticia/(\d+)/[^\"'#?\s<>]+"},
-    "O": {"nome": "O Alto Uruguai", "tipo": "html", "base": "https://www.oaltouruguai.com.br",
+    "O": {"grupo": "altouruguai", "nome": "O Alto Uruguai", "tipo": "html", "base": "https://www.oaltouruguai.com.br",
           "home": "https://www.oaltouruguai.com.br/", "padrao": r"/noticia/[a-z0-9-]+/"},
-    "C": {"nome": "Rádio Comunidade FM 105.9", "tipo": "html", "base": "https://www.comunidadeviadutos.com.br",
+    "C": {"grupo": "altouruguai", "nome": "Rádio Comunidade FM 105.9", "tipo": "html", "base": "https://www.comunidadeviadutos.com.br",
           "home": "https://www.comunidadeviadutos.com.br/site/", "padrao": r"/site/noticia/[^\"'#?\s<>]+/(\d+)"},
+    # ---- Itupeva, Jundiaí, região e Brasil
+    "J": {"grupo": "itupeva", "nome": "Prefeitura de Jundiaí", "tipo": "wp", "base": "https://jundiai.sp.gov.br/noticias"},
+    "TI": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Itupeva", "tipo": "html", "base": "https://tribunadejundiai.com.br",
+           "home": "https://tribunadejundiai.com.br/cidades/itupeva/", "padrao": "generico"},
+    "T": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí", "tipo": "wp", "base": "https://tribunadejundiai.com.br"},
+    "P": {"grupo": "itupeva", "nome": "Prefeitura de Itupeva", "tipo": "wp", "base": "https://www.itupeva.sp.gov.br",
+          "home": "https://www.itupeva.sp.gov.br/", "padrao": "generico"},
+    "JJ": {"grupo": "itupeva", "nome": "Jornal de Jundiaí", "tipo": "html", "base": "https://www.jornaldejundiai.com.br",
+           "home": "https://www.jornaldejundiai.com.br/", "padrao": "generico"},
+    "G": {"grupo": "itupeva", "nome": "Agência Brasil", "tipo": "html", "base": "https://agenciabrasil.ebc.com.br",
+          "home": "https://agenciabrasil.ebc.com.br/ultimas", "padrao": r"/[a-z-]+/noticia/\d{4}-\d{2}/[a-z0-9-]+"},
 }
 
 
@@ -70,9 +90,15 @@ class Pagina(HTMLParser):
         self.meta, self.pars, self.links = {}, [], []
         self._p, self._a, self._buf, self._abuf, self._href = 0, 0, [], [], None
         self._skip = 0
+        self._cred, self._credtag = [], None
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "img" and a.get("data-echo") and "foto_grande" not in self.meta:
+            self.meta["foto_grande"] = a["data-echo"]
+        cls = a.get("class") or ""
+        if "credito" in cls and not self._credtag and "credito" not in self.meta:
+            self._credtag, self._cred = tag, []
         if tag in ("script", "style"):
             self._skip += 1
         if tag == "meta":
@@ -86,6 +112,9 @@ class Pagina(HTMLParser):
             self._a, self._abuf, self._href = 1, [], a["href"]
 
     def handle_endtag(self, tag):
+        if self._credtag and tag == self._credtag:
+            self.meta["credito"] = re.sub(r"\s+", " ", "".join(self._cred)).strip()
+            self._credtag = None
         if tag in ("script", "style") and self._skip:
             self._skip -= 1
         if tag == "p" and self._p:
@@ -100,37 +129,77 @@ class Pagina(HTMLParser):
     def handle_data(self, d):
         if self._skip:
             return
+        if self._credtag:
+            self._cred.append(d)
         if self._p:
             self._buf.append(d)
         if self._a:
             self._abuf.append(d)
 
 
-def listas():
+def links_genericos(pg, home):
+    """Para sites desconhecidos: links do mesmo site cujo último trecho parece título de matéria."""
+    host = urllib.parse.urlsplit(home).hostname.replace("www.", "")
+    vistos = {}
+    for href, txt in pg.links:
+        u = urllib.parse.urljoin(home, href).split("#")[0].split("?")[0]
+        p = urllib.parse.urlsplit(u)
+        if not (p.hostname or "").replace("www.", "").endswith(host):
+            continue
+        partes = [x for x in p.path.split("/") if x]
+        if not partes or "." in partes[-1]:
+            continue
+        ult = partes[-1]
+        if ult.count("-") < 3 or ult in ("page",) or any(x in ("categoria", "category", "tag", "autor", "author", "page") for x in partes):
+            continue
+        if len(txt) < 15 and u in vistos:
+            continue
+        if u not in vistos or len(txt) > len(vistos[u]):
+            vistos[u] = txt
+    return vistos
+
+
+def lista_html(f, k):
+    pg = Pagina()
+    pg.feed(baixar(f["home"]))
+    if f.get("padrao") == "generico":
+        vistos = links_genericos(pg, f["home"])
+    else:
+        vistos = {}
+        for href, txt in pg.links:
+            u = urllib.parse.urljoin(f["home"], href).split("#")[0]
+            if not re.search(f["padrao"], u):
+                continue
+            if u not in vistos or len(txt) > len(vistos[u]):
+                vistos[u] = txt
+    itens = [{"titulo": t, "url": u} for u, t in vistos.items()]
+    if k in ("B", "C"):  # ids numéricos: mais novo primeiro
+        def num(u):
+            m = re.search(r"/(\d+)(?:/|$)", urllib.parse.urlsplit(u).path)
+            return int(m.group(1)) if m else 0
+        itens.sort(key=lambda i: num(i["url"]), reverse=True)
+    return itens[:40]
+
+
+def listas(grupo):
     saida = {}
     for k, f in FONTES.items():
+        if f.get("grupo") != grupo:
+            continue
         itens = []
         try:
             if f["tipo"] == "wp":
-                dados = json.loads(baixar(f["base"] + "/wp-json/wp/v2/posts?per_page=40&_fields=id,date,link,title"))
-                itens = [{"data": p["date"], "titulo": limpa(p["title"]["rendered"]), "url": p["link"]} for p in dados]
+                try:
+                    dados = json.loads(baixar(f["base"] + "/wp-json/wp/v2/posts?per_page=40&_fields=id,date,link,title"))
+                    itens = [{"data": p["date"], "titulo": limpa(p["title"]["rendered"]), "url": p["link"]} for p in dados]
+                except Exception as e:
+                    if not f.get("home"):
+                        raise
+                    itens = lista_html(f, k)
+                    if itens:
+                        itens.insert(0, {"aviso": f"API WordPress indisponível ({e}); lista lida da página inicial"})
             else:
-                pg = Pagina()
-                pg.feed(baixar(f["home"]))
-                vistos = {}
-                for href, txt in pg.links:
-                    u = urllib.parse.urljoin(f["home"], href).split("#")[0]
-                    if not re.search(f["padrao"], u):
-                        continue
-                    if u not in vistos or len(txt) > len(vistos[u]):
-                        vistos[u] = txt
-                itens = [{"titulo": t, "url": u} for u, t in vistos.items()]
-                if k in ("B", "C"):  # ids numéricos: mais novo primeiro
-                    def num(u):
-                        m = re.search(r"/(\d+)(?:/|$)", urllib.parse.urlsplit(u).path)
-                        return int(m.group(1)) if m else 0
-                    itens.sort(key=lambda i: num(i["url"]), reverse=True)
-                itens = itens[:40]
+                itens = lista_html(f, k)
         except Exception as e:
             itens = [{"erro": str(e)}]
         saida[k] = {"fonte": f["nome"], "itens": itens}
@@ -161,17 +230,26 @@ def materia_html(url):
     pg = Pagina()
     pg.feed(baixar(url))
     data = pg.meta.get("article:published_time") or pg.meta.get("og:updated_time")
-    return {"titulo": pg.meta.get("og:title"), "data": data, "foto": pg.meta.get("og:image"),
-            "texto": "\n".join(pg.pars)}
+    r = {"titulo": pg.meta.get("og:title"), "data": data,
+         "foto": pg.meta.get("foto_grande") or pg.meta.get("og:image"),
+         "texto": "\n".join(pg.pars)}
+    if pg.meta.get("credito"):
+        r["foto_credito"] = pg.meta["credito"]
+    return r
 
 
 def materias(urls):
     out = []
     for url in urls:
         try:
-            host = (urllib.parse.urlsplit(url).hostname or "").lower()
-            wp = next((f for f in FONTES.values() if f["tipo"] == "wp" and host.endswith(urllib.parse.urlsplit(f["base"]).hostname.replace("www.", ""))), None)
-            r = materia_wp(wp["base"], url) if wp else materia_html(url)
+            sem_www = lambda u: u.replace("://www.", "://")
+            wp = next((f for f in FONTES.values() if f["tipo"] == "wp" and sem_www(url).startswith(sem_www(f["base"]) + "/")), None)
+            try:
+                if not wp:
+                    raise LookupError("sem API WordPress")
+                r = materia_wp(wp["base"], url)
+            except Exception:
+                r = materia_html(url)
             r["url"] = url
             out.append(r)
             print(f"OK {url} ({len(r['texto'])} caracteres)")
@@ -182,18 +260,27 @@ def materias(urls):
 
 
 def main():
-    modo = os.environ.get("BUSCA_MODO", "listas").strip()
+    modo = os.environ.get("BUSCA_MODO", "").strip()
+    grupo = os.environ.get("BUSCA_GRUPO", "").strip() or "altouruguai"
+    urls_txt = os.environ.get("BUSCA_URLS", "")
+    if not modo and os.path.exists("pedidos/buscar.json"):
+        ped = json.load(open("pedidos/buscar.json", encoding="utf-8"))
+        modo = ped.get("modo", "listas")
+        grupo = ped.get("grupo", grupo)
+        urls_txt = " ".join(ped.get("urls", []))
+    modo = modo or "listas"
+    sufixo = "" if grupo == "altouruguai" else "_" + grupo
     os.makedirs("noticias", exist_ok=True)
     agora = datetime.now(timezone.utc).isoformat()
     if modo == "listas":
-        res = {"gerado_em": agora, "fontes": listas()}
-        destino = "noticias/listas.json"
+        res = {"gerado_em": agora, "grupo": grupo, "fontes": listas(grupo)}
+        destino = f"noticias/listas{sufixo}.json"
     elif modo == "materias":
-        urls = [u for u in re.split(r"[\s,]+", os.environ.get("BUSCA_URLS", "")) if u][:25]
+        urls = [u for u in re.split(r"[\s,]+", urls_txt) if u][:25]
         if not urls:
             sys.exit("Informe os endereços em BUSCA_URLS.")
-        res = {"gerado_em": agora, "materias": materias(urls)}
-        destino = "noticias/materias.json"
+        res = {"gerado_em": agora, "grupo": grupo, "materias": materias(urls)}
+        destino = f"noticias/materias{sufixo}.json"
     else:
         sys.exit("Modo inválido: use listas ou materias.")
     with open(destino, "w", encoding="utf-8") as f:
