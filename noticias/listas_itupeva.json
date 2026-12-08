@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-08T20:02:59.404839+00:00",
+ "gerado_em": "2026-12-08T21:42:35.864951+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-08T17:22:00",
+     "titulo": "Festival da Coxinha de Queijo e da Cerveja Artesanal movimenta o Parque da Uva neste fim de semana",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/festival-da-coxinha-de-queijo-e-da-cerveja-artesanal-movimenta-o-parque-da-uva-neste-fim-de-semana/"
+    },
     {
      "data": "2026-12-08T16:58:00",
      "titulo": "Perguntou, a Ju responde! Assistente virtual chega ao WhatsApp e atende 24 horas por dia em Jundiaí",
@@ -199,11 +204,6 @@
      "data": "2026-12-02T09:14:56",
      "titulo": "Guarda Municipal, Secretaria de Esporte e Lazer e Liga de Futebol Amador alinham medidas de segurança para as finais do campeonato em Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/guarda-municipal-secretaria-de-esporte-e-lazer-e-liga-de-futebol-amador-alinham-medidas-de-seguranca-para-as-finais-do-campeonato-em-jundiai/"
-    },
-    {
-     "data": "2026-12-01T15:30:59",
-     "titulo": "‘Bom Dia, Servidor’ abre espaço para diálogo com equipes da Cultura e do Esporte e Lazer",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/bom-dia-servidor-abre-espaco-para-dialogo-com-equipes-da-cultura-e-do-esporte-e-lazer/"
     }
    ]
   },
@@ -416,6 +416,36 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-08T18:27:25",
+     "titulo": "Corinthians tem proposta recusada por diretor do Bragantino",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-tem-proposta-recusada-por-diretor-do-bragantino/"
+    },
+    {
+     "data": "2026-12-08T17:59:36",
+     "titulo": "Novo aplicativo, biometria facial e mudanças nas linhas: veja os planos para o transporte de Jundiaí em 2027",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-transporte-publico-aplicativo-biometria-mudancas-2027/"
+    },
+    {
+     "data": "2026-12-08T17:44:27",
+     "titulo": "Ator deixa carreira corporativa e conquista primeiro lugar em seleção de teatro de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ator-louveira-primeiro-lugar-selecao-teatro-jundiai/"
+    },
+    {
+     "data": "2026-12-08T17:40:50",
+     "titulo": "Palmeiras acompanha investida do Santos por Danilo e teme leilão no mercado",
+     "url": "https://tribunadejundiai.com.br/mais/palmeiras-acompanha-investida-do-santos-por-danilo-e-teme-leilao-no-mercado/"
+    },
+    {
+     "data": "2026-12-08T17:26:42",
+     "titulo": "Jundiaí recebe 74 novos ônibus neste domingo e chega a 144 veículos renovados em 2026",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-74-novos-onibus-renovacao-frota-2026/"
+    },
+    {
+     "data": "2026-12-08T17:04:59",
+     "titulo": "Palmeiras x Toluca: Veja a provável escalação do Verdão",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-toluca-veja-a-provavel-escalacao-do-verdao/"
+    },
+    {
      "data": "2026-12-08T16:38:47",
      "titulo": "Samba Jundiaiense terá escolha da Corte do Carnaval 2027 neste sábado (12)",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/samba-jundiaiense-espaco-expressa/"
@@ -584,36 +614,6 @@
      "data": "2026-12-07T22:08:11",
      "titulo": "Ricardinho manda recado à torcida e presidente explica cargo",
      "url": "https://tribunadejundiai.com.br/mais/esportes/ricardinho-manda-recado-a-torcida-e-presidente-explica-cargo/"
-    },
-    {
-     "data": "2026-12-07T20:30:23",
-     "titulo": "Corinthians contrata Ricardinho como executivo de futebol para nova gestão",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-contrata-ricardinho-como-executivo-de-futebol-para-nova-gestao/"
-    },
-    {
-     "data": "2026-12-07T19:45:55",
-     "titulo": "STJD nega pedido do Botafogo e encerra possibilidade de inquérito sobre Grêmio x Mirassol",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/stjd-nega-pedido-do-botafogo-e-encerra-possibilidade-de-inquerito-sobre-gremio-x-mirassol/"
-    },
-    {
-     "data": "2026-12-07T19:11:35",
-     "titulo": "Santos prepara proposta com jogadores e dívida para tentar contratar Danilo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-prepara-proposta-com-jogadores-e-divida-para-tentar-contratar-danilo/"
-    },
-    {
-     "data": "2026-12-07T18:39:48",
-     "titulo": "Corinthians atrasa mais um salário e amplia crise com elenco",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-atrasa-mais-um-salario-e-amplia-crise-com-elenco/"
-    },
-    {
-     "data": "2026-12-07T18:25:58",
-     "titulo": "Lucas aguarda novo executivo antes de negociar com outros clubes",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/lucas-aguarda-novo-executivo-antes-de-negociar-com-outros-clubes/"
-    },
-    {
-     "data": "2026-12-07T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (7)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-7-dez-26/"
     }
    ]
   },
@@ -633,48 +633,52 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "A JUSTIÇA ENCONTROU Homem sai preso do Poupatempo ao procurar atendimento",
-     "url": "https://sampi.net.br/jundiai/noticias/3023947/policia/2026/12/homem-sai-preso-do-poupatempo-ao-procurar-atendimento"
+     "titulo": "OBRA EMERGENCIAL Após deslizamento, Geraldo Dias terá barreira de concreto",
+     "url": "https://sampi.net.br/jundiai/noticias/3024026/jundiai/2026/12/apos-deslizamento-geraldo-dias-tera-barreira-de-concreto"
     },
     {
-     "titulo": "MÍDIA IMPRESSA Jundiaí perde mais uma banca de jornais; restam apenas 16",
-     "url": "https://sampi.net.br/jundiai/noticias/3023961/jundiai/2026/12/jundiai-perde-mais-uma-banca-de-jornais-restam-apenas-16"
+     "titulo": "ACIDENTE Idosa cai em poço de quatro metros e é resgatada em Campinas",
+     "url": "https://sampi.net.br/jundiai/noticias/3023989/policia/2026/12/idosa-cai-em-poco-de-quatro-metros-e-e-resgatada-em-campinas"
     },
     {
-     "titulo": "ENDIVIDAMENTO Dívidas no teto deixam consumidor cauteloso neste Natal",
-     "url": "https://sampi.net.br/jundiai/noticias/3023915/jundiai/2026/12/dividas-no-teto-deixam-consumidor-cauteloso-neste-natal"
-    },
-    {
-     "titulo": "MORTE SUSPEITA Morre vítima de acidente após complicações no quadro de saúde",
-     "url": "https://sampi.net.br/jundiai/noticias/3023879/policia/2026/12/morre-vitima-de-acidente-apos-complicacoes-no-quadro-de-saude"
-    },
-    {
-     "titulo": "MÚSICA CORAL Solar do Barão recebe tradicional Coral nas Janelas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3023931/cultura/2026/12/solar-do-barao-recebe-tradicional-coral-nas-janelas-em-jundiai"
-    },
-    {
-     "titulo": "DURANTE O TRABALHO Procurado por estupro é preso em empresa de cosméticos",
-     "url": "https://sampi.net.br/jundiai/noticias/3023930/policia/2026/12/procurado-por-estupro-e-preso-em-empresa-de-cosmeticos"
-    },
-    {
-     "titulo": "FÉRIAS Viagens e passeios: pessoas idosas têm direitos garantidos",
-     "url": "https://sampi.net.br/jundiai/noticias/3023943/jundiai/2026/12/viagens-e-passeios-pessoas-idosas-tem-direitos-garantidos"
-    },
-    {
-     "titulo": "CRESCIMENTO URBANO Prefeitura apresenta seis medidas para ordenar o desenvolvimento",
-     "url": "https://sampi.net.br/jundiai/noticias/3023885/jundiai/2026/12/prefeitura-apresenta-seis-medidas-para-ordenar-o-desenvolvimento"
-    },
-    {
-     "titulo": "ZOOPARQUE ITATIBA Zooparque celebra nascimento de girafa ameaçada de extinção",
-     "url": "https://sampi.net.br/jundiai/noticias/3023883/jundiai/2026/12/zooparque-celebra-nascimento-de-girafa-ameacada-de-extincao"
+     "titulo": "IMUNIZAÇÃO Jundiaí terá ação especial à vacinação no Maxi Shopping",
+     "url": "https://sampi.net.br/jundiai/noticias/3023987/jundiai/2026/12/jundiai-tera-acao-especial-a-vacinacao-no-maxi-shopping"
     },
     {
      "titulo": "NO MAXI SHOPPING Nessa semana terão as últimas apresentações de Corais",
      "url": "https://sampi.net.br/jundiai/noticias/3024010/jundiai/2026/12/nessa-semana-terao-as-ultimas-apresentacoes-de-corais-"
     },
     {
-     "titulo": "IMUNIZAÇÃO Jundiaí terá ação especial à vacinação no Maxi Shopping",
-     "url": "https://sampi.net.br/jundiai/noticias/3023987/jundiai/2026/12/jundiai-tera-acao-especial-a-vacinacao-no-maxi-shopping"
+     "titulo": "APRESENTAÇÕES A magia do Natal chegou ao Parque Ibirapuera com árvore gigante",
+     "url": "https://sampi.net.br/jundiai/noticias/3024030/cultura/2026/12/a-magia-do-natal-chegou-ao-parque-ibirapuera-com-arvore-gigante"
+    },
+    {
+     "titulo": "FIM DO ANO Estação República recebe Mercado de Natal com diversas atrações",
+     "url": "https://sampi.net.br/jundiai/noticias/3023985/cultura/2026/12/estacao-republica-recebe-mercado-de-natal-com-diversas-atracoes"
+    },
+    {
+     "titulo": "REGIÃO DE CAMPINAS Fundo Social de SP reforça apoio a municípios da região",
+     "url": "https://sampi.net.br/jundiai/noticias/3024017/regiao/2026/12/fundo-social-de-sp-reforca-apoio-a-municipios-da-regiao-"
+    },
+    {
+     "titulo": "EM CABREÚVA Motorista morre nas proximidades de empresa no bairro Jacaré",
+     "url": "https://sampi.net.br/jundiai/noticias/3024037/policia/2026/12/motorista-morre-nas-proximidades-de-empresa-no-bairro-jacare"
+    },
+    {
+     "titulo": "CRESCIMENTO URBANO Prefeitura apresenta seis medidas para ordenar o desenvolvimento",
+     "url": "https://sampi.net.br/jundiai/noticias/3023885/jundiai/2026/12/prefeitura-apresenta-seis-medidas-para-ordenar-o-desenvolvimento"
+    },
+    {
+     "titulo": "SERVIÇOS Assistente virtual chega ao WhatsApp e promete atender 24 horas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024040/jundiai/2026/12/assistente-virtual-chega-ao-whatsapp-e-promete-atender-24-horas-"
+    },
+    {
+     "titulo": "MÍDIA IMPRESSA Jundiaí perde mais uma banca de jornais; restam apenas 16",
+     "url": "https://sampi.net.br/jundiai/noticias/3023961/jundiai/2026/12/jundiai-perde-mais-uma-banca-de-jornais-restam-apenas-16"
+    },
+    {
+     "titulo": "FÉRIAS Viagens e passeios: pessoas idosas têm direitos garantidos",
+     "url": "https://sampi.net.br/jundiai/noticias/3023943/jundiai/2026/12/viagens-e-passeios-pessoas-idosas-tem-direitos-garantidos"
     },
     {
      "titulo": "CONSUMO Endividamento dos paulistanos atinge maior nível em quatro anos",
@@ -685,16 +689,20 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023910/jundiai/2026/12/defesa-civil-alerta-para-previsao-de-chuva-em-sao-paulo"
     },
     {
-     "titulo": "TRÂNSITO Obras na Bandeirantes exigem atenção dos motoristas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3023873/jundiai/2026/12/obras-na-bandeirantes-exigem-atencao-dos-motoristas-em-jundiai"
+     "titulo": "ENDIVIDAMENTO Dívidas no teto deixam consumidor cauteloso neste Natal",
+     "url": "https://sampi.net.br/jundiai/noticias/3023915/jundiai/2026/12/dividas-no-teto-deixam-consumidor-cauteloso-neste-natal"
     },
     {
-     "titulo": "INCLUSÃO DAE contrata quase R$ 2 mi em equipamentos para espaço inclusivo",
-     "url": "https://sampi.net.br/jundiai/noticias/3023778/jundiai/2026/12/dae-contrata-quase-r-2-mi-em-equipamentos-para-espaco-inclusivo-"
+     "titulo": "ZOOPARQUE ITATIBA Zooparque celebra nascimento de girafa ameaçada de extinção",
+     "url": "https://sampi.net.br/jundiai/noticias/3023883/jundiai/2026/12/zooparque-celebra-nascimento-de-girafa-ameacada-de-extincao"
     },
     {
-     "titulo": "3 SITUAÇÃO EMERGENCIAL Prefeitura cobra desde setembro solução na Geraldo Dias",
-     "url": "https://sampi.net.br/jundiai/noticias/3023801/jundiai/2026/12/prefeitura-cobra-desde-setembro-solucao-na-geraldo-dias"
+     "titulo": "'NÃO COMPENSA' Com a 5x2 chegando, empresas decidem fechar aos sábados",
+     "url": "https://sampi.net.br/jundiai/noticias/3023847/brasil-e-mundo/2026/12/com-a-5x2-chegando-empresas-decidem-fechar-aos-sabados-"
+    },
+    {
+     "titulo": "DEBAIXO DE VIADUTO Homem é encontrado morto com mãos e pernas amarradas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024021/brasil-e-mundo/2026/12/homem-e-encontrado-morto-com-maos-e-pernas-amarradas"
     },
     {
      "titulo": "NATAL Papai Noel chega à cidade em blindado do Exército; VÍDEO",
@@ -715,14 +723,6 @@
     {
      "titulo": "PARQUE CLANDESTINO Roda-gigante desaba e fere 13 pessoas; VÍDEO",
      "url": "https://sampi.net.br/jundiai/noticias/3023840/brasil-e-mundo/2026/12/rodagigante-desaba-e-fere-13-pessoas-video-"
-    },
-    {
-     "titulo": "MUNDO Homem dá safanão em bebê de 1 ano dentro de shopping; VÍDEO",
-     "url": "https://sampi.net.br/jundiai/noticias/3023902/brasil-e-mundo/2026/12/homem-da-safanao-em-bebe-de-1-ano-dentro-de-shopping-video"
-    },
-    {
-     "titulo": "FRIEZA Homem mata ex-mulher estrangulada e toma café com mãe da vítima",
-     "url": "https://sampi.net.br/jundiai/noticias/3023898/brasil-e-mundo/2026/12/homem-mata-exmulher-estrangulada-e-toma-cafe-com-mae-da-vitima"
     },
     {
      "titulo": "Vandermir Francesconi Junior A estagnação industrial brasileira",
@@ -830,6 +830,14 @@
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
     },
     {
+     "titulo": "Duas escolas municipais de Louveira recebem certificação no Prêmio Excelência Educacional",
+     "url": "https://louveira.sp.gov.br/conteudo/duas-escolas-municipais-de-louveira-recebem-certificacao-no-premio-excelencia-educacional"
+    },
+    {
+     "titulo": "Louveira conquista 2º lugar no Programa Município VerdeAzul",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-conquista-2-lugar-no-programa-municipio-verdeazul"
+    },
+    {
      "titulo": "Handebol de Louveira conquista vice-campeonato na LHI Mirim Masculino",
      "url": "https://louveira.sp.gov.br/conteudo/handebol-de-louveira-conquista-vice-campeonato-na-lhi-mirim-masculino"
     },
@@ -852,14 +860,6 @@
     {
      "titulo": "EMEBs Pica-Pau Amarelo e Paraíso do Saber realizam formatura conjunta da Fase 5",
      "url": "https://louveira.sp.gov.br/conteudo/emebs-pica-pau-amarelo-e-paraiso-do-saber-realizam-formatura-conjunta-da-fase-5"
-    },
-    {
-     "titulo": "EMEB Prefeito Nicolau Finamore realiza formatura dos alunos da Fase 5",
-     "url": "https://louveira.sp.gov.br/conteudo/emeb-prefeito-nicolau-finamore-realiza-formatura-dos-alunos-da-fase-5"
-    },
-    {
-     "titulo": "CEIL Bairro realiza formatura dos alunos da Fase 5",
-     "url": "https://louveira.sp.gov.br/conteudo/ceil-bairro-realiza-formatura-dos-alunos-da-fase-5"
     }
    ]
   },
@@ -1277,7 +1277,39 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Boulos defende orçamento participativo nacional a partir de 2027 Ministro destacou a importância de o governo federal contar com o apoio de uma fatia expressiva da população se quiser implementar promessas de campanha eleitoral.",
+     "titulo": "Governo do DF propõe federalização ou privatização do BRB A prioridade do governo é a federalização, que consiste na transferência do controle do banco para a União ou outra entidade estatal. A possibilidade está em discussão com a Caixa Econômica Federal, que analisa a situação financeira e patrimonial do BRB.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb"
+    },
+    {
+     "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos"
+    },
+    {
+     "titulo": "Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027"
+    },
+    {
+     "titulo": "Mapa interativo mostra cidades com maior segregação racial no país",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mapa-interativo-mostra-cidades-com-maior-segregacao-racial-no-pais"
+    },
+    {
+     "titulo": "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar"
+    },
+    {
+     "titulo": "EBC lança edital de R$ 70 milhões para o audiovisual independente",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-lanca-edital-de-r-70-milhoes-para-o-audiovisual-independente"
+    },
+    {
+     "titulo": "BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bndes-e-ipea-firmam-convenio-para-monitorar-acoes-do-fundo-rio-doce"
+    },
+    {
+     "titulo": "Estudo indica que creatina não altera níveis de gordura no sangue",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/estudo-indica-que-creatina-nao-altera-niveis-de-gordura-no-sangue"
+    },
+    {
+     "titulo": "Boulos defende orçamento participativo nacional a partir de 2027",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boulos-defende-orcamento-participativo-nacional-partir-de-2027"
     },
     {
@@ -1299,38 +1331,6 @@
     {
      "titulo": "Em Cuba, Padilha discute proposta de vacina contra o câncer",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-cuba-padilha-discute-proposta-de-vacina-contra-o-cancer"
-    },
-    {
-     "titulo": "Rio: homem que morreu tentando salvar menino em tiroteio é enterrado",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-homem-que-morreu-tentando-salvar-menino-em-tiroteio-e-enterrado"
-    },
-    {
-     "titulo": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama"
-    },
-    {
-     "titulo": "Corredora etíope morre aos 20 anos; marido é apontado como suspeito",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corredora-etiope-morre-aos-20-anos-marido-e-apontado-como-suspeito"
-    },
-    {
-     "titulo": "Homem que ameaçava explodir veículo em Brasília se entrega à polícia",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/homem-que-ameacava-explodir-veiculo-em-brasilia-se-entrega-policia"
-    },
-    {
-     "titulo": "SP: cientistas temem projeto que muda financiamento de instituções",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-cientistas-temem-projeto-que-muda-financiamento-de-institucoes"
-    },
-    {
-     "titulo": "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/df-homem-ameaca-explodir-veiculo-e-policia-fecha-vias-na-esplanada"
-    },
-    {
-     "titulo": "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-monitora-prejuizos-causados-por-chuvas-e-ventanias"
-    },
-    {
-     "titulo": "Inmet publica aviso meteorológico de temporal para o Sul do país",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-publica-aviso-meteorologico-de-temporal-para-o-sul-do-pais"
     }
    ]
   }
