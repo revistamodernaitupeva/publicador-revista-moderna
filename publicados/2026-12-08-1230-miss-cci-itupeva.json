@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-08T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Miss CCI 2026: Itupeva elege Maria Sônia da Silva, de 62 anos, rainha do concurso da pessoa idosa",
     "texto": "Itupeva tem nova rainha da pessoa idosa. Maria Sônia da Silva, de 62 anos, conquistou o título de rainha do Miss CCI 2026, concurso do Centro de Convivência da Pessoa Idosa (CCI). A noite aconteceu no sábado (14 de novembro) e reuniu 11 candidatas.\n\nVanda Novaes, de 83 anos, recebeu a faixa de princesa, e Lilian Fátima de Brino, de 62 anos, foi escolhida miss simpatia. As candidatas foram avaliadas em simpatia, desenvoltura, beleza, elegância e traje, desfilaram e responderam perguntas sobre suas histórias. Enquanto os jurados somavam os pontos, o Coral CCI Vozes de Itupeva se apresentou sob regência da maestrina Silvania Abrusio.\n\nVanda já havia participado da edição anterior sem vencer. \"Fica a lição, temos que sempre lutar e não desistir\", disse. A rainha Maria Sônia afirmou que ama morar em Itupeva e que terá muita honra em representar a cidade.\n\nO concurso foi promovido pela Prefeitura de Itupeva, por meio da Secretaria de Desenvolvimento Social, e valorizou a autoestima, a convivência e o envelhecimento ativo. A corte de 2025 também voltou à passarela.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
@@ -27,7 +27,13 @@
     },
     "facebook": {
       "id": "1048345461884189_1810657037731393"
+    },
+    "site": {
+      "id": 12070,
+      "link": "https://arevistamoderna.com.br/miss-cci-2026-itupeva-elege-maria-sonia-da-silva-de-62-anos-rainha-do-concurso-da-pessoa-idosa/",
+      "status": "publish"
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-08T15:25:40.666214+00:00"
 }
