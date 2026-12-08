@@ -1,0 +1,3 @@
+Rodada luto 2026-12-08 16:41
+Fontes: listas_itupeva.json ok (TL, J2, J, TI, JJ, T, LV, CB, P, G). Ultima lista TL: 7/12 (ja tratada nas rodadas anteriores); a de 8/12 ainda nao publicada (sai ~18h). WebSearch (Tribuna minuto de silencio, nota de pesar Itupeva, Cabreuva/Louveira) e WebFetch da secao Minuto de Silencio: nada de hoje/ontem alem da lista de 7/12.
+Achadas novas: nenhuma. Enfileirado/rascunhado: nada. Descartes: itens antigos (atropelamentos de outubro, listas de dias anteriores, prefeito de Cabreuva e outras notas antigas, noticias de fora da regiao).
