@@ -1,0 +1,538 @@
+{
+ "gerado_em": "2026-12-08T01:03:01.788886+00:00",
+ "grupo": "itupeva",
+ "fontes": {
+  "J": {
+   "fonte": "Prefeitura de Jundiaí",
+   "itens": [
+    {
+     "data": "2026-12-07T17:30:00",
+     "titulo": "Jundiaí terá semana de calor e instabilidade, com previsão de temporais a partir de quarta-feira",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/jundiai-tera-semana-de-calor-e-instabilidade-com-previsao-de-temporais-a-partir-de-quarta-feira/"
+    },
+    {
+     "data": "2026-12-07T17:09:38",
+     "titulo": "Prevenção ao câncer de pele: campanha realiza cerca de 700 atendimentos gratuitos em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/prevencao-ao-cancer-de-pele-campanha-realiza-cerca-de-700-atendimentos-gratuitos-em-jundiai/"
+    },
+    {
+     "data": "2026-12-07T14:42:14",
+     "titulo": "Com diagnóstico técnico, Prefeitura cobra o DER desde setembro por solução definitiva na Geraldo Dias",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/com-diagnostico-tecnico-prefeitura-cobra-desde-setembro-solucao-definitiva-na-geraldo-dias/"
+    },
+    {
+     "data": "2026-12-07T13:37:18",
+     "titulo": "Prefeitura presta contas dos 180 dias de suspensão de novos empreendimentos e apresenta o Pacto Jundiaí Crescimento Planejado para garantir qualidade de vida e infraestrutura",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/prefeitura-presta-contas-dos-180-dias-de-suspensao-de-novos-empreendimentos-e-apresenta-o-pacto-jundiai-crescimento-planejado-para-garantir-qualidade-de-vida-e-infraestrutura/"
+    },
+    {
+     "data": "2026-12-07T11:23:41",
+     "titulo": "DAE Jundiaí reforça orientações para evitar problemas na rede de esgoto durante o período de chuvas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/dae-jundiai-reforca-orientacoes-para-evitar-problemas-na-rede-de-esgoto-durante-o-periodo-de-chuvas/"
+    },
+    {
+     "data": "2026-12-07T10:49:54",
+     "titulo": "Jundiaí registra 92 mm de chuva em 12 horas. Força-tarefa atua em diversos pontos da cidade",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/jundiai-registra-92-mm-de-chuva-em-12-horas-forca-tarefa-atua-em-diversos-pontos-da-cidade/"
+    },
+    {
+     "data": "2026-12-07T10:32:00",
+     "titulo": "Transparência e atendimento ao cidadão: Jundiaí recebe reconhecimento do Tribunal de Contas do Estado",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/transparencia-e-atendimento-ao-cidadao-jundiai-recebe-reconhecimento-do-tribunal-de-contas-do-estado/"
+    },
+    {
+     "data": "2026-12-07T08:10:00",
+     "titulo": "Orquestra Municipal de Jundiaí encerra temporada de 2026 com concertos gratuitos de Natal no Polytheama e na Vila Arens",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/orquestra-municipal-de-jundiai-encerra-temporada-de-2026-com-concertos-gratuitos-de-natal-no-polytheama-e-na-vila-arens/"
+    },
+    {
+     "data": "2026-12-06T11:16:00",
+     "titulo": "Festa da Uva 2027 fortalece projetos sociais e beneficia quase 70 entidades assistenciais de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/06/festa-da-uva-2027-fortalece-projetos-sociais-e-beneficia-quase-70-entidades-assistenciais-de-jundiai/"
+    },
+    {
+     "data": "2026-12-06T09:11:00",
+     "titulo": "“Volte para quem te espera”: ação educativa orienta motociclistas sobre segurança no trânsito em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/06/volte-para-quem-te-espera-acao-educativa-orienta-motociclistas-sobre-seguranca-no-transito-em-jundiai/"
+    },
+    {
+     "data": "2026-12-06T07:49:00",
+     "titulo": "Campanha Natal Solidário inicia entrega de brinquedos para instituições e vai beneficiar 5 mil crianças em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/06/campanha-natal-solidario-inicia-entrega-de-brinquedos-para-instituicoes-e-vai-beneficiar-5-mil-criancas-em-jundiai/"
+    },
+    {
+     "data": "2026-12-05T15:07:42",
+     "titulo": "Por segurança, torneios de natação no Bolão são cancelados neste fim de semana",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/por-seguranca-torneios-de-natacao-no-bolao-sao-cancelados-neste-fim-de-semana/"
+    },
+    {
+     "data": "2026-12-05T13:15:45",
+     "titulo": "Jundiaí lança programa de voucher para uniformes escolares com investimento de R$ 10 milhões e liberdade de escolha para as famílias",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/jundiai-lanca-programa-de-voucher-para-uniformes-escolares-com-investimento-de-r-10-milhoes-e-liberdade-de-escolha-para-as-familias/"
+    },
+    {
+     "data": "2026-12-05T09:16:00",
+     "titulo": "Prefeitura e Rota das Bandeiras alinham intervenções de infraestrutura na região da Vila Hortolândia",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/prefeitura-e-rota-das-bandeiras-alinham-intervencoes-de-infraestrutura-na-regiao-da-vila-hortolandia/"
+    },
+    {
+     "data": "2026-12-05T08:11:00",
+     "titulo": "Jundiaí reforça atendimento às famílias em situação de vulnerabilidade com novo veículo para o Fundo Social",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/jundiai-reforca-atendimento-as-familias-em-situacao-de-vulnerabilidade-com-novo-veiculo-para-o-fundo-social/"
+    },
+    {
+     "data": "2026-12-05T07:01:00",
+     "titulo": "Corrida Boa de Natal une esporte, solidariedade e clima natalino no Centro de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/corrida-boa-de-natal-une-esporte-solidariedade-e-clima-natalino-no-centro-de-jundiai/"
+    },
+    {
+     "data": "2026-12-04T17:10:00",
+     "titulo": "Sala Glória Rocha abre espaço para artistas integrarem programação cultural de 2027",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/sala-gloria-rocha-abre-espaco-para-artistas-integrarem-programacao-cultural-de-2027/"
+    },
+    {
+     "data": "2026-12-04T17:00:00",
+     "titulo": "Teatro Polytheama receberá melhorias para ampliar conforto, segurança e qualidade dos espetáculos",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/teatro-polytheama-recebera-melhorias-para-ampliar-conforto-seguranca-e-qualidade-dos-espetaculos/"
+    },
+    {
+     "data": "2026-12-04T16:45:00",
+     "titulo": "Atletas de Jundiaí são vice-campeões nos Jogos da Melhor Idade",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/atletas-de-jundiai-sao-vice-campeoes-nos-jogos-da-melhor-idade/"
+    },
+    {
+     "data": "2026-12-04T16:18:05",
+     "titulo": "Jundiaí firma ‘Pacto pela Pessoa Idosa’ para fortalecer Fundo Municipal e ampliar ações de cuidado com recursos do Imposto de Renda",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/jundiai-firma-pacto-pela-pessoa-idosa-para-fortalecer-fundo-municipal-e-ampliar-acoes-de-cuidado-com-recursos-do-imposto-de-renda/"
+    },
+    {
+     "data": "2026-12-04T14:16:22",
+     "titulo": "Clínica da Família Hortolândia promove vacinação e testagem rápida neste sábado (5)",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/clinica-da-familia-hortolandia-promove-vacinacao-e-testagem-rapida-neste-sabado-5/"
+    },
+    {
+     "data": "2026-12-04T10:19:00",
+     "titulo": "Atleta de Jundiaí é Campeão Brasileiro de Karatê aos 10 anos",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/atleta-de-jundiai-e-campeao-brasileiro-de-karate-aos-10-anos/"
+    },
+    {
+     "data": "2026-12-04T09:33:00",
+     "titulo": "Prefeitura investe na formação de educadores ambientais para aprimorar visitas à Serra do Japi",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/prefeitura-investe-na-formacao-de-educadores-ambientais-para-aprimorar-visitas-a-serra-do-japi/"
+    },
+    {
+     "data": "2026-12-03T17:05:00",
+     "titulo": "Mpox: Jundiaí reforça vigilância e orienta população sobre sintomas e prevenção",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/mpox-jundiai-reforca-vigilancia-e-orienta-populacao-sobre-sintomas-e-prevencao/"
+    },
+    {
+     "data": "2026-12-03T12:05:00",
+     "titulo": "Escola da Gente: projeto Ecotransforma da EMEB Deputado Ranieri Mazzili fortalece protagonismo infantil e cidadania",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/escola-da-gente-projeto-ecotransforma-da-emeb-deputado-ranieri-mazzili-fortalece-protagonismo-infantil-e-cidadania/"
+    },
+    {
+     "data": "2026-12-03T11:04:00",
+     "titulo": "Logística Reversa do campo recolhe mais de 5 toneladas de defensivos agrícolas de produtores da região de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/logistica-reversa-do-campo-recolhe-mais-de-5-toneladas-de-defensivos-agricolas-de-produtores-da-regiao-de-jundiai/"
+    },
+    {
+     "data": "2026-12-03T09:02:00",
+     "titulo": "Trecho próximo ao Parque da Cidade e Mundo das Crianças será interditado para obras do TIC",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/trecho-proximo-ao-parque-da-cidade-e-mundo-das-criancas-sera-interditado-para-obras-do-tic/"
+    },
+    {
+     "data": "2026-12-03T08:34:00",
+     "titulo": "O fim de semana será de grandes torneios na piscina do Complexo Aquático do Bolão",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/o-fim-de-semana-sera-de-grandes-torneios-na-piscina-do-complexo-aquatico-do-bolao/"
+    },
+    {
+     "data": "2026-12-02T16:48:13",
+     "titulo": "Com programa Escola da Gente, Jundiaí conquista 1º lugar em alfabetização no Estado",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/com-programa-escola-da-gente-jundiai-conquista-1o-lugar-em-alfabetizacao-no-estado/"
+    },
+    {
+     "data": "2026-12-02T15:56:13",
+     "titulo": "Natal Encantado: abertura reúne famílias e resgata a tradição natalina no Centro de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/"
+    },
+    {
+     "data": "2026-12-02T11:53:00",
+     "titulo": "Primeira semana de dezembro deverá ser marcada por chuvas fortes em Jundiaí. Defesa Civil orienta população sobre prevenção",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/primeira-semana-de-dezembro-devera-ser-marcada-por-chuvas-fortes-em-jundiai-defesa-civil-orienta-populacao-sobre-prevencao/"
+    },
+    {
+     "data": "2026-12-02T09:46:00",
+     "titulo": "Entre sonhos e novos planos, famílias do Residencial Cravos se preparam para a conquista da casa própria",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/entre-sonhos-e-novos-planos-familias-do-residencial-cravos-se-preparam-para-a-conquista-da-casa-propria/"
+    },
+    {
+     "data": "2026-12-02T09:14:56",
+     "titulo": "Guarda Municipal, Secretaria de Esporte e Lazer e Liga de Futebol Amador alinham medidas de segurança para as finais do campeonato em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/guarda-municipal-secretaria-de-esporte-e-lazer-e-liga-de-futebol-amador-alinham-medidas-de-seguranca-para-as-finais-do-campeonato-em-jundiai/"
+    },
+    {
+     "data": "2026-12-01T15:30:59",
+     "titulo": "‘Bom Dia, Servidor’ abre espaço para diálogo com equipes da Cultura e do Esporte e Lazer",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/bom-dia-servidor-abre-espaco-para-dialogo-com-equipes-da-cultura-e-do-esporte-e-lazer/"
+    },
+    {
+     "data": "2026-12-01T09:33:00",
+     "titulo": "Feirantes de Jundiaí comemoram bons resultados após capacitação para as vendas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/feirantes-de-jundiai-comemoram-bons-resultados-apos-capacitacao-para-as-vendas/"
+    },
+    {
+     "data": "2026-12-01T08:02:00",
+     "titulo": "Gestão Integrada das Forças de Segurança reflete na queda dos indicadores criminais de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/gestao-integrada-das-forcas-de-seguranca-reflete-na-queda-dos-indicadores-criminais-de-jundiai/"
+    },
+    {
+     "data": "2026-11-30T16:24:00",
+     "titulo": "Sexta no Paço reúne música ao vivo e gastronomia no Paço Municipal nesta sexta-feira (4)",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/sexta-no-paco-reune-musica-ao-vivo-e-gastronomia-no-paco-municipal-nesta-sexta-feira-4/"
+    },
+    {
+     "data": "2026-11-30T12:45:00",
+     "titulo": "Exposições tradicionais de Presépios e Papais Noéis retornam a Jundiaí em 1º de dezembro",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
+    },
+    {
+     "data": "2026-11-30T11:05:00",
+     "titulo": "Jundiaí amplia ações de prevenção ao HIV e à sífilis",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/jundiai-amplia-acoes-de-prevencao-ao-hiv-e-a-sifilis/"
+    },
+    {
+     "data": "2026-11-30T09:21:00",
+     "titulo": "Novo decreto fortalece trabalho de voluntários e garante apoio sanitário em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/novo-decreto-fortalece-trabalho-de-voluntarios-e-garante-apoio-sanitario-em-jundiai/"
+    }
+   ]
+  },
+  "TI": {
+   "fonte": "Tribuna de Jundiaí – Itupeva",
+   "itens": [
+    {
+     "titulo": "Festa da Uva 2026",
+     "url": "https://tribunadejundiai.com.br/festa-da-uva-2026/"
+    },
+    {
+     "titulo": "Dia Mundial da Água",
+     "url": "https://tribunadejundiai.com.br/especiais/dia-mundial-da-agua/"
+    },
+    {
+     "titulo": "Sextou com S de Saudade",
+     "url": "https://tribunadejundiai.com.br/mais/sextou-com-s-de-saudade/"
+    },
+    {
+     "titulo": "ItupevaProerd forma 363 estudantes em Itupeva com foco na prevenção às drogas e à violência Alunos do 5º ano de 11 escolas participaram do Proerd, que trabalha temas como autoestima, cidadania, respeito e escolhas responsáveis.",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/proerd-forma-363-estudantes-em-itupeva-com-foco-na-prevencao-as-drogas-e-a-violencia/"
+    },
+    {
+     "titulo": "CobrançaItupeva dá prazo até dezembro para quitar dívidas de IPTU, ISS e taxas municipais Contribuintes têm até 31 de dezembro para regularizar débitos de 2026 e evitar cobrança judicial, protesto em cartório e outras consequências da inscrição em Dívida Ativa",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-prazo-regularizar-iptu-iss-taxas-divida-ativa/"
+    },
+    {
+     "titulo": "Planejamento Urbano Prefeitura de Itupeva realiza audiência pública sobre alterações nas leis urbanísticas no dia 2 de dezembro Encontro será realizado às 10h, no auditório do Paço Municipal, aberto à participação da população",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/audiencia-publica-alteracoes-leis-urbanisticas-itupeva/"
+    },
+    {
+     "titulo": "Clima de NatalDomingo tem apresentação do Coral CS Itupeva no Maxi Shopping Coral CS Itupeva se apresenta neste domingo (29), às 17h, na Praça do Japi, no Piso 2 do Maxi Shopping Jundiaí, com repertório natalino e canções que misturam pop e música erudita",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/coral-cs-itupeva-apresentacao-maxi-shopping-jundiai/"
+    },
+    {
+     "titulo": "Todos contra a dengueItupeva intensifica ações de combate à dengue e alerta para importância da vacinação Município registra redução de 98,8% nos casos da doença em 2026, mas apenas 5,46% do público-alvo completou o esquema vacinal",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/combate-dengue-itupeva-vacinacao-casos-2026/"
+    },
+    {
+     "titulo": "ItupevaItupeva sanciona lei que permite retirar veículos abandonados das ruas; entenda as regras Proprietários terão prazo de 15 dias após notificação para retirar os veículos; automóveis recolhidos e não reclamados poderão ir a leilão.",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-lei-retirada-veiculos-abandonados/"
+    },
+    {
+     "titulo": "Cultura e representatividadeItupeva realiza 6º Concurso Miss Beleza Negra em noite de celebração à cultura afro-brasileira Miss Beleza Negra 2026 em Itupeva elege Vanessa Faganeli e Rafaela Carvalho em evento com dez candidatas e atrações culturais.",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/miss-beleza-negra-2026-itupeva/"
+    }
+   ]
+  },
+  "T": {
+   "fonte": "Tribuna de Jundiaí",
+   "itens": [
+    {
+     "data": "2026-12-07T20:30:23",
+     "titulo": "Corinthians contrata Ricardinho como executivo de futebol para nova gestão",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-contrata-ricardinho-como-executivo-de-futebol-para-nova-gestao/"
+    },
+    {
+     "data": "2026-12-07T19:45:55",
+     "titulo": "STJD nega pedido do Botafogo e encerra possibilidade de inquérito sobre Grêmio x Mirassol",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/stjd-nega-pedido-do-botafogo-e-encerra-possibilidade-de-inquerito-sobre-gremio-x-mirassol/"
+    },
+    {
+     "data": "2026-12-07T19:11:35",
+     "titulo": "Santos prepara proposta com jogadores e dívida para tentar contratar Danilo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-prepara-proposta-com-jogadores-e-divida-para-tentar-contratar-danilo/"
+    },
+    {
+     "data": "2026-12-07T18:39:48",
+     "titulo": "Corinthians atrasa mais um salário e amplia crise com elenco",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-atrasa-mais-um-salario-e-amplia-crise-com-elenco/"
+    },
+    {
+     "data": "2026-12-07T18:25:58",
+     "titulo": "Lucas aguarda novo executivo antes de negociar com outros clubes",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/lucas-aguarda-novo-executivo-antes-de-negociar-com-outros-clubes/"
+    },
+    {
+     "data": "2026-12-07T17:42:20",
+     "titulo": "Santos pode mandar clássico no Morumbi",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-pode-mandar-classico-no-morumbi/"
+    },
+    {
+     "data": "2026-12-07T17:24:06",
+     "titulo": "Governo anuncia pacote fiscal de R$ 100 bilhões com trava para gastos e novo imposto sobre Big Techs",
+     "url": "https://tribunadejundiai.com.br/politica/governo-anuncia-pacote-fiscal-100-bilhoes-trava-gastos-impostos/"
+    },
+    {
+     "data": "2026-12-07T16:49:32",
+     "titulo": "Várzea Paulista: veja como agendar a retirada gratuita de móveis e objetos pelo cata-treco",
+     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/varzea-paulista-como-agendar-cata-treco/"
+    },
+    {
+     "data": "2026-12-07T16:45:08",
+     "titulo": "Palmeiras aluga avião de luxo para evitar problema do Botafogo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-aluga-aviao-de-luxo-para-evitar-problema-do-botafogo/"
+    },
+    {
+     "data": "2026-12-07T16:41:08",
+     "titulo": "Campanha contra câncer de pele da Faculdade de Medicina de Jundiaí agenda 198 biópsias e realiza mais de 25 cirurgias",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/fmj-campanha-prevencao-cancer-pele/"
+    },
+    {
+     "data": "2026-12-07T16:13:40",
+     "titulo": "Campo Limpo Paulista realiza mutirão de mamografias de 8 a 10 de dezembro no Hospital de Clínicas",
+     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/campo-limpo-paulista-mutirao-mamografias-dezembro/"
+    },
+    {
+     "data": "2026-12-07T15:59:46",
+     "titulo": "Festival da Coxinha de Queijo e da Cerveja Artesanal agita Jundiaí neste fim de semana",
+     "url": "https://tribunadejundiai.com.br/gastronomia/festival-da-coxinha-de-queijo-e-da-cerveja-artesanal-agita-jundiai-neste-fim-de-semana/"
+    },
+    {
+     "data": "2026-12-07T15:58:14",
+     "titulo": "São Paulo: CBF não pretende dificultar saída de Cícero Souza",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-cbf-nao-pretende-dificultar-saida-de-cicero-souza/"
+    },
+    {
+     "data": "2026-12-07T15:50:11",
+     "titulo": "Novo deslizamento: Prefeitura de Jundiaí cobra desde setembro obra definitiva em encosta da Geraldo Dias",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/rodovia-geraldo-dias-obra-contencao/"
+    },
+    {
+     "data": "2026-12-07T15:26:47",
+     "titulo": "DAE Jundiaí reforça orientações para evitar problemas na rede de esgoto durante o período de chuvas",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/dae-jundiai-cuidados-rede-esgoto-periodo-chuvas/"
+    },
+    {
+     "data": "2026-12-07T15:26:15",
+     "titulo": "Rival do Palmeiras tem vantagem logística no Intercontinental",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/rival-do-palmeiras-tem-vantagem-logistica-no-intercontinental/"
+    },
+    {
+     "data": "2026-12-07T15:14:07",
+     "titulo": "Ministério da Saúde abre processo seletivo com 300 vagas e ganhos de até R$ 11,5 mil",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/processo-seletivo-ministerio-saude/"
+    },
+    {
+     "data": "2026-12-07T15:05:47",
+     "titulo": "Louveira registra 115 mm de chuva em três dias, 70% do esperado para dezembro",
+     "url": "https://tribunadejundiai.com.br/cidades/louveira/louveira-115-mm-chuva-tres-dias-dezembro/"
+    },
+    {
+     "data": "2026-12-07T14:40:42",
+     "titulo": "Itupeva suspende aulas em quatro escolas após chuvas e elevação do nível do rio",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/suspensao-aulas-itupeva/"
+    },
+    {
+     "data": "2026-12-07T14:27:16",
+     "titulo": "Jundiaí apresenta novas regras para construções após suspender análise de empreendimentos por 180 dias",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-novas-regras-construcoes-suspensao-empreendimentos/"
+    },
+    {
+     "data": "2026-12-07T14:17:33",
+     "titulo": "Papai Noel dos Correios: prazo para adoção de cartas foi prorrogado até 14 de dezembro",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/papai-noel-correios-prazo-adocao-cartas/"
+    },
+    {
+     "data": "2026-12-07T13:51:57",
+     "titulo": "Brasil fica no pote 1: Veja a divisão para o sorteio da Copa do Mundo Feminina de 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/brasil-fica-no-pote-1-veja-a-divisao-para-o-sorteio-da-copa-do-mundo-feminina-de-2027/"
+    },
+    {
+     "data": "2026-12-07T13:22:09",
+     "titulo": "Polícia Militar prende um indivíduo após roubo com refém em empresa de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/roubo-refem-jundiai/"
+    },
+    {
+     "data": "2026-12-07T13:06:15",
+     "titulo": "Lingard está fora dos planos do Corinthians e puxa fila de barca de 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/lingard-esta-fora-dos-planos-do-corinthians-e-puxa-fila-de-barca-de-2027/"
+    },
+    {
+     "data": "2026-12-07T12:35:32",
+     "titulo": "Motorista embriagado é preso após atropelar idosa de 62 anos em Jarinu",
+     "url": "https://tribunadejundiai.com.br/cidades/jarinu/motorista-preso-embriaguez-atropelamento-mulher-jarinu/"
+    },
+    {
+     "data": "2026-12-07T12:09:06",
+     "titulo": "Corinthians pode perder 4 artilheiros de 2026",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-pode-perder-4-artilheiros-de-2026/"
+    },
+    {
+     "data": "2026-12-07T11:39:27",
+     "titulo": "Duas casas são atingidas por deslizamento no Jardim São Camilo, em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/deslizamento-atinge-duas-casas-jardim-sao-camilo-jundiai/"
+    },
+    {
+     "data": "2026-12-07T11:31:50",
+     "titulo": "Boa Supermercados abre 200 vagas de emprego em Jundiaí e Francisco Morato",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/boa-supermercados-200-vagas-emprego/"
+    },
+    {
+     "data": "2026-12-07T11:04:43",
+     "titulo": "Chuva em Jundiaí: confira os locais com registros de alagamentos, quedas de árvores e deslizamentos",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-jundiai-alagamentos-quedas-arvores-dezembro/"
+    },
+    {
+     "data": "2026-12-07T10:45:07",
+     "titulo": "Hospital São Vicente de Jundiaí abre inscrições para o Programa Jovem Aprendiz 2027",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/programa-jovem-aprendiz-2027/"
+    },
+    {
+     "data": "2026-12-07T10:42:47",
+     "titulo": "Jundiaí inicia semana com mais de 2 mil vagas de emprego",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-inicia-semana-com-mais-de-2-mil-vagas-de-emprego/"
+    },
+    {
+     "data": "2026-12-07T10:32:10",
+     "titulo": "Plano A do São Paulo para cargo de executivo se notabilizou por trabalho em rival",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/plano-a-do-sao-paulo-para-cargo-de-executivo-se-notabilizou-por-trabalho-em-rival/"
+    },
+    {
+     "data": "2026-12-07T09:56:31",
+     "titulo": "Da ansiedade às doenças crônicas: veterinária de Jundiaí explica como funciona a homeopatia para animais",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/homeopatia-veterinaria/"
+    },
+    {
+     "data": "2026-12-07T09:37:15",
+     "titulo": "Copa do Brasil 2027: Veja todos os times classificados",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/copa-do-brasil-2027-veja-todos-os-times-classificados/"
+    },
+    {
+     "data": "2026-12-07T09:19:39",
+     "titulo": "Chuva não dá trégua em Jundiaí e semana terá risco de temporais e ventos de até 60 km/h",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/alerta-tempestade-jundiai-7-dezembro/"
+    },
+    {
+     "data": "2026-12-07T08:59:59",
+     "titulo": "Palmeiras passa a ser o paulista com mais títulos da Copa do Brasil, Brasileiro e Libertadores",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-passa-a-ser-o-paulista-com-mais-titulos-da-copa-do-brasil-brasileiro-e-libertadores/"
+    },
+    {
+     "data": "2026-12-07T06:15:00",
+     "titulo": "Resultados das loterias de domingo (06/12/2026): Mega-Sena, Lotofácil, Timemania e mais",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-06-12-2026/"
+    },
+    {
+     "data": "2026-12-07T06:15:00",
+     "titulo": "Resultado da Loteria Federal 6123: bilhete leva R$ 500 mil; confira os outros quatro números premiados",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-loteria-federal-concurso-6123/"
+    },
+    {
+     "data": "2026-12-07T06:15:00",
+     "titulo": "Resultado do Dia de Sorte 1365: sem sete acertos, prêmio chega a R$ 2,4 milhões e mês sorteado rende 90 mil prêmios",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1365/"
+    },
+    {
+     "data": "2026-12-07T06:15:00",
+     "titulo": "Resultado da Timemania 2477: prêmio de R$ 33,5 milhões fica para terça e oito apostas acertam seis números",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-timemania-concurso-2477/"
+    }
+   ]
+  },
+  "P": {
+   "fonte": "Prefeitura de Itupeva",
+   "itens": [
+    {
+     "erro": "HTTP Error 403: Forbidden"
+    }
+   ]
+  },
+  "JJ": {
+   "fonte": "Jornal de Jundiaí",
+   "itens": [
+    {
+     "erro": "redirecionou para domínio não autorizado: https://www.sampi.net.br/jundiai"
+    }
+   ]
+  },
+  "G": {
+   "fonte": "Agência Brasil",
+   "itens": [
+    {
+     "titulo": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio Defesa Civil interditou os imóveis, que estavam desocupados há vários anos.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio"
+    },
+    {
+     "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
+    },
+    {
+     "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio"
+    },
+    {
+     "titulo": "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial"
+    },
+    {
+     "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal"
+    },
+    {
+     "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos"
+    },
+    {
+     "titulo": "Força Nacional do SUS reforça atendimento a atingidos por incêndios",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/forca-nacional-do-sus-reforca-atendimento-atingidos-por-incendios"
+    },
+    {
+     "titulo": "Negros são maioria no serviço público, mas ainda ganham menos",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos"
+    },
+    {
+     "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa"
+    },
+    {
+     "titulo": "Queimadas no Marajó: moradores denunciam omissão do poder público",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-marajo-moradores-denunciam-omissao-do-poder-publico"
+    },
+    {
+     "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca"
+    },
+    {
+     "titulo": "Homens atacam ocupação de mulheres em SP e agridem integrantes",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/homens-atacam-ocupacao-de-mulheres-em-sp-e-agridem-integrantes"
+    },
+    {
+     "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata"
+    },
+    {
+     "titulo": "Senado pode votar projeto do preço fixo do livro na quarta-feira",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/senado-pode-votar-projeto-do-preco-fixo-do-livro-na-quarta-feira"
+    }
+   ]
+  }
+ }
+}
