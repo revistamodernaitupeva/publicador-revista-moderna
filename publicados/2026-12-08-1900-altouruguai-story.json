@@ -11,7 +11,14 @@
   "horario": "2026-12-08T19:00:00-03:00",
   "origem": "2026-12-08-1730-altouruguai-mesa-brasil-sesc-nossa-terra-doacao-alimentos.json",
   "titulo": "Nossa Terra firma parceria de cinco anos com o Mesa Brasil Sesc e faz a primeira doação de 300 kg de alimentos",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-08T18:00:46.262504-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18031287251927102",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4047894452382068885"
+    }
+  },
+  "movido_em": "2026-12-08T21:50:51.022092+00:00"
 }
