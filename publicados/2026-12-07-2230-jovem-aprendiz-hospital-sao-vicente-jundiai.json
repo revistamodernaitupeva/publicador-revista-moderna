@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-07T22:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Hospital São Vicente abre inscrições para o Programa Jovem Aprendiz 2027, em parceria com o Senac Jundiaí",
     "texto": "O Hospital de Caridade São Vicente de São Paulo, em Jundiaí, está com inscrições abertas para o Programa Jovem Aprendiz 2027. A iniciativa é feita em parceria com o Senac Jundiaí e busca oferecer capacitação profissional a jovens, promovendo desenvolvimento e inclusão.\n\nPara participar, é preciso ter entre 18 e 24 anos e Ensino Médio completo ou em andamento. Pessoas com deficiência podem se inscrever sem limite de idade. As inscrições são feitas pelo site www.hsvicente.org.br, na aba \"Trabalhe Conosco\".\n\nDe acordo com a supervisora de Desenvolvimento Humano e Organizacional do hospital, Suelen Nascimento, o programa faz parte do compromisso com a formação de novos profissionais e com a criação de oportunidades. Ela destaca que o primeiro emprego representa muito mais do que uma experiência no currículo: é um momento de descobertas e escolhas que podem transformar trajetórias.\n\nA aprendiz Sophia Domiciano da Silva, que atua no Pronto Atendimento Central, conta que o programa a aproximou da área da saúde e do projeto de seguir na enfermagem.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-07-2230-jovem-aprendiz-hospital-sao-vicente-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17960033808274899",
+      "link": "https://www.instagram.com/p/Dgq1Avlmk1z/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1809906117806485"
+    },
+    "site": {
+      "id": 12048,
+      "link": "https://arevistamoderna.com.br/hospital-sao-vicente-abre-inscricoes-para-o-programa-jovem-aprendiz-2027-em-parceria-com-o-senac-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-08T01:31:04.269038+00:00"
 }
