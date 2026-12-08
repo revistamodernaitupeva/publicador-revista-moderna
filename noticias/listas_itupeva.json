@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-08T15:42:37.042590+00:00",
+ "gerado_em": "2026-12-08T17:42:15.864536+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-08T14:04:00",
+     "titulo": "Jundiaí amplia acesso à vacinação com ação especial no Maxi Shopping neste sábado (12)",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/jundiai-amplia-acesso-a-vacinacao-com-acao-especial-no-maxi-shopping-neste-sabado-12/"
+    },
     {
      "data": "2026-12-08T09:44:00",
      "titulo": "Solar do Barão recebe tradicional Coral nas Janelas entre os dias 8 e 11 de dezembro",
@@ -199,11 +204,6 @@
      "data": "2026-12-01T08:02:00",
      "titulo": "Gestão Integrada das Forças de Segurança reflete na queda dos indicadores criminais de Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/gestao-integrada-das-forcas-de-seguranca-reflete-na-queda-dos-indicadores-criminais-de-jundiai/"
-    },
-    {
-     "data": "2026-11-30T16:24:00",
-     "titulo": "Sexta no Paço reúne música ao vivo e gastronomia no Paço Municipal nesta sexta-feira (4)",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/sexta-no-paco-reune-musica-ao-vivo-e-gastronomia-no-paco-municipal-nesta-sexta-feira-4/"
     }
    ]
   },
@@ -416,6 +416,41 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-08T14:25:07",
+     "titulo": "Quer mudar de profissão em 2027? SENAI Jundiaí oferece 36 opções de cursos para investir na carreira",
+     "url": "https://tribunadejundiai.com.br/educacao/quer-mudar-de-profissao-em-2027-senai-jundiai-oferece-36-opcoes-de-cursos-para-investir-na-carreira/"
+    },
+    {
+     "data": "2026-12-08T14:06:35",
+     "titulo": "Jundiaí recebe tradicional Coral nas Janelas entre os dias 8 e 11 de dezembro",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-recebe-tradicional-coral-nas-janelas-em-dezembro/"
+    },
+    {
+     "data": "2026-12-08T13:40:46",
+     "titulo": "Palmeiras não terá Piquerez para estreia no Intercontinental",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-nao-tera-piquerez-para-estreia-no-intercontinental/"
+    },
+    {
+     "data": "2026-12-08T13:19:20",
+     "titulo": "Super Estágios abre vagas para estudantes do ensino médio em Jundiaí e região; saiba mais",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-estagio-ensino-medio-jundiai-2/"
+    },
+    {
+     "data": "2026-12-08T12:32:25",
+     "titulo": "Escritor de Jundiaí, Guilherme Rueda lança segundo livro e apresenta exposição de poesias em quadros",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/guilherme-rueda-lanca-segundo-livro-em-jundiai/"
+    },
+    {
+     "data": "2026-12-08T12:23:11",
+     "titulo": "Corinthians vê Vasco intensificar negociações para contratar Kaio César",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-ve-vasco-intensificar-negociacoes-para-contratar-kaio-cesar/"
+    },
+    {
+     "data": "2026-12-08T11:03:53",
+     "titulo": "C&A adota escala 5×2 em todas as lojas do Brasil e antecipa exigência legal",
+     "url": "https://tribunadejundiai.com.br/noticias/ca-adota-escala-5x2-em-todas-as-lojas-do-brasil-e-antecipa-exigencia-legal/"
+    },
+    {
      "data": "2026-12-08T10:19:56",
      "titulo": "Luciano Hang surpreende menina que viralizou ao cuidar da mãe após AVC e doa R$ 20 mil",
      "url": "https://tribunadejundiai.com.br/mais/brasil/luciano-hang-surpresa-natal-menina/"
@@ -579,41 +614,6 @@
      "data": "2026-12-07T15:26:47",
      "titulo": "DAE Jundiaí reforça orientações para evitar problemas na rede de esgoto durante o período de chuvas",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/dae-jundiai-cuidados-rede-esgoto-periodo-chuvas/"
-    },
-    {
-     "data": "2026-12-07T15:26:15",
-     "titulo": "Rival do Palmeiras tem vantagem logística no Intercontinental",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/rival-do-palmeiras-tem-vantagem-logistica-no-intercontinental/"
-    },
-    {
-     "data": "2026-12-07T15:14:07",
-     "titulo": "Ministério da Saúde abre processo seletivo com 300 vagas e ganhos de até R$ 11,5 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/processo-seletivo-ministerio-saude/"
-    },
-    {
-     "data": "2026-12-07T15:05:47",
-     "titulo": "Louveira registra 115 mm de chuva em três dias, 70% do esperado para dezembro",
-     "url": "https://tribunadejundiai.com.br/cidades/louveira/louveira-115-mm-chuva-tres-dias-dezembro/"
-    },
-    {
-     "data": "2026-12-07T14:40:42",
-     "titulo": "Itupeva suspende aulas em quatro escolas após chuvas e elevação do nível do rio",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/suspensao-aulas-itupeva/"
-    },
-    {
-     "data": "2026-12-07T14:27:16",
-     "titulo": "Jundiaí apresenta novas regras para construções após suspender análise de empreendimentos por 180 dias",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-novas-regras-construcoes-suspensao-empreendimentos/"
-    },
-    {
-     "data": "2026-12-07T14:17:33",
-     "titulo": "Papai Noel dos Correios: prazo para adoção de cartas foi prorrogado até 14 de dezembro",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/papai-noel-correios-prazo-adocao-cartas/"
-    },
-    {
-     "data": "2026-12-07T13:51:57",
-     "titulo": "Brasil fica no pote 1: Veja a divisão para o sorteio da Copa do Mundo Feminina de 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/brasil-fica-no-pote-1-veja-a-divisao-para-o-sorteio-da-copa-do-mundo-feminina-de-2027/"
     }
    ]
   },
@@ -633,20 +633,28 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "DURANTE O TRABALHO Procurado por estupro é preso em empresa de cosméticos",
-     "url": "https://sampi.net.br/jundiai/noticias/3023930/policia/2026/12/procurado-por-estupro-e-preso-em-empresa-de-cosmeticos"
+     "titulo": "A JUSTIÇA ENCONTROU Homem sai preso do Poupatempo ao procurar atendimento",
+     "url": "https://sampi.net.br/jundiai/noticias/3023947/policia/2026/12/homem-sai-preso-do-poupatempo-ao-procurar-atendimento"
+    },
+    {
+     "titulo": "MÍDIA IMPRESSA Jundiaí perde mais uma banca de jornais; restam apenas 16",
+     "url": "https://sampi.net.br/jundiai/noticias/3023961/jundiai/2026/12/jundiai-perde-mais-uma-banca-de-jornais-restam-apenas-16"
     },
     {
      "titulo": "ENDIVIDAMENTO Dívidas no teto deixam consumidor cauteloso neste Natal",
      "url": "https://sampi.net.br/jundiai/noticias/3023915/jundiai/2026/12/dividas-no-teto-deixam-consumidor-cauteloso-neste-natal"
     },
     {
-     "titulo": "GUARDA MUNICIPAL Homem é preso em flagrante por tráfico de drogas",
-     "url": "https://sampi.net.br/jundiai/noticias/3023894/policia/2026/12/homem-e-preso-em-flagrante-por-trafico-de-drogas"
+     "titulo": "MORTE SUSPEITA Morre vítima de acidente após complicações no quadro de saúde",
+     "url": "https://sampi.net.br/jundiai/noticias/3023879/policia/2026/12/morre-vitima-de-acidente-apos-complicacoes-no-quadro-de-saude"
     },
     {
      "titulo": "MÚSICA CORAL Solar do Barão recebe tradicional Coral nas Janelas em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3023931/cultura/2026/12/solar-do-barao-recebe-tradicional-coral-nas-janelas-em-jundiai"
+    },
+    {
+     "titulo": "DURANTE O TRABALHO Procurado por estupro é preso em empresa de cosméticos",
+     "url": "https://sampi.net.br/jundiai/noticias/3023930/policia/2026/12/procurado-por-estupro-e-preso-em-empresa-de-cosmeticos"
     },
     {
      "titulo": "FÉRIAS Viagens e passeios: pessoas idosas têm direitos garantidos",
@@ -657,27 +665,27 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023885/jundiai/2026/12/prefeitura-apresenta-seis-medidas-para-ordenar-o-desenvolvimento"
     },
     {
-     "titulo": "TRÂNSITO Obras na Bandeirantes exigem atenção dos motoristas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3023873/jundiai/2026/12/obras-na-bandeirantes-exigem-atencao-dos-motoristas-em-jundiai"
-    },
-    {
      "titulo": "ZOOPARQUE ITATIBA Zooparque celebra nascimento de girafa ameaçada de extinção",
      "url": "https://sampi.net.br/jundiai/noticias/3023883/jundiai/2026/12/zooparque-celebra-nascimento-de-girafa-ameacada-de-extincao"
-    },
-    {
-     "titulo": "CLIMA Defesa Civil alerta para previsão de chuva em São Paulo",
-     "url": "https://sampi.net.br/jundiai/noticias/3023910/jundiai/2026/12/defesa-civil-alerta-para-previsao-de-chuva-em-sao-paulo"
     },
     {
      "titulo": "CONSUMO Endividamento dos paulistanos atinge maior nível em quatro anos",
      "url": "https://sampi.net.br/jundiai/noticias/3023939/jundiai/2026/12/endividamento-dos-paulistanos-atinge-maior-nivel-em-quatro-anos"
     },
     {
+     "titulo": "CLIMA Defesa Civil alerta para previsão de chuva em São Paulo",
+     "url": "https://sampi.net.br/jundiai/noticias/3023910/jundiai/2026/12/defesa-civil-alerta-para-previsao-de-chuva-em-sao-paulo"
+    },
+    {
+     "titulo": "TRÂNSITO Obras na Bandeirantes exigem atenção dos motoristas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3023873/jundiai/2026/12/obras-na-bandeirantes-exigem-atencao-dos-motoristas-em-jundiai"
+    },
+    {
      "titulo": "INCLUSÃO DAE contrata quase R$ 2 mi em equipamentos para espaço inclusivo",
      "url": "https://sampi.net.br/jundiai/noticias/3023778/jundiai/2026/12/dae-contrata-quase-r-2-mi-em-equipamentos-para-espaco-inclusivo-"
     },
     {
-     "titulo": "SITUAÇÃO EMERGENCIAL Prefeitura cobra desde setembro solução na Geraldo Dias",
+     "titulo": "3 SITUAÇÃO EMERGENCIAL Prefeitura cobra desde setembro solução na Geraldo Dias",
      "url": "https://sampi.net.br/jundiai/noticias/3023801/jundiai/2026/12/prefeitura-cobra-desde-setembro-solucao-na-geraldo-dias"
     },
     {
@@ -689,12 +697,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023777/jundiai/2026/12/chuva-provoca-alagamentos-deslizamentos-e-interdicoes-em-jundiai"
     },
     {
-     "titulo": "ALERTA Procon e OAB Jundiaí se unem contra o golpe do falso advogado",
-     "url": "https://sampi.net.br/jundiai/noticias/3023714/jundiai/2026/12/procon-e-oab-jundiai-se-unem-contra-o-golpe-do-falso-advogado"
+     "titulo": "HERDEIRO Bicheiro Vinicius Drumond é morto a tiros em subsolo de shopping",
+     "url": "https://sampi.net.br/jundiai/noticias/3023984/brasil-e-mundo/2026/12/bicheiro-vinicius-drumond-e-morto-a-tiros-em-subsolo-de-shopping"
     },
     {
-     "titulo": "OUVIDORIA Jundiaí recebe reconhecimento do Tribunal de Contas do Estado",
-     "url": "https://sampi.net.br/jundiai/noticias/3023708/jundiai/2026/12/jundiai-recebe-reconhecimento-do-tribunal-de-contas-do-estado"
+     "titulo": "DENTRO DE HOSPITAL Técnica de enfermagem morre após receber botox de colega dentista",
+     "url": "https://sampi.net.br/jundiai/noticias/3023842/brasil-e-mundo/2026/12/tecnica-de-enfermagem-morre-apos-receber-botox-de-colega-dentista"
     },
     {
      "titulo": "PARQUE CLANDESTINO Roda-gigante desaba e fere 13 pessoas; VÍDEO",
@@ -713,16 +721,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023898/brasil-e-mundo/2026/12/homem-mata-exmulher-estrangulada-e-toma-cafe-com-mae-da-vitima"
     },
     {
-     "titulo": "AMEAÇA Homem tenta raptar menino diante da mãe em supermercado; VÍDEO",
-     "url": "https://sampi.net.br/jundiai/noticias/3023836/brasil-e-mundo/2026/12/homem-tenta-raptar-menino-diante-da-mae-em-supermercado-video"
-    },
-    {
      "titulo": "AJUSTE FISCAL Saiba quem pagará mais imposto com o novo pacote de Lula",
      "url": "https://sampi.net.br/jundiai/noticias/3023891/brasil-e-mundo/2026/12/saiba-quem-pagara-mais-imposto-com-o-novo-pacote-de-lula"
-    },
-    {
-     "titulo": "MUNDO Direita conquista governo na Alemanha pela 1ª vez desde 1945",
-     "url": "https://sampi.net.br/jundiai/noticias/3023887/brasil-e-mundo/2026/12/direita-conquista-governo-na-alemanha-pela-1-vez-desde-1945"
     },
     {
      "titulo": "Vandermir Francesconi Junior A estagnação industrial brasileira",
@@ -830,6 +830,10 @@
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
     },
     {
+     "titulo": "Prefeitura de Louveira avança nas tratativas para implantação de nova escola estadual",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-avanca-nas-tratativas-para-implantacao-de-nova-escola-estadual"
+    },
+    {
      "titulo": "Fundo Social de Louveira organiza ponto de atendimento à população após período de chuvas intensas",
      "url": "https://louveira.sp.gov.br/conteudo/fundo-social-de-louveira-organiza-ponto-de-atendimento-a-populacao-apos-periodo-de-chuvas-intensas"
     },
@@ -856,10 +860,6 @@
     {
      "titulo": "Fim de Ano Especial Louveira 2026 ilumina a cidade e recebe o Papai Noel",
      "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-2026-ilumina-a-cidade-e-recebe-o-papai-noel"
-    },
-    {
-     "titulo": "Prefeitura mantém equipes mobilizadas para atender ocorrências causadas pelas chuvas",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-mantem-equipes-mobilizadas-para-atender-ocorrencias-causadas-pelas-chuvas"
     }
    ]
   },
@@ -1277,7 +1277,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada Viaturas da PM e do Corpo de Bombeiros estão no local",
+     "titulo": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama Calculadora usa três informações disponíveis no laudo do tumor para saber a probabilidade de reincidência da doença.",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama"
+    },
+    {
+     "titulo": "Corredora etíope morre aos 20 anos; marido é apontado como suspeito",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corredora-etiope-morre-aos-20-anos-marido-e-apontado-como-suspeito"
+    },
+    {
+     "titulo": "Homem que ameaçava explodir veículo em Brasília se entrega à polícia",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/homem-que-ameacava-explodir-veiculo-em-brasilia-se-entrega-policia"
+    },
+    {
+     "titulo": "SP: cientistas temem projeto que muda financiamento de instituções",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-cientistas-temem-projeto-que-muda-financiamento-de-institucoes"
+    },
+    {
+     "titulo": "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/df-homem-ameaca-explodir-veiculo-e-policia-fecha-vias-na-esplanada"
     },
     {
@@ -1315,22 +1331,6 @@
     {
      "titulo": "Rio: suspeito da morte de professor e lutador de jiu-jítsu se entrega",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-suspeito-de-matar-professor-e-lutador-de-jiu-jitsu-se-apresenta"
-    },
-    {
-     "titulo": "Filme reflete sobre violência estatal no Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/filme-reflete-sobre-violencia-estatal-no-brasil"
-    },
-    {
-     "titulo": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio"
-    },
-    {
-     "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia"
-    },
-    {
-     "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio"
     }
    ]
   }
