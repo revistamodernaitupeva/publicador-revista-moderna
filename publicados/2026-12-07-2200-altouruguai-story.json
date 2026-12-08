@@ -11,7 +11,14 @@
   "horario": "2026-12-07T22:00:00-03:00",
   "origem": "2026-12-07-2030-altouruguai-getulio-vargas-policia-identifica-depredacao-banheiro-publico.json",
   "titulo": "Polícia Civil identifica responsável por depredar banheiro público recém-entregue em praça de Getúlio Vargas",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-07T21:00:40.987860-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18106827020428557",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4047260377804296074"
+    }
+  },
+  "movido_em": "2026-12-08T00:51:03.251344+00:00"
 }
