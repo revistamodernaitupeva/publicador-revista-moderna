@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T21:42:35.864951+00:00",
+ "gerado_em": "2026-12-08T23:42:11.236504+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -669,6 +669,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023885/jundiai/2026/12/prefeitura-apresenta-seis-medidas-para-ordenar-o-desenvolvimento"
     },
     {
+     "titulo": "TIC TRENS Construção de um viaduto de 685 metros de extensão em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024045/jundiai/2026/12/construcao-de-um-viaduto-de-685-metros-de-extensao-em-jundiai"
+    },
+    {
      "titulo": "SERVIÇOS Assistente virtual chega ao WhatsApp e promete atender 24 horas",
      "url": "https://sampi.net.br/jundiai/noticias/3024040/jundiai/2026/12/assistente-virtual-chega-ao-whatsapp-e-promete-atender-24-horas-"
     },
@@ -693,28 +697,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023915/jundiai/2026/12/dividas-no-teto-deixam-consumidor-cauteloso-neste-natal"
     },
     {
-     "titulo": "ZOOPARQUE ITATIBA Zooparque celebra nascimento de girafa ameaçada de extinção",
-     "url": "https://sampi.net.br/jundiai/noticias/3023883/jundiai/2026/12/zooparque-celebra-nascimento-de-girafa-ameacada-de-extincao"
-    },
-    {
-     "titulo": "'NÃO COMPENSA' Com a 5x2 chegando, empresas decidem fechar aos sábados",
-     "url": "https://sampi.net.br/jundiai/noticias/3023847/brasil-e-mundo/2026/12/com-a-5x2-chegando-empresas-decidem-fechar-aos-sabados-"
-    },
-    {
      "titulo": "DEBAIXO DE VIADUTO Homem é encontrado morto com mãos e pernas amarradas",
      "url": "https://sampi.net.br/jundiai/noticias/3024021/brasil-e-mundo/2026/12/homem-e-encontrado-morto-com-maos-e-pernas-amarradas"
     },
     {
-     "titulo": "NATAL Papai Noel chega à cidade em blindado do Exército; VÍDEO",
-     "url": "https://sampi.net.br/jundiai/noticias/3024007/brasil-e-mundo/2026/12/papai-noel-chega-a-cidade-em-blindado-do-exercito-video"
-    },
-    {
-     "titulo": "CHAMAR ATENÇÃO Homem que ameaçou explodir carro na Esplanada é ex-PM; VÍDEO",
-     "url": "https://sampi.net.br/jundiai/noticias/3023993/brasil-e-mundo/2026/12/homem-que-ameacou-explodir-carro-na-esplanada-e-expm-video"
-    },
-    {
      "titulo": "HERDEIRO Bicheiro Vinicius Drumond é morto a tiros em subsolo de shopping",
      "url": "https://sampi.net.br/jundiai/noticias/3023984/brasil-e-mundo/2026/12/bicheiro-vinicius-drumond-e-morto-a-tiros-em-subsolo-de-shopping"
+    },
+    {
+     "titulo": "DENTRO DE HOSPITAL Técnica de enfermagem morre após receber botox de colega dentista",
+     "url": "https://sampi.net.br/jundiai/noticias/3023842/brasil-e-mundo/2026/12/tecnica-de-enfermagem-morre-apos-receber-botox-de-colega-dentista"
     },
     {
      "titulo": "ESQUEMA Anvisa suspende autorização de farmácia ligada a alvo da PF",
@@ -723,6 +715,14 @@
     {
      "titulo": "PARQUE CLANDESTINO Roda-gigante desaba e fere 13 pessoas; VÍDEO",
      "url": "https://sampi.net.br/jundiai/noticias/3023840/brasil-e-mundo/2026/12/rodagigante-desaba-e-fere-13-pessoas-video-"
+    },
+    {
+     "titulo": "MUNDO Homem dá safanão em bebê de 1 ano dentro de shopping; VÍDEO",
+     "url": "https://sampi.net.br/jundiai/noticias/3023902/brasil-e-mundo/2026/12/homem-da-safanao-em-bebe-de-1-ano-dentro-de-shopping-video"
+    },
+    {
+     "titulo": "MÃE É SUSPEITA Menino de 10 anos é encontrado morto em sítio",
+     "url": "https://sampi.net.br/jundiai/noticias/3023838/brasil-e-mundo/2026/12/menino-de-10-anos-e-encontrado-morto-em-sitio-"
     },
     {
      "titulo": "Vandermir Francesconi Junior A estagnação industrial brasileira",
@@ -1277,7 +1277,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Governo do DF propõe federalização ou privatização do BRB A prioridade do governo é a federalização, que consiste na transferência do controle do banco para a União ou outra entidade estatal. A possibilidade está em discussão com a Caixa Econômica Federal, que analisa a situação financeira e patrimonial do BRB.",
+     "titulo": "Palmeiras estreia nesta sexta na Copa Intercontinenal contra o Toluca Recém-campeão da Copa do Brasil, o Verdão encara o time mexicano às 14h em Doha (Catar). Se vencer, enfrentará o o Mamelodi Sundows (África do Sul) no sábado (12). Quem ganhar disputa o título contra o Paris Saint-Germain (PSG) em 16 dezembro.",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-estreia-nesta-sexta-na-copa-intercontinental-contra-o-toluca"
+    },
+    {
+     "titulo": "Contraventor Vinícius Drumond é executado em shopping no Rio",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio"
+    },
+    {
+     "titulo": "INSS divulga calendário de pagamentos para 2027",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027"
+    },
+    {
+     "titulo": "Alemanha elege governo estadual de extrema-direita desde a 2ª Guerra",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/alemanha-elege-governo-estadual-de-extrema-direita-desde-2a-guerra"
+    },
+    {
+     "titulo": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para"
+    },
+    {
+     "titulo": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra"
+    },
+    {
+     "titulo": "Governo do DF propõe federalização ou privatização do BRB",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb"
     },
     {
@@ -1307,30 +1331,6 @@
     {
      "titulo": "Estudo indica que creatina não altera níveis de gordura no sangue",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/estudo-indica-que-creatina-nao-altera-niveis-de-gordura-no-sangue"
-    },
-    {
-     "titulo": "Boulos defende orçamento participativo nacional a partir de 2027",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boulos-defende-orcamento-participativo-nacional-partir-de-2027"
-    },
-    {
-     "titulo": "PM não encontra explosivos em carro após ameaça em frente ao Itamaraty",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pm-nao-encontra-explosivos-em-carro-apos-ameaca-em-frente-ao-itamaraty"
-    },
-    {
-     "titulo": "Crianças de até 5 anos sofrem metade das intoxicações por corrosivos",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/criancas-de-ate-5-anos-sofrem-metade-das-intoxicacoes-por-corrosivos"
-    },
-    {
-     "titulo": "Projetos vão restaurar 500 hectares em terras indígenas no Cerrado",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projetos-vao-restaurar-500-hectares-em-terras-indigenas-no-cerrado"
-    },
-    {
-     "titulo": "Área coberta por água no Brasil encolhe 4,6% em outubro, aponta estudo",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/area-coberta-por-agua-no-brasil-encolhe-46-em-outubro-aponta-estudo"
-    },
-    {
-     "titulo": "Em Cuba, Padilha discute proposta de vacina contra o câncer",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-cuba-padilha-discute-proposta-de-vacina-contra-o-cancer"
     }
    ]
   }
