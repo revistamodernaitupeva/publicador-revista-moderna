@@ -14,7 +14,14 @@
   "licenca_verificada": false,
   "criado_em": "2026-12-08T05:51:01-03:00",
   "horario": "2026-12-08T17:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-08T05:51:01-03:00",
-  "observacao": "Aprovação prévia do dono (02/12/2026) para a rotina diária do Alto Uruguai."
+  "observacao": "Aprovação prévia do dono (02/12/2026) para a rotina diária do Alto Uruguai.",
+  "resultado": {
+    "instagram": {
+      "id": "18152928217569650",
+      "link": "https://www.instagram.com/p/Dgs2UdxIfyE/"
+    }
+  },
+  "movido_em": "2026-12-08T20:20:39.991448+00:00"
 }
