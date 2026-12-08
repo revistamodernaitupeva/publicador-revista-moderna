@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-08T19:42:31.279894+00:00",
+ "gerado_em": "2026-12-08T20:02:59.404839+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-08T16:58:00",
+     "titulo": "Perguntou, a Ju responde! Assistente virtual chega ao WhatsApp e atende 24 horas por dia em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/perguntou-a-ju-responde-assistente-virtual-chega-ao-whatsapp-e-atende-24-horas-por-dia-em-jundiai/"
+    },
     {
      "data": "2026-12-08T16:05:00",
      "titulo": "Maior renovação de frota da história: com a entrega de 74 ônibus neste domingo (13), Jundiaí chega à marca de 144 veículos zero-quilômetro em 2026",
@@ -199,11 +204,6 @@
      "data": "2026-12-01T15:30:59",
      "titulo": "‘Bom Dia, Servidor’ abre espaço para diálogo com equipes da Cultura e do Esporte e Lazer",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/bom-dia-servidor-abre-espaco-para-dialogo-com-equipes-da-cultura-e-do-esporte-e-lazer/"
-    },
-    {
-     "data": "2026-12-01T09:33:00",
-     "titulo": "Feirantes de Jundiaí comemoram bons resultados após capacitação para as vendas",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/feirantes-de-jundiai-comemoram-bons-resultados-apos-capacitacao-para-as-vendas/"
     }
    ]
   },
@@ -669,6 +669,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023883/jundiai/2026/12/zooparque-celebra-nascimento-de-girafa-ameacada-de-extincao"
     },
     {
+     "titulo": "NO MAXI SHOPPING Nessa semana terão as últimas apresentações de Corais",
+     "url": "https://sampi.net.br/jundiai/noticias/3024010/jundiai/2026/12/nessa-semana-terao-as-ultimas-apresentacoes-de-corais-"
+    },
+    {
      "titulo": "IMUNIZAÇÃO Jundiaí terá ação especial à vacinação no Maxi Shopping",
      "url": "https://sampi.net.br/jundiai/noticias/3023987/jundiai/2026/12/jundiai-tera-acao-especial-a-vacinacao-no-maxi-shopping"
     },
@@ -691,10 +695,6 @@
     {
      "titulo": "3 SITUAÇÃO EMERGENCIAL Prefeitura cobra desde setembro solução na Geraldo Dias",
      "url": "https://sampi.net.br/jundiai/noticias/3023801/jundiai/2026/12/prefeitura-cobra-desde-setembro-solucao-na-geraldo-dias"
-    },
-    {
-     "titulo": "FINAL DE ANO Projeto Natal Azul da Guarda Municipal completa 10 anos",
-     "url": "https://sampi.net.br/jundiai/noticias/3023787/jundiai/2026/12/projeto-natal-azul-da-guarda-municipal-completa-10-anos"
     },
     {
      "titulo": "NATAL Papai Noel chega à cidade em blindado do Exército; VÍDEO",
@@ -1294,7 +1294,7 @@
     },
     {
      "titulo": "Área coberta por água no Brasil encolhe 4,6% em outubro, aponta estudo",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-registra-superficie-da-agua-abaixo-da-media-em-dez-meses-de-2026"
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/area-coberta-por-agua-no-brasil-encolhe-46-em-outubro-aponta-estudo"
     },
     {
      "titulo": "Em Cuba, Padilha discute proposta de vacina contra o câncer",
