@@ -8,7 +8,7 @@ KICKER    faixa amarela no topo (ex.: "ITUPEVA", "SAUDE", "TRANSITO")
 DESTAQUE  texto grande (ex.: "76%", "SABADO 5", "VACINACAO"); ate ~12 letras
 linha 1/2 duas linhas de apoio (ate ~32 caracteres cada; use "" se nao precisar)
 ETIQUETA  caixa de rodape (ex.: "DE 1 A 7 DE DEZEMBRO"); "" para omitir
-tema      azul (padrao), vermelho, verde, laranja, roxo
+tema      azul (padrao), vermelho, verde, laranja, roxo, cinza (nota de falecimento)
 Mantem o texto acima de y~740 para nao cobrir o medalhao da logo.
 Depois: python3 -I montar_arte.py SAIDA.png arte.jpg "Titulo informativo" ;
         python3 -I foto_site.py SAIDA.png site.jpg
@@ -25,6 +25,7 @@ TEMAS = {
     "verde": ((10, 100, 60), (6, 55, 40), (255, 214, 0)),
     "laranja": ((200, 80, 10), (120, 40, 8), (255, 255, 255)),
     "roxo": ((90, 30, 140), (45, 15, 80), (255, 214, 0)),
+    "cinza": ((70, 74, 82), (28, 30, 36), (225, 225, 225)),
 }
 
 
