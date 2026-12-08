@@ -73,7 +73,8 @@ def main():
             print(f"[stories {conta} {hhmm}] criando story de: {jf.name}")
             if SIMULACAO:
                 continue
-            montar(img, RAIZ / "fila" / (nome + ".jpg"))
+            perfil = CFG.get("contas", {}).get(conta, {}).get("perfil") or "@revistamoderna.altouruguai"
+            montar(img, RAIZ / "fila" / (nome + ".jpg"), perfil)
             (RAIZ / "fila" / (nome + ".json")).write_text(
                 json.dumps(post, ensure_ascii=False, indent=2), encoding="utf-8")
             stories.append(post)

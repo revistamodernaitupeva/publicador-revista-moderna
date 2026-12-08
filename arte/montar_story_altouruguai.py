@@ -1,6 +1,6 @@
-"""Monta o story (1080x1920) do Alto Uruguai a partir da arte do feed.
+"""Monta o story (1080x1920) a partir da arte do feed (Alto Uruguai, Valinhos e Vinhedo...).
 
-Uso: python3 -I arte/montar_story_altouruguai.py ARTE_FEED.jpg SAIDA.jpg
+Uso: python3 -I arte/montar_story_altouruguai.py ARTE_FEED.jpg SAIDA.jpg [@perfil]
 """
 import sys
 from pathlib import Path
@@ -22,7 +22,7 @@ def centralizar(d, y, texto, f, cor):
     d.text(((1080 - w) / 2, y), texto, font=f, fill=cor)
 
 
-def montar(feed_jpg, saida):
+def montar(feed_jpg, saida, perfil="@revistamoderna.altouruguai"):
     tela = Image.new("RGB", (1080, 1920), AZUL)
     d = ImageDraw.Draw(tela)
     centralizar(d, 240, "NOVA MATÉRIA NO FEED", fonte(74), AMARELO)
@@ -31,9 +31,9 @@ def montar(feed_jpg, saida):
     d.rectangle((94, 364, 986, 1476), fill=BRANCO)
     tela.paste(arte, (100, 370))
     centralizar(d, 1515, "Leia a matéria completa no perfil", fonte(54), BRANCO)
-    centralizar(d, 1600, "@revistamoderna.altouruguai", fonte(62), AMARELO)
+    centralizar(d, 1600, perfil, fonte(62), AMARELO)
     tela.save(saida, "JPEG", quality=92)
 
 
 if __name__ == "__main__":
-    montar(sys.argv[1], sys.argv[2])
+    montar(*sys.argv[1:4])

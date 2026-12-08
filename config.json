@@ -14,7 +14,18 @@
       "plataformas": [
         "instagram"
       ],
-      "token_env": "META_TOKEN_ALTOURUGUAI"
+      "token_env": "META_TOKEN_ALTOURUGUAI",
+      "perfil": "@revistamoderna.altouruguai"
+    },
+    "valinhosvinhedo": {
+      "nome": "Revista Moderna Valinhos e Vinhedo (@revistamoderna.valinhosvinhedo)",
+      "perfil": "@revistamoderna.valinhosvinhedo",
+      "instagram_id": "",
+      "pagina_id": "",
+      "plataformas": [
+        "instagram"
+      ],
+      "token_env": "META_TOKEN_VALINHOSVINHEDO"
     }
   },
   "dominios_foto": [
@@ -38,7 +49,14 @@
     "varzeapaulista.sp.gov.br",
     "campolimpopaulista.sp.gov.br",
     "commons.wikimedia.org",
-    "sampi.net.br"
+    "sampi.net.br",
+    "folhadevalinhos.com.br",
+    "pedefigo.com",
+    "valinhos.sp.gov.br",
+    "jornaldevinhedo.com.br",
+    "canalestado.com.br",
+    "vinhedo.sp.gov.br",
+    "grupoexpressonews.com.br"
   ],
   "stories_auto": {
     "altouruguai": [
@@ -68,6 +86,13 @@
     "varzeapaulista.sp.gov.br",
     "campolimpopaulista.sp.gov.br",
     "commons.wikimedia.org",
-    "sampi.net.br"
+    "sampi.net.br",
+    "folhadevalinhos.com.br",
+    "pedefigo.com",
+    "valinhos.sp.gov.br",
+    "jornaldevinhedo.com.br",
+    "canalestado.com.br",
+    "vinhedo.sp.gov.br",
+    "grupoexpressonews.com.br"
   ]
 }

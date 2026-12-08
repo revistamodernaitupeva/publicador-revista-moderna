@@ -12,6 +12,8 @@ Grupos (variável BUSCA_GRUPO):
   altouruguai (padrão) -> fontes do Alto Uruguai; arquivos listas.json e materias.json
   itupeva              -> fontes de Itupeva, Jundiaí, região e Brasil; arquivos
                           listas_itupeva.json e materias_itupeva.json
+  valinhosvinhedo      -> fontes de Valinhos e Vinhedo; arquivos
+                          listas_valinhosvinhedo.json e materias_valinhosvinhedo.json
 
 Pedido por arquivo (alternativa ao disparo por API): se BUSCA_MODO vier vazio, lê
 pedidos/buscar.json -> {"modo": "listas|materias", "grupo": "itupeva", "urls": ["..."]}
@@ -68,6 +70,25 @@ FONTES = {
            "consulta": "&search=pesar"},
     "G": {"grupo": "itupeva", "nome": "Agência Brasil", "tipo": "html", "base": "https://agenciabrasil.ebc.com.br",
           "home": "https://agenciabrasil.ebc.com.br/ultimas", "padrao": r"/[a-z-]+/noticia/\d{4}-\d{2}/[a-z0-9-]+"},
+    # ---- Valinhos e Vinhedo
+    "FV": {"grupo": "valinhosvinhedo", "nome": "Folha de Valinhos", "tipo": "wp", "base": "https://www.folhadevalinhos.com.br",
+           "consulta": "&search=Valinhos&orderby=date&order=desc",
+           "home": "https://www.folhadevalinhos.com.br/", "padrao": "generico"},
+    "PF": {"grupo": "valinhosvinhedo", "nome": "Pé de Figo", "tipo": "wp", "base": "https://pedefigo.com",
+           "home": "https://pedefigo.com/", "padrao": "generico"},
+    "PV": {"grupo": "valinhosvinhedo", "nome": "Prefeitura de Valinhos", "tipo": "html", "base": "https://www.valinhos.sp.gov.br",
+           "home": "https://www.valinhos.sp.gov.br/portal/noticias", "padrao": r"/portal/noticias/0/3/\d+/[a-z0-9-]+",
+           "ordem": r"/0/3/(\d+)/"},
+    "JV": {"grupo": "valinhosvinhedo", "nome": "Jornal de Vinhedo", "tipo": "wp", "base": "https://jornaldevinhedo.com.br",
+           "home": "https://jornaldevinhedo.com.br/", "padrao": "generico"},
+    "CV": {"grupo": "valinhosvinhedo", "nome": "Canal Vinhedo (Canal Estado)", "tipo": "html", "base": "https://www.canalestado.com.br",
+           "home": "https://www.canalestado.com.br/portal/vinhedo", "padrao": r"/noticia/[a-z0-9-]+-[0-9a-f]{8}$"},
+    "PH": {"grupo": "valinhosvinhedo", "nome": "Prefeitura de Vinhedo", "tipo": "html", "base": "https://www.vinhedo.sp.gov.br",
+           "home": "https://www.vinhedo.sp.gov.br/portal/noticias", "padrao": r"/portal/noticias/0/3/\d+/[a-z0-9-]+",
+           "ordem": r"/0/3/(\d+)/"},
+    "EX": {"grupo": "valinhosvinhedo", "nome": "Grupo Expresso News", "tipo": "html", "base": "https://grupoexpressonews.com.br",
+           "home": "https://grupoexpressonews.com.br/", "padrao": r"Publicacao\.aspx\?id=\d+$",
+           "ordem": r"id=(\d+)"},
 }
 
 
@@ -196,6 +217,11 @@ def lista_html(f, k):
             m = re.search(r"/(\d+)(?:/|$)", urllib.parse.urlsplit(u).path)
             return int(m.group(1)) if m else 0
         itens.sort(key=lambda i: num(i["url"]), reverse=True)
+    elif f.get("ordem"):  # id numérico definido pela fonte: mais novo primeiro
+        def num2(u):
+            m = re.search(f["ordem"], u)
+            return int(m.group(1)) if m else 0
+        itens.sort(key=lambda i: num2(i["url"]), reverse=True)
     return itens[:40]
 
 

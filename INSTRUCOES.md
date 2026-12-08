@@ -83,3 +83,13 @@ O workflow **Buscar noticias** lê as fontes do Alto Uruguai direto do GitHub, s
 - Texto, data e foto de matérias escolhidas: mesmo comando com `-f "inputs[modo]=materias" -f "inputs[urls]=URL1 URL2 ..."` (até 25) → gera `noticias/materias.json`.
 - Espere ~1 minuto, faça `git pull` e leia o arquivo. A foto continua sendo baixada pelo workflow **Baixar foto**.
 - Só acessa os domínios de `config.json` > `dominios_noticias`.
+
+## Valinhos e Vinhedo (@revistamoderna.valinhosvinhedo)
+- Conta `"conta": "valinhosvinhedo"` em `config.json` → `contas` (só Instagram; chave no Secret `META_TOKEN_VALINHOSVINHEDO`). Enquanto `instagram_id` estiver vazio, o robô não publica nessa conta.
+- Mesmo fluxo do Alto Uruguai: rascunho → dono responde "aprovado" → fila. Nunca direto na fila.
+- Busca: workflow "Buscar noticias" com `-f "inputs[grupo]=valinhosvinhedo"` → `noticias/listas_valinhosvinhedo.json` e `noticias/materias_valinhosvinhedo.json`.
+  Fontes: FV Folha de Valinhos, PF Pé de Figo, PV Prefeitura de Valinhos, JV Jornal de Vinhedo, CV Canal Vinhedo (Canal Estado), PH Prefeitura de Vinhedo, EX Grupo Expresso News.
+- Arte: `python3 -I arte/montar_arte_valinhosvinhedo.py FOTO SAIDA.jpg "Título longo" crop=x0,y0,x1,y1` (modelo `arte/template_valinhosvinhedo.png`, por enquanto cópia do Alto Uruguai; troque o PNG para mudar logos/patrocinadores).
+- Legenda: primeira linha `📲 Siga @revistamoderna.valinhosvinhedo e fique por dentro das notícias de Valinhos e Vinhedo.`; resto igual ao Alto Uruguai.
+- Grade: 12 posts/dia (07:00 a 23:30, a cada 90 min), alternando Valinhos e Vinhedo e sem repetir fonte em seguida. Os jornais repetem comunicados das prefeituras: cada assunto entra uma vez só.
+- Stories automáticos: para ligar, acrescente `"valinhosvinhedo": [...]` em `stories_auto` (o @ vem de `contas.valinhosvinhedo.perfil`).
