@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T01:17:08.152740+00:00",
+ "gerado_em": "2026-12-08T01:44:35.929543+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -709,6 +709,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023848/brasil-e-mundo/2026/12/policia-investiga-ataque-a-movimento-feminista-em-invasao"
     },
     {
+     "titulo": "MINAS GERAIS Cleitinho convida gêmeo para chefiar secretaria anticorrupção",
+     "url": "https://sampi.net.br/jundiai/noticias/3023854/brasil-e-mundo/2026/12/cleitinho-convida-gemeo-para-chefiar-secretaria-anticorrupcao"
+    },
+    {
      "titulo": "TUPÃCIRETÃ Carreta vira lavanderia para vítimas de temporal; VÍDEO",
      "url": "https://sampi.net.br/jundiai/noticias/3023744/brasil-e-mundo/2026/12/carreta-vira-lavanderia-para-vitimas-de-temporal-video"
     },
@@ -719,10 +723,6 @@
     {
      "titulo": "ASSISTA AO VIVO Governo propõe pacote fiscal com corte de gastos e investimentos",
      "url": "https://sampi.net.br/jundiai/noticias/3023769/brasil-e-mundo/2026/12/governo-propoe-pacote-fiscal-com-corte-de-gastos-e-investimentos"
-    },
-    {
-     "titulo": "SAÚDE Anvisa aprova mais duas canetas para obesidade e diabetes tipo 2",
-     "url": "https://sampi.net.br/jundiai/noticias/3023730/brasil-e-mundo/2026/12/anvisa-aprova-mais-duas-canetas-para-obesidade-e-diabetes-tipo-2"
     },
     {
      "titulo": "José Renato Nalini E o nosso orçamento climático?",
@@ -787,6 +787,489 @@
     {
      "titulo": "Eginaldo Honório Do ferro em brasa à tortura psicológica",
      "url": "https://sampi.net.br/jundiai/noticias/3021473/opinioes/2026/11/do-ferro-em-brasa-a-tortura-psicologica"
+    }
+   ]
+  },
+  "CB": {
+   "fonte": "Prefeitura de Cabreúva",
+   "itens": [
+    {
+     "erro": "HTTP Error 403: Forbidden"
+    }
+   ]
+  },
+  "LV": {
+   "fonte": "Prefeitura de Louveira",
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Fundo Social de Louveira organiza ponto de atendimento à população após período de chuvas intensas",
+     "url": "https://louveira.sp.gov.br/conteudo/fundo-social-de-louveira-organiza-ponto-de-atendimento-a-populacao-apos-periodo-de-chuvas-intensas"
+    },
+    {
+     "titulo": "Louveira registra 70% da chuva esperada para todo o mês nas últimas horas; Prefeitura mantém equipes mobilizadas",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-70-da-chuva-esperada-para-todo-o-mes-nas-ultimas-horas-prefeitura-mantem-equipes-mobilizadas"
+    },
+    {
+     "titulo": "Judô de Louveira promove 55 alunos em cerimônia de troca de faixas",
+     "url": "https://louveira.sp.gov.br/conteudo/judo-de-louveira-promove-55-alunos-em-cerimonia-de-troca-de-faixas"
+    },
+    {
+     "titulo": "Louveira registra 70% da chuva esperada para todo o mês nas últimas horas; Prefeitura reforça monitoramento e ações emergenciais",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-70-da-chuva-esperada-para-todo-o-mes-nas-ultimas-horas-prefeitura-reforca-monitoramento-e-acoes-emergenciais"
+    },
+    {
+     "titulo": "Parque do Capivari está fechado temporariamente nesta segunda-feira (07/12)",
+     "url": "https://louveira.sp.gov.br/conteudo/parque-do-capivari-esta-fechado-temporariamente-nesta-segunda-feira-0712"
+    },
+    {
+     "titulo": "Cerimônia de troca de faixas de karatê reconhece evolução de 81 alunos",
+     "url": "https://louveira.sp.gov.br/conteudo/cerimonia-de-troca-de-faixas-de-karate-reconhece-evolucao-de-81-alunos"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira 2026 ilumina a cidade e recebe o Papai Noel",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-2026-ilumina-a-cidade-e-recebe-o-papai-noel"
+    },
+    {
+     "titulo": "Prefeitura mantém equipes mobilizadas para atender ocorrências causadas pelas chuvas",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-mantem-equipes-mobilizadas-para-atender-ocorrencias-causadas-pelas-chuvas"
+    }
+   ]
+  },
+  "TL": {
+   "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
+   "itens": [
+    {
+     "data": "2026-12-06T18:19:28",
+     "titulo": "Falecimentos em Jundiaí neste domingo (6)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-6-dez-26/"
+    },
+    {
+     "data": "2026-12-05T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (5)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-5-dez-26/"
+    },
+    {
+     "data": "2026-12-04T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (4)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-4-dez-26/"
+    },
+    {
+     "data": "2026-12-03T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (3)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-3-dez-26/"
+    },
+    {
+     "data": "2026-12-02T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quarta-feira (2)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-2-dez-26/"
+    },
+    {
+     "data": "2026-12-01T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (1º)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-1-dez-26/"
+    },
+    {
+     "data": "2026-11-30T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (30)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-30-nov-26/"
+    },
+    {
+     "data": "2026-11-29T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste domingo (29)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-29-nov-26/"
+    },
+    {
+     "data": "2026-11-28T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (28)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-28-nov-26/"
+    },
+    {
+     "data": "2026-11-27T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (27)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-27-nov-26/"
+    },
+    {
+     "data": "2026-11-26T17:39:09",
+     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (26)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-26-nov-26/"
+    },
+    {
+     "data": "2026-11-25T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quarta-feira (25)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-25-nov-26/"
+    },
+    {
+     "data": "2026-11-24T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (24)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-24-nov-26/"
+    },
+    {
+     "data": "2026-11-23T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (23)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-23-nov-26/"
+    },
+    {
+     "data": "2026-11-22T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste domingo (22)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-22-nov-26/"
+    },
+    {
+     "data": "2026-11-21T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (21)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-21-nov-26/"
+    },
+    {
+     "data": "2026-11-20T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (20)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-20-nov-26/"
+    },
+    {
+     "data": "2026-11-19T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (19)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-19-nov-26/"
+    },
+    {
+     "data": "2026-11-18T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quarta-feira (18)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-18-nov-26/"
+    },
+    {
+     "data": "2026-11-17T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (17)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-17-nov-26/"
+    },
+    {
+     "data": "2026-11-16T19:38:42",
+     "titulo": "Rony se reapresenta ao Santos após falecimento do pai",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/rony-se-reapresenta-ao-santos-apos-falecimento-do-pai/"
+    },
+    {
+     "data": "2026-11-16T18:20:32",
+     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (16)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-16-nov-26/"
+    },
+    {
+     "data": "2026-11-15T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste domingo (15)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-15-nov-26/"
+    },
+    {
+     "data": "2026-11-14T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (14)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-14-nov-26/"
+    },
+    {
+     "data": "2026-11-13T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (13)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-13-nov-26/"
+    },
+    {
+     "data": "2026-11-12T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (12)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-12-nov-26/"
+    },
+    {
+     "data": "2026-11-10T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (10)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-10-nov-26/"
+    },
+    {
+     "data": "2026-11-09T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (9)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-9-nov-26/"
+    },
+    {
+     "data": "2026-11-06T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (6)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-6-nov-26/"
+    },
+    {
+     "data": "2026-11-05T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (5)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-5-nov-26/"
+    },
+    {
+     "data": "2026-11-04T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quarta-feira (4)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-4-nov-26/"
+    },
+    {
+     "data": "2026-11-03T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (3)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-3-nov-26/"
+    },
+    {
+     "data": "2026-11-02T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (2)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-2-nov-26/"
+    },
+    {
+     "data": "2026-11-01T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste domingo (1º)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-1-nov-26/"
+    },
+    {
+     "data": "2026-10-31T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (31)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-31-out-26/"
+    },
+    {
+     "data": "2026-10-30T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (30)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-30-out-26/"
+    },
+    {
+     "data": "2026-10-29T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (29)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-29-out-26/"
+    },
+    {
+     "data": "2026-10-27T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (27)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-27-out-26/"
+    },
+    {
+     "data": "2026-10-26T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (26)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-26-out-26/"
+    },
+    {
+     "data": "2026-10-25T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste domingo (25)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-25-out-26/"
+    }
+   ]
+  },
+  "J2": {
+   "fonte": "Prefeitura de Jundiaí – nota de pesar",
+   "itens": [
+    {
+     "data": "2026-12-07T17:30:00",
+     "titulo": "Jundiaí terá semana de calor e instabilidade, com previsão de temporais a partir de quarta-feira",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/jundiai-tera-semana-de-calor-e-instabilidade-com-previsao-de-temporais-a-partir-de-quarta-feira/"
+    },
+    {
+     "data": "2026-12-01T08:02:00",
+     "titulo": "Gestão Integrada das Forças de Segurança reflete na queda dos indicadores criminais de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/01/gestao-integrada-das-forcas-de-seguranca-reflete-na-queda-dos-indicadores-criminais-de-jundiai/"
+    },
+    {
+     "data": "2026-11-27T16:45:00",
+     "titulo": "Campos de futebol dos Centros Esportivos de Jundiaí recebem manutenção especial neste fim de ano; confira o cronograma",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/11/27/campos-de-futebol-dos-centros-esportivos-de-jundiai-recebem-manutencao-especial-neste-fim-de-ano-confira-o-cronograma/"
+    },
+    {
+     "data": "2026-11-19T06:21:00",
+     "titulo": "Após dois meses de chuvas históricas, Jundiaí registra 50 milímetros em uma hora e maior acumulado do Estado no período analisado",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/11/19/apos-dois-meses-de-chuvas-historicas-jundiai-registra-50-milimetros-em-uma-hora-e-maior-acumulado-do-estado-no-periodo-analisado/"
+    },
+    {
+     "data": "2026-11-01T10:00:00",
+     "titulo": "Cinema chinês gratuito chega ao Espaço Expressa com quatro filmes em novembro",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/11/01/cinema-chines-gratuito-chega-ao-espaco-expressa-com-quatro-filmes-em-novembro/"
+    },
+    {
+     "data": "2026-10-30T17:00:00",
+     "titulo": "Finados: Defesa Civil alerta para possibilidade de chuva em Jundiaí durante o feriado",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/10/30/finados-defesa-civil-alerta-para-possibilidade-de-chuva-em-jundiai-durante-o-feriado/"
+    },
+    {
+     "data": "2026-10-29T16:06:00",
+     "titulo": "Nota fiscal de serviços: empresas do Simples Nacional devem usar Emissor Nacional a partir de 1º de novembro",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/10/29/nota-fiscal-de-servicos-empresas-do-simples-nacional-devem-usar-emissor-nacional-a-partir-de-1o-de-novembro/"
+    },
+    {
+     "data": "2026-10-23T13:59:00",
+     "titulo": "Jundiaí reduz em 23% a fila de espera por ultrassom e amplia oferta de exames",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/10/23/jundiai-reduz-em-23-a-fila-de-espera-por-ultrassom-e-amplia-oferta-de-exames/"
+    },
+    {
+     "data": "2026-10-23T07:08:00",
+     "titulo": "Jundiaí tem previsão de chuva e temporais até domingo; veja como fica o tempo",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/10/23/jundiai-tem-previsao-de-chuva-e-temporais-ate-domingo-veja-como-fica-o-tempo/"
+    },
+    {
+     "data": "2026-10-16T14:41:03",
+     "titulo": "Tempo deverá ter melhora gradual em Jundiaí no fim de semana, com sol entre nuvens e possibilidade de chuva",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/10/16/tempo-devera-ter-melhora-gradual-em-jundiai-no-fim-de-semana-com-sol-entre-nuvens-e-possibilidade-de-chuva/"
+    },
+    {
+     "data": "2026-10-13T11:11:00",
+     "titulo": "Prefeitura intensifica monitoramento de carrapatos e reforça prevenção à febre maculosa em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/10/13/prefeitura-intensifica-monitoramento-de-carrapatos-e-reforca-prevencao-a-febre-maculosa-em-jundiai/"
+    },
+    {
+     "data": "2026-10-01T07:10:00",
+     "titulo": "Do primeiro atendimento ao plano terapêutico: entenda como funciona o fluxo de crianças no Centro Integrado Girassóis",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/10/01/do-primeiro-atendimento-ao-plano-terapeutico-entenda-como-funciona-o-fluxo-de-criancas-no-centro-integrado-girassois/"
+    },
+    {
+     "data": "2026-09-15T12:00:55",
+     "titulo": "Tempo deve ficar firme nos próximos dias, mas previsão é de chuva no final de semana em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/09/15/tempo-deve-ficar-firme-nos-proximos-dias-mas-previsao-e-de-chuva-no-final-de-semana-em-jundiai/"
+    },
+    {
+     "data": "2026-09-10T17:11:26",
+     "titulo": "Jundiaí participa de reunião estadual da Defesa Civil sobre eventos climáticos extremos e reforça alerta de chuva forte para as próximas horas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/09/10/jundiai-participa-de-reuniao-estadual-da-defesa-civil-sobre-eventos-climaticos-extremos-e-reforca-alerta-de-chuva-forte-para-as-proximas-horas/"
+    },
+    {
+     "data": "2026-08-20T08:42:00",
+     "titulo": "Agosto Dourado: o leite que sobra para uma mãe chega a quem mais precisa no HU de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/08/20/agosto-dourado-o-leite-que-sobra-para-uma-mae-chega-a-quem-mais-precisa-no-hu-de-jundiai/"
+    },
+    {
+     "data": "2026-07-28T08:00:00",
+     "titulo": "Dia do Agricultor: trabalho no campo impulsiona a economia e preserva as tradições de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/07/28/dia-do-agricultor-trabalho-no-campo-impulsiona-a-economia-e-preserva-as-tradicoes-de-jundiai/"
+    },
+    {
+     "data": "2026-07-26T09:03:00",
+     "titulo": "Plantio de 190 árvores nativas reforça compromisso de Jundiaí com a sustentabilidade e a mitigação das mudanças climáticas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/07/26/plantio-de-190-arvores-nativas-reforca-compromisso-de-jundiai-com-a-sustentabilidade-e-a-mitigacao-das-mudancas-climaticas/"
+    },
+    {
+     "data": "2026-07-20T17:00:49",
+     "titulo": "Após inadimplência de empresa responsável, Prefeitura de Jundiaí garante continuidade do serviço de limpeza nas unidades de saúde",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/07/20/apos-inadimplencia-de-empresa-responsavel-prefeitura-de-jundiai-garante-continuidade-do-servico-de-limpeza-nas-unidades-de-saude/"
+    },
+    {
+     "data": "2026-07-14T12:02:01",
+     "titulo": "Operação Noites Frias completa primeiro mês com atendimento reforçado e atuação integrada",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/07/14/operacao-noites-frias-completa-primeiro-mes-com-atendimento-reforcado-e-atuacao-integrada/"
+    },
+    {
+     "data": "2026-07-01T15:00:00",
+     "titulo": "Frente fria provoca queda nas temperaturas e Defesa Civil orienta população sobre cuidados no inverno",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/07/01/frente-fria-provoca-queda-nas-temperaturas-e-defesa-civil-orienta-populacao-sobre-cuidados-no-inverno/"
+    },
+    {
+     "data": "2026-06-23T14:08:49",
+     "titulo": "Jundiaí é a primeira cidade do Estado a descentralizar Farmácia de Alto Custo e prepara atendimento mais ágil",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/06/23/jundiai-e-a-primeira-cidade-do-estado-a-descentralizar-farmacia-de-alto-custo-e-prepara-atendimento-mais-agil/"
+    },
+    {
+     "data": "2026-06-18T11:25:57",
+     "titulo": "Vôlei sub-19: Boa campanha do Time Jundiaí nos Jogos da Juventude consolida evolução na temporada",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/06/18/volei-sub-19-boa-campanha-do-time-jundiai-nos-jogos-da-juventude-consolida-evolucao-na-temporada/"
+    },
+    {
+     "data": "2026-06-16T17:00:45",
+     "titulo": "Casos respiratórios caem até 72% em Jundiaí; vacinação segue fundamental para prevenção",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/06/16/casos-respiratorios-caem-ate-72-em-jundiai-vacinacao-segue-fundamental-para-prevencao/"
+    },
+    {
+     "data": "2026-06-03T09:00:00",
+     "titulo": "Frio ganha força em Jundiaí e mínima pode chegar a 9°C nos próximos dias",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/06/03/frio-ganha-forca-em-jundiai-e-minima-pode-chegar-a-9c-nos-proximos-dias/"
+    },
+    {
+     "data": "2026-04-24T16:58:48",
+     "titulo": "Jundiaí reforça vacinação contra a gripe; vacina está disponível em todas as UBSs",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/04/24/jundiai-reforca-vacinacao-contra-a-gripe-vacina-esta-disponivel-em-todas-as-ubss/"
+    },
+    {
+     "data": "2026-04-02T12:12:00",
+     "titulo": "Jundiaí registra redução de 93,5% nos casos de dengue no primeiro trimestre de 2026",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/04/02/jundiai-registra-reducao-de-935-nos-casos-de-dengue-no-primeiro-trimestre-de-2026/"
+    },
+    {
+     "data": "2026-03-24T16:30:16",
+     "titulo": "No Mês da Mulher, treinamento de pilotagem segura incentiva participação feminina em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/03/24/no-mes-da-mulher-treinamento-de-pilotagem-segura-incentiva-participacao-feminina-em-jundiai/"
+    },
+    {
+     "data": "2026-03-06T12:10:00",
+     "titulo": "Com 539 armadilhas ativas, Jundiaí intensifica estratégia inovadora de combate à dengue",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/03/06/com-539-armadilhas-ativas-jundiai-intensifica-estrategia-inovadora-de-combate-a-dengue/"
+    },
+    {
+     "data": "2026-02-25T08:30:00",
+     "titulo": "Dengue sem fake news: o que é mito e o que é verdade sobre a doença?",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/02/25/dengue-sem-fake-news-o-que-e-mito-e-o-que-e-verdade-sobre-a-doenca/"
+    },
+    {
+     "data": "2026-02-24T19:43:25",
+     "titulo": "Jundiaí é a segunda cidade que mais choveu no Estado e Prefeitura mobiliza força-tarefa para atender ocorrências",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/02/24/jundiai-e-a-segunda-cidade-que-mais-choveu-no-estado-e-prefeitura-mobiliza-forca-tarefa-para-atender-ocorrencias/"
+    },
+    {
+     "data": "2026-01-21T08:00:00",
+     "titulo": "Todos contra a dengue: em época chuvosa, Jundiaí reforça cuidados para evitar criadouros",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/01/21/todos-contra-a-dengue-em-epoca-chuvosa-jundiai-reforca-cuidados-para-evitar-criadouros/"
+    },
+    {
+     "data": "2026-01-07T10:00:00",
+     "titulo": "Jundiaí prorroga campanha de vacinação contra o HPV para elevar cobertura entre jovens",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/01/07/jundiai-prorroga-campanha-de-vacinacao-contra-o-hpv-para-elevar-cobertura-entre-jovens/"
+    },
+    {
+     "data": "2026-01-06T10:00:00",
+     "titulo": "Janeiro Roxo: Jundiaí amplia acesso ao diagnóstico de hanseníase com questionário para avaliação de sintomas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/01/06/janeiro-roxo-jundiai-amplia-acesso-ao-diagnostico-de-hanseniase-com-questionario-para-avaliacao-de-sintomas/"
+    },
+    {
+     "data": "2026-01-02T14:36:00",
+     "titulo": "Treinador do Time Jundiaí é um dos 24 brasileiros aprovados em curso internacional da ‘World Athletics’",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/01/02/treinador-do-time-jundiai-e-um-dos-24-brasileiros-aprovados-em-curso-internacional-da-world-athletics/"
+    },
+    {
+     "data": "2025-12-29T12:13:18",
+     "titulo": "Atuação integrada da Prefeitura de Jundiaí minimiza impactos das chuvas e garante segurança à população",
+     "url": "https://jundiai.sp.gov.br/noticias/2025/12/29/atuacao-integrada-da-prefeitura-de-jundiai-minimiza-impactos-das-chuvas-e-garante-seguranca-a-populacao/"
+    },
+    {
+     "data": "2025-12-28T17:42:18",
+     "titulo": "Prefeitura mobiliza ampla força-tarefa após tempestade que derrubou árvores em bairros de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2025/12/28/prefeitura-mobiliza-ampla-forca-tarefa-apos-tempestade-que-derrubou-arvores-em-bairros-de-jundiai/"
+    },
+    {
+     "data": "2025-12-27T10:00:00",
+     "titulo": "Safra da uva mobiliza produtores e antecipa clima de celebração para a 41ª Festa da Uva e 12ª Expo Vinhos de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2025/12/27/safra-da-uva-mobiliza-produtores-e-antecipa-clima-de-celebracao-para-a-41a-festa-da-uva-e-12a-expo-vinhos-de-jundiai/"
+    },
+    {
+     "data": "2025-12-23T08:00:00",
+     "titulo": "Feriado de Natal poderá ter temperatura máxima de 35ºC em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2025/12/23/feriado-de-natal-podera-ter-temperatura-maxima-de-35oc-em-jundiai/"
+    },
+    {
+     "data": "2025-12-15T14:00:00",
+     "titulo": "Luta contra o tabagismo: PAIT terá 5 novos grupos em janeiro",
+     "url": "https://jundiai.sp.gov.br/noticias/2025/12/15/luta-contra-o-tabagismo-pait-tera-5-novos-grupos-em-janeiro/"
+    },
+    {
+     "data": "2025-12-14T14:44:44",
+     "titulo": "No aniversário de 369 anos, Jundiaí celebra com entregas, obras e avanços para a população",
+     "url": "https://jundiai.sp.gov.br/noticias/2025/12/14/no-aniversario-de-369-anos-jundiai-celebra-com-entregas-obras-e-avancos-para-a-populacao/"
     }
    ]
   },
