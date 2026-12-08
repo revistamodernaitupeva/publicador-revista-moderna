@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-08T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Jundiaí e região terão semana de calor e instabilidade, com previsão de temporais a partir de quarta",
     "texto": "A segunda semana de dezembro será de temperaturas mais altas e tempo instável em Jundiaí e região, segundo a previsão divulgada pela Prefeitura de Jundiaí. Estão previstos dias de sol entre nuvens, períodos de maior nebulosidade e pancadas de chuva, algumas com raios, ventos fortes e possibilidade de tempestades isoladas.\n\nNa terça-feira (8), a máxima pode chegar a 29°C, com chance de chuva na madrugada e diminuição das instabilidades ao longo do dia. A quarta-feira (9) é o dia de maior atenção: as instabilidades ganham força a partir das 15h, com maior potencial de chuva entre 18h e 21h. Na quinta (10), o céu fica nublado, com temperaturas entre 20°C e 28°C e ventos mais fortes perto do meio-dia.\n\nA chuva volta na sexta-feira (11) e no sábado (12), com possibilidade de tempestades isoladas. No domingo (13), o tempo melhora, com sol entre nuvens e máxima de até 31°C, a mais alta do período.\n\nA Defesa Civil recomenda procurar abrigo seguro durante as ocorrências, longe de árvores, postes e estruturas frágeis, não atravessar ruas ou áreas alagadas e ficar atento a sinais de movimentação de encostas em locais de solo encharcado. Em emergências, os telefones são 193 (Corpo de Bombeiros), 192 (SAMU) e 190 (Polícia Militar).\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-08-0700-previsao-temporais-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18122401676085320",
+      "link": "https://www.instagram.com/p/DgruPqSnAyM/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1810307154433048"
+    },
+    "site": {
+      "id": 12050,
+      "link": "https://arevistamoderna.com.br/jundiai-e-regiao-terao-semana-de-calor-e-instabilidade-com-previsao-de-temporais-a-partir-de-quarta/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-08T09:51:10.874930+00:00"
 }
