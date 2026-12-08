@@ -270,9 +270,25 @@ def materia_wp(base, url):
     return {"titulo": limpa(p["title"]["rendered"]), "data": p["date"], "foto": foto, "foto_tamanho": tam, "texto": texto}
 
 
+def texto_blocos(bruto):
+    """Plano B quando a página não usa <p>: quebra nos blocos (div, br, li...) e fica com os trechos longos."""
+    b = re.sub(r"<(script|style|nav|header|footer|form)[\s\S]*?</\1>", " ", bruto, flags=re.I)
+    partes = re.split(r"<(?:/?(?:div|br|li|h[1-6]|section|article|td|tr|span)[^>]*)>", b, flags=re.I)
+    vistos, out = set(), []
+    for x in partes:
+        t = limpa(x)
+        if len(t) > 80 and t not in vistos:
+            vistos.add(t)
+            out.append(t)
+    return "\n".join(out)
+
+
 def materia_html(url):
     pg = Pagina()
-    pg.feed(baixar(url))
+    bruto = baixar(url)
+    pg.feed(bruto)
+    if not pg.pars:
+        pg.pars = [texto_blocos(bruto)] if texto_blocos(bruto) else []
     data = pg.meta.get("article:published_time") or pg.meta.get("og:updated_time")
     r = {"titulo": pg.meta.get("og:title"), "data": data,
          "foto": pg.meta.get("foto_grande") or pg.meta.get("og:image"),
