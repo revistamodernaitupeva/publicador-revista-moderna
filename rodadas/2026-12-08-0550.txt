@@ -1,0 +1,7 @@
+Rodada 2026-12-08 05:50 (America/Sao_Paulo) - agendada
+Os 4 horarios de hoje (07:00, 12:30, 19:00, 22:00) ja tinham post da Itupeva na fila (sem campo conta, status aprovado):
+- 07:00 previsao-temporais-jundiai
+- 12:30 miss-cci-itupeva
+- 19:00 golpe-falso-advogado-jundiai
+- 22:00 empregos-ranking-itupeva
+Regra aplicada: pular horario ja ocupado. Nada novo enfileirado, nenhuma busca feita, nenhuma foto baixada.
