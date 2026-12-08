@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-08T09:42:32.845685+00:00",
+ "gerado_em": "2026-12-08T11:42:16.493991+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-08T08:15:00",
+     "titulo": "Alunos do CEU das Artes homenageiam Jundiaí em espetáculo no Teatro Polytheama",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/alunos-do-ceu-das-artes-homenageiam-jundiai-em-espetaculo-no-teatro-polytheama/"
+    },
+    {
+     "data": "2026-12-08T07:45:00",
+     "titulo": "Crescimento planejado: entenda as seis medidas propostas para proteger os bairros e ordenar o desenvolvimento de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/crescimento-planejado-entenda-as-seis-medidas-propostas-para-proteger-os-bairros-e-ordenar-o-desenvolvimento-de-jundiai/"
+    },
     {
      "data": "2026-12-07T17:30:00",
      "titulo": "Jundiaí terá semana de calor e instabilidade, com previsão de temporais a partir de quarta-feira",
@@ -194,16 +204,6 @@
      "data": "2026-11-30T12:45:00",
      "titulo": "Exposições tradicionais de Presépios e Papais Noéis retornam a Jundiaí em 1º de dezembro",
      "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/exposicoes-tradicionais-de-presepios-e-papais-noeis-retornam-a-jundiai-em-1o-de-dezembro/"
-    },
-    {
-     "data": "2026-11-30T11:05:00",
-     "titulo": "Jundiaí amplia ações de prevenção ao HIV e à sífilis",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/jundiai-amplia-acoes-de-prevencao-ao-hiv-e-a-sifilis/"
-    },
-    {
-     "data": "2026-11-30T09:21:00",
-     "titulo": "Novo decreto fortalece trabalho de voluntários e garante apoio sanitário em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/11/30/novo-decreto-fortalece-trabalho-de-voluntarios-e-garante-apoio-sanitario-em-jundiai/"
     }
    ]
   },
@@ -416,6 +416,16 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-08T08:27:54",
+     "titulo": "Corinthians encaminha orçamento que prevê mais de R$ 300 milhões em vendas",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-encaminha-orcamento-que-preve-mais-de-r-300-milhoes-em-vendas/"
+    },
+    {
+     "data": "2026-12-08T08:03:21",
+     "titulo": "Corinthians tem déficit de quase R$ 400 milhões até outubro",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-tem-deficit-de-quase-r-400-milhoes-ate-outubro/"
+    },
+    {
      "data": "2026-12-08T06:20:00",
      "titulo": "Resultados das loterias de segunda-feira (07/12/2026): cinco apostas dividem mais de R$ 4 milhões",
      "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-07-12-2026/"
@@ -604,16 +614,6 @@
      "data": "2026-12-07T11:31:50",
      "titulo": "Boa Supermercados abre 200 vagas de emprego em Jundiaí e Francisco Morato",
      "url": "https://tribunadejundiai.com.br/economia/empregos/boa-supermercados-200-vagas-emprego/"
-    },
-    {
-     "data": "2026-12-07T11:04:43",
-     "titulo": "Chuva em Jundiaí: confira os locais com registros de alagamentos, quedas de árvores e deslizamentos",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/chuva-jundiai-alagamentos-quedas-arvores-dezembro/"
-    },
-    {
-     "data": "2026-12-07T10:45:07",
-     "titulo": "Hospital São Vicente de Jundiaí abre inscrições para o Programa Jovem Aprendiz 2027",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/programa-jovem-aprendiz-2027/"
     }
    ]
   },
@@ -633,6 +633,14 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
+     "titulo": "INCLUSÃO DAE contrata quase R$ 2 mi em equipamentos para espaço inclusivo",
+     "url": "https://sampi.net.br/jundiai/noticias/3023778/jundiai/2026/12/dae-contrata-quase-r-2-mi-em-equipamentos-para-espaco-inclusivo-"
+    },
+    {
+     "titulo": "TRÂNSITO Obras na Bandeirantes exigem atenção dos motoristas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3023873/jundiai/2026/12/obras-na-bandeirantes-exigem-atencao-dos-motoristas-em-jundiai"
+    },
+    {
      "titulo": "SITUAÇÃO EMERGENCIAL Prefeitura cobra desde setembro solução na Geraldo Dias",
      "url": "https://sampi.net.br/jundiai/noticias/3023801/jundiai/2026/12/prefeitura-cobra-desde-setembro-solucao-na-geraldo-dias"
     },
@@ -645,7 +653,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023740/regiao/2026/12/itupeva-suspende-aulas-em-unidades-escolares-devido-a-rio"
     },
     {
-     "titulo": "TEMPORAL Chuva provoca alagamentos, deslizamentos e interdições em Jundiaí",
+     "titulo": "3 TEMPORAL Chuva provoca alagamentos, deslizamentos e interdições em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3023777/jundiai/2026/12/chuva-provoca-alagamentos-deslizamentos-e-interdicoes-em-jundiai"
     },
     {
@@ -653,16 +661,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023707/cultura/2026/12/orquestra-municipal-de-jundiai-encerra-temporada-de-2026"
     },
     {
-     "titulo": "NO MAXI SHOPPING Paradoxo, um labirinto inédito com cerca de 400 espelhos",
-     "url": "https://sampi.net.br/jundiai/noticias/3023779/cultura/2026/12/paradoxo-um-labirinto-inedito-com-cerca-de-400-espelhos"
-    },
-    {
      "titulo": "ELA NÃO SABIA Sem querer, nora manda o sogro para a cadeia em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3023703/policia/2026/12/sem-querer-nora-manda-o-sogro-para-a-cadeia-em-jundiai"
-    },
-    {
-     "titulo": "SUSTO Tampa de motor se abre durante voo da Azul para Araçatuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3023743/aracatuba/2026/12/tampa-de-motor-se-abre-durante-voo-da-azul-para-aracatuba"
     },
     {
      "titulo": "FINAL DE ANO Projeto Natal Azul da Guarda Municipal completa 10 anos",
@@ -689,12 +689,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023692/jundiai/2026/12/faltam-10-dias-para-a-10-parada-natalina-da-cdl-jundiai"
     },
     {
-     "titulo": "3 MUITA ÁGUA Chuva que atingiu Jundiaí somou 91 milímetros em 24h",
+     "titulo": "MUITA ÁGUA Chuva que atingiu Jundiaí somou 91 milímetros em 24h",
      "url": "https://sampi.net.br/jundiai/noticias/3023668/jundiai/2026/12/chuva-que-atingiu-jundiai-somou-91-milimetros-em-24h"
     },
     {
      "titulo": "PROJETOS SOCIAIS Festa da Uva 2027 terá a participação de quase 70 entidades",
      "url": "https://sampi.net.br/jundiai/noticias/3023559/jundiai/2026/12/festa-da-uva-2027-tera-a-participacao-de-quase-70-entidades"
+    },
+    {
+     "titulo": "DECISÃO Justiça concede progressão ao regime semiaberto a Robinho",
+     "url": "https://sampi.net.br/jundiai/noticias/3023832/brasil-e-mundo/2026/12/justica-concede-progressao-ao-regime-semiaberto-a-robinho"
     },
     {
      "titulo": "TEMPO Enchente deixa moradores ilhados após rio transbordar em Capivari",
@@ -719,10 +723,6 @@
     {
      "titulo": "'INSPIRAÇÃO' Neofascismo italiano chega ao Brasil e atrai descendentes",
      "url": "https://sampi.net.br/jundiai/noticias/3023763/brasil-e-mundo/2026/12/neofascismo-italiano-chega-ao-brasil-e-atrai-descendentes"
-    },
-    {
-     "titulo": "ASSISTA AO VIVO Governo propõe pacote fiscal com corte de gastos e investimentos",
-     "url": "https://sampi.net.br/jundiai/noticias/3023769/brasil-e-mundo/2026/12/governo-propoe-pacote-fiscal-com-corte-de-gastos-e-investimentos"
     },
     {
      "titulo": "José Renato Nalini E o nosso orçamento climático?",
@@ -1072,6 +1072,11 @@
    "fonte": "Prefeitura de Jundiaí – nota de pesar",
    "itens": [
     {
+     "data": "2026-12-08T07:45:00",
+     "titulo": "Crescimento planejado: entenda as seis medidas propostas para proteger os bairros e ordenar o desenvolvimento de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/crescimento-planejado-entenda-as-seis-medidas-propostas-para-proteger-os-bairros-e-ordenar-o-desenvolvimento-de-jundiai/"
+    },
+    {
      "data": "2026-12-07T17:30:00",
      "titulo": "Jundiaí terá semana de calor e instabilidade, com previsão de temporais a partir de quarta-feira",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/jundiai-tera-semana-de-calor-e-instabilidade-com-previsao-de-temporais-a-partir-de-quarta-feira/"
@@ -1265,11 +1270,6 @@
      "data": "2025-12-15T14:00:00",
      "titulo": "Luta contra o tabagismo: PAIT terá 5 novos grupos em janeiro",
      "url": "https://jundiai.sp.gov.br/noticias/2025/12/15/luta-contra-o-tabagismo-pait-tera-5-novos-grupos-em-janeiro/"
-    },
-    {
-     "data": "2025-12-14T14:44:44",
-     "titulo": "No aniversário de 369 anos, Jundiaí celebra com entregas, obras e avanços para a população",
-     "url": "https://jundiai.sp.gov.br/noticias/2025/12/14/no-aniversario-de-369-anos-jundiai-celebra-com-entregas-obras-e-avancos-para-a-populacao/"
     }
    ]
   },
@@ -1277,7 +1277,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio Defesa Civil interditou os imóveis, que estavam desocupados há vários anos.",
+     "titulo": "Rio: suspeito da morte de professor e lutador de jiu-jítsu se entrega Ao perceber o avanço das investigações, o homem, que é amigo de trabalho da vítima, apresentou-se à polícia.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-suspeito-de-matar-professor-e-lutador-de-jiu-jitsu-se-apresenta"
+    },
+    {
+     "titulo": "Filme reflete sobre violência estatal no Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/filme-reflete-sobre-violencia-estatal-no-brasil"
+    },
+    {
+     "titulo": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio"
     },
     {
@@ -1323,14 +1331,6 @@
     {
      "titulo": "Homens atacam ocupação de mulheres em SP e agridem integrantes",
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/homens-atacam-ocupacao-de-mulheres-em-sp-e-agridem-integrantes"
-    },
-    {
-     "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata"
-    },
-    {
-     "titulo": "Senado pode votar projeto do preço fixo do livro na quarta-feira",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/senado-pode-votar-projeto-do-preco-fixo-do-livro-na-quarta-feira"
     }
    ]
   }
