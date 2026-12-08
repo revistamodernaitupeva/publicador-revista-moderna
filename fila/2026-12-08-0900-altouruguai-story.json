@@ -1,0 +1,17 @@
+{
+  "tipo": "story",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-08-0900-altouruguai-story.jpg"
+  ],
+  "legenda": "",
+  "horario": "2026-12-08T09:00:00-03:00",
+  "origem": "2026-12-08-0700-altouruguai-regiao-ate-168-mm-chuva-alertas-inmet.json",
+  "titulo": "Região pode ter até 168 mm de chuva nesta semana; Inmet emite alerta amarelo hoje e laranja para quarta-feira",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-08T08:00:46.473833-03:00",
+  "criado_por": "stories_auto"
+}
