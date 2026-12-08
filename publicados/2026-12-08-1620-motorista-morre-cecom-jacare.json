@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-08T16:20:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Luto na estrada: motorista morre perto de empresa no Cecom, no bairro Jacaré",
     "texto": "Na tarde desta terça-feira (8), um motorista morreu nas proximidades de uma empresa na região do Cecom, no bairro Jacaré.\n\nSegundo as primeiras informações, ele seria caminhoneiro do Rio de Janeiro e estava aguardando no local. Uma viatura da Guarda Municipal esteve na ocorrência.\n\nAté o momento, a identidade da vítima não foi confirmada.\n\nFonte: informações locais | Texto de Revista Moderna",
     "imagem": "2026-12-08-1620-motorista-morre-cecom-jacare-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17991273119889516",
+      "link": "https://www.instagram.com/p/DgsuUXJALzw/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1810882947708802"
+    },
+    "site": {
+      "id": 12088,
+      "link": "https://arevistamoderna.com.br/luto-na-estrada-motorista-morre-perto-de-empresa-no-cecom-no-bairro-jacare/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-08T19:10:55.477324+00:00"
 }
