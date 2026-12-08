@@ -13,11 +13,26 @@
   "foto_credito": "Mario Roberto Duran Ortiz/Wikimedia Commons (domínio público)",
   "licenca_verificada": true,
   "horario": "2026-12-08T20:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Comissão especial da Câmara aprova PEC que reduz a maioridade penal para 16 anos",
     "texto": "A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8), o relatório do deputado Mendonça Filho (PL-PE) à PEC que reduz a maioridade penal de 18 para 16 anos. Pelo texto, adolescentes de 16 e 17 anos poderão responder criminalmente por qualquer crime, e não só pelos hediondos.\n\nA votação terminou com 22 votos a favor e 7 contra. A proposta prevê que os adolescentes cumpram pena em locais separados dos adultos.\n\nA mudança ainda não vale: a PEC segue para o plenário da Câmara, onde precisa de dois turnos de votação, e depois passa pelo Senado. O texto também prevê uma lei, em até seis meses após a promulgação, para detalhar a aplicação.\n\nImagem: Wikimedia Commons (arquivo)\nFonte: Agência Câmara de Notícias e Agência Brasil | Texto de Revista Moderna",
     "imagem": "2026-12-08-2030-pec-maioridade-penal-comissao-camara-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18136259170775940",
+      "link": "https://www.instagram.com/p/DgtK9evEYp5/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1811086374355126"
+    },
+    "site": {
+      "id": 12102,
+      "link": "https://arevistamoderna.com.br/comissao-especial-da-camara-aprova-pec-que-reduz-a-maioridade-penal-para-16-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-08T23:21:12.756437+00:00"
 }
