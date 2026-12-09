@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T13:05:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Antonio Machado, de 71 anos",
     "texto": "Antonio Machado, de 71 anos, casado, morador do bairro Eloy Chaves, em Jundiaí, faleceu no dia 7 de dezembro e foi sepultado no dia 8, no cemitério Parque dos Ipês.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-09-1305-falecimento-antonio-machado-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18136111783776164",
+      "link": "https://www.instagram.com/p/Dgu8yVJl8EB/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812026540927776"
+    },
+    "site": {
+      "id": 12132,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-antonio-machado-de-71-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T15:55:50.493963+00:00"
 }
