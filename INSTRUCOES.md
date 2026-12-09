@@ -86,7 +86,7 @@ O workflow **Buscar noticias** lê as fontes do Alto Uruguai direto do GitHub, s
 
 ## Valinhos e Vinhedo (@revistamoderna.valinhosvinhedo)
 - Conta `"conta": "valinhosvinhedo"` em `config.json` → `contas` (só Instagram; usa a mesma chave do Alto Uruguai (`META_TOKEN_ALTOURUGUAI`, usuário do sistema "Publicador Alto Uruguai" do portfólio "Look do dia"; o Instagram foi compartilhado como parceiro com o Look do dia)). Instagram ID 17841473757388386 (portfólio "Rev.Moderna Valinhos e Vinhedo"; Página do Facebook "Blogs").
-- Mesmo fluxo do Alto Uruguai: rascunho → dono responde "aprovado" → fila. Nunca direto na fila.
+- Mesmo fluxo do Alto Uruguai: rascunho → dono responde "aprovado" → fila. Exceção autorizada pelo dono em 08/12/2026: a tarefa agendada "Materias diarias Valinhos e Vinhedo" (todo dia às 05:57) monta a grade do dia e coloca direto na fila, com "aprovacao": "automatica - rotina diaria autorizada pelo dono".
 - Busca: workflow "Buscar noticias" com `-f "inputs[grupo]=valinhosvinhedo"` → `noticias/listas_valinhosvinhedo.json` e `noticias/materias_valinhosvinhedo.json`.
   Fontes: FV Folha de Valinhos, PF Pé de Figo, PV Prefeitura de Valinhos, JV Jornal de Vinhedo, CV Canal Vinhedo (Canal Estado), PH Prefeitura de Vinhedo, EX Grupo Expresso News.
 - Arte: `python3 -I arte/montar_arte_valinhosvinhedo.py FOTO SAIDA.jpg "Título longo" crop=x0,y0,x1,y1` (modelo `arte/template_valinhosvinhedo.png`, por enquanto cópia do Alto Uruguai; troque o PNG para mudar logos/patrocinadores).
