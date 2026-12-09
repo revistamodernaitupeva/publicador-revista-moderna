@@ -1,0 +1,21 @@
+{
+  "tipo": "feed",
+  "conta": "valinhosvinhedo",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-09-1300-valinhosvinhedo-enem-media-ranking.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.valinhosvinhedo e fique por dentro das notícias de Valinhos e Vinhedo.\n\n🎓 Valinhos aparece com a maior média do Enem 2025 no estado de São Paulo, 595,3 pontos, e a segunda do país, atrás apenas de Veranópolis (RS). O cálculo é do perfil Contado e Falado, feito sobre os microdados da prova, e não é oficial: o Inep não divulga ranking por município.\n\nO levantamento considera a cidade onde o candidato fez a prova, e não a rede de ensino, e inclui só municípios com pelo menos 200 participantes. Vinhedo vem logo atrás no estado, com 588,9 pontos. A média paulista é de 557,9, contra 531,7 do Brasil.\n\nFonte: Folha de Valinhos, com informações do perfil Contado e Falado. Foto: Folha de Valinhos/Arquivo.",
+  "titulo": "Valinhos tem a maior média do Enem 2025 em São Paulo e a 2ª do país, aponta levantamento não oficial",
+  "fonte": "Folha de Valinhos",
+  "fonte_url": "https://www.folhadevalinhos.com.br/destaque/valinhos-lidera-ranking-do-enem-com-a-2a-maior-media-do-pais/",
+  "foto_credito": "Folha de Valinhos/Arquivo",
+  "licenca_verificada": false,
+  "criado_em": "2026-12-09T06:04:45-03:00",
+  "horario": "2026-12-09T13:00:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-09T06:04:45-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+}
