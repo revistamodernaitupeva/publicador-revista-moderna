@@ -1,0 +1,28 @@
+{
+  "tipo": "feed",
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "status": "aprovado",
+  "horario": "2026-12-09T07:20:00-03:00",
+  "legenda": "Siga: @arevistamoderna\n\n🚌 Jundiaí entrega 74 ônibus zero-quilômetro neste domingo (13) e chega a 144 veículos novos em 2026\n\nNa véspera de completar 370 anos, Jundiaí chega a um marco no transporte público: a Prefeitura entrega, no domingo (13), 74 ônibus modelo 2027, o que leva a cidade a 144 veículos novos em 2026.\n\nSão 18 articulados (120 passageiros cada), 34 Padron (90), 20 Midi (60) e 2 Básicos (80). Juntos, os novos ônibus comportam 6.580 passageiros. A frota total passa a 273 veículos, 80% com ar-condicionado.\n\nCada ônibus terá dois monitores com informações para os passageiros. Os motoristas receberão tablets com mapa do itinerário, e a telemetria vai monitorar o desempenho de cada veículo.\n\n📍 A entrega é a partir das 10h, no Parque da Uva.\n\nVocê já usa o transporte coletivo de Jundiaí? 🚏\n\n#Jundiaí #TransporteColetivo #ÔnibusNovos #Mobilidade #RevistaModerna\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
+  "site": {
+    "titulo": "Jundiaí entrega 74 ônibus zero-quilômetro neste domingo (13) e chega a 144 veículos novos em 2026",
+    "texto": "Na véspera de completar 370 anos, Jundiaí chega a um marco no transporte público: a Prefeitura entrega, no domingo (13), 74 ônibus modelo 2027, o que leva a cidade a 144 veículos novos em 2026.\n\nSão 18 articulados (120 passageiros cada), 34 Padron (90), 20 Midi (60) e 2 Básicos (80). Juntos, os novos ônibus comportam 6.580 passageiros. A frota total passa a 273 veículos, 80% com ar-condicionado.\n\nCada ônibus terá dois monitores com informações para os passageiros. Os motoristas receberão tablets com mapa do itinerário, e a telemetria vai monitorar o desempenho de cada veículo.\n\nA entrega é a partir das 10h, no Parque da Uva.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-09-0720-74-onibus-novos-jundiai-site.jpg",
+    "status": "publish",
+    "tags": [
+      "Jundiaí",
+      "Mobilidade"
+    ]
+  },
+  "aprovacao": "aprovado pelo usuario",
+  "fonte": "Prefeitura de Jundiaí",
+  "foto_credito": "Prefeitura de Jundiaí",
+  "imagens": [
+    "2026-12-09-0720-74-onibus-novos-jundiai.jpg"
+  ],
+  "licenca_verificada": true
+}
