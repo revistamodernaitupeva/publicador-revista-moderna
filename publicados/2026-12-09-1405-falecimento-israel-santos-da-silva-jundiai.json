@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T14:05:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Israel Santos da Silva, de 60 anos",
     "texto": "Israel Santos da Silva, de 60 anos, separado, morador do bairro Jardim Tamoio, em Jundiaí, faleceu no dia 7 de dezembro e foi sepultado no dia 8, no cemitério Memorial Parque da Paz.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-09-1405-falecimento-israel-santos-da-silva-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18122035904123727",
+      "link": "https://www.instagram.com/p/DgvDq72IfVX/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812095524254211"
+    },
+    "site": {
+      "id": 12140,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-israel-santos-da-silva-de-60-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T16:56:04.402506+00:00"
 }
