@@ -22,7 +22,7 @@
     "bocadigato"
   ],
   "horario": "2026-12-09T18:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Giovanna, dos Docinhos da Gi, deixou o emprego CLT para viver de doces e conquista Itupeva",
@@ -32,5 +32,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18136603495707235",
+      "link": "https://www.instagram.com/p/Dgvepo2kw_p/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812322527564844"
+    },
+    "site": {
+      "id": 12159,
+      "link": "https://arevistamoderna.com.br/giovanna-dos-docinhos-da-gi-deixou-o-emprego-clt-para-viver-de-doces-e-conquista-itupeva/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T20:52:07.972136+00:00"
 }
