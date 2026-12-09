@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-09T15:08:01.799691+00:00",
+ "gerado_em": "2026-12-09T15:42:21.707245+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-09T12:17:00",
+     "titulo": "Galpão Criativo fortalece pequenos negócios com preparação para a Festa da Uva 2027",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/galpao-criativo-fortalece-pequenos-negocios-com-preparacao-para-a-festa-da-uva-2027/"
+    },
     {
      "data": "2026-12-09T12:00:00",
      "titulo": "Lembrete por WhatsApp reduz faltas e registra presença em 85% das consultas no NIS",
@@ -199,11 +204,6 @@
      "data": "2026-12-03T11:04:00",
      "titulo": "Logística Reversa do campo recolhe mais de 5 toneladas de defensivos agrícolas de produtores da região de Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/logistica-reversa-do-campo-recolhe-mais-de-5-toneladas-de-defensivos-agricolas-de-produtores-da-regiao-de-jundiai/"
-    },
-    {
-     "data": "2026-12-03T09:02:00",
-     "titulo": "Trecho próximo ao Parque da Cidade e Mundo das Crianças será interditado para obras do TIC",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/trecho-proximo-ao-parque-da-cidade-e-mundo-das-criancas-sera-interditado-para-obras-do-tic/"
     }
    ]
   },
@@ -697,6 +697,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024026/jundiai/2026/12/apos-deslizamento-geraldo-dias-tera-barreira-de-concreto"
     },
     {
+     "titulo": "POR DINHEIRO Filho mata a mãe, esconde corpo em casa e se passa por ela",
+     "url": "https://sampi.net.br/jundiai/noticias/3024203/brasil-e-mundo/2026/12/filho-mata-a-mae-esconde-corpo-em-casa-e-se-passa-por-ela"
+    },
+    {
      "titulo": "'ALÉM DAS GRADES' Professores brasileiros disputam o 'Nobel da Educação' em 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3024166/brasil-e-mundo/2026/12/professores-brasileiros-disputam-o-nobel-da-educacao-em-2027"
     },
@@ -719,10 +723,6 @@
     {
      "titulo": "VIOLÊNCIA Juristas contestam redução da maioridade como resposta ao crime",
      "url": "https://sampi.net.br/jundiai/noticias/3024098/brasil-e-mundo/2026/12/juristas-contestam-reducao-da-maioridade-como-resposta-ao-crime"
-    },
-    {
-     "titulo": "POLÍTICA Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
-     "url": "https://sampi.net.br/jundiai/noticias/3024096/brasil-e-mundo/2026/12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
     },
     {
      "titulo": "Messias Mercadante Castro Retrato da economia no final de 2026",
@@ -1277,7 +1277,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "GCM e PM são proibidas de usar spray contra população de rua em SP Decisão da Justiça paulista surge após agressão ao padre Julio Lancellotti por um agente da Guarda Civil Metropolitana.",
+     "titulo": "Sul e Sudeste concentram data centers no país, mostra pesquisa Estruturas estão em áreas com melhor internet, abastecimento hídrico e elétrico. Dados sinalizam a importância do planejamento para a instalação de novas estruturas do tipo.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa"
+    },
+    {
+     "titulo": "AGU quer R$ 30 milhões de influenciadores que divulgaram bets",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets"
+    },
+    {
+     "titulo": "GCM e PM são proibidas de usar spray contra população de rua em SP",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gcm-e-pm-sao-proibidas-de-usar-spray-contra-populacao-de-rua-em-sp"
     },
     {
@@ -1323,14 +1331,6 @@
     {
      "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano"
-    },
-    {
-     "titulo": "Editais do concurso do Theatro Municipal do Rio devem sair em janeiro",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/editais-do-concurso-do-theatro-municipal-do-rio-devem-sair-em-janeiro"
-    },
-    {
-     "titulo": "Mais de 500 celulares são recuperados em operação no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio"
     }
    ]
   }
