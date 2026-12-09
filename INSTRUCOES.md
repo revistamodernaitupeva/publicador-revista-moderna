@@ -94,3 +94,10 @@ O workflow **Buscar noticias** lê as fontes do Alto Uruguai direto do GitHub, s
 - Hashtags (pedido do dono em 09/12/2026, vale para TODAS as publicações da conta, inclusive a rotina diária): depois da linha "Fonte: ...", uma linha em branco e exatamente 5 hashtags, sem acento, na ordem `#RevistaModerna #Tema1 #Tema2 #RegiaoDeCampinas #Cidade`. A última é sempre a cidade da matéria: `#Valinhos` ou `#Vinhedo` (se falar das duas, a cidade principal do assunto). Ex.: `#RevistaModerna #Saude #Vacinacao #RegiaoDeCampinas #Valinhos`.
 - Grade: 12 posts/dia (07:00 a 23:30, a cada 90 min), alternando Valinhos e Vinhedo e sem repetir fonte em seguida. Os jornais repetem comunicados das prefeituras: cada assunto entra uma vez só.
 - Stories automáticos: para ligar, acrescente `"valinhosvinhedo": [...]` em `stories_auto` (o @ vem de `contas.valinhosvinhedo.perfil`).
+
+## Colunista (regra do dono, 09/12/2026)
+Quando o texto enviado pelo dono COMEÇAR com a palavra "Colunista" (ex.: "Colunista Aline Rizzo: ..."), a arte usa o layout de colunista, e não o layout comum:
+- Script: `cd arte; python3 -I montar_arte_colunista.py FOTO SAIDA.jpg "Nome do colunista" "Título da coluna" [rosto=0.30] [titulo_tamanho=56]` (template_colunista.png, 1068x1337 → saída 1068x1335).
+- FOTO = retrato do colunista enviado pelo dono (sem retrato, peça a foto). A faixa branca sai como "Por NOME | Colunista" e o título da coluna fica no bloco roxo (até 3 linhas); o rodapé de patrocinadores NÃO existe nesse layout.
+- Imagem do site: `python3 -I foto_site.py FOTO SAIDA-site.jpg rosto=0.30`.
+- Legenda: "Siga: @arevistamoderna", título com emoji, texto do colunista em 3ª pessoa só se o dono pedir (senão mantenha a opinião como assinada: "Por NOME | Colunista"), pergunta final, 5 hashtags (última #RevistaModerna) e "Fonte: NOME, colunista | Texto de Revista Moderna". Mostre arte + legenda e espere "postar"/"agendar", como nas demais matérias.
