@@ -1,0 +1,6 @@
+Rodada 09/12/2026 (05:50) - grade 07:00, 12:30, 19:00, 22:00
+Fontes (robo): J Prefeitura de Jundiai ok; TI Tribuna-Itupeva ok (nada novo desde 07/12); T Tribuna ok; JJ Jornal de Jundiai ok; G Agencia Brasil ok; P Prefeitura de Itupeva 403 (WebFetch tambem falhou); CB Cabreuva 403; LV Louveira ok (sem datas).
+Complemento: WebFetch Tribuna Itupeva e Jornal da Regiao (sem materias novas de Itupeva em 08-09/12).
+Enfileirado: 07:00 INSS calendario 2027 (Agencia Brasil, arte sem foto - foto AB nao chegou do robo); 12:30 dengue Itupeva -98,8% (Tribuna, materia de 26/11, ainda util com verao); 19:00 ator de Louveira 1o lugar teatro Jundiai (Tribuna, gente e conquistas); 22:00 Oculos do Futuro Itupeva (Tribuna, materia de 21/11).
+Descartes: terminal rodoviario (ja publicado 23/11), Natal Encantado (ja saiu 03/12), Coral CS Itupeva (evento passado), onibus novos Jundiai e vacinacao Maxi (sobraram), esportes/futebol, crimes/falecimentos (proibidos), Circuito das Frutas (foto de politico, pouco util).
+Observacao: pouco material novo de Itupeva; 2 de 4 posts sao de Itupeva com datas de novembro; Tribuna repetida em 3 posts (separados por INSS no 1o intervalo, mas 12:30/19:00/22:00 seguidos).
