@@ -13,12 +13,27 @@
   "foto_credito": "Divulgação",
   "licenca_verificada": false,
   "horario": "2026-12-09T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Ator de Louveira deixa a carreira corporativa e conquista o 1º lugar em seleção de teatro de Jundiaí",
     "texto": "O ator louveirense Rafael Cosme deixou o emprego formal na área comercial em maio de 2026 para se dedicar exclusivamente à carreira artística. Cerca de sete meses depois, conquistou o primeiro lugar no processo seletivo para integrar o Corpo Artístico de Teatro de Jundiaí em 2027.\n\nEntre os 17 candidatos inscritos, Rafael teve a maior pontuação da banca avaliadora e garantiu vaga para atuar nos projetos culturais do grupo, incluindo a protagonização de espetáculos. Foi na Escola de Artes de Jundiaí que ele desenvolveu sua formação artística.\n\nNas redes sociais, o artista soma quase 100 mil seguidores no Instagram e 260 mil no TikTok, segundo sua assessoria. A websérie independente Operação Félix Cosme, roteirizada e protagonizada por ele e lançada em 2026, já ultrapassou 5,6 milhões de visualizações.\n\nNo cinema independente, Rafael interpreta Henrique no curta-metragem de terror A Última Fita (2026), que acumula 13 prêmios internacionais em festivais e tem adaptação para longa-metragem em desenvolvimento.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-09-1900-ator-louveira-teatro-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17910022047671864",
+      "link": "https://www.instagram.com/p/DgvldKUD_Qa/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812373974226366"
+    },
+    "site": {
+      "id": 12163,
+      "link": "https://arevistamoderna.com.br/ator-de-louveira-deixa-a-carreira-corporativa-e-conquista-o-1o-lugar-em-selecao-de-teatro-de-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T21:51:11.857502+00:00"
 }

@@ -11,7 +11,14 @@
   "horario": "2026-12-09T19:00:00-03:00",
   "origem": "2026-12-09-1730-altouruguai-atletas-erechim-dois-titulos-mundiais-jiu-jitsu.json",
   "titulo": "Atletas da equipe PEXE, de Erechim, conquistam dois títulos mundiais de Jiu-Jitsu no Ginásio do Ibirapuera",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-09T18:00:46.327938-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18147551893625741",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4048619253188422813"
+    }
+  },
+  "movido_em": "2026-12-09T21:50:53.475314+00:00"
 }
