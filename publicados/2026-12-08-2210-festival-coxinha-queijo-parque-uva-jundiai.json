@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-08T22:10:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Festival da Coxinha de Queijo e da Cerveja Artesanal agita o Parque da Uva neste fim de semana",
     "texto": "O Parque Comendador Antônio Carbonari (Parque da Uva), em Jundiaí, recebe neste sábado (12) e domingo (13) o Festival da Coxinha de Queijo e da Cerveja Artesanal, que une a tradicional coxinha de queijo, patrimônio cultural imaterial do município, e as cervejas artesanais produzidas na cidade. A entrada é gratuita.\n\nNo sábado, o festival funciona das 11h às 22h; no domingo, das 10h às 21h.\n\nAlém das lanchonetes tradicionais e das cervejarias da Rota da Cerveja Artesanal de Jundiaí, o público terá exposição de produtos artesanais e música ao vivo, do sertanejo ao rock e ao forró.\n\nNo domingo (13), a partir das 10h, o parque também recebe a entrega de 74 ônibus zero-quilômetro pela Prefeitura e o show do Rudy, nas comemorações pelos 370 anos de Jundiaí.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-08-2210-festival-coxinha-queijo-parque-uva-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18646925230004102",
+      "link": "https://www.instagram.com/p/DgtWYVeFVTy/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1811170594346704"
+    },
+    "site": {
+      "id": 12106,
+      "link": "https://arevistamoderna.com.br/festival-da-coxinha-de-queijo-e-da-cerveja-artesanal-agita-o-parque-da-uva-neste-fim-de-semana/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T01:01:04.416028+00:00"
 }
