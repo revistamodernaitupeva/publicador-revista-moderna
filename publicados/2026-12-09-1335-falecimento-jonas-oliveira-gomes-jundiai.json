@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T13:35:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Jonas Oliveira Gomes, de 74 anos",
     "texto": "Jonas Oliveira Gomes, de 74 anos, solteiro, morador do bairro Jardim América, em Jundiaí, faleceu no dia 7 de dezembro e foi sepultado no dia 8, no cemitério Memorial Parque da Paz.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-09-1335-falecimento-jonas-oliveira-gomes-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18279228046305316",
+      "link": "https://www.instagram.com/p/DgvAOiPoHne/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812059197591177"
+    },
+    "site": {
+      "id": 12136,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-jonas-oliveira-gomes-de-74-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T16:25:55.021453+00:00"
 }
