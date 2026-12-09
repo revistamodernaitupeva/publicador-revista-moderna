@@ -13,6 +13,7 @@
   "foto_credito": "Comunicação PME",
   "licenca_verificada": false,
   "criado_em": "2026-12-09T07:03:34-03:00",
-  "horario_sugerido": "2026-12-09T09:15:00-03:00",
-  "status": "rascunho"
+  "status": "aprovado",
+  "horario": "2026-12-09T09:15:00-03:00",
+  "aprovado_em": "2026-12-09T07:08:37-03:00"
 }
