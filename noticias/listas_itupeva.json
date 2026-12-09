@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T15:42:21.707245+00:00",
+ "gerado_em": "2026-12-09T17:42:15.935626+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -211,6 +211,11 @@
    "fonte": "Tribuna de Jundiaí – Itupeva",
    "itens": [
     {
+     "data": "2026-12-09T14:14:54",
+     "titulo": "RD Saúde abre 30 vagas de emprego em Itupeva com salário de R$ 2.363",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-itupeva-rd-saude-2/"
+    },
+    {
      "data": "2026-12-07T14:40:42",
      "titulo": "Itupeva suspende aulas em quatro escolas após chuvas e elevação do nível do rio",
      "url": "https://tribunadejundiai.com.br/cidades/itupeva/suspensao-aulas-itupeva/"
@@ -404,17 +409,47 @@
      "data": "2026-10-11T09:02:14",
      "titulo": "Itupeva por Todas: um mês de acolhimento, proteção e cuidado com as mulheres",
      "url": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-por-todas-primeiros-30-dias/"
-    },
-    {
-     "data": "2026-10-09T16:27:15",
-     "titulo": "Nova usina em Itupeva passa a receber resíduos de obras e demolições; veja o que muda",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-inaugura-usina-residuos-construcao-civil/"
     }
    ]
   },
   "T": {
    "fonte": "Tribuna de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-09T14:37:52",
+     "titulo": "Jovens atendidos pelos CRAS de Jundiaí aprendem programação e robótica com drones",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jovens-cras-jundiai-programacao-robotica-drones/"
+    },
+    {
+     "data": "2026-12-09T14:14:54",
+     "titulo": "RD Saúde abre 30 vagas de emprego em Itupeva com salário de R$ 2.363",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-itupeva-rd-saude-2/"
+    },
+    {
+     "data": "2026-12-09T14:09:17",
+     "titulo": "Atletas de Jundiaí, Cristian Ribera e Joyce Oliveira conquistam três troféus no Prêmio Brasil Paralímpico",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/atletas-jundiai-premio-brasil-paralimpico-2026/"
+    },
+    {
+     "data": "2026-12-09T13:34:06",
+     "titulo": "Sicoob Integrado conquista 14º lugar no ranking GPTW Brasil 2026",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/sicoob-integrado-ranking-gptw-brasil-2026/"
+    },
+    {
+     "data": "2026-12-09T13:01:53",
+     "titulo": "Palmeiras está definido para decisão com o Toluca",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-esta-definido-para-decisao-com-o-toluca/"
+    },
+    {
+     "data": "2026-12-09T12:30:41",
+     "titulo": "Casamentos em alta e nascimentos em queda: como Jundiaí mudou na última década",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/registros-de-casamentos-e-nascimentos-em-jundiai/"
+    },
+    {
+     "data": "2026-12-09T12:29:44",
+     "titulo": "Palmeiras muda aplicação de novo patrocinador",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-muda-aplicacao-de-novo-patrocinador/"
+    },
     {
      "data": "2026-12-09T12:04:41",
      "titulo": "Feira do Empreendedor terá edição especial de Natal em Jundiaí; confira os detalhes",
@@ -579,41 +614,6 @@
      "data": "2026-12-08T17:44:27",
      "titulo": "Ator deixa carreira corporativa e conquista primeiro lugar em seleção de teatro de Jundiaí",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/ator-louveira-primeiro-lugar-selecao-teatro-jundiai/"
-    },
-    {
-     "data": "2026-12-08T17:40:50",
-     "titulo": "Palmeiras acompanha investida do Santos por Danilo e teme leilão no mercado",
-     "url": "https://tribunadejundiai.com.br/mais/palmeiras-acompanha-investida-do-santos-por-danilo-e-teme-leilao-no-mercado/"
-    },
-    {
-     "data": "2026-12-08T17:26:42",
-     "titulo": "Jundiaí recebe 74 novos ônibus neste domingo e chega a 144 veículos renovados em 2026",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-74-novos-onibus-renovacao-frota-2026/"
-    },
-    {
-     "data": "2026-12-08T17:04:59",
-     "titulo": "Palmeiras x Toluca: Veja a provável escalação do Verdão",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-toluca-veja-a-provavel-escalacao-do-verdao/"
-    },
-    {
-     "data": "2026-12-08T16:38:47",
-     "titulo": "Samba Jundiaiense terá escolha da Corte do Carnaval 2027 neste sábado (12)",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/samba-jundiaiense-espaco-expressa/"
-    },
-    {
-     "data": "2026-12-08T16:37:23",
-     "titulo": "Santos avalia Arthur Cabral para 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-avalia-arthur-cabral-para-2027/"
-    },
-    {
-     "data": "2026-12-08T16:17:47",
-     "titulo": "Escola de Jundiaí faz história na educação pública brasileira com projeto pedagógico em alto-mar",
-     "url": "https://tribunadejundiai.com.br/educacao/educacao-publica/escola-de-jundiai-faz-historia-na-educacao-publica-brasileira-com-projeto-pedagogico-em-alto-mar/"
-    },
-    {
-     "data": "2026-12-08T16:10:49",
-     "titulo": "Atriz de ‘A Última Fita’, que ganhará versão em longa-metragem com produtora de filmes indicados ao Oscar, estreia no teatro em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/atriz-ultima-fita-estreia-teatro-jundiai-berco-heroi/"
     }
    ]
   },
@@ -633,8 +633,32 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
+     "titulo": "CERCADO NO BAIRRO Ladrão de carga condenado é preso pela Força Tática em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024206/policia/2026/12/ladrao-de-carga-condenado-e-preso-pela-forca-tatica-em-jundiai"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Motoboy some com celular da cliente e está sendo investigado",
+     "url": "https://sampi.net.br/jundiai/noticias/3024215/policia/2026/12/motoboy-some-com-celular-da-cliente-e-esta-sendo-investigado"
+    },
+    {
+     "titulo": "PRESERVAÇÃO Serra do Japi ganha destaque em Conferência da ONU sobre água",
+     "url": "https://sampi.net.br/jundiai/noticias/3024219/jundiai/2026/12/serra-do-japi-ganha-destaque-em-conferencia-da-onu-sobre-agua"
+    },
+    {
+     "titulo": "ONG Espaço Maxi Comunidade recebe trabalhos d'O Valor de Uma Vida",
+     "url": "https://sampi.net.br/jundiai/noticias/3024225/jundiai/2026/12/espaco-maxi-comunidade-recebe-trabalhos-do-valor-de-uma-vida"
+    },
+    {
      "titulo": "VEJA O VÍDEO Mulher é presa após agredir profissionais de saúde na UPA",
      "url": "https://sampi.net.br/jundiai/noticias/3024165/regiao/2026/12/mulher-e-presa-apos-agredir-profissionais-de-saude-na-upa"
+    },
+    {
+     "titulo": "EDUCAÇÃO Parceria capacita jovens em programação e robótica aérea",
+     "url": "https://sampi.net.br/jundiai/noticias/3024220/jundiai/2026/12/parceria-capacita-jovens-em-programacao-e-robotica-aerea"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Homem perde R$ 8 mil em golpe do falso crédito e falso advogado",
+     "url": "https://sampi.net.br/jundiai/noticias/3024134/policia/2026/12/homem-perde-r-8-mil-em-golpe-do-falso-credito-e-falso-advogado"
     },
     {
      "titulo": "EM JUNDIAÍ Com histórico, homem é preso de novo por violência doméstica",
@@ -645,30 +669,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024018/jundiai/2026/12/tamoio-registra-novas-ocupacoes-e-preocupa-autoridades"
     },
     {
-     "titulo": "HOSPITAL São Vicente recebe Moção de Aplausos da Câmara de Várzea Paulista",
-     "url": "https://sampi.net.br/jundiai/noticias/3024150/jundiai/2026/12/sao-vicente-recebe-mocao-de-aplausos-da-camara-de-varzea-paulista"
-    },
-    {
-     "titulo": "EM JUNDIAÍ Homem perde R$ 8 mil em golpe do falso crédito e falso advogado",
-     "url": "https://sampi.net.br/jundiai/noticias/3024134/policia/2026/12/homem-perde-r-8-mil-em-golpe-do-falso-credito-e-falso-advogado"
-    },
-    {
-     "titulo": "LITERATURA Guilherme Rueda lança segundo livro com sessão de autógrafos",
-     "url": "https://sampi.net.br/jundiai/noticias/3024159/cultura/2026/12/guilherme-rueda-lanca-segundo-livro-com-sessao-de-autografos"
-    },
-    {
-     "titulo": "SELIC 'Adeus, juro velho, feliz juro novo?', pergunta o Ciesp",
-     "url": "https://sampi.net.br/jundiai/noticias/3024139/jundiai/2026/12/adeus-juro-velho-feliz-juro-novo-pergunta-o-ciesp"
-    },
-    {
-     "titulo": "CUIDADO COM O 'MUSE' Especialista faz alerta sobre a 'Muse', nova IA da Meta",
-     "url": "https://sampi.net.br/jundiai/noticias/3023970/bauru-e-regiao/2026/12/especialista-de-bauru-faz-alerta-sobre-a-nova-ia-da-meta-video"
-    },
-    {
-     "titulo": "TCESP Dimas Ramalho é eleito presidente do Tribunal de Contas de SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3024161/jundiai/2026/12/dimas-ramalho-e-eleito-presidente-do-tribunal-de-contas-de-sp"
-    },
-    {
      "titulo": "EM JUNDIAÍ Trilha de Formação: conselheiros municipais recebem capacitação",
      "url": "https://sampi.net.br/jundiai/noticias/3024179/jundiai/2026/12/trilha-de-formacao-conselheiros-municipais-recebem-capacitacao"
     },
@@ -677,28 +677,32 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024176/jundiai/2026/12/educacao-de-jundiai-se-destaca-em-premios-estaduais-e-nacionais"
     },
     {
+     "titulo": "TCESP Dimas Ramalho é eleito presidente do Tribunal de Contas de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3024161/jundiai/2026/12/dimas-ramalho-e-eleito-presidente-do-tribunal-de-contas-de-sp"
+    },
+    {
+     "titulo": "HOSPITAL São Vicente recebe Moção de Aplausos da Câmara de Várzea Paulista",
+     "url": "https://sampi.net.br/jundiai/noticias/3024150/jundiai/2026/12/sao-vicente-recebe-mocao-de-aplausos-da-camara-de-varzea-paulista"
+    },
+    {
      "titulo": "DIAGNÓSTICO URBANO Proempi alerta para segurança jurídica e risco de informalidade",
      "url": "https://sampi.net.br/jundiai/noticias/3024147/jundiai/2026/12/proempi-alerta-para-seguranca-juridica-e-risco-de-informalidade"
+    },
+    {
+     "titulo": "SELIC 'Adeus, juro velho, feliz juro novo?', pergunta o Ciesp",
+     "url": "https://sampi.net.br/jundiai/noticias/3024139/jundiai/2026/12/adeus-juro-velho-feliz-juro-novo-pergunta-o-ciesp"
     },
     {
      "titulo": "SERVIÇO PÚBLICO 156 de Jundiaí conclui 107 mil demandas neste ano",
      "url": "https://sampi.net.br/jundiai/noticias/3024016/jundiai/2026/12/156-de-jundiai-conclui-107-mil-demandas-neste-ano"
     },
     {
-     "titulo": "TIC TRENS Construção de um viaduto de 685 metros de extensão em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024045/jundiai/2026/12/construcao-de-um-viaduto-de-685-metros-de-extensao-em-jundiai"
+     "titulo": "MATRIMÔNIO Casamentos crescem e são tardios, enquanto divórcios recuam",
+     "url": "https://sampi.net.br/jundiai/noticias/3024196/brasil-e-mundo/2026/12/casamentos-crescem-e-sao-tardios-enquanto-divorcios-recuam"
     },
     {
-     "titulo": "SERVIÇOS Assistente virtual chega ao WhatsApp e promete atender 24 horas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024040/jundiai/2026/12/assistente-virtual-chega-ao-whatsapp-e-promete-atender-24-horas-"
-    },
-    {
-     "titulo": "1 OBRA EMERGENCIAL Após deslizamento, Geraldo Dias terá barreira de concreto",
-     "url": "https://sampi.net.br/jundiai/noticias/3024026/jundiai/2026/12/apos-deslizamento-geraldo-dias-tera-barreira-de-concreto"
-    },
-    {
-     "titulo": "POR DINHEIRO Filho mata a mãe, esconde corpo em casa e se passa por ela",
-     "url": "https://sampi.net.br/jundiai/noticias/3024203/brasil-e-mundo/2026/12/filho-mata-a-mae-esconde-corpo-em-casa-e-se-passa-por-ela"
+     "titulo": "MENINOS SÃO MAIORIA Nascimentos crescem no Brasil em 2025 após 6 anos de queda",
+     "url": "https://sampi.net.br/jundiai/noticias/3024194/brasil-e-mundo/2026/12/nascimentos-crescem-no-brasil-em-2025-apos-6-anos-de-queda"
     },
     {
      "titulo": "'ALÉM DAS GRADES' Professores brasileiros disputam o 'Nobel da Educação' em 2027",
@@ -709,20 +713,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024160/brasil-e-mundo/2026/12/funcionaria-mata-tecnica-de-enfermagem-em-hospital-e-morre-tambem"
     },
     {
+     "titulo": "REVOLTANTE INSS recorre contra pensão de R$1.621 a órfãos de mãe queimada",
+     "url": "https://sampi.net.br/jundiai/noticias/3024088/brasil-e-mundo/2026/12/inss-recorre-contra-pensao-de-r1621-a-orfaos-de-mae-queimada"
+    },
+    {
      "titulo": "DE ONDE VEIO O TIRO? Aluno é baleado durante aula em Academia de Polícia",
      "url": "https://sampi.net.br/jundiai/noticias/3024081/brasil-e-mundo/2026/12/aluno-e-baleado-durante-aula-em-academia-de-policia"
     },
     {
      "titulo": "LOTERIA Mega-Sena acumula para R$ 7 milhões; confira números sorteados",
      "url": "https://sampi.net.br/jundiai/noticias/3024100/brasil-e-mundo/2026/12/megasena-acumula-para-r-7-milhoes-confira-numeros-sorteados"
-    },
-    {
-     "titulo": "RIO DE JANEIRO Bicheiro morto em shopping teve escolta de PMs, diz polícia",
-     "url": "https://sampi.net.br/jundiai/noticias/3024099/brasil-e-mundo/2026/12/bicheiro-morto-em-shopping-teve-escolta-de-pms-diz-policia"
-    },
-    {
-     "titulo": "VIOLÊNCIA Juristas contestam redução da maioridade como resposta ao crime",
-     "url": "https://sampi.net.br/jundiai/noticias/3024098/brasil-e-mundo/2026/12/juristas-contestam-reducao-da-maioridade-como-resposta-ao-crime"
     },
     {
      "titulo": "Messias Mercadante Castro Retrato da economia no final de 2026",
@@ -830,6 +830,10 @@
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
     },
     {
+     "titulo": "Trenzinho de Natal terá programação especial em Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/trenzinho-de-natal-tera-programacao-especial-em-louveira"
+    },
+    {
      "titulo": "EMEB Pequenos Brilhantes realiza última cerimônia de formatura da Fase 5",
      "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-ultima-cerimonia-de-formatura-da-fase-5"
     },
@@ -856,10 +860,6 @@
     {
      "titulo": "EMEB Pequenos Brilhantes realiza terceiro dia de formaturas da Fase 5",
      "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-terceiro-dia-de-formaturas-da-fase-5"
-    },
-    {
-     "titulo": "EMEB Pequenos Brilhantes realiza segundo dia de formaturas da Fase 5",
-     "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-segundo-dia-de-formaturas-da-fase-5"
     }
    ]
   },
@@ -1277,7 +1277,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Sul e Sudeste concentram data centers no país, mostra pesquisa Estruturas estão em áreas com melhor internet, abastecimento hídrico e elétrico. Dados sinalizam a importância do planejamento para a instalação de novas estruturas do tipo.",
+     "titulo": "Brenda Freitas e Cristian Ribera levam Prêmio Brasil Paralímpico 2026 Bicampeã mundial de judô na categoria dos 70kg da classe J1, a carioca Brenda Freitas recebeu o troféu das mãos de José Antônio Freire, presidente do CPB. Outros 36 prêmios foram entregues a atletas, treinadores e instituições que mais se destacaram na temporada.",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brenda-freitas-e-cristian-ribera-levam-premio-brasil-paralimpico-2026"
+    },
+    {
+     "titulo": "Morre primeira pessoa intoxicada por fumaça de queimadas em Santarém",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/morre-primeira-pessoa-intoxicada-por-fumaca-de-queimadas-em-santarem"
+    },
+    {
+     "titulo": "Sul e Sudeste concentram data centers no país, mostra pesquisa",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa"
     },
     {
@@ -1323,14 +1331,6 @@
     {
      "titulo": "Rio: PF deflagra operação contra esquema de liberação ilegal de fuzis",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-pf-deflagra-operacao-contra-esquema-de-liberacao-ilegal-de-fuzis"
-    },
-    {
-     "titulo": "Natal Alvorada: palácio terá agenda musical gratuita aberta ao público",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-alvorada-palacio-tera-agenda-musical-gratuita-aberta-ao-publico"
-    },
-    {
-     "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano"
     }
    ]
   }
