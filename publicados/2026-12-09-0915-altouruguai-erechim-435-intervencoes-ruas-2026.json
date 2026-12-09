@@ -13,7 +13,14 @@
   "foto_credito": "Comunicação PME",
   "licenca_verificada": false,
   "criado_em": "2026-12-09T07:03:34-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-09T09:15:00-03:00",
-  "aprovado_em": "2026-12-09T07:08:37-03:00"
+  "aprovado_em": "2026-12-09T07:08:37-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18071105291531829",
+      "link": "https://www.instagram.com/p/Dguid9fjO4P/"
+    }
+  },
+  "movido_em": "2026-12-09T12:05:41.608405+00:00"
 }
