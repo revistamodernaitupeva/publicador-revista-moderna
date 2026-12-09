@@ -13,12 +13,27 @@
   "foto_credito": "Divulgação/Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-09T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Itupeva tem queda de 98,8% nos casos de dengue em 2026 e reforça a vacinação de 10 a 14 anos",
     "texto": "Itupeva registra sete casos confirmados de dengue em 2026, sem óbitos pela doença. No mesmo período de 2025, o município contabilizava 582 casos confirmados. A queda, de cerca de 98,8%, é atribuída pela Prefeitura às ações de combate ao Aedes aegypti, como os mutirões semanais pelos bairros.\n\nA Secretaria de Saúde e a Unidade de Vigilância de Zoonoses intensificaram as ações em novembro, durante a Semana de Intensificação das Ações de Controle do Aedes aegypti, com atividades educativas, visitas casa a casa e ações em unidades de saúde e escolas. Já foram visitados 3.577 imóveis, e a cidade conta com 38 ovitrampas, armadilhas usadas para monitorar o mosquito.\n\nApesar do bom resultado, a cobertura da vacina contra a dengue entre crianças e adolescentes de 10 a 14 anos ainda é baixa: 21,36% receberam a primeira dose e 5,46%, a segunda. O esquema é de duas doses, com intervalo de três meses, e as famílias devem procurar uma unidade básica de saúde.\n\nCom a proximidade do verão, a orientação é reservar pelo menos dez minutos por semana para vistoriar a casa e o quintal: manter caixas-d’água tampadas, limpar calhas, colocar areia nos pratos de vasos e guardar garrafas com a boca para baixo.\n\nFonte: Tribuna de Jundiaí, com informações da Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-09-1230-dengue-queda-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18109855517571819",
+      "link": "https://www.instagram.com/p/Dgu4y5iF9xo/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1811990267598070"
+    },
+    "site": {
+      "id": 12123,
+      "link": "https://arevistamoderna.com.br/itupeva-tem-queda-de-988-nos-casos-de-dengue-em-2026-e-reforca-a-vacinacao-de-10-a-14-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T15:20:53.398821+00:00"
 }
