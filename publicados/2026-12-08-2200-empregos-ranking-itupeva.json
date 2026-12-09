@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-08T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva está entre as 30 cidades de São Paulo que mais geraram empregos no último ano",
     "texto": "Itupeva está entre os 30 municípios paulistas que mais geraram empregos com carteira assinada nos últimos 12 meses. O levantamento da Fundação Seade, com base no Caged, do Ministério do Trabalho e Emprego, coloca a cidade na 26ª posição do ranking estadual, com saldo positivo de 1.361 vagas formais.\n\nEm setembro de 2026, o saldo foi de 231 novos postos, o que garantiu o 22º lugar entre os municípios paulistas, à frente de cidades maiores como Sorocaba (214) e Santos (224). No acumulado de janeiro a setembro, foram 1.740 vagas formais, 33ª posição no estado.\n\nNo ranking de 12 meses, Itupeva é a melhor colocada da Região Metropolitana de Jundiaí. Cabreúva aparece na 30ª posição, com 1.046 vagas, e Várzea Paulista na 37ª, com 915.\n\nSegundo a Prefeitura, a cidade mantém ações como o Feirão do Emprego, que teve a segunda edição em setembro no Parque da Cidade, e o Portal do Emprego, plataforma digital onde o trabalhador cadastra currículo e se candidata a vagas.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-08-2200-empregos-ranking-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18185579749427750",
+      "link": "https://www.instagram.com/p/DgtVQmMFwba/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1811160787681018"
+    },
+    "site": {
+      "id": 12104,
+      "link": "https://arevistamoderna.com.br/itupeva-esta-entre-as-30-cidades-de-sao-paulo-que-mais-geraram-empregos-no-ultimo-ano/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T00:51:17.779323+00:00"
 }
