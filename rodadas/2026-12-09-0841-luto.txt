@@ -1,0 +1,4 @@
+Rodada luto 2026-12-09 08:41
+Fontes: listas_itupeva.json ok (gerado 08:42 BRT; TL, J2, J, TI, T, JJ, LV ok; P e CB com HTTP 403). Ultima lista TL: 7/12 (ja tratada); a de 8/12 ainda nao publicada (WebFetch da URL nao autorizado). WebSearch (Velorio Municipal, nota de pesar Itupeva, Cabreuva, Louveira, falecimento Itupeva): so itens antigos.
+Achadas novas: nenhuma. Enfileirado/rascunhado: nada. Imagem de luto: nao usada.
+Descartes: motorista morto em Cabreuva (JJ, sem comunicado oficial), atropelamentos de outubro, Luciana Feres (fora da regiao), listas de dias anteriores.
