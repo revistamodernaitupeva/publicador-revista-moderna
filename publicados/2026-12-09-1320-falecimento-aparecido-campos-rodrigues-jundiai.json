@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T13:20:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Aparecido Campos Rodrigues, de 71 anos",
     "texto": "Aparecido Campos Rodrigues, de 71 anos, casado, morador do bairro Jardim Novo Horizonte, em Jundiaí, faleceu no dia 7 de dezembro e foi sepultado no dia 8, no cemitério municipal de Cajamar.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-09-1320-falecimento-aparecido-campos-rodrigues-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18159939838552733",
+      "link": "https://www.instagram.com/p/Dgu-g6oHUND/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812042687592828"
+    },
+    "site": {
+      "id": 12134,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-aparecido-campos-rodrigues-de-71-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T16:10:56.945625+00:00"
 }
