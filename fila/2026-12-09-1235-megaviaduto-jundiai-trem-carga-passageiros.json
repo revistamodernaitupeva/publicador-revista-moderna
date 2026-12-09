@@ -1,0 +1,28 @@
+{
+  "tipo": "feed",
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "status": "aprovado",
+  "aprovacao": "aprovado pelo usuario",
+  "horario": "2026-12-09T12:35:00-03:00",
+  "legenda": "Siga: @arevistamoderna\n\n🚆 Megaviaduto em Jundiaí vai separar trens de carga e de passageiros\n\nA TIC Trens já monta em Jundiaí uma estrutura de 685 metros de extensão e até 12 metros de altura. Ela vai colocar os trens de carga acima dos trilhos de passageiros, com duas vias exclusivas embaixo para as pessoas. A obra começou em agosto e é conhecida como \"Salto do Carneiro\".\n\nSão 23 pontos de apoio, 46 pilares e cerca de 500 estacas de fundação, e metade das estacas já foi cravada. O viaduto faz parte do Trem Intercidades (TIC) Eixo Norte, com investimento de R$ 14,2 bilhões em 30 anos de concessão.\n\n🛤️ O Trem Intermetropolitano (TIM) está previsto para 2029 e vai ligar Jundiaí, Louveira, Vinhedo, Valinhos e Campinas. O Trem Intercidades (TIC), de média velocidade e até 140 km/h, está previsto para 2031.\n\nVocê usaria o trem para ir a Campinas? 🤔\n\n#Jundiaí #TremIntercidades #TIM #Mobilidade #RevistaModerna\n\nImagem ilustrativa\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
+  "fonte": "Tribuna de Jundiaí",
+  "foto_credito": "Imagem ilustrativa (Tribuna de Jundiaí)",
+  "imagens": [
+    "2026-12-09-1235-megaviaduto-jundiai-trem-carga-passageiros.jpg"
+  ],
+  "licenca_verificada": false,
+  "site": {
+    "titulo": "Megaviaduto em Jundiaí vai separar trens de carga e de passageiros",
+    "texto": "A TIC Trens já monta em Jundiaí uma estrutura de 685 metros de extensão e até 12 metros de altura. Ela vai colocar os trens de carga acima dos trilhos de passageiros, com duas vias exclusivas embaixo para as pessoas. A obra começou em agosto e é conhecida como \"Salto do Carneiro\".\n\nSão 23 pontos de apoio, 46 pilares e cerca de 500 estacas de fundação, e metade das estacas já foi cravada. O viaduto faz parte do Trem Intercidades (TIC) Eixo Norte, com investimento de R$ 14,2 bilhões em 30 anos de concessão.\n\nO Trem Intermetropolitano (TIM) está previsto para 2029 e vai ligar Jundiaí, Louveira, Vinhedo, Valinhos e Campinas. O Trem Intercidades (TIC), de média velocidade e até 140 km/h, está previsto para 2031.\n\nImagem ilustrativa\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-09-1235-megaviaduto-jundiai-trem-carga-passageiros-site.jpg",
+    "status": "publish",
+    "tags": [
+      "Jundiaí",
+      "Mobilidade"
+    ]
+  }
+}
