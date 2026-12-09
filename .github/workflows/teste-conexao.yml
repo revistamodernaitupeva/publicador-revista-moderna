@@ -4,6 +4,8 @@ jobs:
   teste:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Consultar a Meta
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
@@ -44,4 +46,13 @@ jobs:
               print("PAGINAS ATRIBUIDAS:", json.dumps(ap, ensure_ascii=False, indent=2))
               print("IG ATRIBUIDOS:", json.dumps(get("me/assigned_instagram_accounts", fields="id,username"), ensure_ascii=False, indent=2))
               print("IG CONTAS:", json.dumps(get("me/instagram_accounts", fields="id,username"), ensure_ascii=False, indent=2))
+          print("=== CONTAS DO config.json ===")
+          cfg = json.load(open("config.json", encoding="utf-8"))
+          for nome, c in cfg.get("contas", {}).items():
+              T = os.environ.get(c.get("token_env") or "META_TOKEN", "")
+              if not T or not c.get("instagram_id"):
+                  print(nome, ": sem chave ou sem instagram_id"); continue
+              ig = c["instagram_id"]
+              print(nome, "IG:", json.dumps(get(ig, fields="id,username"), ensure_ascii=False))
+              print(nome, "LIMITE:", json.dumps(get(f"{ig}/content_publishing_limit", fields="quota_usage,config"), ensure_ascii=False))
           PY
