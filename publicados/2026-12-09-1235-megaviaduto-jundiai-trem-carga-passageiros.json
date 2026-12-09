@@ -5,7 +5,7 @@
     "facebook",
     "site"
   ],
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "horario": "2026-12-09T12:35:00-03:00",
   "legenda": "Siga: @arevistamoderna\n\n🚆 Megaviaduto em Jundiaí vai separar trens de carga e de passageiros\n\nA TIC Trens já monta em Jundiaí uma estrutura de 685 metros de extensão e até 12 metros de altura. Ela vai colocar os trens de carga acima dos trilhos de passageiros, com duas vias exclusivas embaixo para as pessoas. A obra começou em agosto e é conhecida como \"Salto do Carneiro\".\n\nSão 23 pontos de apoio, 46 pilares e cerca de 500 estacas de fundação, e metade das estacas já foi cravada. O viaduto faz parte do Trem Intercidades (TIC) Eixo Norte, com investimento de R$ 14,2 bilhões em 30 anos de concessão.\n\n🛤️ O Trem Intermetropolitano (TIM) está previsto para 2029 e vai ligar Jundiaí, Louveira, Vinhedo, Valinhos e Campinas. O Trem Intercidades (TIC), de média velocidade e até 140 km/h, está previsto para 2031.\n\nVocê usaria o trem para ir a Campinas? 🤔\n\n#Jundiaí #TremIntercidades #TIM #Mobilidade #RevistaModerna\n\nImagem ilustrativa\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
@@ -24,5 +24,20 @@
       "Jundiaí",
       "Mobilidade"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18353891299255561",
+      "link": "https://www.instagram.com/p/Dgu5W0tD1LU/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1811996184264145"
+    },
+    "site": {
+      "id": 12125,
+      "link": "https://arevistamoderna.com.br/megaviaduto-em-jundiai-vai-separar-trens-de-carga-e-de-passageiros/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T15:26:01.479084+00:00"
 }
