@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-09T17:42:15.935626+00:00",
+ "gerado_em": "2026-12-09T19:33:10.641985+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-09T16:00:17",
+     "titulo": "Setor tecnológico de Jundiaí é reconhecido pelo Governo do Estado de São Paulo",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/setor-tecnologico-de-jundiai-e-reconhecido-pelo-governo-do-estado-de-sao-paulo/"
+    },
+    {
+     "data": "2026-12-09T15:24:00",
+     "titulo": "Procon de Jundiaí orienta consumidores sobre compras e cuidados financeiros neste fim de ano",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/procon-de-jundiai-orienta-consumidores-sobre-compras-e-cuidados-financeiros-neste-fim-de-ano/"
+    },
     {
      "data": "2026-12-09T12:17:00",
      "titulo": "Galpão Criativo fortalece pequenos negócios com preparação para a Festa da Uva 2027",
@@ -194,16 +204,6 @@
      "data": "2026-12-03T17:05:00",
      "titulo": "Mpox: Jundiaí reforça vigilância e orienta população sobre sintomas e prevenção",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/mpox-jundiai-reforca-vigilancia-e-orienta-populacao-sobre-sintomas-e-prevencao/"
-    },
-    {
-     "data": "2026-12-03T12:05:00",
-     "titulo": "Escola da Gente: projeto Ecotransforma da EMEB Deputado Ranieri Mazzili fortalece protagonismo infantil e cidadania",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/escola-da-gente-projeto-ecotransforma-da-emeb-deputado-ranieri-mazzili-fortalece-protagonismo-infantil-e-cidadania/"
-    },
-    {
-     "data": "2026-12-03T11:04:00",
-     "titulo": "Logística Reversa do campo recolhe mais de 5 toneladas de defensivos agrícolas de produtores da região de Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/logistica-reversa-do-campo-recolhe-mais-de-5-toneladas-de-defensivos-agricolas-de-produtores-da-regiao-de-jundiai/"
     }
    ]
   },
@@ -633,40 +633,48 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "CERCADO NO BAIRRO Ladrão de carga condenado é preso pela Força Tática em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024206/policia/2026/12/ladrao-de-carga-condenado-e-preso-pela-forca-tatica-em-jundiai"
-    },
-    {
-     "titulo": "EM JUNDIAÍ Motoboy some com celular da cliente e está sendo investigado",
-     "url": "https://sampi.net.br/jundiai/noticias/3024215/policia/2026/12/motoboy-some-com-celular-da-cliente-e-esta-sendo-investigado"
-    },
-    {
-     "titulo": "PRESERVAÇÃO Serra do Japi ganha destaque em Conferência da ONU sobre água",
-     "url": "https://sampi.net.br/jundiai/noticias/3024219/jundiai/2026/12/serra-do-japi-ganha-destaque-em-conferencia-da-onu-sobre-agua"
-    },
-    {
-     "titulo": "ONG Espaço Maxi Comunidade recebe trabalhos d'O Valor de Uma Vida",
-     "url": "https://sampi.net.br/jundiai/noticias/3024225/jundiai/2026/12/espaco-maxi-comunidade-recebe-trabalhos-do-valor-de-uma-vida"
-    },
-    {
-     "titulo": "VEJA O VÍDEO Mulher é presa após agredir profissionais de saúde na UPA",
-     "url": "https://sampi.net.br/jundiai/noticias/3024165/regiao/2026/12/mulher-e-presa-apos-agredir-profissionais-de-saude-na-upa"
-    },
-    {
-     "titulo": "EDUCAÇÃO Parceria capacita jovens em programação e robótica aérea",
-     "url": "https://sampi.net.br/jundiai/noticias/3024220/jundiai/2026/12/parceria-capacita-jovens-em-programacao-e-robotica-aerea"
+     "titulo": "EM ITAPEVI Caminhão perde o controle e bate contra talude na Castello Branco",
+     "url": "https://sampi.net.br/jundiai/noticias/3024247/regiao/2026/12/caminhao-perde-o-controle-e-bate-contra-talude-na-castello-branco"
     },
     {
      "titulo": "EM JUNDIAÍ Homem perde R$ 8 mil em golpe do falso crédito e falso advogado",
      "url": "https://sampi.net.br/jundiai/noticias/3024134/policia/2026/12/homem-perde-r-8-mil-em-golpe-do-falso-credito-e-falso-advogado"
     },
     {
+     "titulo": "VEJA O VÍDEO Mulher é presa após agredir profissionais de saúde na UPA",
+     "url": "https://sampi.net.br/jundiai/noticias/3024165/regiao/2026/12/mulher-e-presa-apos-agredir-profissionais-de-saude-na-upa"
+    },
+    {
      "titulo": "EM JUNDIAÍ Com histórico, homem é preso de novo por violência doméstica",
      "url": "https://sampi.net.br/jundiai/noticias/3024122/policia/2026/12/com-historico-homem-e-preso-de-novo-por-violencia-domestica"
     },
     {
-     "titulo": "MORADIA Tamoio registra novas ocupações e preocupa autoridades",
-     "url": "https://sampi.net.br/jundiai/noticias/3024018/jundiai/2026/12/tamoio-registra-novas-ocupacoes-e-preocupa-autoridades"
+     "titulo": "PLACAR: 2 X 1 Palmeiras vence Toluca e avança na Copa Intercontinental",
+     "url": "https://sampi.net.br/jundiai/noticias/3024252/esporte/2026/12/palmeiras-vence-toluca-e-avanca-na-copa-intercontinental"
+    },
+    {
+     "titulo": "CAUSA NATUARAL! Caminhoneiro veio a óbito por infarte e edema agudo de pulmão",
+     "url": "https://sampi.net.br/jundiai/noticias/3024255/policia/2026/12/caminhoneiro-veio-a-obito-por-infarte-e-edema-agudo-de-pulmao"
+    },
+    {
+     "titulo": "NESTA QUARTA-FEIRA Natal Iluminado 2026 tem Orquestra D'Alba e Virada Inclusiva",
+     "url": "https://sampi.net.br/jundiai/noticias/3024257/regiao/2026/12/natal-iluminado-2026-tem-orquestra-dalba-e-virada-inclusiva-"
+    },
+    {
+     "titulo": "EXPOSIÇÃO E VENDA Ong 'Valor de uma Vida' estará no Maxi Shopping",
+     "url": "https://sampi.net.br/jundiai/noticias/3024240/cultura/2026/12/ong-valor-de-uma-vida-estara-no-maxi-shopping-"
+    },
+    {
+     "titulo": "EXPANSÃO URBANA Jundiaí prorroga suspensão de aprovações para novos projetos",
+     "url": "https://sampi.net.br/jundiai/noticias/3024238/politica/2026/12/jundiai-prorroga-suspensao-de-aprovacoes-para-novos-projetos-"
+    },
+    {
+     "titulo": "EDUCAÇÃO Parceria capacita jovens em programação e robótica aérea",
+     "url": "https://sampi.net.br/jundiai/noticias/3024220/jundiai/2026/12/parceria-capacita-jovens-em-programacao-e-robotica-aerea"
+    },
+    {
+     "titulo": "PRESERVAÇÃO Serra do Japi ganha destaque em Conferência da ONU sobre água",
+     "url": "https://sampi.net.br/jundiai/noticias/3024219/jundiai/2026/12/serra-do-japi-ganha-destaque-em-conferencia-da-onu-sobre-agua"
     },
     {
      "titulo": "EM JUNDIAÍ Trilha de Formação: conselheiros municipais recebem capacitação",
@@ -689,40 +697,32 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024147/jundiai/2026/12/proempi-alerta-para-seguranca-juridica-e-risco-de-informalidade"
     },
     {
-     "titulo": "SELIC 'Adeus, juro velho, feliz juro novo?', pergunta o Ciesp",
-     "url": "https://sampi.net.br/jundiai/noticias/3024139/jundiai/2026/12/adeus-juro-velho-feliz-juro-novo-pergunta-o-ciesp"
-    },
-    {
-     "titulo": "SERVIÇO PÚBLICO 156 de Jundiaí conclui 107 mil demandas neste ano",
-     "url": "https://sampi.net.br/jundiai/noticias/3024016/jundiai/2026/12/156-de-jundiai-conclui-107-mil-demandas-neste-ano"
-    },
-    {
      "titulo": "MATRIMÔNIO Casamentos crescem e são tardios, enquanto divórcios recuam",
      "url": "https://sampi.net.br/jundiai/noticias/3024196/brasil-e-mundo/2026/12/casamentos-crescem-e-sao-tardios-enquanto-divorcios-recuam"
     },
     {
-     "titulo": "MENINOS SÃO MAIORIA Nascimentos crescem no Brasil em 2025 após 6 anos de queda",
-     "url": "https://sampi.net.br/jundiai/noticias/3024194/brasil-e-mundo/2026/12/nascimentos-crescem-no-brasil-em-2025-apos-6-anos-de-queda"
-    },
-    {
-     "titulo": "'ALÉM DAS GRADES' Professores brasileiros disputam o 'Nobel da Educação' em 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3024166/brasil-e-mundo/2026/12/professores-brasileiros-disputam-o-nobel-da-educacao-em-2027"
+     "titulo": "POR DINHEIRO Filho mata a mãe, esconde corpo em casa e se passa por ela",
+     "url": "https://sampi.net.br/jundiai/noticias/3024203/brasil-e-mundo/2026/12/filho-mata-a-mae-esconde-corpo-em-casa-e-se-passa-por-ela"
     },
     {
      "titulo": "REJEIÇÃO AMOROSA Funcionária mata técnica de enfermagem em hospital e morre também",
      "url": "https://sampi.net.br/jundiai/noticias/3024160/brasil-e-mundo/2026/12/funcionaria-mata-tecnica-de-enfermagem-em-hospital-e-morre-tambem"
     },
     {
+     "titulo": "ALVO DE CASSAÇÃO Preso na Lava-Jato, prefeito é executado em frente a escola",
+     "url": "https://sampi.net.br/jundiai/noticias/3024155/brasil-e-mundo/2026/12/preso-na-lavajato-prefeito-e-executado-em-frente-a-escola"
+    },
+    {
      "titulo": "REVOLTANTE INSS recorre contra pensão de R$1.621 a órfãos de mãe queimada",
      "url": "https://sampi.net.br/jundiai/noticias/3024088/brasil-e-mundo/2026/12/inss-recorre-contra-pensao-de-r1621-a-orfaos-de-mae-queimada"
     },
     {
-     "titulo": "DE ONDE VEIO O TIRO? Aluno é baleado durante aula em Academia de Polícia",
-     "url": "https://sampi.net.br/jundiai/noticias/3024081/brasil-e-mundo/2026/12/aluno-e-baleado-durante-aula-em-academia-de-policia"
+     "titulo": "AOS 50 ANOS Morre Luciana Feres, ex-executiva da Coca-Cola e Danone",
+     "url": "https://sampi.net.br/jundiai/noticias/3024074/brasil-e-mundo/2026/12/morre-luciana-feres-exexecutiva-da-cocacola-e-danone"
     },
     {
-     "titulo": "LOTERIA Mega-Sena acumula para R$ 7 milhões; confira números sorteados",
-     "url": "https://sampi.net.br/jundiai/noticias/3024100/brasil-e-mundo/2026/12/megasena-acumula-para-r-7-milhoes-confira-numeros-sorteados"
+     "titulo": "PEC APROVADA O que muda com maioridade penal reduzida para 16 anos?",
+     "url": "https://sampi.net.br/jundiai/noticias/3024066/brasil-e-mundo/2026/12/o-que-muda-com-maioridade-penal-reduzida-para-16-anos"
     },
     {
      "titulo": "Messias Mercadante Castro Retrato da economia no final de 2026",
@@ -818,7 +818,7 @@
      "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
     },
     {
-     "titulo": "",
+     "titulo": "Programação - Fim de Ano Especial 2026",
      "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
     },
     {
@@ -828,6 +828,10 @@
     {
      "titulo": "",
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Prefeitura interdita ponte da Vila Pasti para obra de manutenção",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-interdita-ponte-da-vila-pasti-para-obra-de-manutencao"
     },
     {
      "titulo": "Trenzinho de Natal terá programação especial em Louveira",
@@ -852,14 +856,6 @@
     {
      "titulo": "EMEB Herdeiros do Futuro realiza formatura dos alunos da Fase 5",
      "url": "https://louveira.sp.gov.br/conteudo/emeb-herdeiros-do-futuro-realiza-formatura-dos-alunos-da-fase-5"
-    },
-    {
-     "titulo": "EMEB Pequenos Brilhantes realiza primeiro dia de formaturas da Fase 5",
-     "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-primeiro-dia-de-formaturas-da-fase-5"
-    },
-    {
-     "titulo": "EMEB Pequenos Brilhantes realiza terceiro dia de formaturas da Fase 5",
-     "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-terceiro-dia-de-formaturas-da-fase-5"
     }
    ]
   },
@@ -1277,7 +1273,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Brenda Freitas e Cristian Ribera levam Prêmio Brasil Paralímpico 2026 Bicampeã mundial de judô na categoria dos 70kg da classe J1, a carioca Brenda Freitas recebeu o troféu das mãos de José Antônio Freire, presidente do CPB. Outros 36 prêmios foram entregues a atletas, treinadores e instituições que mais se destacaram na temporada.",
+     "titulo": "Panorama Coisa de Cinema exibe longa sobre povo kariri-xocó no DF Obra etnográfica retrata a resistência cultural e territorial dos indígenas kariri-xocó, em Alagoas, e concorre na Competição Nacional do festival.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/panorama-coisa-de-cinema-exibe-longa-sobre-povo-kariri-xoco-no-df"
+    },
+    {
+     "titulo": "Pacto contra feminicídio reduz prazo de análise de medidas protetivas",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pacto-contra-feminicidio-reduz-prazo-de-analise-de-medidas-protetivas"
+    },
+    {
+     "titulo": "Governo criará grupo de trabalho sobre torcidas organizadas",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/governo-criara-grupo-de-trabalho-sobre-torcidas-organizadas"
+    },
+    {
+     "titulo": "Comissão do Senado aprova CBS de 10,5% para 2027",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027"
+    },
+    {
+     "titulo": "Estudo da UnB detecta alta concentração de mercúrio em onças-pintadas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-da-unb-detecta-alta-concentracao-de-merc%C3%BArio-em%20oncas-pintadas"
+    },
+    {
+     "titulo": "Brenda Freitas e Cristian Ribera levam Prêmio Brasil Paralímpico 2026",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brenda-freitas-e-cristian-ribera-levam-premio-brasil-paralimpico-2026"
     },
     {
@@ -1311,26 +1327,6 @@
     {
      "titulo": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal"
-    },
-    {
-     "titulo": "Poupança tem maior retirada em novembro desde 1995",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995"
-    },
-    {
-     "titulo": "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/dezembro-e-o-mes-preferido-do-brasileiro-para-se-casar-veja-o-ranking"
-    },
-    {
-     "titulo": "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/casamentos-entre-pessoas-do-mesmo-sexo-crescem-88-e-atingem-recorde"
-    },
-    {
-     "titulo": "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/numero-de-nascimentos-cresce-3-em-2025-primeira-alta-ap%C3%B3s-seis-anos"
-    },
-    {
-     "titulo": "Rio: PF deflagra operação contra esquema de liberação ilegal de fuzis",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-pf-deflagra-operacao-contra-esquema-de-liberacao-ilegal-de-fuzis"
     }
    ]
   }
