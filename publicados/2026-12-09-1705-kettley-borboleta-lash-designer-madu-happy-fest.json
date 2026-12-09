@@ -20,7 +20,7 @@
     "kettleyborboletabeauty"
   ],
   "horario": "2026-12-09T17:05:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Resiliência e reinvenção: Kettley Borboleta concilia seis anos na beleza com o negócio Madu Happy Fest",
@@ -30,5 +30,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18151368619574033",
+      "link": "https://www.instagram.com/p/DgvYTRzFeoX/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812272824236481"
+    },
+    "site": {
+      "id": 12157,
+      "link": "https://arevistamoderna.com.br/resiliencia-e-reinvencao-kettley-borboleta-concilia-seis-anos-na-beleza-com-o-negocio-madu-happy-fest/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T19:56:34.382732+00:00"
 }
