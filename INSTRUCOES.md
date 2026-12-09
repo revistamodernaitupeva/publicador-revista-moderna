@@ -85,7 +85,7 @@ O workflow **Buscar noticias** lê as fontes do Alto Uruguai direto do GitHub, s
 - Só acessa os domínios de `config.json` > `dominios_noticias`.
 
 ## Valinhos e Vinhedo (@revistamoderna.valinhosvinhedo)
-- Conta `"conta": "valinhosvinhedo"` em `config.json` → `contas` (só Instagram; chave no Secret `META_TOKEN_VALINHOSVINHEDO`). Enquanto `instagram_id` estiver vazio, o robô não publica nessa conta.
+- Conta `"conta": "valinhosvinhedo"` em `config.json` → `contas` (só Instagram; chave no Secret `META_TOKEN_VALINHOSVINHEDO`). Instagram ID 17841473757388386 (portfólio "Rev.Moderna Valinhos e Vinhedo"; Página do Facebook "Blogs").
 - Mesmo fluxo do Alto Uruguai: rascunho → dono responde "aprovado" → fila. Nunca direto na fila.
 - Busca: workflow "Buscar noticias" com `-f "inputs[grupo]=valinhosvinhedo"` → `noticias/listas_valinhosvinhedo.json` e `noticias/materias_valinhosvinhedo.json`.
   Fontes: FV Folha de Valinhos, PF Pé de Figo, PV Prefeitura de Valinhos, JV Jornal de Vinhedo, CV Canal Vinhedo (Canal Estado), PH Prefeitura de Vinhedo, EX Grupo Expresso News.
