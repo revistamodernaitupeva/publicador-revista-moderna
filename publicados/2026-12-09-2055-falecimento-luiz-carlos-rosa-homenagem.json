@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T20:55:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Homenagem a Luiz Carlos Rosa, de 82 anos",
@@ -23,5 +23,20 @@
     "tags": [
       "Homenagem"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18110517494574041",
+      "link": "https://www.instagram.com/p/Dgvym9TF_b3/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812452450885185"
+    },
+    "site": {
+      "id": 12165,
+      "link": "https://arevistamoderna.com.br/homenagem-a-luiz-carlos-rosa-de-82-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T23:46:15.742734+00:00"
 }
