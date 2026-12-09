@@ -18,7 +18,7 @@
     "tadeu_dibrito"
   ],
   "horario": "2026-12-08T22:20:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Conheça Tadeu Brito, o colecionador de tênis de Campinas",
     "texto": "Tadeu Brito tem 41 anos, é paulista e mora em Campinas. Apaixonado por esporte desde sempre, principalmente skate e basquete, começou sua coleção de tênis há 5 anos. Hoje ela já passa de 100 pares, sendo 85% Vans, dos clássicos aos mais raros, além de vestuário e acessórios.\n\n\"Não coleciono só tênis, coleciono história\", diz. Por isso, ele restaura em vez de jogar fora e usa cada par no dia a dia, no corre de 12 horas nos restaurantes em que atua, dentro da Unicamp, em Campinas.\n\nRecentemente, Tadeu iniciou também uma coleção de Nike Jordan, com destaque para o Luka 77. Para ele, só entra na coleção o par que tem história e faz sentido para ela.\n\n\"Colecionar não é acumular. É preservar, usar e compartilhar história através da cultura sneaker.\"\n\nFonte: Tadeu Brito | Texto de Revista Moderna",
@@ -27,5 +27,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18218521216366620",
+      "link": "https://www.instagram.com/p/DgtXiHamhS2/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1811178897679207"
+    },
+    "site": {
+      "id": 12108,
+      "link": "https://arevistamoderna.com.br/conheca-tadeu-brito-o-colecionador-de-tenis-de-campinas/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T01:11:18.055740+00:00"
 }
