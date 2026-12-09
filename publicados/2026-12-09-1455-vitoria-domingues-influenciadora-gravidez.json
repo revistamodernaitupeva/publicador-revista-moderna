@@ -19,7 +19,7 @@
     "vihd0mingues"
   ],
   "horario": "2026-12-09T14:55:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Vitória Domingues, 20 anos, transforma cinco anos de internet em comunidade e agora divide a gravidez",
@@ -29,5 +29,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18100533152655514",
+      "link": "https://www.instagram.com/p/DgvJc0fj9PL/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812147500915680"
+    },
+    "site": {
+      "id": 12150,
+      "link": "https://arevistamoderna.com.br/vitoria-domingues-20-anos-transforma-cinco-anos-de-internet-em-comunidade-e-agora-divide-a-gravidez/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T17:46:38.819741+00:00"
 }
