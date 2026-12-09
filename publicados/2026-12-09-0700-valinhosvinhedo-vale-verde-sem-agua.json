@@ -15,7 +15,14 @@
   "licenca_verificada": false,
   "criado_em": "2026-12-09T06:03:45-03:00",
   "horario": "2026-12-09T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-09T06:03:45-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "resultado": {
+    "instagram": {
+      "id": "18153440971560474",
+      "link": "https://www.instagram.com/p/DguTFm_CUol/"
+    }
+  },
+  "movido_em": "2026-12-09T09:51:18.202823+00:00"
 }

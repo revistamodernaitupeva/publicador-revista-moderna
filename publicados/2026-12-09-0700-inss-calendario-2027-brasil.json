@@ -13,12 +13,27 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "INSS divulga calendário de pagamentos de 2027; benefícios de janeiro começam a ser pagos em 25 de janeiro",
     "texto": "O Instituto Nacional do Seguro Social (INSS) divulgou na terça-feira (8) o calendário de pagamentos de aposentadorias, pensões e auxílios para 2027. Cerca de 35 milhões de beneficiários já podem conferir as datas.\n\nOs depósitos seguem a sequência dos anos anteriores, com um calendário para quem recebe um salário mínimo e outro para quem ganha mais. A data depende do número final do cartão do benefício, sem considerar o dígito verificador, que vem depois do traço.\n\nO benefício de janeiro será depositado de 25 de janeiro a 5 de fevereiro para quem recebe um salário mínimo. Os segurados com renda superior a esse valor recebem de 1º a 5 de fevereiro.\n\nO valor a receber pode ser consultado no aplicativo Meu INSS, no site meu.inss.gov.br ou pela central 135, de segunda a sábado, das 7h às 22h, informando o CPF e confirmando os dados cadastrais.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
     "imagem": "2026-12-09-0700-inss-calendario-2027-brasil-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18110276816526250",
+      "link": "https://www.instagram.com/p/DguTChkFYcA/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1811628477634249"
+    },
+    "site": {
+      "id": 12110,
+      "link": "https://arevistamoderna.com.br/inss-divulga-calendario-de-pagamentos-de-2027-beneficios-de-janeiro-comecam-a-ser-pagos-em-25-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T09:51:08.395868+00:00"
 }
