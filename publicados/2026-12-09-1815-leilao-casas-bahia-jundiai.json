@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T18:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Leilão on-line das Casas Bahia em Jundiaí tem móveis e eletrodomésticos com até 76% de desconto",
@@ -24,5 +24,20 @@
       "Jundiaí",
       "Economia"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18136153516686248",
+      "link": "https://www.instagram.com/p/DgvgRTPGPZp/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812338477563249"
+    },
+    "site": {
+      "id": 12161,
+      "link": "https://arevistamoderna.com.br/leilao-on-line-das-casas-bahia-em-jundiai-tem-moveis-e-eletrodomesticos-com-ate-76-de-desconto/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T21:06:02.036794+00:00"
 }
