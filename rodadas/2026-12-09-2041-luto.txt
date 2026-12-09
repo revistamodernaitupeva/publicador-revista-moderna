@@ -1,0 +1,2 @@
+Rodada luto 2026-12-09 20:41
+Limite diario atingido: 6 notas de falecimento ja existem hoje (5 publicadas 13:05-14:05 e 1 na fila 20:55; limite 3). Nenhuma busca feita, nada enfileirado ou rascunhado.
