@@ -1,10 +1,25 @@
 {
- "gerado_em": "2026-12-09T13:42:20.692957+00:00",
+ "gerado_em": "2026-12-09T15:08:01.799691+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-09T12:00:00",
+     "titulo": "Lembrete por WhatsApp reduz faltas e registra presença em 85% das consultas no NIS",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/lembrete-por-whatsapp-reduz-faltas-e-registra-presenca-em-85-das-consultas-no-nis/"
+    },
+    {
+     "data": "2026-12-09T11:46:12",
+     "titulo": "Cia. de Teatro de Jundiaí encerra temporada de 2026 com duas apresentações gratuitas no dia 12 de dezembro",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/cia-de-teatro-de-jundiai-encerra-temporada-de-2026-com-duas-apresentacoes-gratuitas-no-dia-12-de-dezembro/"
+    },
+    {
+     "data": "2026-12-09T11:00:56",
+     "titulo": "Parceria entre Escola de Gestão Pública, Assistência e Desenvolvimento Social e empresas capacita jovens em programação e robótica aérea",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/parceria-entre-escola-de-gestao-publica-assistencia-e-desenvolvimento-social-e-empresas-capacita-jovens-em-programacao-e-robotica-aerea/"
+    },
     {
      "data": "2026-12-09T09:36:00",
      "titulo": "Serra do Japi ganha destaque em evento da Conferência da ONU sobre água",
@@ -189,21 +204,6 @@
      "data": "2026-12-03T09:02:00",
      "titulo": "Trecho próximo ao Parque da Cidade e Mundo das Crianças será interditado para obras do TIC",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/trecho-proximo-ao-parque-da-cidade-e-mundo-das-criancas-sera-interditado-para-obras-do-tic/"
-    },
-    {
-     "data": "2026-12-03T08:34:00",
-     "titulo": "O fim de semana será de grandes torneios na piscina do Complexo Aquático do Bolão",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/03/o-fim-de-semana-sera-de-grandes-torneios-na-piscina-do-complexo-aquatico-do-bolao/"
-    },
-    {
-     "data": "2026-12-02T16:48:13",
-     "titulo": "Com programa Escola da Gente, Jundiaí conquista 1º lugar em alfabetização no Estado",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/com-programa-escola-da-gente-jundiai-conquista-1o-lugar-em-alfabetizacao-no-estado/"
-    },
-    {
-     "data": "2026-12-02T15:56:13",
-     "titulo": "Natal Encantado: abertura reúne famílias e resgata a tradição natalina no Centro de Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/natal-encantado-abertura-reune-familias-e-resgata-a-tradicao-natalina-no-centro-de-jundiai/"
     }
    ]
   },
@@ -416,6 +416,61 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-09T12:04:41",
+     "titulo": "Feira do Empreendedor terá edição especial de Natal em Jundiaí; confira os detalhes",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/feira-empreendedor-natal-jundiai/"
+    },
+    {
+     "data": "2026-12-09T12:00:48",
+     "titulo": "Natal sem Fome: jogo beneficente reúne amigos e arrecada alimentos em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/natal-sem-fome-jogo-beneficente-jundiai/"
+    },
+    {
+     "data": "2026-12-09T11:58:46",
+     "titulo": "São Paulo fecha contratação de Cícero Souza",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-cicero-souza/"
+    },
+    {
+     "data": "2026-12-09T11:15:27",
+     "titulo": "André formaliza pedido de rescisão com o Corinthians",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/andre-formaliza-pedido-de-rescisao-com-o-corinthians/"
+    },
+    {
+     "data": "2026-12-09T10:50:06",
+     "titulo": "Megaviaduto em Jundiaí vai separar linhas de carga e passageiros",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/megaviaduto-jundiai-separa-trens-carga-passageiros-tic-tim/"
+    },
+    {
+     "data": "2026-12-09T10:39:22",
+     "titulo": "Rafael Guanaes avança em negociação com o São Paulo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/rafael-guanaes-avanca-em-negociacao-com-o-sao-paulo/"
+    },
+    {
+     "data": "2026-12-09T10:03:56",
+     "titulo": "Curto-circuito na Linha 7-Rubi faz passageiros desembarcarem nos trilhos em SP",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/curto-circuito-linha-7-rubi/"
+    },
+    {
+     "data": "2026-12-09T09:53:05",
+     "titulo": "Palmeiras reencontra nomes conhecidos do futebol brasileiro",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-reencontra-nomes-conhecidos-do-futebol-brasileiro/"
+    },
+    {
+     "data": "2026-12-09T09:31:59",
+     "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves por falta de provas",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/supremo-espanha-confirma-absolvicao-daniel-alves-falta-de-provas/"
+    },
+    {
+     "data": "2026-12-09T09:29:31",
+     "titulo": "DAE Jundiaí destaca segurança hídrica e preservação da Serra do Japi em evento da ONU",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/dae-jundiai-seguranca-hidrica/"
+    },
+    {
+     "data": "2026-12-09T08:53:18",
+     "titulo": "Previsão do tempo em Jundiaí indica calor, chuva e possibilidade de granizo",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/alerta-tempestade-jundiai-9-dezembro/"
+    },
+    {
      "data": "2026-12-09T08:14:33",
      "titulo": "Palmeiras nunca ganhou 4 títulos na mesma temporada",
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-nunca-ganhou-4-titulos-na-mesma-temporada/"
@@ -511,6 +566,11 @@
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-tem-proposta-recusada-por-diretor-do-bragantino/"
     },
     {
+     "data": "2026-12-08T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (8)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-8-dez-26/"
+    },
+    {
      "data": "2026-12-08T17:59:36",
      "titulo": "Novo aplicativo, biometria facial e mudanças nas linhas: veja os planos para o transporte de Jundiaí em 2027",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-transporte-publico-aplicativo-biometria-mudancas-2027/"
@@ -554,66 +614,6 @@
      "data": "2026-12-08T16:10:49",
      "titulo": "Atriz de ‘A Última Fita’, que ganhará versão em longa-metragem com produtora de filmes indicados ao Oscar, estreia no teatro em Jundiaí",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/atriz-ultima-fita-estreia-teatro-jundiai-berco-heroi/"
-    },
-    {
-     "data": "2026-12-08T16:00:48",
-     "titulo": "Corinthians encaminha venda de André",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-encaminha-venda-de-andre/"
-    },
-    {
-     "data": "2026-12-08T15:34:50",
-     "titulo": "Férias em Jundiaí: Serra do Japi tem trilhas com cachoeiras, biodiversidade e visitas monitoradas",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/serra-do-japi-trilhas-visitas/"
-    },
-    {
-     "data": "2026-12-08T15:23:14",
-     "titulo": "Jundiaí amplia acesso à vacinação com ação especial no Maxi Shopping neste sábado (12)",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-vacinacao-maxi-shopping-sabado-12-dezembro/"
-    },
-    {
-     "data": "2026-12-08T15:01:08",
-     "titulo": "Novos condomínios de Jundiaí poderão ter de contribuir para construção de escolas, creches e UBSs",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/crescimento-urbano-jundiai/"
-    },
-    {
-     "data": "2026-12-08T14:55:16",
-     "titulo": "Corinthians procura diretor do Bragantino para estrutura do futebol",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-procura-diretor-do-bragantino-para-estrutura-do-futebol/"
-    },
-    {
-     "data": "2026-12-08T14:46:55",
-     "titulo": "Várzea Paulista recebe veículo utilitário do Fundo Social de São Paulo para fortalecer ações de assistência social",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/varzea-paulista-veiculo-fundo-social-assistencia/"
-    },
-    {
-     "data": "2026-12-08T14:25:07",
-     "titulo": "Quer mudar de profissão em 2027? SENAI Jundiaí oferece 36 opções de cursos para investir na carreira",
-     "url": "https://tribunadejundiai.com.br/educacao/quer-mudar-de-profissao-em-2027-senai-jundiai-oferece-36-opcoes-de-cursos-para-investir-na-carreira/"
-    },
-    {
-     "data": "2026-12-08T14:06:35",
-     "titulo": "Jundiaí recebe tradicional Coral nas Janelas entre os dias 8 e 11 de dezembro",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-recebe-tradicional-coral-nas-janelas-em-dezembro/"
-    },
-    {
-     "data": "2026-12-08T13:40:46",
-     "titulo": "Palmeiras não terá Piquerez para estreia no Intercontinental",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-nao-tera-piquerez-para-estreia-no-intercontinental/"
-    },
-    {
-     "data": "2026-12-08T13:19:20",
-     "titulo": "Super Estágios abre vagas para estudantes do ensino médio em Jundiaí e região; saiba mais",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-estagio-ensino-medio-jundiai-2/"
-    },
-    {
-     "data": "2026-12-08T12:32:25",
-     "titulo": "Escritor de Jundiaí, Guilherme Rueda lança segundo livro e apresenta exposição de poesias em quadros",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/guilherme-rueda-lanca-segundo-livro-em-jundiai/"
-    },
-    {
-     "data": "2026-12-08T12:23:11",
-     "titulo": "Corinthians vê Vasco intensificar negociações para contratar Kaio César",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-ve-vasco-intensificar-negociacoes-para-contratar-kaio-cesar/"
     }
    ]
   },
@@ -633,8 +633,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "FUNCIONÁRIAS Mulher é denunciada após agredir profissionais de saúde na UPA",
-     "url": "https://sampi.net.br/jundiai/noticias/3024165/regiao/2026/12/mulher-e-denunciada-apos-agredir-profissionais-de-saude-na-upa"
+     "titulo": "VEJA O VÍDEO Mulher é presa após agredir profissionais de saúde na UPA",
+     "url": "https://sampi.net.br/jundiai/noticias/3024165/regiao/2026/12/mulher-e-presa-apos-agredir-profissionais-de-saude-na-upa"
     },
     {
      "titulo": "EM JUNDIAÍ Com histórico, homem é preso de novo por violência doméstica",
@@ -653,8 +653,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024134/policia/2026/12/homem-perde-r-8-mil-em-golpe-do-falso-credito-e-falso-advogado"
     },
     {
-     "titulo": "EM JUNDIAÍ Guilherme Rueda lança segundo livro com sessão de autógrafos",
-     "url": "https://sampi.net.br/jundiai/noticias/3024159/jundiai/2026/12/guilherme-rueda-lanca-segundo-livro-com-sessao-de-autografos"
+     "titulo": "LITERATURA Guilherme Rueda lança segundo livro com sessão de autógrafos",
+     "url": "https://sampi.net.br/jundiai/noticias/3024159/cultura/2026/12/guilherme-rueda-lanca-segundo-livro-com-sessao-de-autografos"
     },
     {
      "titulo": "SELIC 'Adeus, juro velho, feliz juro novo?', pergunta o Ciesp",
@@ -667,6 +667,14 @@
     {
      "titulo": "TCESP Dimas Ramalho é eleito presidente do Tribunal de Contas de SP",
      "url": "https://sampi.net.br/jundiai/noticias/3024161/jundiai/2026/12/dimas-ramalho-e-eleito-presidente-do-tribunal-de-contas-de-sp"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Trilha de Formação: conselheiros municipais recebem capacitação",
+     "url": "https://sampi.net.br/jundiai/noticias/3024179/jundiai/2026/12/trilha-de-formacao-conselheiros-municipais-recebem-capacitacao"
+    },
+    {
+     "titulo": "NESTE ANO Educação de Jundiaí se destaca em prêmios estaduais e nacionais",
+     "url": "https://sampi.net.br/jundiai/noticias/3024176/jundiai/2026/12/educacao-de-jundiai-se-destaca-em-premios-estaduais-e-nacionais"
     },
     {
      "titulo": "DIAGNÓSTICO URBANO Proempi alerta para segurança jurídica e risco de informalidade",
@@ -685,16 +693,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024040/jundiai/2026/12/assistente-virtual-chega-ao-whatsapp-e-promete-atender-24-horas-"
     },
     {
-     "titulo": "2 OBRA EMERGENCIAL Após deslizamento, Geraldo Dias terá barreira de concreto",
+     "titulo": "1 OBRA EMERGENCIAL Após deslizamento, Geraldo Dias terá barreira de concreto",
      "url": "https://sampi.net.br/jundiai/noticias/3024026/jundiai/2026/12/apos-deslizamento-geraldo-dias-tera-barreira-de-concreto"
     },
     {
-     "titulo": "NO MAXI SHOPPING Nessa semana terão as últimas apresentações de Corais",
-     "url": "https://sampi.net.br/jundiai/noticias/3024010/jundiai/2026/12/nessa-semana-terao-as-ultimas-apresentacoes-de-corais-"
-    },
-    {
-     "titulo": "IMUNIZAÇÃO Jundiaí terá ação especial à vacinação no Maxi Shopping",
-     "url": "https://sampi.net.br/jundiai/noticias/3023987/jundiai/2026/12/jundiai-tera-acao-especial-a-vacinacao-no-maxi-shopping"
+     "titulo": "'ALÉM DAS GRADES' Professores brasileiros disputam o 'Nobel da Educação' em 2027",
+     "url": "https://sampi.net.br/jundiai/noticias/3024166/brasil-e-mundo/2026/12/professores-brasileiros-disputam-o-nobel-da-educacao-em-2027"
     },
     {
      "titulo": "REJEIÇÃO AMOROSA Funcionária mata técnica de enfermagem em hospital e morre também",
@@ -719,10 +723,6 @@
     {
      "titulo": "POLÍTICA Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
      "url": "https://sampi.net.br/jundiai/noticias/3024096/brasil-e-mundo/2026/12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
-    },
-    {
-     "titulo": "ENVOLVIMENTO Polícia investiga empresário chinês por ataque a mulheres",
-     "url": "https://sampi.net.br/jundiai/noticias/3024095/brasil-e-mundo/2026/12/policia-investiga-empresario-chines-por-ataque-a-mulheres"
     },
     {
      "titulo": "Messias Mercadante Castro Retrato da economia no final de 2026",
@@ -830,6 +830,10 @@
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
     },
     {
+     "titulo": "EMEB Pequenos Brilhantes realiza última cerimônia de formatura da Fase 5",
+     "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-ultima-cerimonia-de-formatura-da-fase-5"
+    },
+    {
      "titulo": "Duas escolas municipais de Louveira recebem certificação no Prêmio Excelência Educacional",
      "url": "https://louveira.sp.gov.br/conteudo/duas-escolas-municipais-de-louveira-recebem-certificacao-no-premio-excelencia-educacional"
     },
@@ -856,16 +860,17 @@
     {
      "titulo": "EMEB Pequenos Brilhantes realiza segundo dia de formaturas da Fase 5",
      "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-segundo-dia-de-formaturas-da-fase-5"
-    },
-    {
-     "titulo": "EMEBs Pica-Pau Amarelo e Paraíso do Saber realizam formatura conjunta da Fase 5",
-     "url": "https://louveira.sp.gov.br/conteudo/emebs-pica-pau-amarelo-e-paraiso-do-saber-realizam-formatura-conjunta-da-fase-5"
     }
    ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
    "itens": [
+    {
+     "data": "2026-12-08T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (8)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-8-dez-26/"
+    },
     {
      "data": "2026-12-07T18:00:00",
      "titulo": "Falecimentos em Jundiaí nesta segunda-feira (7)",
@@ -1060,11 +1065,6 @@
      "data": "2026-10-27T18:00:00",
      "titulo": "Falecimentos em Jundiaí nesta terça-feira (27)",
      "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-27-out-26/"
-    },
-    {
-     "data": "2026-10-26T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (26)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-26-out-26/"
     }
    ]
   },
@@ -1277,7 +1277,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking Pesquisa do IBGE revela também que o mês de maio foi o que teve mais nascimentos em 2025.",
+     "titulo": "GCM e PM são proibidas de usar spray contra população de rua em SP Decisão da Justiça paulista surge após agressão ao padre Julio Lancellotti por um agente da Guarda Civil Metropolitana.",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gcm-e-pm-sao-proibidas-de-usar-spray-contra-populacao-de-rua-em-sp"
+    },
+    {
+     "titulo": "Tempestade deixa mortos no Paraguai e capital sofre com apagões",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tempestade-deixa-mortos-no-paraguai-e-capital-sofre-com-apagoes"
+    },
+    {
+     "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/suprema-corte-espanhola-confirma-absolvicao-do-ex-jogador-daniel-alves"
+    },
+    {
+     "titulo": "Prefeito de Rio Bonito (RJ) é assassinado a tiros",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeito-de-rio-bonito-rj-e-assassinado-tiros"
+    },
+    {
+     "titulo": "“Medidas atingem andar de cima”, diz Boulos sobre ajuste fiscal",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/medidas-atingem-andar-de-cima-diz-boulos-sobre-ajuste-fiscal"
+    },
+    {
+     "titulo": "Poupança tem maior retirada em novembro desde 1995",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995"
+    },
+    {
+     "titulo": "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/dezembro-e-o-mes-preferido-do-brasileiro-para-se-casar-veja-o-ranking"
     },
     {
@@ -1307,30 +1331,6 @@
     {
      "titulo": "Mais de 500 celulares são recuperados em operação no Rio",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio"
-    },
-    {
-     "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
-    },
-    {
-     "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados"
-    },
-    {
-     "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal"
-    },
-    {
-     "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior"
-    },
-    {
-     "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio"
-    },
-    {
-     "titulo": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho"
     }
    ]
   }
