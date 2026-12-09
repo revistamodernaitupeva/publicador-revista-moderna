@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T09:42:19.892163+00:00",
+ "gerado_em": "2026-12-09T09:59:25.612594+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -669,6 +669,14 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023885/jundiai/2026/12/prefeitura-apresenta-seis-medidas-para-ordenar-o-desenvolvimento"
     },
     {
+     "titulo": "MORADIA Tamoio registra novas ocupações e preocupa autoridades",
+     "url": "https://sampi.net.br/jundiai/noticias/3024018/jundiai/2026/12/tamoio-registra-novas-ocupacoes-e-preocupa-autoridades"
+    },
+    {
+     "titulo": "SERVIÇO PÚBLICO Transporte e saúde seguem liderando as reclamações no 156",
+     "url": "https://sampi.net.br/jundiai/noticias/3024016/jundiai/2026/12/transporte-e-saude-seguem-liderando-as-reclamacoes-no-156-"
+    },
+    {
      "titulo": "TIC TRENS Construção de um viaduto de 685 metros de extensão em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3024045/jundiai/2026/12/construcao-de-um-viaduto-de-685-metros-de-extensao-em-jundiai"
     },
@@ -687,14 +695,6 @@
     {
      "titulo": "CONSUMO Endividamento dos paulistanos atinge maior nível em quatro anos",
      "url": "https://sampi.net.br/jundiai/noticias/3023939/jundiai/2026/12/endividamento-dos-paulistanos-atinge-maior-nivel-em-quatro-anos"
-    },
-    {
-     "titulo": "CLIMA Defesa Civil alerta para previsão de chuva em São Paulo",
-     "url": "https://sampi.net.br/jundiai/noticias/3023910/jundiai/2026/12/defesa-civil-alerta-para-previsao-de-chuva-em-sao-paulo"
-    },
-    {
-     "titulo": "ENDIVIDAMENTO Dívidas no teto deixam consumidor cauteloso neste Natal",
-     "url": "https://sampi.net.br/jundiai/noticias/3023915/jundiai/2026/12/dividas-no-teto-deixam-consumidor-cauteloso-neste-natal"
     },
     {
      "titulo": "LOTERIA Mega-Sena acumula para R$ 7 milhões; confira números sorteados",
@@ -1301,12 +1301,12 @@
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho"
     },
     {
-     "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal"
-    },
-    {
      "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo"
+    },
+    {
+     "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal"
     },
     {
      "titulo": "Palmeiras estreia nesta quarta na Copa Intercontinenal contra o Toluca",
