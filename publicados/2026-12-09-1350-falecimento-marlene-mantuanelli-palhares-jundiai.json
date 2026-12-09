@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-09T13:50:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Marlene Mantuanelli Palhares, de 67 anos",
     "texto": "Marlene Mantuanelli Palhares, de 67 anos, casada, moradora do bairro Vila Hortolândia, em Jundiaí, faleceu no dia 7 de dezembro e foi sepultada no dia 8, no cemitério municipal Nossa Senhora do Desterro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-09-1350-falecimento-marlene-mantuanelli-palhares-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18144631516633246",
+      "link": "https://www.instagram.com/p/DgvB-rml8ek/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812079547589142"
+    },
+    "site": {
+      "id": 12138,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-marlene-mantuanelli-palhares-de-67-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-09T16:41:16.641224+00:00"
 }
