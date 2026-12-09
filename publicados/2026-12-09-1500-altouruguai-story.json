@@ -11,7 +11,14 @@
   "horario": "2026-12-09T15:00:00-03:00",
   "origem": "2026-12-09-1300-altouruguai-fainors-encontro-corais-cultura-italiana-erechim.json",
   "titulo": "Encontro de corais da FAINORS reúne cerca de 400 pessoas na Catedral de Erechim para celebrar a cultura italiana",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-09T14:00:49.790716-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18161266387524433",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4048498379881511515"
+    }
+  },
+  "movido_em": "2026-12-09T17:50:47.244047+00:00"
 }
