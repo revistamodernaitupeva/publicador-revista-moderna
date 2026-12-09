@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-09T09:59:25.612594+00:00",
+ "gerado_em": "2026-12-09T11:42:25.959397+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-09T07:20:00",
+     "titulo": "Da alfabetização ao Ideb: Educação de Jundiaí coleciona prêmios estaduais e nacionais em 2026",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/da-alfabetizacao-ao-ideb-educacao-de-jundiai-coleciona-premios-estaduais-e-nacionais-em-2026/"
+    },
     {
      "data": "2026-12-08T17:22:00",
      "titulo": "Festival da Coxinha de Queijo e da Cerveja Artesanal movimenta o Parque da Uva neste fim de semana",
@@ -199,11 +204,6 @@
      "data": "2026-12-02T09:46:00",
      "titulo": "Entre sonhos e novos planos, famílias do Residencial Cravos se preparam para a conquista da casa própria",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/entre-sonhos-e-novos-planos-familias-do-residencial-cravos-se-preparam-para-a-conquista-da-casa-propria/"
-    },
-    {
-     "data": "2026-12-02T09:14:56",
-     "titulo": "Guarda Municipal, Secretaria de Esporte e Lazer e Liga de Futebol Amador alinham medidas de segurança para as finais do campeonato em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/02/guarda-municipal-secretaria-de-esporte-e-lazer-e-liga-de-futebol-amador-alinham-medidas-de-seguranca-para-as-finais-do-campeonato-em-jundiai/"
     }
    ]
   },
@@ -416,6 +416,51 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-09T08:14:33",
+     "titulo": "Palmeiras nunca ganhou 4 títulos na mesma temporada",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-nunca-ganhou-4-titulos-na-mesma-temporada/"
+    },
+    {
+     "data": "2026-12-09T08:00:00",
+     "titulo": "Aos 16 anos, ciclista do Time Jundiaí conquista espaço no ciclismo europeu",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/felipe-liston-ciclismo-espanha/"
+    },
+    {
+     "data": "2026-12-09T06:15:00",
+     "titulo": "Resultados das loterias de terça-feira (08/12/2026): Lotofácil tem ganhadores e Timemania acumula em R$ 34,5 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-08-12-2026/"
+    },
+    {
+     "data": "2026-12-09T06:15:00",
+     "titulo": "Resultado do Dia de Sorte 1367: prêmio volta a acumular e chega a R$ 300 mil",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1367/"
+    },
+    {
+     "data": "2026-12-09T06:15:00",
+     "titulo": "Resultado da Timemania 2478: sem ganhadores há quase seis meses, prêmio chega a R$ 34,5 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-timemania-concurso-2478/"
+    },
+    {
+     "data": "2026-12-09T06:15:00",
+     "titulo": "Resultado da Quina 7181: prêmio acumula pela oitava vez seguida e chega a R$ 7 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7181/"
+    },
+    {
+     "data": "2026-12-09T06:15:00",
+     "titulo": "Resultado da Lotofácil 3849: apostas de SP e GO ganham R$ 715 mil cada",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3849/"
+    },
+    {
+     "data": "2026-12-09T06:15:00",
+     "titulo": "Resultado da Mega-Sena 3096: prêmio volta a acumular após aposta levar R$ 128 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-mega-sena-concurso-3096/"
+    },
+    {
+     "data": "2026-12-09T06:00:00",
+     "titulo": "Palmeiras x Toluca vale taça? Entenda",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-toluca-vale-taca-entenda/"
+    },
+    {
      "data": "2026-12-09T04:30:00",
      "titulo": "Palmeiras x Toluca: Veja como assistir ao vivo",
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-toluca-veja-como-assistir-ao-vivo/"
@@ -569,51 +614,6 @@
      "data": "2026-12-08T12:23:11",
      "titulo": "Corinthians vê Vasco intensificar negociações para contratar Kaio César",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-ve-vasco-intensificar-negociacoes-para-contratar-kaio-cesar/"
-    },
-    {
-     "data": "2026-12-08T11:03:53",
-     "titulo": "C&A adota escala 5×2 em todas as lojas do Brasil e antecipa exigência legal",
-     "url": "https://tribunadejundiai.com.br/noticias/ca-adota-escala-5x2-em-todas-as-lojas-do-brasil-e-antecipa-exigencia-legal/"
-    },
-    {
-     "data": "2026-12-08T10:19:56",
-     "titulo": "Luciano Hang surpreende menina que viralizou ao cuidar da mãe após AVC e doa R$ 20 mil",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/luciano-hang-surpresa-natal-menina/"
-    },
-    {
-     "data": "2026-12-08T09:55:45",
-     "titulo": "Governo britânico barra menores de 16 em redes sociais e exige checagem de idade",
-     "url": "https://tribunadejundiai.com.br/noticias/governo-britanico-barra-menores-redes-sociais-checagem-idade/"
-    },
-    {
-     "data": "2026-12-08T09:45:07",
-     "titulo": "Senai de Jundiaí abre vagas para cursos gratuitos em 2027; veja como participar",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/senai-jundiai-cursos-gratuitos-2027/"
-    },
-    {
-     "data": "2026-12-08T08:46:24",
-     "titulo": "Palmeiras chega ao Catar e terá apenas um treino antes de enfrentar o Toluca",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-chega-ao-catar-e-tera-apenas-um-treino-antes-de-enfrentar-o-toluca/"
-    },
-    {
-     "data": "2026-12-08T08:44:24",
-     "titulo": "Jundiaí segue sob alerta de tempestade nesta terça-feira (8); veja a previsão até sábado",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/alerta-tempestade-jundiai-8-dezembro/"
-    },
-    {
-     "data": "2026-12-08T08:27:54",
-     "titulo": "Corinthians encaminha orçamento que prevê mais de R$ 300 milhões em vendas",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-encaminha-orcamento-que-preve-mais-de-r-300-milhoes-em-vendas/"
-    },
-    {
-     "data": "2026-12-08T08:03:21",
-     "titulo": "Corinthians tem déficit de quase R$ 400 milhões até outubro",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-tem-deficit-de-quase-r-400-milhoes-ate-outubro/"
-    },
-    {
-     "data": "2026-12-08T06:20:00",
-     "titulo": "Resultados das loterias de segunda-feira (07/12/2026): cinco apostas dividem mais de R$ 4 milhões",
-     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-07-12-2026/"
     }
    ]
   },
@@ -633,12 +633,24 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "3 OBRA EMERGENCIAL Após deslizamento, Geraldo Dias terá barreira de concreto",
-     "url": "https://sampi.net.br/jundiai/noticias/3024026/jundiai/2026/12/apos-deslizamento-geraldo-dias-tera-barreira-de-concreto"
+     "titulo": "EM JUNDIAÍ Homem perde R$ 8 mil em golpe do falso crédito e falso advogado",
+     "url": "https://sampi.net.br/jundiai/noticias/3024134/policia/2026/12/homem-perde-r-8-mil-em-golpe-do-falso-credito-e-falso-advogado"
     },
     {
-     "titulo": "ACIDENTE Idosa cai em poço de quatro metros e é resgatada em Campinas",
-     "url": "https://sampi.net.br/jundiai/noticias/3023989/policia/2026/12/idosa-cai-em-poco-de-quatro-metros-e-e-resgatada-em-campinas"
+     "titulo": "EM JUNDIAÍ Com histórico, homem é preso de novo por violência doméstica",
+     "url": "https://sampi.net.br/jundiai/noticias/3024122/policia/2026/12/com-historico-homem-e-preso-de-novo-por-violencia-domestica"
+    },
+    {
+     "titulo": "MORADIA Tamoio registra novas ocupações e preocupa autoridades",
+     "url": "https://sampi.net.br/jundiai/noticias/3024018/jundiai/2026/12/tamoio-registra-novas-ocupacoes-e-preocupa-autoridades"
+    },
+    {
+     "titulo": "SERVIÇO PÚBLICO Transporte e saúde seguem liderando as reclamações no 156",
+     "url": "https://sampi.net.br/jundiai/noticias/3024016/jundiai/2026/12/transporte-e-saude-seguem-liderando-as-reclamacoes-no-156-"
+    },
+    {
+     "titulo": "2 OBRA EMERGENCIAL Após deslizamento, Geraldo Dias terá barreira de concreto",
+     "url": "https://sampi.net.br/jundiai/noticias/3024026/jundiai/2026/12/apos-deslizamento-geraldo-dias-tera-barreira-de-concreto"
     },
     {
      "titulo": "IMUNIZAÇÃO Jundiaí terá ação especial à vacinação no Maxi Shopping",
@@ -649,32 +661,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024010/jundiai/2026/12/nessa-semana-terao-as-ultimas-apresentacoes-de-corais-"
     },
     {
-     "titulo": "APRESENTAÇÕES A magia do Natal chegou ao Parque Ibirapuera com árvore gigante",
-     "url": "https://sampi.net.br/jundiai/noticias/3024030/cultura/2026/12/a-magia-do-natal-chegou-ao-parque-ibirapuera-com-arvore-gigante"
-    },
-    {
-     "titulo": "FIM DO ANO Estação República recebe Mercado de Natal com diversas atrações",
-     "url": "https://sampi.net.br/jundiai/noticias/3023985/cultura/2026/12/estacao-republica-recebe-mercado-de-natal-com-diversas-atracoes"
-    },
-    {
-     "titulo": "REGIÃO DE CAMPINAS Fundo Social de SP reforça apoio a municípios da região",
-     "url": "https://sampi.net.br/jundiai/noticias/3024017/regiao/2026/12/fundo-social-de-sp-reforca-apoio-a-municipios-da-regiao-"
-    },
-    {
      "titulo": "EM CABREÚVA Motorista morre nas proximidades de empresa no bairro Jacaré",
      "url": "https://sampi.net.br/jundiai/noticias/3024037/policia/2026/12/motorista-morre-nas-proximidades-de-empresa-no-bairro-jacare"
     },
     {
-     "titulo": "CRESCIMENTO URBANO Prefeitura apresenta seis medidas para ordenar o desenvolvimento",
-     "url": "https://sampi.net.br/jundiai/noticias/3023885/jundiai/2026/12/prefeitura-apresenta-seis-medidas-para-ordenar-o-desenvolvimento"
+     "titulo": "ACIDENTE Idosa cai em poço de quatro metros e é resgatada em Campinas",
+     "url": "https://sampi.net.br/jundiai/noticias/3023989/policia/2026/12/idosa-cai-em-poco-de-quatro-metros-e-e-resgatada-em-campinas"
     },
     {
-     "titulo": "MORADIA Tamoio registra novas ocupações e preocupa autoridades",
-     "url": "https://sampi.net.br/jundiai/noticias/3024018/jundiai/2026/12/tamoio-registra-novas-ocupacoes-e-preocupa-autoridades"
-    },
-    {
-     "titulo": "SERVIÇO PÚBLICO Transporte e saúde seguem liderando as reclamações no 156",
-     "url": "https://sampi.net.br/jundiai/noticias/3024016/jundiai/2026/12/transporte-e-saude-seguem-liderando-as-reclamacoes-no-156-"
+     "titulo": "SELIC 'Adeus, juro velho, feliz juro novo?', pergunta o Ciesp",
+     "url": "https://sampi.net.br/jundiai/noticias/3024139/jundiai/2026/12/adeus-juro-velho-feliz-juro-novo-pergunta-o-ciesp"
     },
     {
      "titulo": "TIC TRENS Construção de um viaduto de 685 metros de extensão em Jundiaí",
@@ -697,6 +693,22 @@
      "url": "https://sampi.net.br/jundiai/noticias/3023939/jundiai/2026/12/endividamento-dos-paulistanos-atinge-maior-nivel-em-quatro-anos"
     },
     {
+     "titulo": "CLIMA Defesa Civil alerta para previsão de chuva em São Paulo",
+     "url": "https://sampi.net.br/jundiai/noticias/3023910/jundiai/2026/12/defesa-civil-alerta-para-previsao-de-chuva-em-sao-paulo"
+    },
+    {
+     "titulo": "DE ONDE VEIO O TIRO? Aluno é baleado durante aula em Academia de Polícia",
+     "url": "https://sampi.net.br/jundiai/noticias/3024081/brasil-e-mundo/2026/12/aluno-e-baleado-durante-aula-em-academia-de-policia"
+    },
+    {
+     "titulo": "AOS 50 ANOS Morre Luciana Feres, ex-executiva da Coca-Cola e Danone",
+     "url": "https://sampi.net.br/jundiai/noticias/3024074/brasil-e-mundo/2026/12/morre-luciana-feres-exexecutiva-da-cocacola-e-danone"
+    },
+    {
+     "titulo": "PEC APROVADA O que muda com maioridade penal reduzida para 16 anos?",
+     "url": "https://sampi.net.br/jundiai/noticias/3024066/brasil-e-mundo/2026/12/o-que-muda-com-maioridade-penal-reduzida-para-16-anos"
+    },
+    {
      "titulo": "LOTERIA Mega-Sena acumula para R$ 7 milhões; confira números sorteados",
      "url": "https://sampi.net.br/jundiai/noticias/3024100/brasil-e-mundo/2026/12/megasena-acumula-para-r-7-milhoes-confira-numeros-sorteados"
     },
@@ -711,18 +723,6 @@
     {
      "titulo": "POLÍTICA Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
      "url": "https://sampi.net.br/jundiai/noticias/3024096/brasil-e-mundo/2026/12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
-    },
-    {
-     "titulo": "ENVOLVIMENTO Polícia investiga empresário chinês por ataque a mulheres",
-     "url": "https://sampi.net.br/jundiai/noticias/3024095/brasil-e-mundo/2026/12/policia-investiga-empresario-chines-por-ataque-a-mulheres"
-    },
-    {
-     "titulo": "VIOLÊNCIA Médico, esposa e enteada são encontrados mortos em fazenda",
-     "url": "https://sampi.net.br/jundiai/noticias/3024073/brasil-e-mundo/2026/12/medico-esposa-e-enteada-sao-encontrados-mortos-em-fazenda"
-    },
-    {
-     "titulo": "TEMPO Chuva deixa cidades do interior de São Paulo tomadas pela água",
-     "url": "https://sampi.net.br/jundiai/noticias/3024080/brasil-e-mundo/2026/12/chuva-deixa-cidades-do-interior-de-sao-paulo-tomadas-pela-agua"
     },
     {
      "titulo": "Messias Mercadante Castro Retrato da economia no final de 2026",
@@ -1277,7 +1277,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs Projeto faz parte de medidas fiscais apresentadas pelo governo para aumentar receitas e cortar despesas",
+     "titulo": "Palácio da Alvorada recebe população com programação musical gratuita Projeto terá apresentações de artistas da região, corais e pequenas orquestras. Nos dias de apresentação, haverá transporte gratuito de hora em hora.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-recebe-populacao-com-programacao-musical-gratuita"
+    },
+    {
+     "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano"
+    },
+    {
+     "titulo": "Editais do concurso do Theatro Municipal do Rio devem sair em janeiro",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/editais-do-concurso-do-theatro-municipal-do-rio-devem-sair-em-janeiro"
+    },
+    {
+     "titulo": "Mais de 500 celulares são recuperados em operação no Rio",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio"
+    },
+    {
+     "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs"
     },
     {
@@ -1301,12 +1317,12 @@
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho"
     },
     {
-     "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo"
-    },
-    {
      "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal"
+    },
+    {
+     "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo"
     },
     {
      "titulo": "Palmeiras estreia nesta quarta na Copa Intercontinenal contra o Toluca",
@@ -1315,22 +1331,6 @@
     {
      "titulo": "Contraventor Vinícius Drumond é executado em shopping no Rio",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio"
-    },
-    {
-     "titulo": "INSS divulga calendário de pagamentos para 2027",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027"
-    },
-    {
-     "titulo": "Alemanha elege governo estadual de extrema-direita desde a 2ª Guerra",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/alemanha-elege-governo-estadual-de-extrema-direita-desde-2a-guerra"
-    },
-    {
-     "titulo": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para"
-    },
-    {
-     "titulo": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra"
     }
    ]
   }
