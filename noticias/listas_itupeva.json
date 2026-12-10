@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-10T13:42:33.761769+00:00",
+ "gerado_em": "2026-12-10T15:42:39.734424+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-10T11:44:00",
+     "titulo": "Com 22% das obras executadas, UBS Guanabara recebe agentes comunitários de saúde para ampliar assistência à população",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/com-22-das-obras-executadas-ubs-guanabara-recebe-agentes-comunitarios-de-saude-para-ampliar-assistencia-a-populacao/"
+    },
     {
      "data": "2026-12-10T10:14:00",
      "titulo": "Prazo de inscrições para o Núcleo Profissional do Coral Municipal de Jundiaí é prorrogado até 7 de janeiro",
@@ -199,11 +204,6 @@
      "data": "2026-12-04T17:00:00",
      "titulo": "Teatro Polytheama receberá melhorias para ampliar conforto, segurança e qualidade dos espetáculos",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/teatro-polytheama-recebera-melhorias-para-ampliar-conforto-seguranca-e-qualidade-dos-espetaculos/"
-    },
-    {
-     "data": "2026-12-04T16:45:00",
-     "titulo": "Atletas de Jundiaí são vice-campeões nos Jogos da Melhor Idade",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/atletas-de-jundiai-sao-vice-campeoes-nos-jogos-da-melhor-idade/"
     }
    ]
   },
@@ -416,6 +416,36 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-10T12:36:43",
+     "titulo": "Jundiaí recebe cantora italiana Mafalda Minnozzi em noite de música e solidariedade",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/mafalda-minnozzi-show-solidario-jundiai/"
+    },
+    {
+     "data": "2026-12-10T12:27:40",
+     "titulo": "Danilo prefere jogar pelo Palmeiras e tenta acelerar saída",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/danilo-prefere-jogar-pelo-palmeiras-e-tenta-acelerar-saida/"
+    },
+    {
+     "data": "2026-12-10T11:24:13",
+     "titulo": "Setor tecnológico de Jundiaí é reconhecido pelo Governo do Estado de São Paulo",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/setor-tecnologico-jundiai-reconhecimento-estadual/"
+    },
+    {
+     "data": "2026-12-10T11:09:44",
+     "titulo": "Presidente do Corinthians solicita afastamento do cargo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-corinthians-solicita-afastamento-do-cargo/"
+    },
+    {
+     "data": "2026-12-10T10:45:41",
+     "titulo": "Corinthians faz manobra financeira com a XP e consegue R$ 65 milhões; veja os detalhes",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-faz-manobra-financeira-com-a-xp-e-consegue-r-65-milhoes-veja-os-detalhes/"
+    },
+    {
+     "data": "2026-12-10T10:45:17",
+     "titulo": "Centro de Jundiaí terá nova iluminação em 50 ruas e retirada de fios em desuso",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-moderniza-iluminacao-50-ruas-retira-fios/"
+    },
+    {
      "data": "2026-12-10T10:17:00",
      "titulo": "Tem 17 anos ou mais? Guardinha promove mutirão de vagas para Astra, Japi e Cerâmica Zeta em Jundiaí",
      "url": "https://tribunadejundiai.com.br/economia/empregos/mutirao-vagas-jundiai-guardinha/"
@@ -584,36 +614,6 @@
      "data": "2026-12-09T15:30:08",
      "titulo": "Inteligência artificial na saúde: Jundiaí registra 85% de presença em consultas com lembretes pelo WhatsApp",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/inteligencia-artificial-saude-jundiai-lembretes-whatsapp/"
-    },
-    {
-     "data": "2026-12-09T15:04:26",
-     "titulo": "Quem transporta o Brasil? Pesquisa revela rotina exaustiva e desafios na renovação da profissão de caminhoneiro",
-     "url": "https://tribunadejundiai.com.br/noticias/pesquisa-rotina-desafios-caminhoneiros-brasil/"
-    },
-    {
-     "data": "2026-12-09T14:59:07",
-     "titulo": "São Paulo: Guanaes irá custar até 3x menos que Dorival",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-guanaes-ira-custar-ate-3x-menos-que-dorival/"
-    },
-    {
-     "data": "2026-12-09T14:56:20",
-     "titulo": "Leilão das Casas Bahia em Jundiaí tem descontos de até 76%; confira",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/leilao-casas-bahia-jundiai/"
-    },
-    {
-     "data": "2026-12-09T14:37:52",
-     "titulo": "Jovens atendidos pelos CRAS de Jundiaí aprendem programação e robótica com drones",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jovens-cras-jundiai-programacao-robotica-drones/"
-    },
-    {
-     "data": "2026-12-09T14:14:54",
-     "titulo": "RD Saúde abre 30 vagas de emprego em Itupeva com salário de R$ 2.363",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-itupeva-rd-saude-2/"
-    },
-    {
-     "data": "2026-12-09T14:09:17",
-     "titulo": "Atletas de Jundiaí, Cristian Ribera e Joyce Oliveira conquistam três troféus no Prêmio Brasil Paralímpico",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/atletas-jundiai-premio-brasil-paralimpico-2026/"
     }
    ]
   },
@@ -645,16 +645,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024416/jundiai/2026/12/jundiai-segue-sob-alerta-de-tempestade-nesta-quinta-10"
     },
     {
+     "titulo": "NO FIM DE SEMANA Sesc Jundiaí receberá o Festival de Jogos de Tabuleiro",
+     "url": "https://sampi.net.br/jundiai/noticias/3024465/cultura/2026/12/sesc-jundiai-recebera-o-festival-de-jogos-de-tabuleiro"
+    },
+    {
      "titulo": "PM RODOVIÁRIA Homem é preso suspeito de tentativa de assalto; um comparsa fugiu",
      "url": "https://sampi.net.br/jundiai/noticias/3024432/policia/2026/12/homem-e-preso-suspeito-de-tentativa-de-assalto-um-comparsa-fugiu"
     },
     {
      "titulo": "PRIMEIRO SEMESTRE Clínica Veterinária Municipal será entregue até junho de 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3024411/jundiai/2026/12/clinica-veterinaria-municipal-sera-entregue-ate-junho-de-2027"
-    },
-    {
-     "titulo": "EXPANSÃO URBANA Jundiaí prorroga por 180 dias suspensão de novos projetos",
-     "url": "https://sampi.net.br/jundiai/noticias/3024438/jundiai/2026/12/jundiai-prorroga-por-180-dias-suspensao-de-novos-projetos"
     },
     {
      "titulo": "IMPOSTO DE RENDA Menos de 1% do potencial do IR chega a fundos sociais em Jundiaí",
@@ -667,6 +667,14 @@
     {
      "titulo": "GASTO Shows da posse de Lula serão pagos com dinheiro público",
      "url": "https://sampi.net.br/jundiai/noticias/3024267/brasil-e-mundo/2026/12/shows-da-posse-de-lula-serao-pagos-com-dinheiro-publico"
+    },
+    {
+     "titulo": "SINDICATO PATRONAL Sincomercio Jundiaí e Região completa quatro décadas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024467/jundiai/2026/12/sincomercio-jundiai-e-regiao-completa-quatro-decadas"
+    },
+    {
+     "titulo": "EXPANSÃO URBANA Jundiaí prorroga por 180 dias suspensão de novos projetos",
+     "url": "https://sampi.net.br/jundiai/noticias/3024438/jundiai/2026/12/jundiai-prorroga-por-180-dias-suspensao-de-novos-projetos"
     },
     {
      "titulo": "EM DEZEMBRO Sincomercio alerta para queda de 6% no faturamento do varejo",
@@ -689,12 +697,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024219/jundiai/2026/12/serra-do-japi-ganha-destaque-em-conferencia-da-onu-sobre-agua"
     },
     {
-     "titulo": "EM JUNDIAÍ Trilha de Formação: conselheiros municipais recebem capacitação",
-     "url": "https://sampi.net.br/jundiai/noticias/3024179/jundiai/2026/12/trilha-de-formacao-conselheiros-municipais-recebem-capacitacao"
+     "titulo": "COMISSÃO APROVA Projeto de Lei prevê que estupro e feminicídio não prescrevam",
+     "url": "https://sampi.net.br/jundiai/noticias/3024281/brasil-e-mundo/2026/12/projeto-de-lei-preve-que-estupro-e-feminicidio-nao-prescrevam-"
     },
     {
-     "titulo": "NESTE ANO Educação de Jundiaí se destaca em prêmios estaduais e nacionais",
-     "url": "https://sampi.net.br/jundiai/noticias/3024176/jundiai/2026/12/educacao-de-jundiai-se-destaca-em-premios-estaduais-e-nacionais"
+     "titulo": "MORTES EM FAZENDA Caseiro prometeu matar médico ao ser demitido, há 2 anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3024433/brasil-e-mundo/2026/12/caseiro-prometeu-matar-medico-ao-ser-demitido-ha-2-anos"
+    },
+    {
+     "titulo": "POSSE DE LULA Governo cita eventos e repassa R$15 mi ao Ministério da Cultura",
+     "url": "https://sampi.net.br/jundiai/noticias/3024414/brasil-e-mundo/2026/12/governo-cita-eventos-e-repassa-r15-mi-ao-ministerio-da-cultura"
     },
     {
      "titulo": "RELAÇÃO ESTREMECIDA Mulher de Eduardo Bolsonaro acusa Nikolas de engajar adversários",
@@ -711,18 +723,6 @@
     {
      "titulo": "CHUVA Enxurrada em SP empilha carros ao lado de piscinão em obras",
      "url": "https://sampi.net.br/jundiai/noticias/3024359/brasil-e-mundo/2026/12/enxurrada-em-sp-empilha-carros-ao-lado-de-piscinao-em-obras-"
-    },
-    {
-     "titulo": "CÂMARA Rio aprova em 1ª votação taxa de até R$ 20 por dia para turistas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024358/brasil-e-mundo/2026/12/rio-aprova-em-1-votacao-taxa-de-ate-r-20-por-dia-para-turistas"
-    },
-    {
-     "titulo": "POLÍTICA Shows da posse de Lula terão dinheiro público",
-     "url": "https://sampi.net.br/jundiai/noticias/3024356/brasil-e-mundo/2026/12/shows-da-posse-de-lula-terao-dinheiro-publico"
-    },
-    {
-     "titulo": "POLÍCIA Expulso da Bolívia, Pablo Escobar de Goiás chega ao Brasil",
-     "url": "https://sampi.net.br/jundiai/noticias/3024355/brasil-e-mundo/2026/12/expulso-da-bolivia-pablo-escobar-de-goias-chega-ao-brasil-"
     },
     {
      "titulo": "Maria C. Castilho de Andrade Menino no avesso",
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Abono salarial 2027 começa a ser pago dia 15 de fevereiro Receberão o benefício cerca de 25,4 milhões de trabalhadores que receberam remuneração média mensal de até R$ 2.874,00 em 2025 e trabalharam pelo menos 30 dias.",
+     "titulo": "Novas reservas particulares naturais protegem 5,3 mil hectares Proprietários também podem desenvolver atividades de turismo, educação ambiental e pesquisas científicas no local.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-reservas-particulares-naturais-protegem-53-mil-hectares"
+    },
+    {
+     "titulo": "Governo envia ajuda emergencial por fumaça de queimadas no Pará",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-envia-ajuda-emergencial-por-fumaca-de-queimadas-no-para"
+    },
+    {
+     "titulo": "Câmara do DF aprova projetos que autorizam vender ou federalizar BRB",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb"
+    },
+    {
+     "titulo": "Trabalho temporário não implica perda do Bolsa Família, diz ministro",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro"
+    },
+    {
+     "titulo": "Serviços caem 0,3% em outubro, afetados pelo fim de propaganda de bets",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets"
+    },
+    {
+     "titulo": "Polícia faz operação contra esquema de lavagem de dinheiro do tráfico",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policia-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-do-trafico"
+    },
+    {
+     "titulo": "Abono salarial 2027 começa a ser pago dia 15 de fevereiro",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito"
-    },
-    {
-     "titulo": "Mega-Sena sorteia prêmio de R$ 7 milhões nesta quinta-feira",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta-feira"
-    },
-    {
-     "titulo": "Casos de covid ainda estão em alta no estado do Rio",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-covid-ainda-estao-em-alta-no-estado-do-rio"
-    },
-    {
-     "titulo": "Gás do Povo libera vale-recarga para 4,6 milhões de famílias",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias"
-    },
-    {
-     "titulo": "Caixa paga parcela do Bolsa Família de dezembro nesta quinta",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta"
-    },
-    {
-     "titulo": "Estudo aponta padrão de atuação policial baseado em prisões",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes"
-    },
-    {
-     "titulo": "Câmara aprova projeto de pacote fiscal do governo",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo"
     }
    ]
   }
