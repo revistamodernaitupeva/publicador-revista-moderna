@@ -11,7 +11,14 @@
   "horario": "2026-12-10T12:00:00-03:00",
   "origem": "2026-12-10-1000-altouruguai-severiano-de-almeida-resgate-quatro-filhotes-quati.json",
   "titulo": "Quatro filhotes de quati são resgatados na área rural de Severiano de Almeida e seguem para reabilitação",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-10T11:00:48.237040-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18140854633640934",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4049132654083671075"
+    }
+  },
+  "movido_em": "2026-12-10T14:50:59.985686+00:00"
 }
