@@ -16,7 +16,7 @@
     "leticiagomes.advocacia"
   ],
   "horario": "2026-12-10T09:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "A nova família do seu ex pode ter direito à sua casa?",
@@ -26,5 +26,20 @@
     "tags": [
       "Colunista"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18109846994004115",
+      "link": "https://www.instagram.com/p/DgxFlCpIS_6/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813022894161474"
+    },
+    "site": {
+      "id": 12182,
+      "link": "https://arevistamoderna.com.br/a-nova-familia-do-seu-ex-pode-ter-direito-a-sua-casa/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T11:51:11.867868+00:00"
 }

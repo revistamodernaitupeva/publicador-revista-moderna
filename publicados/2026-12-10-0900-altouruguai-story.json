@@ -11,7 +11,14 @@
   "horario": "2026-12-10T09:00:00-03:00",
   "origem": "2026-12-10-0700-altouruguai-socorrista-grau-salva-bebe-16-dias-erechim.json",
   "titulo": "Socorrista do GRAU faz manobra de desengasgo e salva bebê de apenas 16 dias de vida em Erechim",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-10T08:00:47.760481-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18139905118808963",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4049041994211671221"
+    }
+  },
+  "movido_em": "2026-12-10T11:50:49.017662+00:00"
 }
