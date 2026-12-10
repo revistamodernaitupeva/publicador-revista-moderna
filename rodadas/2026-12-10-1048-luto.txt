@@ -1,0 +1,5 @@
+Rodada luto 10/12/2026 (plantao das ~10:41)
+Fontes (robo): listas Itupeva ok (TL/T: apareceu o item "Falecimentos em Jundiai nesta quarta-feira (9)", mas a pagina retorna HTTP 404 no robo e nao foi achada pela WebSearch; a lista de 08/12 ja foi processada; J, TI, JJ, J2, P, CB, LV, G sem titulo novo de falecimento/pesar; TI so tem atropelamento/acidente de outubro, proibido). WebSearch (nota de pesar Itupeva, falecimento Itupeva, Cabreuva, Louveira, Velorio Municipal Jundiai): apenas resultados antigos.
+Notas achadas novas: nenhuma publicavel. Notas de falecimento ja existentes hoje: 0 (limite 3).
+Enfileirado/rascunhado: nada. Foto/imagem de luto: n/a.
+Descartes: obitos antigos (prefeito Cabreuva, secretario Itupeva etc.); acidentes (proibidos); lista de 09/12 indisponivel (404) - tentar na proxima rodada.
