@@ -13,11 +13,26 @@
   "foto_credito": "SMCULT / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-10T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Cia. de Teatro de Jundiaí encerra a temporada com duas peças gratuitas no Centro das Artes, dia 12",
     "texto": "A Companhia de Teatro de Jundiaí encerra a temporada de 2026 com duas produções gratuitas no sábado, 12 de dezembro, no Centro das Artes, com direção de Hellen Navarro.\n\nÀs 11h, na Galeria Olga de Brito, é apresentada a peça infantil “Oiró – O Fantástico Mito de Uma Terra Sem Memória”, sobre uma cidade que perdeu a memória e a importância de valorizar a própria história. Às 19h, na Sala Glória Rocha, o público juvenil confere “LuScOfUsCo – A Secreta Confraria dos Exploradores de Sonhos Lúcidos”, que propõe uma reflexão sobre os sonhos.\n\nOs ingressos são gratuitos e devem ser retirados na véspera, a partir das 10h30, na bilheteria do Centro das Artes ou pela plataforma Sympla. A partir das 14h, também podem ser retirados na bilheteria do Teatro Polytheama.\n\nO Centro das Artes Prefeito Pedro Fávaro fica na Rua Barão de Jundiaí, 1.093, no Centro.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-10-1900-cia-teatro-jundiai-temporada-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18113839694576060",
+      "link": "https://www.instagram.com/p/DgyKQxtDCGA/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813642147432882"
+    },
+    "site": {
+      "id": 12217,
+      "link": "https://arevistamoderna.com.br/cia-de-teatro-de-jundiai-encerra-a-temporada-com-duas-pecas-gratuitas-no-centro-das-artes-dia-12/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T21:51:15.516222+00:00"
 }
