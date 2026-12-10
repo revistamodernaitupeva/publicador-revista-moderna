@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T23:32:15.458901+00:00",
+ "gerado_em": "2026-12-10T08:47:26.197948+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,11 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-09T22:15:50",
+     "titulo": "Corinthians: André consegue liminar para rescindir contrato",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-andre-consegue-liminar-para-rescindir-contrato/"
+    },
+    {
      "data": "2026-12-09T20:00:46",
      "titulo": "Corinthians: Janikian define diretor de combate à corrupção",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-janikian-define-diretor-de-combate-a-corrupcao/"
@@ -609,11 +614,6 @@
      "data": "2026-12-09T08:00:00",
      "titulo": "Aos 16 anos, ciclista do Time Jundiaí conquista espaço no ciclismo europeu",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/felipe-liston-ciclismo-espanha/"
-    },
-    {
-     "data": "2026-12-09T06:15:00",
-     "titulo": "Resultados das loterias de terça-feira (08/12/2026): Lotofácil tem ganhadores e Timemania acumula em R$ 34,5 milhões",
-     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-08-12-2026/"
     }
    ]
   },
@@ -669,6 +669,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024324/jundiai/2026/12/sincomercio-alerta-para-queda-de-6-no-faturamento-do-varejo-"
     },
     {
+     "titulo": "IMPOSTO DE RENDA Menos de 1% do potencial do IR chega a fundos sociais em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024254/jundiai/2026/12/menos-de-1-do-potencial-do-ir-chega-a-fundos-sociais-em-jundiai"
+    },
+    {
      "titulo": "OPORTUNIDADE Guardinha promove mutirão de entrevistas",
      "url": "https://sampi.net.br/jundiai/noticias/3024298/jundiai/2026/12/guardinha-promove-mutirao-de-entrevistas-"
     },
@@ -693,36 +697,32 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024176/jundiai/2026/12/educacao-de-jundiai-se-destaca-em-premios-estaduais-e-nacionais"
     },
     {
-     "titulo": "TCESP Dimas Ramalho é eleito presidente do Tribunal de Contas de SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3024161/jundiai/2026/12/dimas-ramalho-e-eleito-presidente-do-tribunal-de-contas-de-sp"
+     "titulo": "CHUVA Enxurrada em SP empilha carros ao lado de piscinão em obras",
+     "url": "https://sampi.net.br/jundiai/noticias/3024359/brasil-e-mundo/2026/12/enxurrada-em-sp-empilha-carros-ao-lado-de-piscinao-em-obras-"
     },
     {
-     "titulo": "QUEIMADAS Chuva emociona brigadista após mais de 100 dias de seca; VÍDEO",
-     "url": "https://sampi.net.br/jundiai/noticias/3024207/brasil-e-mundo/2026/12/chuva-emociona-brigadista-apos-mais-de-100-dias-de-seca-video"
+     "titulo": "CÂMARA Rio aprova em 1ª votação taxa de até R$ 20 por dia para turistas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024358/brasil-e-mundo/2026/12/rio-aprova-em-1-votacao-taxa-de-ate-r-20-por-dia-para-turistas"
     },
     {
-     "titulo": "AJUSTE FISCAL Planalto oferece R$10 mi por parlamentar para aprovar pacote",
-     "url": "https://sampi.net.br/jundiai/noticias/3024273/brasil-e-mundo/2026/12/planalto-oferece-r10-mi-por-parlamentar-para-aprovar-pacote"
+     "titulo": "POLÍTICA Shows da posse de Lula terão dinheiro público",
+     "url": "https://sampi.net.br/jundiai/noticias/3024356/brasil-e-mundo/2026/12/shows-da-posse-de-lula-terao-dinheiro-publico"
     },
     {
-     "titulo": "MATRIMÔNIO Casamentos crescem e são tardios, enquanto divórcios recuam",
-     "url": "https://sampi.net.br/jundiai/noticias/3024196/brasil-e-mundo/2026/12/casamentos-crescem-e-sao-tardios-enquanto-divorcios-recuam"
+     "titulo": "POLÍCIA Expulso da Bolívia, Pablo Escobar de Goiás chega ao Brasil",
+     "url": "https://sampi.net.br/jundiai/noticias/3024355/brasil-e-mundo/2026/12/expulso-da-bolivia-pablo-escobar-de-goias-chega-ao-brasil-"
     },
     {
-     "titulo": "POR DINHEIRO Filho mata a mãe, esconde corpo em casa e se passa por ela",
-     "url": "https://sampi.net.br/jundiai/noticias/3024203/brasil-e-mundo/2026/12/filho-mata-a-mae-esconde-corpo-em-casa-e-se-passa-por-ela"
+     "titulo": "PARANÁ Adolescente morre e mulher está desaparecida após fortes chuvas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024337/brasil-e-mundo/2026/12/adolescente-morre-e-mulher-esta-desaparecida-apos-fortes-chuvas"
     },
     {
-     "titulo": "REJEIÇÃO AMOROSA Funcionária mata técnica de enfermagem em hospital e morre também",
-     "url": "https://sampi.net.br/jundiai/noticias/3024160/brasil-e-mundo/2026/12/funcionaria-mata-tecnica-de-enfermagem-em-hospital-e-morre-tambem"
+     "titulo": "CCJ Senado torna feminicídio e estupro crimes sem prazo para punição",
+     "url": "https://sampi.net.br/jundiai/noticias/3024339/brasil-e-mundo/2026/12/senado-torna-feminicidio-e-estupro-crimes-sem-prazo-para-punicao"
     },
     {
-     "titulo": "ALVO DE CASSAÇÃO Preso na Lava-Jato, prefeito é executado em frente a escola",
-     "url": "https://sampi.net.br/jundiai/noticias/3024155/brasil-e-mundo/2026/12/preso-na-lavajato-prefeito-e-executado-em-frente-a-escola"
-    },
-    {
-     "titulo": "REVOLTANTE INSS recorre contra pensão de R$1.621 a órfãos de mãe queimada",
-     "url": "https://sampi.net.br/jundiai/noticias/3024088/brasil-e-mundo/2026/12/inss-recorre-contra-pensao-de-r1621-a-orfaos-de-mae-queimada"
+     "titulo": "TRAGÉDIA Queda de torre de energia mata seis trabalhadores no norte de MG",
+     "url": "https://sampi.net.br/jundiai/noticias/3024340/brasil-e-mundo/2026/12/queda-de-torre-de-energia-mata-seis-trabalhadores-no-norte-de-mg"
     },
     {
      "titulo": "Messias Mercadante Castro Retrato da economia no final de 2026",
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres Projetos totalizam R$ 76 milhões em auxílio humanitário ao estado. Comitiva desembarcou em Santarém para acompanhar a assistência às populações atingidas.",
+     "titulo": "Câmara aprova projeto de pacote fiscal do governo Câmara aprova projeto de pacote fiscal do governo. Texto cria taxação para big techs e aumenta imposto de bancos.",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo"
+    },
+    {
+     "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic"
+    },
+    {
+     "titulo": "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo"
+    },
+    {
+     "titulo": "Inmet emite alerta vermelho para cinco estados por onda de calor",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor"
+    },
+    {
+     "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
+    },
+    {
+     "titulo": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje"
+    },
+    {
+     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "TV digital pública chega a quase 20 milhões de brasileiros",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-digital-publica-chega-quase-20-milhoes-de-brasileiros"
-    },
-    {
-     "titulo": "Organizações apresentam 14 propostas para economia menos desigual",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/organizacoes-apresentam-14-propostas-para-economia-menos-desigual"
-    },
-    {
-     "titulo": "Emprego na indústria cai 0,5% e atinge menor nível em dois anos",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos"
-    },
-    {
-     "titulo": "México aposta em comunicação direta para ampliar participação popular",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/mexico-aposta-em-comunicacao-direta-para-ampliar-participacao-popular"
-    },
-    {
-     "titulo": "Palmeiras despacha Toluca e avança à semi da Copa Intercontinental",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-despacha-toluca-e-avanca-semi-da-copa-intercontinental"
-    },
-    {
-     "titulo": "Conflitos políticos em universidades quase triplicam em ano eleitoral",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/conflitos-politicos-em-universidades-quase-triplicam-em-ano-eleitoral"
-    },
-    {
-     "titulo": "Quadrinista argentino Liniers expõe obras originais em São Paulo",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/quadrinista-argentino-liniers-expoe-obras-originais-em-sao-paulo"
     }
    ]
   }
