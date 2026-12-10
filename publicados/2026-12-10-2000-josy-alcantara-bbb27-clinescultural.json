@@ -25,7 +25,7 @@
     "byjosie.us"
   ],
   "horario": "2026-12-10T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Empresária mineira Josy Alcântara, dona de clínica estética em BH, sonha em conquistar uma vaga no BBB27",
@@ -35,5 +35,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18093462512273130",
+      "link": "https://www.instagram.com/p/DgyRMgfoGBo/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813689007428196"
+    },
+    "site": {
+      "id": 12221,
+      "link": "https://arevistamoderna.com.br/empresaria-mineira-josy-alcantara-dona-de-clinica-estetica-em-bh-sonha-em-conquistar-uma-vaga-no-bbb27/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T22:52:25.939641+00:00"
 }
