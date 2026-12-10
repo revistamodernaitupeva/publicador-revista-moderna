@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T08:47:26.197948+00:00",
+ "gerado_em": "2026-12-10T09:42:36.562261+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -725,6 +725,14 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024340/brasil-e-mundo/2026/12/queda-de-torre-de-energia-mata-seis-trabalhadores-no-norte-de-mg"
     },
     {
+     "titulo": "Maria C. Castilho de Andrade Menino no avesso",
+     "url": "https://sampi.net.br/jundiai/noticias/3024286/opinioes/2026/12/menino-no-avesso-"
+    },
+    {
+     "titulo": "Ana Paula Passos Os encontros que nos devolvem a esperança",
+     "url": "https://sampi.net.br/jundiai/noticias/3024288/opinioes/2026/12/os-encontros-que-nos-devolvem-a-esperanca"
+    },
+    {
      "titulo": "Messias Mercadante Castro Retrato da economia no final de 2026",
      "url": "https://sampi.net.br/jundiai/noticias/3024057/opinioes/2026/12/retrato-da-economia-no-final-de--2026"
     },
@@ -747,10 +755,6 @@
     {
      "titulo": "Felipe dos Santos Schadt O U2 é uma religião",
      "url": "https://sampi.net.br/jundiai/noticias/3023920/opinioes/2026/12/o-u2-e-uma-religiao"
-    },
-    {
-     "titulo": "José Renato Nalini E o nosso orçamento climático?",
-     "url": "https://sampi.net.br/jundiai/noticias/3023214/opinioes/2026/12/e-o-nosso-orcamento-climatico"
     },
     {
      "titulo": "Dom Arnaldo Tempo de esperança e gratidão",
@@ -783,10 +787,6 @@
     {
      "titulo": "Rafael Porcari Tetra do Palmeiras e Deca do Flamengo",
      "url": "https://sampi.net.br/jundiai/noticias/3022550/opinioes/2026/12/-tetra-do-palmeiras-e-deca-do-flamengo"
-    },
-    {
-     "titulo": "Nelson Manzatto Jesus nasce no coração de todos!",
-     "url": "https://sampi.net.br/jundiai/noticias/3022263/opinioes/2026/12/jesus-nasce-no-coracao-de-todos"
     }
    ]
   },
@@ -1273,7 +1273,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Câmara aprova projeto de pacote fiscal do governo Câmara aprova projeto de pacote fiscal do governo. Texto cria taxação para big techs e aumenta imposto de bancos.",
+     "titulo": "Estudo aponta padrão de atuação policial baseado em prisões Pesquisa analisou 35 mil ações e registrou 1.881 ocorrências com morte, 1.190 com pessoas feridas e 96 registros de crianças mortas ou baleadas.",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes"
+    },
+    {
+     "titulo": "Câmara aprova projeto de pacote fiscal do governo",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo"
     },
     {
@@ -1323,10 +1327,6 @@
     {
      "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
-    },
-    {
-     "titulo": "TV digital pública chega a quase 20 milhões de brasileiros",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-digital-publica-chega-quase-20-milhoes-de-brasileiros"
     }
    ]
   }
