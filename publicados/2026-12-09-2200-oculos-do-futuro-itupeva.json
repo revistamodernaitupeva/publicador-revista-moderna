@@ -13,12 +13,27 @@
   "foto_credito": "Divulgação/Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-09T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Programa Óculos do Futuro leva correção visual a 160 alunos da rede municipal de Itupeva",
     "texto": "A Prefeitura de Itupeva, por meio das Secretarias de Educação e Saúde, entregou óculos a 160 alunos da rede municipal que precisavam de correção visual, dentro do Programa Óculos do Futuro.\n\nNesta etapa, foram avaliados os estudantes do 1º e 2º anos do Ensino Fundamental, além de todos os alunos da rede que já utilizam óculos. Profissionais da Secretaria de Saúde realizaram os exames oftalmológicos e indicaram quem precisava de correção.\n\nAs famílias puderam escolher as armações diretamente em uma ótica, o que ajuda as crianças a se adaptarem ao uso diário. As entregas começaram em 17 de novembro, pela CEMEB Thereza Angelina Lourençon, e os responsáveis recebem orientações sobre o uso e a conservação dos óculos.\n\nPara a secretária de Educação, Mônica Oliveira, a visão é fundamental no processo de aprendizagem, pois permite acompanhar as atividades, ler, escrever e participar da rotina escolar.\n\nFonte: Tribuna de Jundiaí, com informações da Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-09-2200-oculos-do-futuro-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17996618028096779",
+      "link": "https://www.instagram.com/p/Dgv6FGvF2Pg/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812495870880843"
+    },
+    "site": {
+      "id": 12167,
+      "link": "https://arevistamoderna.com.br/programa-oculos-do-futuro-leva-correcao-visual-a-160-alunos-da-rede-municipal-de-itupeva/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T00:51:33.741757+00:00"
 }
