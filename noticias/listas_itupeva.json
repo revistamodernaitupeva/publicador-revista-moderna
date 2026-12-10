@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-10T09:42:36.562261+00:00",
+ "gerado_em": "2026-12-10T11:42:33.411865+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-10T08:12:00",
+     "titulo": "Alunos da EMEB Ranieri Mazzilli recebem atividade que aproxima estudantes da ciência e da exploração espacial",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/alunos-da-emeb-ranieri-mazzilli-recebe-atividade-que-aproxima-estudantes-da-ciencia-e-da-exploracao-espacial/"
+    },
+    {
+     "data": "2026-12-10T07:24:00",
+     "titulo": "Jundiaí inova nas políticas de bem-estar animal com implantação da Clínica Veterinária Municipal",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/jundiai-inova-nas-politicas-de-bem-estar-animal-com-implantacao-da-clinica-veterinaria-municipal/"
+    },
     {
      "data": "2026-12-09T16:55:31",
      "titulo": "Jundiaí avança nos preparativos para sediar Congresso Nacional de Saneamento em 2027",
@@ -194,16 +204,6 @@
      "data": "2026-12-04T14:16:22",
      "titulo": "Clínica da Família Hortolândia promove vacinação e testagem rápida neste sábado (5)",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/clinica-da-familia-hortolandia-promove-vacinacao-e-testagem-rapida-neste-sabado-5/"
-    },
-    {
-     "data": "2026-12-04T10:19:00",
-     "titulo": "Atleta de Jundiaí é Campeão Brasileiro de Karatê aos 10 anos",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/atleta-de-jundiai-e-campeao-brasileiro-de-karate-aos-10-anos/"
-    },
-    {
-     "data": "2026-12-04T09:33:00",
-     "titulo": "Prefeitura investe na formação de educadores ambientais para aprimorar visitas à Serra do Japi",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/04/prefeitura-investe-na-formacao-de-educadores-ambientais-para-aprimorar-visitas-a-serra-do-japi/"
     }
    ]
   },
@@ -416,6 +416,56 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-10T07:44:37",
+     "titulo": "São Paulo formaliza escolha de novo presidente nesta quinta-feira",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-formaliza-escolha-de-novo-presidente-nesta-quinta-feira/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultados das loterias de quarta-feira (09/12/2026): Lotofácil tem ganhador de R$ 6,3 milhões e +Milionária chega a R$ 124 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-09-12-2026/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado da Loteria Federal 6124: bilhete vendido em Minas Gerais é premiado com R$ 500 mil",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-loteria-federal-concurso-6124/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado do Dia de Sorte 1368: prêmio acumula em R$ 450 mil e maio rende mais de 34 mil premiações",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1368/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado do Super Sete 932: uma aposta ganha R$ 21,7 mil e prêmio principal acumula pela 15ª vez",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-super-sete-concurso-932/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado da +Milionária 414: três premiações de R$ 145 mil e prêmio principal chega a R$ 124 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-mais-milionaria-concurso-414/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado da Lotomania 3009: três apostas ganham R$ 62,8 mil cada e prêmio principal chega a R$ 2,5 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotomania-concurso-3009/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado da Dupla Sena 3042: prêmio chega a R$ 19,8 milhões após 54 concursos sem acertador da sena principal",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dupla-sena-concurso-3042/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado da Quina 7182: prêmio acumula pela nona vez seguida e chega a R$ 8 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7182/"
+    },
+    {
+     "data": "2026-12-10T06:15:00",
+     "titulo": "Resultado da Lotofácil 3850: aposta de Guarulhos ganha sozinha R$ 6,3 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3850/"
+    },
+    {
      "data": "2026-12-09T22:15:50",
      "titulo": "Corinthians: André consegue liminar para rescindir contrato",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-andre-consegue-liminar-para-rescindir-contrato/"
@@ -564,56 +614,6 @@
      "data": "2026-12-09T11:58:46",
      "titulo": "São Paulo fecha contratação de Cícero Souza",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-cicero-souza/"
-    },
-    {
-     "data": "2026-12-09T11:15:27",
-     "titulo": "André formaliza pedido de rescisão com o Corinthians",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/andre-formaliza-pedido-de-rescisao-com-o-corinthians/"
-    },
-    {
-     "data": "2026-12-09T10:50:06",
-     "titulo": "Megaviaduto em Jundiaí vai separar linhas de carga e passageiros",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/megaviaduto-jundiai-separa-trens-carga-passageiros-tic-tim/"
-    },
-    {
-     "data": "2026-12-09T10:39:22",
-     "titulo": "Rafael Guanaes avança em negociação com o São Paulo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/rafael-guanaes-avanca-em-negociacao-com-o-sao-paulo/"
-    },
-    {
-     "data": "2026-12-09T10:03:56",
-     "titulo": "Curto-circuito na Linha 7-Rubi faz passageiros desembarcarem nos trilhos em SP",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/curto-circuito-linha-7-rubi/"
-    },
-    {
-     "data": "2026-12-09T09:53:05",
-     "titulo": "Palmeiras reencontra nomes conhecidos do futebol brasileiro",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-reencontra-nomes-conhecidos-do-futebol-brasileiro/"
-    },
-    {
-     "data": "2026-12-09T09:31:59",
-     "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves por falta de provas",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/supremo-espanha-confirma-absolvicao-daniel-alves-falta-de-provas/"
-    },
-    {
-     "data": "2026-12-09T09:29:31",
-     "titulo": "DAE Jundiaí destaca segurança hídrica e preservação da Serra do Japi em evento da ONU",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/dae-jundiai-seguranca-hidrica/"
-    },
-    {
-     "data": "2026-12-09T08:53:18",
-     "titulo": "Previsão do tempo em Jundiaí indica calor, chuva e possibilidade de granizo",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/alerta-tempestade-jundiai-9-dezembro/"
-    },
-    {
-     "data": "2026-12-09T08:14:33",
-     "titulo": "Palmeiras nunca ganhou 4 títulos na mesma temporada",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-nunca-ganhou-4-titulos-na-mesma-temporada/"
-    },
-    {
-     "data": "2026-12-09T08:00:00",
-     "titulo": "Aos 16 anos, ciclista do Time Jundiaí conquista espaço no ciclismo europeu",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/felipe-liston-ciclismo-espanha/"
     }
    ]
   },
@@ -633,44 +633,40 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
+     "titulo": "IMPOSTO DE RENDA Menos de 1% do potencial do IR chega a fundos sociais em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024254/jundiai/2026/12/menos-de-1-do-potencial-do-ir-chega-a-fundos-sociais-em-jundiai"
+    },
+    {
      "titulo": "EXPANSÃO URBANA Jundiaí prorroga por 180 dias suspensão de novos projetos",
      "url": "https://sampi.net.br/jundiai/noticias/3024302/politica/2026/12/jundiai-prorroga-por-180-dias-suspensao-de-novos-projetos-"
-    },
-    {
-     "titulo": "EM ITAPEVI Caminhão perde o controle e bate contra talude na Castello Branco",
-     "url": "https://sampi.net.br/jundiai/noticias/3024247/regiao/2026/12/caminhao-perde-o-controle-e-bate-contra-talude-na-castello-branco"
-    },
-    {
-     "titulo": "EXPOSIÇÃO E VENDA Ong 'Valor de uma Vida' estará no Maxi Shopping",
-     "url": "https://sampi.net.br/jundiai/noticias/3024240/cultura/2026/12/ong-valor-de-uma-vida-estara-no-maxi-shopping-"
-    },
-    {
-     "titulo": "PELA ORDEM Atibaia pede apoio a Luiz Fernando para saúde e obras",
-     "url": "https://sampi.net.br/jundiai/noticias/3024307/politica/2026/12/atibaia-pede-apoio-a-luiz-fernando-para-saude-e-obras"
     },
     {
      "titulo": "INVESTIGAÇÃO Caminhoneiro veio a óbito por infarte e edema agudo de pulmão",
      "url": "https://sampi.net.br/jundiai/noticias/3024255/policia/2026/12/caminhoneiro-veio-a-obito-por-infarte-e-edema-agudo-de-pulmao"
     },
     {
+     "titulo": "INGRESSOS LIMITADOS Emicida estará em Jundiaí para sessão gratuita de autógrafos",
+     "url": "https://sampi.net.br/jundiai/noticias/3024308/cultura/2026/12/emicida-estara-em-jundiai-para-sessao-gratuita-de-autografos-"
+    },
+    {
+     "titulo": "PELA ORDEM Atibaia pede apoio a Luiz Fernando para saúde e obras",
+     "url": "https://sampi.net.br/jundiai/noticias/3024307/politica/2026/12/atibaia-pede-apoio-a-luiz-fernando-para-saude-e-obras"
+    },
+    {
      "titulo": "EM ITUPEVA Motorista é preso após atropelar idosa em avenida",
      "url": "https://sampi.net.br/jundiai/noticias/3024264/regiao/2026/12/motorista-e-preso-apos-atropelar-idosa-em-avenida-"
     },
     {
-     "titulo": "PLACAR: 2 X 1 Palmeiras vence Toluca e avança na Copa Intercontinental",
-     "url": "https://sampi.net.br/jundiai/noticias/3024252/esporte/2026/12/palmeiras-vence-toluca-e-avanca-na-copa-intercontinental"
-    },
-    {
-     "titulo": "INGRESSOS LIMITADOS Emicida estará em Jundiaí para sessão gratuita de autógrafos",
-     "url": "https://sampi.net.br/jundiai/noticias/3024308/cultura/2026/12/emicida-estara-em-jundiai-para-sessao-gratuita-de-autografos-"
+     "titulo": "EM ITAPEVI Caminhão perde o controle e bate contra talude na Castello Branco",
+     "url": "https://sampi.net.br/jundiai/noticias/3024247/regiao/2026/12/caminhao-perde-o-controle-e-bate-contra-talude-na-castello-branco"
     },
     {
      "titulo": "EM DEZEMBRO Sincomercio alerta para queda de 6% no faturamento do varejo",
      "url": "https://sampi.net.br/jundiai/noticias/3024324/jundiai/2026/12/sincomercio-alerta-para-queda-de-6-no-faturamento-do-varejo-"
     },
     {
-     "titulo": "IMPOSTO DE RENDA Menos de 1% do potencial do IR chega a fundos sociais em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024254/jundiai/2026/12/menos-de-1-do-potencial-do-ir-chega-a-fundos-sociais-em-jundiai"
+     "titulo": "EXPOSIÇÃO E VENDA Ong 'Valor de uma Vida' estará no Maxi Shopping",
+     "url": "https://sampi.net.br/jundiai/noticias/3024240/cultura/2026/12/ong-valor-de-uma-vida-estara-no-maxi-shopping-"
     },
     {
      "titulo": "OPORTUNIDADE Guardinha promove mutirão de entrevistas",
@@ -697,6 +693,18 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024176/jundiai/2026/12/educacao-de-jundiai-se-destaca-em-premios-estaduais-e-nacionais"
     },
     {
+     "titulo": "TCESP Dimas Ramalho é eleito presidente do Tribunal de Contas de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3024161/jundiai/2026/12/dimas-ramalho-e-eleito-presidente-do-tribunal-de-contas-de-sp"
+    },
+    {
+     "titulo": "CIDE-DIGITAL Câmara aprova imposto de 5% sobre receitas de big techs",
+     "url": "https://sampi.net.br/jundiai/noticias/3024402/brasil-e-mundo/2026/12/camara-aprova-imposto-de-5-sobre-receitas-de-big-techs"
+    },
+    {
+     "titulo": "INFECÇÃO Casos confirmados de mpox no Brasil mais que dobram em 2026",
+     "url": "https://sampi.net.br/jundiai/noticias/3024265/brasil-e-mundo/2026/12/casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026"
+    },
+    {
      "titulo": "CHUVA Enxurrada em SP empilha carros ao lado de piscinão em obras",
      "url": "https://sampi.net.br/jundiai/noticias/3024359/brasil-e-mundo/2026/12/enxurrada-em-sp-empilha-carros-ao-lado-de-piscinao-em-obras-"
     },
@@ -715,14 +723,6 @@
     {
      "titulo": "PARANÁ Adolescente morre e mulher está desaparecida após fortes chuvas",
      "url": "https://sampi.net.br/jundiai/noticias/3024337/brasil-e-mundo/2026/12/adolescente-morre-e-mulher-esta-desaparecida-apos-fortes-chuvas"
-    },
-    {
-     "titulo": "CCJ Senado torna feminicídio e estupro crimes sem prazo para punição",
-     "url": "https://sampi.net.br/jundiai/noticias/3024339/brasil-e-mundo/2026/12/senado-torna-feminicidio-e-estupro-crimes-sem-prazo-para-punicao"
-    },
-    {
-     "titulo": "TRAGÉDIA Queda de torre de energia mata seis trabalhadores no norte de MG",
-     "url": "https://sampi.net.br/jundiai/noticias/3024340/brasil-e-mundo/2026/12/queda-de-torre-de-energia-mata-seis-trabalhadores-no-norte-de-mg"
     },
     {
      "titulo": "Maria C. Castilho de Andrade Menino no avesso",
@@ -1273,7 +1273,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Estudo aponta padrão de atuação policial baseado em prisões Pesquisa analisou 35 mil ações e registrou 1.881 ocorrências com morte, 1.190 com pessoas feridas e 96 registros de crianças mortas ou baleadas.",
+     "titulo": "Rio aprova medida de combate a roubos de cabos metálicos Comerciantes serão obrigados a informar a procedência dos materiais adquiridos ou vendidos em seus estabelecimentos e prestar informações precisas sobre as transações.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-aprova-medida-de-combate-roubos-de-cabos-metalicos"
+    },
+    {
+     "titulo": "Chuvas deixam moradores desalojados em municípios paulistas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/chuvas-deixam-moradores-desalojados-em-municipios-paulistas"
+    },
+    {
+     "titulo": "MPRJ acompanha investigações sobre morte do prefeito de Rio Bonito",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito"
+    },
+    {
+     "titulo": "Mega-Sena sorteia prêmio de R$ 7 milhões nesta quinta-feira",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-7-milhoes-nesta-quinta-feira"
+    },
+    {
+     "titulo": "Casos de covid ainda estão em alta no estado do Rio",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-covid-ainda-estao-em-alta-no-estado-do-rio"
+    },
+    {
+     "titulo": "Gás do Povo libera vale-recarga para 4,6 milhões de famílias",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/gas-do-povo-libera-vale-recarga-para-46-milhoes-de-familias"
+    },
+    {
+     "titulo": "Caixa paga parcela do Bolsa Família de dezembro nesta quinta",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/caixa-paga-parcela-do-bolsa-familia-de-dezembro-nesta-quinta"
+    },
+    {
+     "titulo": "Estudo aponta padrão de atuação policial baseado em prisões",
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes"
     },
     {
@@ -1299,34 +1327,6 @@
     {
      "titulo": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje"
-    },
-    {
-     "titulo": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres"
-    },
-    {
-     "titulo": "Gilberto Gil recebe da USP título de doutor honoris causa",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa"
-    },
-    {
-     "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom"
-    },
-    {
-     "titulo": "Relator exclui taxação de alta renda do agro de pacote fiscal",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal"
-    },
-    {
-     "titulo": "No mundo, 35 jornalistas foram mortos por exercer a profissão",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/no-mundo-35-jornalistas-foram-mortos-por-exercer-profissao"
-    },
-    {
-     "titulo": "MEC anuncia mais 13,5 mil vagas para professor e técnico de federais",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-anuncia-mais-135-mil-vagas-para-professor-e-tecnico-de-federais"
-    },
-    {
-     "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
     }
    ]
   }
