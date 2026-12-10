@@ -11,7 +11,14 @@
   "horario": "2026-12-10T15:00:00-03:00",
   "origem": "2026-12-10-1300-altouruguai-sesc-erechim-brincando-nas-ferias-janeiro.json",
   "titulo": "Sesc Erechim abre inscrições para o Brincando nas Férias, com atividades para crianças de 6 a 12 anos em janeiro",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-10T14:00:52.156147-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18135473000483601",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4049223247366822202"
+    }
+  },
+  "movido_em": "2026-12-10T17:50:55.514630+00:00"
 }
