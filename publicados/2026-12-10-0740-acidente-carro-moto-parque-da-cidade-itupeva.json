@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-10T07:40:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Atenção, motoristas em Itupeva: acidente entre carro e moto em frente ao Parque da Cidade provoca trânsito intenso na Avenida Francisco Nakasato",
@@ -24,5 +24,20 @@
       "Itupeva",
       "Trânsito"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18101934386443067",
+      "link": "https://www.instagram.com/p/Dgw8bm_DINX/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812949764168787"
+    },
+    "site": {
+      "id": 12171,
+      "link": "https://arevistamoderna.com.br/atencao-motoristas-em-itupeva-acidente-entre-carro-e-moto-em-frente-ao-parque-da-cidade-provoca-transito-intenso-na-avenida-francisco-nakasato/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T10:31:16.039478+00:00"
 }
