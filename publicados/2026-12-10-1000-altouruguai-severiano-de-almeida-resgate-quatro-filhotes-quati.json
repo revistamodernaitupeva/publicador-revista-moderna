@@ -14,6 +14,13 @@
   "licenca_verificada": false,
   "criado_em": "2026-12-10T06:02:51-03:00",
   "horario": "2026-12-10T10:00:00-03:00",
-  "status": "aprovado",
-  "aprovado_em": "2026-12-10T06:02:51-03:00"
+  "status": "publicado",
+  "aprovado_em": "2026-12-10T06:02:51-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18006947195796613",
+      "link": "https://www.instagram.com/p/DgxMdZ7jQF7/"
+    }
+  },
+  "movido_em": "2026-12-10T12:51:06.272746+00:00"
 }

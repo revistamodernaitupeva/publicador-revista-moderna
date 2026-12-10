@@ -20,7 +20,7 @@
     "djfranbeat"
   ],
   "horario": "2026-12-10T10:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "DJ Franbeat: formada em direito, a itatibense Francielli descobriu em 2024 que seu lugar era no palco",
@@ -30,5 +30,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18133812136902845",
+      "link": "https://www.instagram.com/p/DgxMhQAjuQf/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813087457488351"
+    },
+    "site": {
+      "id": 12185,
+      "link": "https://arevistamoderna.com.br/dj-franbeat-formada-em-direito-a-itatibense-francielli-descobriu-em-2024-que-seu-lugar-era-no-palco/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T12:52:01.346930+00:00"
 }
