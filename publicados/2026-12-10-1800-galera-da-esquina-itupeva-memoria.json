@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-10T18:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "A “Galera da Esquina” que marcou época em Itupeva: um registro de amizade, tempo e saudade",
@@ -23,5 +23,20 @@
     "tags": [
       "Memória"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18087232349340721",
+      "link": "https://www.instagram.com/p/DgyDWycn889/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813598567437240"
+    },
+    "site": {
+      "id": 12215,
+      "link": "https://arevistamoderna.com.br/a-galera-da-esquina-que-marcou-epoca-em-itupeva-um-registro-de-amizade-tempo-e-saudade/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T20:51:02.514502+00:00"
 }
