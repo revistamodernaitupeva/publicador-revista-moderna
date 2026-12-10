@@ -14,7 +14,14 @@
   "foto_credito": "Prefeitura de Vinhedo/Divulgação",
   "licenca_verificada": false,
   "criado_em": "2026-12-10T17:12:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-10T17:15:00-03:00",
-  "aprovado_em": "2026-12-10T17:11:00-03:00"
+  "aprovado_em": "2026-12-10T17:11:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "17973459075238301",
+      "link": "https://www.instagram.com/p/Dgx_agWEY6v/"
+    }
+  },
+  "movido_em": "2026-12-10T20:16:25.363344+00:00"
 }
