@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-10T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Apiário Nona Emília, de Itupeva, conquista o Selo Agro SP Artesanal após mais de 40 anos de história",
     "texto": "O Apiário Nona Emília, empresa de Itupeva com mais de 40 anos de atuação, conquistou o Selo Agro SP Artesanal, certificação concedida pelo Governo do Estado de São Paulo para reconhecer produtos artesanais de origem animal.\n\nCom o novo selo, o empreendimento reúne quatro reconhecimentos: o Agro SP, o registro no Serviço de Inspeção Municipal (SIM), o Selo Verde e o Selo Arte. Em julho de 2025, o Nona Emília foi o primeiro empreendimento de Itupeva a receber o SIM, com o certificado de número 001, segundo a Prefeitura.\n\nSegundo o proprietário, Ademir Vanini, os reconhecimentos se complementam por atenderem a diferentes aspectos da atividade, da regularização sanitária e da responsabilidade ambiental às possibilidades de comercialização dos produtos.\n\nO programa estadual, instituído em 1999 e modernizado em 2023, já contemplou 155 estabelecimentos e propriedades rurais em São Paulo, e a categoria Artesanal concentra cerca de 120 selos ativos.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-10-1230-apiario-nona-emilia-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18136340347801622",
+      "link": "https://www.instagram.com/p/Dgxdl_8oQMk/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813264487470648"
+    },
+    "site": {
+      "id": 12203,
+      "link": "https://arevistamoderna.com.br/apiario-nona-emilia-de-itupeva-conquista-o-selo-agro-sp-artesanal-apos-mais-de-40-anos-de-historia/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T15:21:01.851028+00:00"
 }
