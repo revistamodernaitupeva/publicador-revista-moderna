@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-10T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Reinaldo de Souza, de 72 anos",
     "texto": "Reinaldo de Souza, de 72 anos, casado, morador do bairro Vila Hortolândia, em Jundiaí, faleceu em 8 de dezembro. O sepultamento foi realizado em 9 de dezembro, no cemitério Memorial Parque da Paz.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-10-1300-falecimento-reinaldo-de-souza-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18097680617270337",
+      "link": "https://www.instagram.com/p/DgxhEwSoQPs/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813296680800762"
+    },
+    "site": {
+      "id": 12205,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-reinaldo-de-souza-de-72-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T15:51:39.358800+00:00"
 }
