@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-10T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Trenzinho de Natal gratuito passeia por Louveira de 10 a 20 de dezembro",
     "texto": "O Trenzinho de Natal é uma das atrações do Fim de Ano Especial 2026 de Louveira e começa a circular nesta quinta-feira (10), das 17h às 22h.\n\nO passeio é gratuito e segue até o dia 20 de dezembro. O percurso passa pela Praça da Bica, pelo Parque Capivari e pela Estação, com retorno pelos mesmos pontos.\n\nAos sábados, o funcionamento é das 8h às 22h; aos domingos, das 14h às 22h. Nos demais dias, os horários são específicos.\n\nA programação foi preparada pela Prefeitura de Louveira para proporcionar momentos de lazer, diversão e confraternização às famílias durante o período natalino.\n\nFonte: Prefeitura de Louveira | Texto de Revista Moderna",
     "imagem": "2026-12-10-0700-trenzinho-natal-louveira-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17960500932276586",
+      "link": "https://www.instagram.com/p/Dgw32hilHqA/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1812917084172055"
+    },
+    "site": {
+      "id": 12169,
+      "link": "https://arevistamoderna.com.br/trenzinho-de-natal-gratuito-passeia-por-louveira-de-10-a-20-de-dezembro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T09:51:14.497167+00:00"
 }
