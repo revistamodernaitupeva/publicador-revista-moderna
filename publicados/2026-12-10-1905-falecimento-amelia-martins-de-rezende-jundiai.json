@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-10T19:05:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Amelia Martins de Rezende, de 73 anos",
     "texto": "Amelia Martins de Rezende, de 73 anos, viúva, moradora do bairro Parque Centenário, em Jundiaí, faleceu em 10 de dezembro. O sepultamento será no cemitério Parque dos Ipês, em 11 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-10-1905-falecimento-amelia-martins-de-rezende-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18081914393449725",
+      "link": "https://www.instagram.com/p/DgyKywXCfLw/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813645537432543"
+    },
+    "site": {
+      "id": 12219,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-amelia-martins-de-rezende-de-73-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-10T21:56:01.093357+00:00"
 }
