@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-11T09:42:27.890770+00:00",
+ "gerado_em": "2026-12-11T11:42:28.745317+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-11T07:45:00",
+     "titulo": "Com planejamento e reorganização da rede, Jundiaí reduz em 79% as liminares por vagas em creches, diminui fila de espera e amplia atendimento integral",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/11/com-planejamento-e-reorganizacao-da-rede-jundiai-reduz-em-79-as-liminares-por-vagas-em-creches-diminui-fila-de-espera-e-amplia-atendimento-integral/"
+    },
     {
      "data": "2026-12-10T17:32:48",
      "titulo": "Após cobrança da Prefeitura, DER realiza vistoria e define encaminhamentos para rodovias estaduais em Jundiaí",
@@ -199,11 +204,6 @@
      "data": "2026-12-05T13:15:45",
      "titulo": "Jundiaí lança programa de voucher para uniformes escolares com investimento de R$ 10 milhões e liberdade de escolha para as famílias",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/jundiai-lanca-programa-de-voucher-para-uniformes-escolares-com-investimento-de-r-10-milhoes-e-liberdade-de-escolha-para-as-familias/"
-    },
-    {
-     "data": "2026-12-05T09:16:00",
-     "titulo": "Prefeitura e Rota das Bandeiras alinham intervenções de infraestrutura na região da Vila Hortolândia",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/prefeitura-e-rota-das-bandeiras-alinham-intervencoes-de-infraestrutura-na-regiao-da-vila-hortolandia/"
     }
    ]
   },
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-11T08:29:20",
+     "titulo": "Jundiaí terá sexta-feira (11) de calor e chuva; fim de semana pode ter temporais",
+     "url": "https://tribunadejundiai.com.br/noticias/previsao-do-tempo-jundiai-11-dezembro-2026/"
+    },
+    {
+     "data": "2026-12-11T07:43:46",
+     "titulo": "Corinthians deixa de lucrar R$ 84 milhões com rescisão de André",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-deixa-de-lucrar-r-84-milhoes-com-rescisao-de-andre/"
+    },
+    {
+     "data": "2026-12-11T07:12:52",
+     "titulo": "Presidente do São Paulo tem renovações como prioridade; veja os cenários",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-sao-paulo-tem-renovacoes-como-prioridade-veja-os-cenarios/"
+    },
+    {
+     "data": "2026-12-11T06:44:26",
+     "titulo": "Empresário de André explica processo na Justiça e culpa Janikian",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/empresario-de-andre-explica-processo-na-justica-e-culpa-janikian/"
+    },
+    {
      "data": "2026-12-10T22:31:18",
      "titulo": "Marcelo Portugal Gouvêa fala pela primeira vez como presidente eleito do São Paulo e detalha planos para 2027",
      "url": "https://tribunadejundiai.com.br/mais/esportes/marcelo-portugal-gouvea-fala-pela-primeira-vez-como-presidente-eleito-do-sao-paulo-e-detalha-planos-para-2027/"
@@ -594,26 +614,6 @@
      "data": "2026-12-10T14:04:01",
      "titulo": "A Floresta Amazônica enganou cientistas durante anos, e agora eles descobriram o motivo",
      "url": "https://tribunadejundiai.com.br/mais/meio-ambiente/floresta-amazonica-descoberta-cientistas/"
-    },
-    {
-     "data": "2026-12-10T13:48:13",
-     "titulo": "Essa larva branca devora as raízes das plantas, mas tem inimigos naturais que ajudam a combatê-la",
-     "url": "https://tribunadejundiai.com.br/agro/coros-no-jardim-como-combater-larva-branca/"
-    },
-    {
-     "data": "2026-12-10T13:42:09",
-     "titulo": "Colesterol bom e ruim: o que você aprendeu sobre HDL e LDL pode estar errado",
-     "url": "https://tribunadejundiai.com.br/saude/colesterol-bom-ruim-hdl-ldl/"
-    },
-    {
-     "data": "2026-12-10T13:41:50",
-     "titulo": "Palmeiras se reapresenta e faz treino ofensivo antes de pegar o Mamelodi Sundowns",
-     "url": "https://tribunadejundiai.com.br/noticias/palmeiras-se-reapresenta-e-faz-treino-ofensivo-antes-de-pegar-o-mamelodi-sundowns/"
-    },
-    {
-     "data": "2026-12-10T13:31:34",
-     "titulo": "Estudantes de Medicina de Jundiaí ensinam idosos a usar WhatsApp e inteligência artificial com mais segurança",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/inclusao-digital-de-idosos-jundiai/"
     }
    ]
   },
@@ -633,15 +633,23 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "EM JUNDIAÍ DDM prende motorista de van escolar suspeito de estuprar criança",
-     "url": "https://sampi.net.br/jundiai/noticias/3024493/policia/2026/12/ddm-prende-motorista-de-van-escolar-suspeito-de-estuprar-crianca"
+     "titulo": "QUADRILHA DE LADRÕES Jundiaí vive noite de tiroteio, perseguição e prisões na rodovia",
+     "url": "https://sampi.net.br/jundiai/noticias/3024662/policia/2026/12/jundiai-vive-noite-de-tiroteio-perseguicao-e-prisoes-na-rodovia"
+    },
+    {
+     "titulo": "CONTAS LEGISLATIVO Câmaras da RMJ reservaram R$ 119,7 mi para despesas até outubro",
+     "url": "https://sampi.net.br/jundiai/noticias/3024610/politica/2026/12/camaras-da-rmj-reservaram-r-1197-mi-para-despesas-ate-outubro"
+    },
+    {
+     "titulo": "PREVISÃO DO TEMPO Sexta-feira (11) tem previsão de chuva e temperaturas amenas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024677/jundiai/2026/12/sextafeira-11-tem-previsao-de-chuva-e-temperaturas-amenas"
     },
     {
      "titulo": "EM JUNDIAÍ Após cobrança, DER realiza vistoria em rodovias estaduais",
      "url": "https://sampi.net.br/jundiai/noticias/3024577/jundiai/2026/12/apos-cobranca-der-realiza-vistoria-em-rodovias-estaduais-"
     },
     {
-     "titulo": "CULTURA FESTEJU 2027 abre inscrições para seleção de espetáculos teatrais",
+     "titulo": "CULTURA Festeju 2027 abre inscrições para seleção de espetáculos teatrais",
      "url": "https://sampi.net.br/jundiai/noticias/3024580/cultura/2026/12/festeju-2027-abre-inscricoes-para-selecao-de-espetaculos-teatrais"
     },
     {
@@ -649,24 +657,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024571/jundiai/2026/12/mutirao-de-emprego-tera-mais-de-300-vagas"
     },
     {
-     "titulo": "CULTURA Campo Limpo Paulista recebe apresentação gratuita de corais",
-     "url": "https://sampi.net.br/jundiai/noticias/3024472/cultura/2026/12/campo-limpo-paulista-recebe-apresentacao-gratuita-de-corais"
-    },
-    {
      "titulo": "NA REGIÃO Viatura com presos se envolve em acidente na Marginal",
      "url": "https://sampi.net.br/jundiai/noticias/3024513/policia/2026/12/viatura-com-presos-se-envolve-em-acidente-na-marginal"
-    },
-    {
-     "titulo": "EM JUNDIAÍ Pinacoteca inaugura sala permanente em homenagem a Inos Corradin",
-     "url": "https://sampi.net.br/jundiai/noticias/3024584/cultura/2026/12/pinacoteca-inaugura-sala-permanente-em-homenagem-a-inos-corradin"
     },
     {
      "titulo": "INVESTIGAÇÃO Três malas com partes de corpo humano são encontradas em matagal",
      "url": "https://sampi.net.br/jundiai/noticias/3024550/policia/2026/12/tres-malas-com-partes-de-corpo-humano-sao-encontradas-em-matagal-"
     },
     {
-     "titulo": "PERÍCIA Justiça suspende posse de presidente eleito do Corinthians",
-     "url": "https://sampi.net.br/jundiai/noticias/3024568/esporte/2026/12/justica-suspende-posse-de-presidente-eleito-do-corinthians"
+     "titulo": "EM JUNDIAÍ Pinacoteca inaugura sala em homenagem a Inos Corradin",
+     "url": "https://sampi.net.br/jundiai/noticias/3024584/cultura/2026/12/pinacoteca-inaugura-sala-em-homenagem-a-inos-corradin"
     },
     {
      "titulo": "EVENTO APAE de Jundiaí apresenta prática de saúde em congresso nacional",
@@ -697,6 +697,22 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024430/jundiai/2026/12/equipe-de-trauma-do-hsv-conhece-tratamento-de-queimaduras"
     },
     {
+     "titulo": "DOUTOR SABINO Psiquiatra da Clínica Maxwell deixa medicina após série da Globo",
+     "url": "https://sampi.net.br/jundiai/noticias/3024573/brasil-e-mundo/2026/12/psiquiatra-da-clinica-maxwell-deixa-medicina-apos-serie-da-globo"
+    },
+    {
+     "titulo": "VOLTAVA DA IGREJA Pai que denunciou filho por tráfico é morto a tiros",
+     "url": "https://sampi.net.br/jundiai/noticias/3024569/brasil-e-mundo/2026/12/pai-que-denunciou-filho-por-trafico-e-morto-a-tiros-"
+    },
+    {
+     "titulo": "POSSE DE LULA Janja exige estádio, autódromo e 18 escolas para alojar caranavas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024519/brasil-e-mundo/2026/12/janja-exige-estadio-autodromo-e-18-escolas-para-alojar-caranavas"
+    },
+    {
+     "titulo": "NA MADRUGADA Câmara aprova taxação de big techs com alíquota de 5%",
+     "url": "https://sampi.net.br/jundiai/noticias/3024664/brasil-e-mundo/2026/12/camara-aprova-taxacao-de-big-techs-com-aliquota-de-5"
+    },
+    {
      "titulo": "ALERTA Novembro de 2026 é o primeiro mês a exceder 2°C de aquecimento",
      "url": "https://sampi.net.br/jundiai/noticias/3024644/brasil-e-mundo/2026/12/novembro-de-2026-e-o-primeiro-mes-a-exceder-2c-de-aquecimento"
     },
@@ -707,22 +723,6 @@
     {
      "titulo": "POLÍTICA Kassio: Lula tem 'experiência necessária' para governar o país",
      "url": "https://sampi.net.br/jundiai/noticias/3024642/brasil-e-mundo/2026/12/kassio-lula-tem-experiencia-necessaria-para-governar-o-pais"
-    },
-    {
-     "titulo": "TEMPORAL Corpo de mulher grávida desaparecida após enxurrada é encontrado",
-     "url": "https://sampi.net.br/jundiai/noticias/3024618/brasil-e-mundo/2026/12/corpo-de-mulher-gravida-desaparecida-apos-enxurrada-e-encontrado"
-    },
-    {
-     "titulo": "INVESTIGAÇÃO Polícia apura colapso de torre que matou seis trabalhadores",
-     "url": "https://sampi.net.br/jundiai/noticias/3024621/brasil-e-mundo/2026/12/policia-apura-colapso-de-torre-que-matou-seis-trabalhadores"
-    },
-    {
-     "titulo": "POLÍCIA Deputado eleito é preso por receptação e lavagem de dinheiro",
-     "url": "https://sampi.net.br/jundiai/noticias/3024625/brasil-e-mundo/2026/12/deputado-eleito-e-preso-por-receptacao-e-lavagem-de-dinheiro"
-    },
-    {
-     "titulo": "SAÚDE Brasileiro não vê pré-diabetes como doença e negligencia cuidados",
-     "url": "https://sampi.net.br/jundiai/noticias/3024643/brasil-e-mundo/2026/12/brasileiro-nao-ve-prediabetes-como-doenca-e-negligencia-cuidados"
     },
     {
      "titulo": "Alexandre Martin Quando acontecer de novo...",
@@ -1273,7 +1273,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Agência climática dos EUA confirma El Niño intenso até março de 2027 NOAA, órgão que monitora oceanos, estima que as temperaturas voltarão ao normal somente em junho do próximo ano.",
+     "titulo": "Inmet mantém aviso de grande perigo de onda de calor no Nordeste Aviso vermelho, de grande perigo, indica a possibilidade de temperatura 5º C acima da média por cinco dias ou mais, pelo menos até segunda-feira (14).",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-de-onda-de-calor-no-nordeste"
+    },
+    {
+     "titulo": "Entidades veem oportunidade para ampliar regulação de plataformas",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/entidades-veem-oportunidade-para-ampliar-regulacao-de-plataformas"
+    },
+    {
+     "titulo": "Sala de Concerto recebe o Sexteto FESO Pro Arte nesta sexta-feira",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sala-de-concerto-recebe-o-sexteto-feso-pro-arte-nesta-sexta-feira"
+    },
+    {
+     "titulo": "“A gente luta para que não precise mais lutar”, diz jovem ativista",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/gente-luta-para-que-nao-precise-mais-lutar-diz-jovem-ativista"
+    },
+    {
+     "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf"
+    },
+    {
+     "titulo": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027"
     },
     {
@@ -1307,26 +1327,6 @@
     {
      "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano"
-    },
-    {
-     "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox"
-    },
-    {
-     "titulo": "Lula diz que enviará projeto para regular supersalários de servidores",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores"
-    },
-    {
-     "titulo": "Fifa reabre venda de ingressos para Copa Feminina na segunda-feira",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira"
-    },
-    {
-     "titulo": "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/indigenas-marcam-ato-na-sexta-contra-o-marco-temporal-em-frente-ao-stf"
-    },
-    {
-     "titulo": "Encontro da RNCP faz balanço dos avanços da comunicação pública",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ii-encontro-da-rncp-faz-balanco-dos-avancos-da-comunicacao-publica"
     }
    ]
   }
