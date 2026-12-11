@@ -1,0 +1,38 @@
+{
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-11-0715-falecimento-sueli-maria-da-silva-alves-jundiai.jpg"
+  ],
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\nNota de falecimento 🕊️\n\nSueli Maria da Silva Alves, de 68 anos, casada, moradora do bairro Jardim Palermo, em Jundiaí, faleceu em 9 de dezembro. O sepultamento foi realizado no cemitério Parque dos Ipês, em 10 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\n#NotaDePesar #Jundiaí #Falecimento #Luto #RevistaModerna\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+  "fonte": "Velório Municipal de Jundiaí",
+  "foto_credito": "",
+  "licenca_verificada": false,
+  "horario": "2026-12-11T07:15:00-03:00",
+  "status": "publicado",
+  "site": {
+    "titulo": "Nota de falecimento: Sueli Maria da Silva Alves, de 68 anos",
+    "texto": "Sueli Maria da Silva Alves, de 68 anos, casada, moradora do bairro Jardim Palermo, em Jundiaí, faleceu em 9 de dezembro. O sepultamento foi realizado no cemitério Parque dos Ipês, em 10 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-11-0715-falecimento-sueli-maria-da-silva-alves-jundiai-site.jpg",
+    "status": "publish"
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18228655105336946",
+      "link": "https://www.instagram.com/p/DgzeWf2jK-D/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814196937377403"
+    },
+    "site": {
+      "id": 12227,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-sueli-maria-da-silva-alves-de-68-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T10:06:08.362316+00:00"
+}

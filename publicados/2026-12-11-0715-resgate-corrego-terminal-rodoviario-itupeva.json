@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-11T07:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Pedestres veem mochila em córrego no Terminal Rodoviário de Itupeva, acionam o SAMU e vítima é resgatada",
@@ -23,5 +23,20 @@
     "tags": [
       "Itupeva"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17918855856282128",
+      "link": "https://www.instagram.com/p/DgzeZJLjK7P/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814197267377370"
+    },
+    "site": {
+      "id": 12229,
+      "link": "https://arevistamoderna.com.br/pedestres-veem-mochila-em-corrego-no-terminal-rodoviario-de-itupeva-acionam-o-samu-e-vitima-e-resgatada/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T10:06:26.252467+00:00"
 }
