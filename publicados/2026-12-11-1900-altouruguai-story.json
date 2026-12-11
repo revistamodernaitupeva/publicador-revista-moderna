@@ -11,7 +11,14 @@
   "horario": "2026-12-11T19:00:00-03:00",
   "origem": "2026-12-11-1730-altouruguai-barracao-natal-da-uniao-procissao-luminosa.json",
   "titulo": "Barracão abre o Natal da União e Confraternização com procissão luminosa, presépio vivo e fogos sem estampido",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-11T18:00:48.713084-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18100869959671711",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4050068832625885588"
+    }
+  },
+  "movido_em": "2026-12-11T21:51:00.008757+00:00"
 }
