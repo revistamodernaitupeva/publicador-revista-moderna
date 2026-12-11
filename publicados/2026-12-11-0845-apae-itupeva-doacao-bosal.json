@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-11T08:45:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "APAE de Itupeva recebe doação de R$ 20 mil da Bosal do Brasil para ampliar o setor de Assistência Social",
@@ -23,5 +23,20 @@
     "tags": [
       "Itupeva"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18113547176244717",
+      "link": "https://www.instagram.com/p/Dgzopg9j8eI/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814273507369746"
+    },
+    "site": {
+      "id": 12237,
+      "link": "https://arevistamoderna.com.br/apae-de-itupeva-recebe-doacao-de-r-20-mil-da-bosal-do-brasil-para-ampliar-o-setor-de-assistencia-social/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T11:36:11.360025+00:00"
 }
