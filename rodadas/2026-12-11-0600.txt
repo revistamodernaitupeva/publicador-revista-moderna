@@ -1,0 +1,7 @@
+Rodada 2026-12-11 06:00 (grade completa: 07:00, 12:30, 19:00, 22:00)
+Robo (listas_itupeva): J ok, TI ok (sem novidade desde 09/12), T ok, JJ ok, G ok, LV ok, TL ok; P (Prefeitura de Itupeva) e CB: HTTP 403. Materias do robo: ok (7 URLs).
+WebSearch/WebFetch complementaram: Itupeva com pouca materia nova; Natal Encantado programacao via Jornal Expressao (ianoticias).
+Consideradas: mutirao emprego Jundiai (10/12); PNAB Itupeva (27/11, JJ); Natal Encantado/feira (programacao); El Nino (Agencia Brasil, 11/12); handebol Louveira vice (06/12); Pinacoteca Inos Corradin; DER rodovias Jundiai; Coral CS Itupeva.
+Descartadas: handebol Louveira (sobrou, 4 vagas); Pinacoteca (Jundiai, sem ganho p/ Itupeva); DER (sem ligacao com Itupeva); Coral CS (evento ja passou); materias de crime/corpos/estupro (proibido); falecimentos (limite diario).
+Fotos: mutirao = Prefeitura de Jundiai (Fotografo PMJ); PNAB = ilustracao do Jornal de Jundiai; Natal/feira e El Nino = arte sem foto (foto El Nino era Reuters, proibida).
+Enfileirado: 0700 mutirao-emprego-ferroviario-jundiai; 1230 pnab-cultura-itupeva; 1900 natal-encantado-feira-praca-itupeva; 2200 el-nino-intenso-ate-marco-2027-brasil.
