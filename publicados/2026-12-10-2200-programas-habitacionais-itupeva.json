@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-10T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva acompanha quatro programas habitacionais para ampliar o acesso à moradia",
     "texto": "A Prefeitura de Itupeva acompanha quatro programas habitacionais que avançam em diferentes etapas técnicas e administrativas, em conjunto com a CDHU, a Caixa Econômica Federal e outros órgãos.\n\nNo Casa Paulista (Preço Social), voltado a famílias de menor renda, a Prefeitura concluiu a entrega de documentos e o processo está sob análise técnica e jurídica da CDHU. O programa Vida Longa busca oferecer moradia assistida e gratuita a pessoas idosas em situação de vulnerabilidade social, e o Provisão de Moradia pretende ampliar a oferta de unidades habitacionais. Nesses projetos, a CDHU já concluiu o levantamento do terreno e desenvolve os estudos dos modelos das moradias.\n\nNo Minha Casa, Minha Vida – Faixa 1, a empresa vencedora do processo de seleção providencia a documentação exigida pela Caixa Econômica Federal, etapa necessária para a contratação do empreendimento.\n\nSegundo a Prefeitura, os programas ainda estão em fases preparatórias, e a Secretaria de Habitação e Regularização Fundiária segue acompanhando cada etapa.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-10-2200-programas-habitacionais-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18125529958991842",
+      "link": "https://www.instagram.com/p/Dgye5r-DA7J/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1813774557419641"
+    },
+    "site": {
+      "id": 12223,
+      "link": "https://arevistamoderna.com.br/itupeva-acompanha-quatro-programas-habitacionais-para-ampliar-o-acesso-a-moradia/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T00:51:36.249774+00:00"
 }

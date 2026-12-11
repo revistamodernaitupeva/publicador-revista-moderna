@@ -11,7 +11,14 @@
   "horario": "2026-12-10T22:00:00-03:00",
   "origem": "2026-12-10-2030-altouruguai-jovem-erechim-campeao-jasc-bocha.json",
   "titulo": "Jovem de Erechim de 17 anos vence os Jogos Abertos de Santa Catarina na bocha e é vice no Balin de Ouro",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-10T21:00:50.194767-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18225319021349891",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4049434806743519922"
+    }
+  },
+  "movido_em": "2026-12-11T00:51:20.617413+00:00"
 }
