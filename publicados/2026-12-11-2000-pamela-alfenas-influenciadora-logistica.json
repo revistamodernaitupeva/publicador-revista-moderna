@@ -18,7 +18,7 @@
     "_pamelavianag"
   ],
   "horario": "2026-12-11T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Pâmela, mineira de Alfenas, une carreira em logística, maternidade e o sonho de inspirar pessoas na internet",
@@ -28,5 +28,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18419954320090940",
+      "link": "https://www.instagram.com/p/Dg016U-CSxO/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814934630636967"
+    },
+    "site": {
+      "id": 12264,
+      "link": "https://arevistamoderna.com.br/pamela-mineira-de-alfenas-une-carreira-em-logistica-maternidade-e-o-sonho-de-inspirar-pessoas-na-internet/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T22:51:16.904702+00:00"
 }
