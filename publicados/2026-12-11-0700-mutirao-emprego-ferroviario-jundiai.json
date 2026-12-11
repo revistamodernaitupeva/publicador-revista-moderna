@@ -13,11 +13,26 @@
   "foto_credito": "Fotógrafo PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-11T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Mutirão de emprego em Jundiaí terá 306 vagas para o setor ferroviário na quarta-feira (16)",
     "texto": "Quem procura recolocação profissional ainda pode terminar o ano com a carteira assinada. Na quarta-feira (16), das 9h às 13h, o espaço Jundiaí Empreendedora, no Maxi Shopping, na Avenida Antônio Frederico Ozanan, realiza um mutirão de emprego com 306 vagas.\n\nA ação é promovida pelo programa Emprega Mais, da Secretaria Municipal de Desenvolvimento Econômico, Ciência e Tecnologia, em parceria com a Expresso Paulista – Tic Trens. As oportunidades são para diferentes perfis, como carpinteiro, armador de ferros, operador de máquinas de construção civil e mineração, eletricista, agente de defesa ambiental, ferramenteiro, encanador e vagas do setor administrativo.\n\nOs interessados devem comparecer com documentos pessoais e currículo e respeitar o horário da ação. A diretora de Fomento ao Comércio e Serviços de Jundiaí, Cida Gibrail, orienta chegar cedo, cuidar da apresentação pessoal, ser claro nas informações durante as entrevistas e se preparar para falar das próprias habilidades, competências e objetivos profissionais.\n\nAo todo, o Jundiaí Empreendedora tem mais de 2 mil vagas abertas, de diversos setores e de empresas de Jundiaí e região.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-11-0700-mutirao-emprego-ferroviario-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18089909603320152",
+      "link": "https://www.instagram.com/p/Dgzco8JFhPZ/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814185237378573"
+    },
+    "site": {
+      "id": 12225,
+      "link": "https://arevistamoderna.com.br/mutirao-de-emprego-em-jundiai-tera-306-vagas-para-o-setor-ferroviario-na-quarta-feira-16/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T09:51:07.703194+00:00"
 }
