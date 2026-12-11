@@ -11,7 +11,14 @@
   "horario": "2026-12-11T12:00:00-03:00",
   "origem": "2026-12-11-1000-altouruguai-erechim-jovem-empreendedor-formatura.json",
   "titulo": "Programa Jovem Empreendedor forma estudantes de Erechim após 96 horas de mentorias, práticas e projetos inovadores",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-11T11:00:54.648506-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18511346458111042",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4049857380103277513"
+    }
+  },
+  "movido_em": "2026-12-11T14:50:53.178975+00:00"
 }
