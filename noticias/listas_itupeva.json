@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-11T11:42:28.745317+00:00",
+ "gerado_em": "2026-12-11T13:42:31.843759+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-11T10:26:00",
+     "titulo": "Treino na palma da mão: App Jundiaí oferece tecnologia para ciclistas planejarem rotas e acompanharem seu desempenho",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/11/treino-na-palma-da-mao-app-jundiai-oferece-tecnologia-para-ciclistas-planejarem-rotas-e-acompanharem-seu-desempenho/"
+    },
     {
      "data": "2026-12-11T07:45:00",
      "titulo": "Com planejamento e reorganização da rede, Jundiaí reduz em 79% as liminares por vagas em creches, diminui fila de espera e amplia atendimento integral",
@@ -199,17 +204,17 @@
      "data": "2026-12-05T15:07:42",
      "titulo": "Por segurança, torneios de natação no Bolão são cancelados neste fim de semana",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/por-seguranca-torneios-de-natacao-no-bolao-sao-cancelados-neste-fim-de-semana/"
-    },
-    {
-     "data": "2026-12-05T13:15:45",
-     "titulo": "Jundiaí lança programa de voucher para uniformes escolares com investimento de R$ 10 milhões e liberdade de escolha para as famílias",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/05/jundiai-lanca-programa-de-voucher-para-uniformes-escolares-com-investimento-de-r-10-milhoes-e-liberdade-de-escolha-para-as-familias/"
     }
    ]
   },
   "TI": {
    "fonte": "Tribuna de Jundiaí – Itupeva",
    "itens": [
+    {
+     "data": "2026-12-11T10:02:39",
+     "titulo": "Corrida Encantada é sucesso de público e encerra calendário de corridas de 2026 em Itupeva",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/corrida-encantada-itupeva-650-inscritos-encerra-calendario-2026/"
+    },
     {
      "data": "2026-12-09T14:14:54",
      "titulo": "RD Saúde abre 30 vagas de emprego em Itupeva com salário de R$ 2.363",
@@ -404,17 +409,32 @@
      "data": "2026-10-14T15:05:22",
      "titulo": "Itupeva terá mutirão gratuito para emissão de laudos para pessoas com deficiência nesta sexta (16)",
      "url": "https://tribunadejundiai.com.br/cidades/itupeva/mutirao-laudos-itupeva/"
-    },
-    {
-     "data": "2026-10-11T09:02:14",
-     "titulo": "Itupeva por Todas: um mês de acolhimento, proteção e cuidado com as mulheres",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-por-todas-primeiros-30-dias/"
     }
    ]
   },
   "T": {
    "fonte": "Tribuna de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-11T10:05:15",
+     "titulo": "DER vistoria rodovias estaduais em Jundiaí após cobrança da Prefeitura",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/rodovias-estaduais-jundiai/"
+    },
+    {
+     "data": "2026-12-11T10:02:39",
+     "titulo": "Corrida Encantada é sucesso de público e encerra calendário de corridas de 2026 em Itupeva",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/corrida-encantada-itupeva-650-inscritos-encerra-calendario-2026/"
+    },
+    {
+     "data": "2026-12-11T09:10:07",
+     "titulo": "Copa do Mundo Feminina 2027: Veja como assistir ao vivo ao sorteio",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/copa-do-mundo-feminina-2027-veja-como-assistir-ao-vivo-ao-sorteio/"
+    },
+    {
+     "data": "2026-12-11T09:02:52",
+     "titulo": "Moradores do Guanabara passam a contar com acompanhamento de saúde domiciliar em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ubs-guanabara-agentes-comunitarios-saude-jundiai/"
+    },
     {
      "data": "2026-12-11T08:29:20",
      "titulo": "Jundiaí terá sexta-feira (11) de calor e chuva; fim de semana pode ter temporais",
@@ -594,26 +614,6 @@
      "data": "2026-12-10T14:17:30",
      "titulo": "Atendimento a queimados: Hospital São Vicente conhece estrutura especializada para aperfeiçoar protocolos em Jundiaí",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/hospital-sao-vicente-aprimora-atendimento-queimados-jundiai/"
-    },
-    {
-     "data": "2026-12-10T14:17:11",
-     "titulo": "Segundo a psicologia, pais que elogiam as conquistas dos filhos em público podem estar cometendo um erro sem perceber",
-     "url": "https://tribunadejundiai.com.br/saude/bem-estar/elogios-dos-pais-aos-filhos/"
-    },
-    {
-     "data": "2026-12-10T14:09:25",
-     "titulo": "Seu cérebro pode estar envelhecendo melhor que o dos seus pais, revela estudo",
-     "url": "https://tribunadejundiai.com.br/saude/envelhecimento-do-cerebro-memoria-geracoes/"
-    },
-    {
-     "data": "2026-12-10T14:04:18",
-     "titulo": "Motorista de van escolar é preso por suspeita de estupro de criança em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/policia/motorista-van-escolar-preso-jundiai/"
-    },
-    {
-     "data": "2026-12-10T14:04:01",
-     "titulo": "A Floresta Amazônica enganou cientistas durante anos, e agora eles descobriram o motivo",
-     "url": "https://tribunadejundiai.com.br/mais/meio-ambiente/floresta-amazonica-descoberta-cientistas/"
     }
    ]
   },
@@ -641,6 +641,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024610/politica/2026/12/camaras-da-rmj-reservaram-r-1197-mi-para-despesas-ate-outubro"
     },
     {
+     "titulo": "HISTÓRIA Instituto Jundiaiense Luiz Braille celebra 85 anos de fundação",
+     "url": "https://sampi.net.br/jundiai/noticias/3024691/jundiai/2026/12/instituto-jundiaiense-luiz-braille-celebra-85-anos-de-fundacao"
+    },
+    {
      "titulo": "PREVISÃO DO TEMPO Sexta-feira (11) tem previsão de chuva e temperaturas amenas",
      "url": "https://sampi.net.br/jundiai/noticias/3024677/jundiai/2026/12/sextafeira-11-tem-previsao-de-chuva-e-temperaturas-amenas"
     },
@@ -657,16 +661,24 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024571/jundiai/2026/12/mutirao-de-emprego-tera-mais-de-300-vagas"
     },
     {
-     "titulo": "NA REGIÃO Viatura com presos se envolve em acidente na Marginal",
-     "url": "https://sampi.net.br/jundiai/noticias/3024513/policia/2026/12/viatura-com-presos-se-envolve-em-acidente-na-marginal"
+     "titulo": "POLÍTICA Fachin devolve caso Master à relatoria de André Mendonça",
+     "url": "https://sampi.net.br/jundiai/noticias/3024675/brasil-e-mundo/2026/12/fachin-devolve-caso-master-a-relatoria-de-andre-mendonca"
     },
     {
      "titulo": "INVESTIGAÇÃO Três malas com partes de corpo humano são encontradas em matagal",
      "url": "https://sampi.net.br/jundiai/noticias/3024550/policia/2026/12/tres-malas-com-partes-de-corpo-humano-sao-encontradas-em-matagal-"
     },
     {
-     "titulo": "EM JUNDIAÍ Pinacoteca inaugura sala em homenagem a Inos Corradin",
-     "url": "https://sampi.net.br/jundiai/noticias/3024584/cultura/2026/12/pinacoteca-inaugura-sala-em-homenagem-a-inos-corradin"
+     "titulo": "EXTENSÃO Projeto da FMJ promove saúde integral e inclusão digital",
+     "url": "https://sampi.net.br/jundiai/noticias/3024716/jundiai/2026/12/projeto-da-fmj-promove-saude-integral-e-inclusao-digital"
+    },
+    {
+     "titulo": "CONSCIÊNCIA NEGRA Ediane Maria cobra dados e direitos para domésticas em SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3024517/jundiai/2026/12/ediane-maria-cobra-dados-e-direitos-para-domesticas-em-sp"
+    },
+    {
+     "titulo": "AUMENTO Ceia de Natal fica 7,27% mais cara e exige pesquisa de preços",
+     "url": "https://sampi.net.br/jundiai/noticias/3024296/jundiai/2026/12/ceia-de-natal-fica-727-mais-cara-e-exige-pesquisa-de-precos"
     },
     {
      "titulo": "EVENTO APAE de Jundiaí apresenta prática de saúde em congresso nacional",
@@ -685,16 +697,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024492/jundiai/2026/12/alunos-da-emeb-ranieri-mazzilli-exploram-ciencia-e-espaco"
     },
     {
-     "titulo": "SINDICATO PATRONAL Sincomercio Jundiaí e Região completa quatro décadas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024467/jundiai/2026/12/sincomercio-jundiai-e-regiao-completa-quatro-decadas"
+     "titulo": "COMISSÃO APROVA Projeto permite que jovens de 16 anos dirijam acompanhados",
+     "url": "https://sampi.net.br/jundiai/noticias/3024681/brasil-e-mundo/2026/12/projeto-permite-que-jovens-de-16-anos-dirijam-acompanhados"
     },
     {
-     "titulo": "EXPANSÃO URBANA Jundiaí prorroga por 180 dias suspensão de novos projetos",
-     "url": "https://sampi.net.br/jundiai/noticias/3024438/jundiai/2026/12/jundiai-prorroga-por-180-dias-suspensao-de-novos-projetos"
-    },
-    {
-     "titulo": "VISITA TÉCNICA Equipe de trauma do HSV conhece tratamento de queimaduras",
-     "url": "https://sampi.net.br/jundiai/noticias/3024430/jundiai/2026/12/equipe-de-trauma-do-hsv-conhece-tratamento-de-queimaduras"
+     "titulo": "AJUSTE FISCAL Senado aprova retomada de financiamento privado de campanha",
+     "url": "https://sampi.net.br/jundiai/noticias/3024523/brasil-e-mundo/2026/12/senado-aprova-retomada-de-financiamento-privado-de-campanha"
     },
     {
      "titulo": "DOUTOR SABINO Psiquiatra da Clínica Maxwell deixa medicina após série da Globo",
@@ -715,14 +723,6 @@
     {
      "titulo": "ALERTA Novembro de 2026 é o primeiro mês a exceder 2°C de aquecimento",
      "url": "https://sampi.net.br/jundiai/noticias/3024644/brasil-e-mundo/2026/12/novembro-de-2026-e-o-primeiro-mes-a-exceder-2c-de-aquecimento"
-    },
-    {
-     "titulo": "ELEIÇÕES 2026 Lula é diplomado, defende reformas e diz que encerra seu ciclo",
-     "url": "https://sampi.net.br/jundiai/noticias/3024641/brasil-e-mundo/2026/12/lula-e-diplomado-defende-reformas-e-diz-que-encerra-seu-ciclo"
-    },
-    {
-     "titulo": "POLÍTICA Kassio: Lula tem 'experiência necessária' para governar o país",
-     "url": "https://sampi.net.br/jundiai/noticias/3024642/brasil-e-mundo/2026/12/kassio-lula-tem-experiencia-necessaria-para-governar-o-pais"
     },
     {
      "titulo": "Alexandre Martin Quando acontecer de novo...",
@@ -1273,7 +1273,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Inmet mantém aviso de grande perigo de onda de calor no Nordeste Aviso vermelho, de grande perigo, indica a possibilidade de temperatura 5º C acima da média por cinco dias ou mais, pelo menos até segunda-feira (14).",
+     "titulo": "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs A proposta integra a segunda fase do ajuste fiscal do governo, que reúne medidas para aumentar a arrecadação e reduzir despesas.",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs"
+    },
+    {
+     "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+    },
+    {
+     "titulo": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual"
+    },
+    {
+     "titulo": "Mulheres são proibidas de aplicar vacina no Afeganistão",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mulheres-sao-proibidas-de-aplicar-vacina-no-afeganistao"
+    },
+    {
+     "titulo": "Irã proíbe navegação em Ormuz de navios com escala em Israel",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel"
+    },
+    {
+     "titulo": "Inmet mantém aviso de grande perigo de onda de calor no Nordeste",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-de-onda-de-calor-no-nordeste"
     },
     {
@@ -1307,26 +1327,6 @@
     {
      "titulo": "Paraná confirma duas mortes em acidentes relacionados às chuvas",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parana-confirma-duas-mortes-em-acidentes-relacionados-chuvas"
-    },
-    {
-     "titulo": "Câmara do Rio aprova taxa para turistas que se hospedarem na cidade",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade"
-    },
-    {
-     "titulo": "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao"
-    },
-    {
-     "titulo": "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso"
-    },
-    {
-     "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
-    },
-    {
-     "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano"
     }
    ]
   }
