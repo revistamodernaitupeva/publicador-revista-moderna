@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-11T11:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Antonio Fernando Massucato, de 66 anos",
     "texto": "Antonio Fernando Massucato, de 66 anos, casado, morador da Vila Hortolândia, em Jundiaí, faleceu em 9 de dezembro. O sepultamento foi realizado no cemitério municipal Nossa Senhora do Desterro, em 10 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-11-1115-falecimento-antonio-fernando-massucato-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18123751280000480",
+      "link": "https://www.instagram.com/p/Dgz5zbsG-gD/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814432517353845"
+    },
+    "site": {
+      "id": 12246,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-antonio-fernando-massucato-de-66-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T14:06:04.522429+00:00"
 }
