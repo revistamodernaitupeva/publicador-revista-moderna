@@ -13,11 +13,26 @@
   "foto_credito": "Jornal de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-11T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva destina R$ 497 mil a 48 iniciativas culturais selecionadas pela Política Aldir Blanc",
     "texto": "A Prefeitura de Itupeva, por meio da Secretaria de Esportes, Lazer e Cultura, formalizou a destinação de R$ 497.352,30 para 48 iniciativas culturais selecionadas pelos editais de 2026 da Política Nacional Aldir Blanc de Fomento à Cultura (PNAB). Os extratos dos termos de execução cultural e de premiação foram publicados no Diário Oficial do município na quinta-feira (26 de novembro).\n\nForam selecionados 39 projetos culturais, três iniciativas artístico-culturais e seis coletivos por meio da premiação Cultura Viva. Entre os contemplados estão a Associação dos Artesãos de Itupeva, o Grupo de Capoeira Ajayo, o Projeto Social Amor que Dá Esperança, a OSACI, a Capoeira do Barão e o Projeto Ginga Nova Monte Serrat.\n\nO apoio alcança produções audiovisuais, publicações literárias, apresentações musicais, espetáculos de dança e teatro, intervenções artísticas, oficinas, capacitações e a manutenção de espaços culturais. Os termos têm vigência de 12 meses.\n\nEm 2026, o município lançou quatro editais: o 016 (35 projetos, R$ 279,8 mil), o 017 (três iniciativas, R$ 54 mil), o 018 – Cultura Viva (seis premiações, R$ 128.352,30) e o 019 (quatro projetos, R$ 35,2 mil). Itupeva aderiu à política nacional, instituída pela Lei Federal nº 14.399/2022, em 2023.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-11-1230-pnab-cultura-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18008568000041591",
+      "link": "https://www.instagram.com/p/Dg0CY9kFKEn/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814521780678252"
+    },
+    "site": {
+      "id": 12255,
+      "link": "https://arevistamoderna.com.br/itupeva-destina-r-497-mil-a-48-iniciativas-culturais-selecionadas-pela-politica-aldir-blanc/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-11T15:21:10.706202+00:00"
 }
