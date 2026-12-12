@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-12T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva inaugura o Núcleo V.I.V.A., que reúne atendimento a pessoas com deficiência e ostomizadas",
     "texto": "A Prefeitura de Itupeva, por meio da Secretaria Municipal de Saúde, inaugurou na tarde de sexta-feira (11) o Núcleo V.I.V.A. (Vida, Inclusão e Valorização com Acessibilidade). O espaço reúne em um único local o atendimento a pessoas com deficiência e a pessoas ostomizadas, que antes era feito de forma descentralizada.\n\nA equipe é multiprofissional e conta com fisioterapia, terapia ocupacional, psicologia, enfermagem, serviço social e medicina, incluindo médico fisiatra. O serviço compreende avaliação, prescrição e fornecimento de órteses, próteses e cadeiras de rodas e de banho, além de materiais para estomias.\n\nEm 2025, 29 pessoas com deficiência receberam equipamentos. Em 19 de novembro de 2026, outras 21 passaram por avaliação e aguardam os itens. Atualmente, 58 moradores recebem mensalmente bolsas de colostomia da Prefeitura.\n\nNa cerimônia, uma moradora recebeu uma cadeira de rodas e uma cadeira de banho. A iniciativa foi instituída pela Lei Municipal nº 2.472/2026, e a inauguração reuniu autoridades, profissionais da Saúde e da Assistência Social, representantes do Conselho Municipal da Pessoa com Deficiência, pacientes e familiares.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-12-1230-nucleo-viva-deficiencia-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18114152498576342",
+      "link": "https://www.instagram.com/p/Dg2nL-jjPCF/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1815798820550548"
+    },
+    "site": {
+      "id": 12276,
+      "link": "https://arevistamoderna.com.br/itupeva-inaugura-o-nucleo-v-i-v-a-que-reune-atendimento-a-pessoas-com-deficiencia-e-ostomizadas/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T15:21:02.682047+00:00"
 }
