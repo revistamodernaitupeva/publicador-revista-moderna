@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T23:47:39.664029+00:00",
+ "gerado_em": "2026-12-12T08:47:24.403738+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,11 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-12T04:30:00",
+     "titulo": "Palmeiras x Mamelodi Sundowns: Veja como assistir ao vivo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-mamelodi-sundowns-veja-como-assistir-ao-vivo/"
+    },
+    {
      "data": "2026-12-11T19:38:35",
      "titulo": "São Paulo reduz ingressos gratuitos para conselheiros em nova política de corte de custos",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-reduz-ingressos-gratuitos-para-conselheiros-em-nova-politica-de-corte-de-custos/"
@@ -609,11 +614,6 @@
      "data": "2026-12-10T22:07:49",
      "titulo": "Resultados das loterias de quinta-feira (10/12/2026): todos os prêmios acumulam e estimativas chegam a R$ 62,4 milhões",
      "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-10-12-2026/"
-    },
-    {
-     "data": "2026-12-10T22:05:45",
-     "titulo": "Resultado do Dia de Sorte 1369: prêmio acumula em R$ 700 mil e março rende mais de 45 mil premiaçõe",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1369/"
     }
    ]
   },
@@ -701,28 +701,28 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024891/brasil-e-mundo/2026/12/raio-mata-uma-pessoa-e-deixa-duas-feridas-em-praia-grande-sp"
     },
     {
+     "titulo": "COPACABANA Homem é morto a tiros enquanto tomava café em padaria",
+     "url": "https://sampi.net.br/jundiai/noticias/3024900/brasil-e-mundo/2026/12/homem-e-morto-a-tiros-enquanto-tomava-cafe-em-padaria"
+    },
+    {
      "titulo": "ALTO-MAR Barco com 25 tripulantes naufraga no RS e dez são resgatados",
      "url": "https://sampi.net.br/jundiai/noticias/3024892/brasil-e-mundo/2026/12/barco-com-25-tripulantes-naufraga-no-rs-e-dez-sao-resgatados"
     },
     {
-     "titulo": "'PULMÃO DO MUNDO' Áreas em alertas de desmate crescem 40% na Amazônia em novembro",
-     "url": "https://sampi.net.br/jundiai/noticias/3024824/brasil-e-mundo/2026/12/areas-em-alertas-de-desmate-crescem-40-na-amazonia-em-novembro"
+     "titulo": "CLIMA Chuva em São Paulo cresce 82,4% entre novembro de 2025 e 2026",
+     "url": "https://sampi.net.br/jundiai/noticias/3024907/brasil-e-mundo/2026/12/chuva-em-sao-paulo-cresce-824-entre-novembro-de-2025-e-2026"
     },
     {
-     "titulo": "REDUÇÃO DE GASTOS Aprovados PEC do ajuste fiscal e doações eleitorais sem limites",
-     "url": "https://sampi.net.br/jundiai/noticias/3024794/brasil-e-mundo/2026/12/aprovados-pec-do-ajuste-fiscal-e-doacoes-eleitorais-sem-limites"
+     "titulo": "URBANISMO Rio aprova projeto torres de 70 andares na zona portuária",
+     "url": "https://sampi.net.br/jundiai/noticias/3024910/brasil-e-mundo/2026/12/rio-aprova-projeto-torres-de-70-andares-na-zona-portuaria"
     },
     {
-     "titulo": "MISTÉRIO Avião que fez pouso forçado em mata é encontrado vazio",
-     "url": "https://sampi.net.br/jundiai/noticias/3024762/brasil-e-mundo/2026/12/aviao-que-fez-pouso-forcado-em-mata-e-encontrado-vazio"
+     "titulo": "REDUÇÃO DE GASTOS Aprovadas PEC do ajuste fiscal e doações eleitorais sem limites",
+     "url": "https://sampi.net.br/jundiai/noticias/3024794/brasil-e-mundo/2026/12/aprovadas-pec-do-ajuste-fiscal-e-doacoes-eleitorais-sem-limites"
     },
     {
-     "titulo": "POLÍTICA Câmara aprova PEC que permite doações de empresas a campanhas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024737/brasil-e-mundo/2026/12/camara-aprova-pec-que-permite-doacoes-de-empresas-a-campanhas"
-    },
-    {
-     "titulo": "AJUSTE FISCAL Senado aprova retomada de financiamento privado de campanha",
-     "url": "https://sampi.net.br/jundiai/noticias/3024523/brasil-e-mundo/2026/12/senado-aprova-retomada-de-financiamento-privado-de-campanha"
+     "titulo": "CORINTHIANS VEJA VÍDEO em que ex-presidente da Gaviões ameaça jogadores",
+     "url": "https://sampi.net.br/jundiai/noticias/3024765/brasil-e-mundo/2026/12/veja-video-em-que-expresidente-da-gavioes-ameaca-jogadores"
     },
     {
      "titulo": "Alexandre Martin Quando acontecer de novo...",
@@ -1273,7 +1273,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Copa Feminina: Arthur Elias alerta para caminho até eventual final Técnico avalia que jornada após fase de grupos será \"desafiadora\". Já Aline Pellegrino, da CBF, vê coincidências com 2007, quando Brasil foi à final.",
+     "titulo": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia Edimilson de Almeida Pereira ganha com o livro Porte Étoile. Na categoria prosa, a vencedora foi a escritora portuguesa Judite Canha Fernandes, com O Mel sem Abelhas. Cada autor receberá R$ 150 mil.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia"
+    },
+    {
+     "titulo": "Copa Feminina: Arthur Elias alerta para caminho até eventual final",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-arthur-elias-alerta-para-caminho-ate-eventual-final"
     },
     {
@@ -1323,10 +1327,6 @@
     {
      "titulo": "Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo",
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo"
-    },
-    {
-     "titulo": "Quatro estados estão em nível de alerta para alta de covid-19",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/quatro-estados-est%C3%A3o-em-nivel-de-alerta-para-alta-de-covid-19"
     }
    ]
   }
