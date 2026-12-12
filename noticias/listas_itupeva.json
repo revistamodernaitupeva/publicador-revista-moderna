@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-12T13:42:46.410213+00:00",
+ "gerado_em": "2026-12-12T15:42:28.964327+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-12T11:04:02",
+     "titulo": "Operação Natal Seguro mobiliza Forças de Segurança e equipes de fiscalização em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/12/operacao-natal-seguro-mobiliza-forcas-de-seguranca-e-equipes-de-fiscalizacao-em-jundiai/"
+    },
     {
      "data": "2026-12-12T10:42:00",
      "titulo": "Pais da EMEB Ivo de Bona aprovam novo modelo de aquisição de uniformes escolares",
@@ -199,11 +204,6 @@
      "data": "2026-12-07T17:09:38",
      "titulo": "Prevenção ao câncer de pele: campanha realiza cerca de 700 atendimentos gratuitos em Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/prevencao-ao-cancer-de-pele-campanha-realiza-cerca-de-700-atendimentos-gratuitos-em-jundiai/"
-    },
-    {
-     "data": "2026-12-07T14:42:14",
-     "titulo": "Com diagnóstico técnico, Prefeitura cobra o DER desde setembro por solução definitiva na Geraldo Dias",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/com-diagnostico-tecnico-prefeitura-cobra-desde-setembro-solucao-definitiva-na-geraldo-dias/"
     }
    ]
   },
@@ -633,40 +633,40 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
+     "titulo": "FLAGRANTE Traficante é cercado e preso por policiais do 2º DP em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024971/policia/2026/12/traficante-e-cercado-e-preso-por-policiais-do-2-dp-em-jundiai"
+    },
+    {
+     "titulo": "CAMPINAS Polícia apreende 2.260 peças automotivas em loja irregular",
+     "url": "https://sampi.net.br/jundiai/noticias/3024966/policia/2026/12/policia-apreende-2260-pecas-automotivas-em-loja-irregular"
+    },
+    {
+     "titulo": "SEGURANÇA PÚBLICA Operação Natal Seguro fecha sete adegas irregulares em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024976/jundiai/2026/12/operacao-natal-seguro-fecha-sete-adegas-irregulares-em-jundiai"
+    },
+    {
+     "titulo": "CARNAVAL 2027 Escolha da Corte do Carnaval 2027 acontece neste sábado (12)",
+     "url": "https://sampi.net.br/jundiai/noticias/3024968/jundiai/2026/12/escolha-da-corte-do-carnaval-2027-acontece-neste-sabado-12"
+    },
+    {
      "titulo": "ALERTA Covid soma 429 casos e mpox tem 6 confirmações na região",
      "url": "https://sampi.net.br/jundiai/noticias/3024799/jundiai/2026/12/covid-soma-429-casos-e-mpox-tem-6-confirmacoes-na-regiao"
     },
     {
-     "titulo": "SEGURANÇA VIÁRIA Edicarlos aciona MP e TCE por obras na Dom Gabriel",
-     "url": "https://sampi.net.br/jundiai/noticias/3024855/politica/2026/12/edicarlos-aciona-mp-e-tce-por-obras-na-dom-gabriel"
-    },
-    {
-     "titulo": "AUMENTO Frutas típicas de Natal ficam até 75% mais caras neste fim de ano",
-     "url": "https://sampi.net.br/jundiai/noticias/3024779/jundiai/2026/12/frutas-tipicas-de-natal-ficam-ate-75-mais-caras-neste-fim-de-ano"
+     "titulo": "SAÚDE PÚBLICA Jundiaí inicia entrega de aparelhos auditivos a 1,5 mil pessoas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024965/jundiai/2026/12/jundiai-inicia-entrega-de-aparelhos-auditivos-a-15-mil-pessoas"
     },
     {
      "titulo": "POR CAUSA DE DÍVIDA Homem esquartejado foi morto em uma pensão em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3024935/policia/2026/12/homem-esquartejado-foi-morto-em-uma-pensao-em-jundiai"
     },
     {
-     "titulo": "CONQUISTA Ginástica Artística é vice-campeã da Liga Intermunicipal 2026",
-     "url": "https://sampi.net.br/jundiai/noticias/3024841/regiao/2026/12/ginastica-artistica-e-vicecampea-da-liga-intermunicipal-2026-"
+     "titulo": "AUMENTO Frutas típicas de Natal ficam até 75% mais caras neste fim de ano",
+     "url": "https://sampi.net.br/jundiai/noticias/3024779/jundiai/2026/12/frutas-tipicas-de-natal-ficam-ate-75-mais-caras-neste-fim-de-ano"
     },
     {
-     "titulo": "ENERGIA Conta de luz terá preços diferentes conforme horário",
-     "url": "https://sampi.net.br/jundiai/noticias/3024916/brasil-e-mundo/2026/12/conta-de-luz-tera-precos-diferentes-conforme-horario"
-    },
-    {
-     "titulo": "SESC JUNDIAÍ Palhaça Rubra apresenta espetáculo de improviso 'Vitrolinha 3000'",
-     "url": "https://sampi.net.br/jundiai/noticias/3024813/cultura/2026/12/palhaca-rubra-apresenta-espetaculo-de-improviso-vitrolinha-3000"
-    },
-    {
-     "titulo": "DIVERSÃO NO GELO Pista de patinação chega ao Maxi Shopping",
-     "url": "https://sampi.net.br/jundiai/noticias/3024791/cultura/2026/12/pista-de-patinacao-chega-ao-maxi-shopping-"
-    },
-    {
-     "titulo": "AGENDA DEFINIDA Brasil estreia contra Nova Zelândia na Copa Feminina de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
+     "titulo": "SEGURANÇA VIÁRIA Edicarlos aciona MP e TCE por obras na Dom Gabriel",
+     "url": "https://sampi.net.br/jundiai/noticias/3024855/politica/2026/12/edicarlos-aciona-mp-e-tce-por-obras-na-dom-gabriel"
     },
     {
      "titulo": "TROCA DE INGRESSOS Fundo Social de Jundiaí e Hopi Hari promovem campanha solidária",
@@ -697,8 +697,20 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024733/jundiai/2026/12/como-evitar-acidentes-eletricos-com-pets-nas-festas-de-fim-de-ano"
     },
     {
+     "titulo": "NAUFRÁGIO NO RS Sobreviventes contraíram doença grave que afeta rins e coração",
+     "url": "https://sampi.net.br/jundiai/noticias/3024801/brasil-e-mundo/2026/12/sobreviventes-contrairam-doenca-grave-que-afeta-rins-e-coracao"
+    },
+    {
+     "titulo": "ANTES DO NATAL Ilhabela: Travessia terá mais balsas e novos pontos de embarque",
+     "url": "https://sampi.net.br/jundiai/noticias/3024831/brasil-e-mundo/2026/12/ilhabela-travessia-tera-mais-balsas-e-novos-pontos-de-embarque"
+    },
+    {
      "titulo": "INTERESSES Denúncia: Dono de laboratório criou norma da Anvisa para canetas",
      "url": "https://sampi.net.br/jundiai/noticias/3024788/brasil-e-mundo/2026/12/denuncia-dono-de-laboratorio-criou-norma-da-anvisa-para-canetas"
+    },
+    {
+     "titulo": "ENERGIA Conta de luz terá preços diferentes conforme horário",
+     "url": "https://sampi.net.br/jundiai/noticias/3024916/brasil-e-mundo/2026/12/conta-de-luz-tera-precos-diferentes-conforme-horario"
     },
     {
      "titulo": "TEMPESTADE Raio mata uma pessoa e deixa duas feridas em Praia Grande (SP)",
@@ -713,16 +725,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024892/brasil-e-mundo/2026/12/barco-com-25-tripulantes-naufraga-no-rs-e-dez-sao-resgatados"
     },
     {
-     "titulo": "POLÍTICA 'Quem pode ser contra redução da maioridade penal?, diz Tarcísio",
-     "url": "https://sampi.net.br/jundiai/noticias/3024905/brasil-e-mundo/2026/12/quem-pode-ser-contra-reducao-da-maioridade-penal-diz-tarcisio"
-    },
-    {
-     "titulo": "CLIMA Chuva em São Paulo cresce 82,4% entre novembro de 2025 e 2026",
-     "url": "https://sampi.net.br/jundiai/noticias/3024907/brasil-e-mundo/2026/12/chuva-em-sao-paulo-cresce-824-entre-novembro-de-2025-e-2026"
-    },
-    {
-     "titulo": "URBANISMO Rio aprova projeto torres de 70 andares na zona portuária",
-     "url": "https://sampi.net.br/jundiai/noticias/3024910/brasil-e-mundo/2026/12/rio-aprova-projeto-torres-de-70-andares-na-zona-portuaria"
+     "titulo": "Mário Maurici de Lima Moraes Trem Intercidades começa mal",
+     "url": "https://sampi.net.br/jundiai/noticias/3024864/opinioes/2026/12/trem-intercidades-comeca-mal"
     },
     {
      "titulo": "Liciana Rossi A pressa de terminar logo o ano.",
@@ -783,10 +787,6 @@
     {
      "titulo": "Marcelo Silva Souza Benefícios fiscais e o risco da permanência",
      "url": "https://sampi.net.br/jundiai/noticias/3022799/opinioes/2026/12/beneficios-fiscais-e-o-risco-da-permanencia"
-    },
-    {
-     "titulo": "Samuel Vidilli Os silêncios que ficam",
-     "url": "https://sampi.net.br/jundiai/noticias/3022551/opinioes/2026/12/os-silencios-que-ficam"
     }
    ]
   },
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária Transmissão da decisão direta do estádio do Canindé, em São Paulo, começa às 16h50 deste sábado.",
+     "titulo": "Alcaraz enfrenta Guto Melo em jogo de exibição neste sábado Partida faz parte do São Paulo Super Match 2026 e terá início às 20 h no Nubank Park. Duelo feminino, entre a brasileira Nauhany Silva e a norte-americana Venus Williams, será às 17h.",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/alcaraz-enfrenta-guto-melo-em-jogo-de-exibicao-neste-sabado"
+    },
+    {
+     "titulo": "Bezerra da Silva cantava visão popular sobre realidade brasileira",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/bezerra-da-silva-cantava-visao-popular-sobre-realidade-brasileira"
+    },
+    {
+     "titulo": "TV Brasil: Cena Musical apresenta show exclusivo de jazz neste sábado",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-cena-musical-apresenta-show-exclusivo-de-jazz-neste-sabado"
+    },
+    {
+     "titulo": "São Paulo recebe primeira Virada Indígena neste fim de semana",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sao-paulo-recebe-primeira-virada-indigena-neste-fim-de-semana"
+    },
+    {
+     "titulo": "Mega-Sena sorteia prêmio de R$ 12 milhões neste domingo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-12-milhoes-neste-domingo"
+    },
+    {
+     "titulo": "Prêmio de direitos humanos destaca Agência Brasil e Rádio Nacional",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/premio-de-direitos-humanos-destaca-agencia-brasil-e-radio-nacional"
+    },
+    {
+     "titulo": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "Copa Feminina: Arthur Elias alerta para caminho até eventual final",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-arthur-elias-alerta-para-caminho-ate-eventual-final"
-    },
-    {
-     "titulo": "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj"
-    },
-    {
-     "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0"
-    },
-    {
-     "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
-    },
-    {
-     "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias"
-    },
-    {
-     "titulo": "Presença de negros na pós-graduação chega a 35%; brancos são maioria",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria"
-    },
-    {
-     "titulo": "Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj"
     }
    ]
   }
