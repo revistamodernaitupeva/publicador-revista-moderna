@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-11T21:10:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Fundo Social de Jundiaí e Hopi Hari trocam ingressos do parque por fraldas a partir de segunda-feira (14)",
@@ -23,5 +23,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18105664118649586",
+      "link": "https://www.instagram.com/p/Dg096-mDhAG/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1814985520631878"
+    },
+    "site": {
+      "id": 12266,
+      "link": "https://arevistamoderna.com.br/fundo-social-de-jundiai-e-hopi-hari-trocam-ingressos-do-parque-por-fraldas-a-partir-de-segunda-feira-14/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T00:01:20.919260+00:00"
 }
