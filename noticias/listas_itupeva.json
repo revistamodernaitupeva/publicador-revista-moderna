@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T19:42:46.487017+00:00",
+ "gerado_em": "2026-12-12T20:20:45.658409+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -697,6 +697,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024773/jundiai/2026/12/jundiai-pode-ter-pancadas-de-chuva-no-fim-de-semana-e-na-segunda"
     },
     {
+     "titulo": "CONTROLE Rio de Janeiro passa a revistar banhistas neste domingo",
+     "url": "https://sampi.net.br/jundiai/noticias/3024954/brasil-e-mundo/2026/12/rio-de-janeiro-passa-a-revistar-banhistas-neste-domingo"
+    },
+    {
      "titulo": "RECURSOS Rio aprova taxa de turismo; saiba como é em outros lugares",
      "url": "https://sampi.net.br/jundiai/noticias/3024953/brasil-e-mundo/2026/12/rio-aprova-taxa-de-turismo-saiba-como-e-em-outros-lugares"
     },
@@ -719,10 +723,6 @@
     {
      "titulo": "TEMPESTADE Raio mata uma pessoa e deixa duas feridas em Praia Grande (SP)",
      "url": "https://sampi.net.br/jundiai/noticias/3024891/brasil-e-mundo/2026/12/raio-mata-uma-pessoa-e-deixa-duas-feridas-em-praia-grande-sp"
-    },
-    {
-     "titulo": "COPACABANA Homem é morto a tiros enquanto tomava café em padaria",
-     "url": "https://sampi.net.br/jundiai/noticias/3024900/brasil-e-mundo/2026/12/homem-e-morto-a-tiros-enquanto-tomava-cafe-em-padaria"
     },
     {
      "titulo": "Mário Maurici de Lima Moraes Trem Intercidades começa mal",
@@ -1273,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Compras de Natal de última hora exigem atenção contra golpes online Levantamento da Serasa aponta que 22% já receberam tentativas de fraude neste fim de ano; veja cuidados para evitar prejuízos na internet.",
+     "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA Medida prorroga financiamento para órgãos federais até 19 de março, quando os democratas controlarão tanto a Câmara quanto o Senado.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua"
+    },
+    {
+     "titulo": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos"
+    },
+    {
+     "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online"
     },
     {
@@ -1319,14 +1327,6 @@
     {
      "titulo": "Alcaraz enfrenta Guto Melo em jogo de exibição neste sábado",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/alcaraz-enfrenta-guto-melo-em-jogo-de-exibicao-neste-sabado"
-    },
-    {
-     "titulo": "Bezerra da Silva cantava visão popular sobre realidade brasileira",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/bezerra-da-silva-cantava-visao-popular-sobre-realidade-brasileira"
-    },
-    {
-     "titulo": "TV Brasil: Cena Musical apresenta show exclusivo de jazz neste sábado",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-cena-musical-apresenta-show-exclusivo-de-jazz-neste-sabado"
     }
    ]
   }
