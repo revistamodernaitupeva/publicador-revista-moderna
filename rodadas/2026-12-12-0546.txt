@@ -1,0 +1,9 @@
+Rodada Itupeva 12/12/2026 (rotina diaria autorizada pelo dono em 07/12/2026)
+Robo (Buscar noticias): J Prefeitura de Jundiai ok; TI Tribuna-Itupeva ok; T Tribuna ok; JJ Jornal de Jundiai ok; G Agencia Brasil ok; P Prefeitura de Itupeva: vazio (403) -> usado WebSearch/WebFetch no site da prefeitura (resumos); LV Louveira ok.
+Enfileirado:
+07:00 Natal: comercio de Jundiai abre das 9h as 18h no fim de semana (Prefeitura de Jundiai) - foto da Prefeitura de Jundiai
+12:30 Nucleo V.I.V.A. inaugurado em Itupeva (Prefeitura de Itupeva) - arte SEM foto (foto oficial mostrava prefeito/autoridades)
+19:00 Corrida Encantada, 650 inscritos (Tribuna de Jundiai) - foto Prefeitura de Itupeva
+22:00 CCI forma 2a turma de informatica para idosos (Prefeitura de Itupeva) - arte SEM foto (foto com prefeito/vice)
+Descartes: Itatiba (ginastica) fora da regiao; Maria Clara/Grendacc (menor, paciente identificada); Natal Solidario (criancas); veiculos abandonados (25/11) e IPTU (30/11) fora do prazo de 3 dias; Louveira taekwondo/exposicao (reserva); Escala 5x2 (Brasil, nao necessario hoje); obituarios, policia (proibidos).
+Fotos baixadas e depois removidas: it-natal-comercio, it-corrida (usadas); it-nucleo-viva, it-cci-informatica, it-taekwondo, it-iptu/it-... (nao usadas).
