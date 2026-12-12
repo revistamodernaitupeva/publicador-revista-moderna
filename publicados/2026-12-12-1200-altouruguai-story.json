@@ -11,7 +11,14 @@
   "horario": "2026-12-12T12:00:00-03:00",
   "origem": "2026-12-12-1000-altouruguai-erechim-cervo-axis-area-urbana-brigada-orienta.json",
   "titulo": "Cervo-áxis é visto circulando em bairros de Erechim, e Brigada Militar orienta moradores a não se aproximar do animal",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-12T11:00:50.122163-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18003802394822309",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4050582171262396418"
+    }
+  },
+  "movido_em": "2026-12-12T14:50:52.313863+00:00"
 }
