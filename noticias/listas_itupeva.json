@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T20:20:45.658409+00:00",
+ "gerado_em": "2026-12-12T21:42:40.072898+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -633,8 +633,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "SAÚDE PÚBLICA Jundiaí inicia entrega de aparelhos auditivos a 1,5 mil pessoas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024965/jundiai/2026/12/jundiai-inicia-entrega-de-aparelhos-auditivos-a-15-mil-pessoas"
+     "titulo": "INTERCONTINENTAL Palmeiras é eliminado pelo Mamelodi Sundowns nos pênaltis",
+     "url": "https://sampi.net.br/jundiai/noticias/3025010/esporte/2026/12/-palmeiras-e-eliminado-pelo-mamelodi-sundowns-nos-penaltis"
     },
     {
      "titulo": "CAMPINAS Polícia apreende 2.260 peças automotivas em loja irregular",
@@ -645,8 +645,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025007/jundiai/2026/12/nas-ferias-ciclistas-devem-redobrar-a-atencao-nas-rodovias"
     },
     {
-     "titulo": "MORTE SUSPEITA Mulher morre após brigar com a filha e cair da janela",
-     "url": "https://sampi.net.br/jundiai/noticias/3024917/brasil-e-mundo/2026/12/mulher-morre-apos-brigar-com-a-filha-e-cair-da-janela"
+     "titulo": "SAÚDE PÚBLICA Jundiaí inicia entrega de aparelhos auditivos a 1,5 mil pessoas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024965/jundiai/2026/12/jundiai-inicia-entrega-de-aparelhos-auditivos-a-15-mil-pessoas"
     },
     {
      "titulo": "SEGURANÇA PÚBLICA Operação Natal Seguro fecha sete adegas irregulares em Jundiaí",
@@ -697,12 +697,20 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024773/jundiai/2026/12/jundiai-pode-ter-pancadas-de-chuva-no-fim-de-semana-e-na-segunda"
     },
     {
+     "titulo": "FANATISMO Médico intimida manifestantes anti-Milei com motosserra; VÍDEO",
+     "url": "https://sampi.net.br/jundiai/noticias/3024957/brasil-e-mundo/2026/12/medico-intimida-manifestantes-antimilei-com-motosserra-video"
+    },
+    {
      "titulo": "CONTROLE Rio de Janeiro passa a revistar banhistas neste domingo",
      "url": "https://sampi.net.br/jundiai/noticias/3024954/brasil-e-mundo/2026/12/rio-de-janeiro-passa-a-revistar-banhistas-neste-domingo"
     },
     {
      "titulo": "RECURSOS Rio aprova taxa de turismo; saiba como é em outros lugares",
      "url": "https://sampi.net.br/jundiai/noticias/3024953/brasil-e-mundo/2026/12/rio-aprova-taxa-de-turismo-saiba-como-e-em-outros-lugares"
+    },
+    {
+     "titulo": "MORTE SUSPEITA Mulher morre após brigar com a filha e cair da janela",
+     "url": "https://sampi.net.br/jundiai/noticias/3024917/brasil-e-mundo/2026/12/mulher-morre-apos-brigar-com-a-filha-e-cair-da-janela"
     },
     {
      "titulo": "NAUFRÁGIO NO RS Sobreviventes contraíram doença grave que afeta rins e coração",
@@ -715,14 +723,6 @@
     {
      "titulo": "INTERESSES Denúncia: Dono de laboratório criou norma da Anvisa para canetas",
      "url": "https://sampi.net.br/jundiai/noticias/3024788/brasil-e-mundo/2026/12/denuncia-dono-de-laboratorio-criou-norma-da-anvisa-para-canetas"
-    },
-    {
-     "titulo": "ENERGIA Conta de luz terá preços diferentes conforme horário",
-     "url": "https://sampi.net.br/jundiai/noticias/3024916/brasil-e-mundo/2026/12/conta-de-luz-tera-precos-diferentes-conforme-horario"
-    },
-    {
-     "titulo": "TEMPESTADE Raio mata uma pessoa e deixa duas feridas em Praia Grande (SP)",
-     "url": "https://sampi.net.br/jundiai/noticias/3024891/brasil-e-mundo/2026/12/raio-mata-uma-pessoa-e-deixa-duas-feridas-em-praia-grande-sp"
     },
     {
      "titulo": "Mário Maurici de Lima Moraes Trem Intercidades começa mal",
@@ -1273,7 +1273,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA Medida prorroga financiamento para órgãos federais até 19 de março, quando os democratas controlarão tanto a Câmara quanto o Senado.",
+     "titulo": "Santarém tem 2ª morte causada por intoxicação causada por queimadas Neste sábado, 72 pessoas foram atendidas pelo sistema de saúde local. O maior número de pacientes tinha entre 20 e 59 anos. Dez idosos e 27 crianças também receberam os primeiros cuidados. Até agora, as queimadas levaram 558 pessoas a procurarem atendimento.",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas"
+    },
+    {
+     "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua"
     },
     {
@@ -1323,10 +1327,6 @@
     {
      "titulo": "Fim de semana tem previsão de chuva forte para o Sul e Sudeste",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fim-de-semana-tem-previsao-de-chuva-forte-para-sul-e-sudeste"
-    },
-    {
-     "titulo": "Alcaraz enfrenta Guto Melo em jogo de exibição neste sábado",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/alcaraz-enfrenta-guto-melo-em-jogo-de-exibicao-neste-sabado"
     }
    ]
   }
