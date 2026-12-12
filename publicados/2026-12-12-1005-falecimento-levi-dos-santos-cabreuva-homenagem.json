@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-12T10:05:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Cabreúva se despede de Levi dos Santos, caminhoneiro querido pelos vizinhos, aos 65 anos",
@@ -23,5 +23,20 @@
     "tags": [
       "Homenagem"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18655671697046054",
+      "link": "https://www.instagram.com/p/Dg2WlwMDLI0/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1815642233899540"
+    },
+    "site": {
+      "id": 12274,
+      "link": "https://arevistamoderna.com.br/cabreuva-se-despede-de-levi-dos-santos-caminhoneiro-querido-pelos-vizinhos-aos-65-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T12:55:54.283591+00:00"
 }
