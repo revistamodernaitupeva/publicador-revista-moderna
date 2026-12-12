@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-11T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
     "texto": "O fenômeno El Niño ainda será intenso até março de 2027, diminuindo a força e chegando à neutralidade por volta de junho, segundo o Departamento Nacional de Oceanos e Atmosfera dos Estados Unidos (NOAA), que atualizou suas previsões na quinta-feira (10).\n\nApesar de confirmar o período mais intenso do fenômeno, o NOAA considera baixa (25%) a probabilidade de que as temperaturas fiquem mais de 2,5 grau Celsius acima das médias para a região nesta época do ano. A temporada atual caminha para repetir as médias de 2015-16, 1997-98, 1991-92 e 1982-83, quando as anomalias superaram dois graus acima da média por três meses ou mais.\n\nO El Niño é caracterizado pelo aquecimento das águas da região equatorial do Oceano Pacífico e afeta o clima em todo o planeta. Causa principalmente secas no Sul, Sudeste e Oeste da Ásia e na Oceania e chuvas mais intensas nas Américas. Há ainda uma possibilidade remota de início do fenômeno La Niña a partir de setembro.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
     "imagem": "2026-12-11-2200-el-nino-intenso-ate-marco-2027-brasil-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17924144097462120",
+      "link": "https://www.instagram.com/p/Dg1DpxjES-k/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1815025530627877"
+    },
+    "site": {
+      "id": 12268,
+      "link": "https://arevistamoderna.com.br/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T00:51:14.980503+00:00"
 }

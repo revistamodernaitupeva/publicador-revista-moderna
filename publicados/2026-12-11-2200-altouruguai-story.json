@@ -11,7 +11,14 @@
   "horario": "2026-12-11T22:00:00-03:00",
   "origem": "2026-12-11-2030-altouruguai-caicara-conexao-mulher-170-associadas.json",
   "titulo": "Conexão Mulher reúne cerca de 170 associadas em Caiçara e encerra edição de 2026 com mais de 420 participantes",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-11T21:01:20.987709-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17918441925490991",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4050159433620209434"
+    }
+  },
+  "movido_em": "2026-12-12T00:50:57.686653+00:00"
 }
