@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T17:42:38.322223+00:00",
+ "gerado_em": "2026-12-12T19:42:46.487017+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,16 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-12T15:17:03",
+     "titulo": "Pais da EMEB Ivo de Bona aprovam novo modelo de aquisição de uniformes escolares",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/novo-modelo-uniformes-escolares-jundiai/"
+    },
+    {
+     "data": "2026-12-12T14:52:55",
+     "titulo": "São Paulo: Guanaes quer manter Lucas Moura e Artur",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-guanaes-quer-manter-lucas-moura-e-artur/"
+    },
+    {
      "data": "2026-12-12T13:27:40",
      "titulo": "Yuri Alberto diz que Corinthians deve 13 meses de direitos de imagem",
      "url": "https://tribunadejundiai.com.br/mais/esportes/yuri-alberto-diz-que-corinthians-deve-13-meses-de-direitos-de-imagem/"
@@ -604,16 +614,6 @@
      "data": "2026-12-11T16:00:48",
      "titulo": "Maria Clara, de 16 anos, toca o sino da vitória no Grendacc após tratamento contra o câncer",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/adolescente-sino-da-vitoria-no-grendacc/"
-    },
-    {
-     "data": "2026-12-11T15:23:37",
-     "titulo": "Flamengo anuncia novo treinador",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/flamengo-anuncia-novo-treinador/"
-    },
-    {
-     "data": "2026-12-11T15:03:13",
-     "titulo": "Comércio de Jundiaí abre das 9h às 18h neste sábado e domingo para compras de Natal",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/horario-comercio-jundiai-natal-fim-de-semana/"
     }
    ]
   },
@@ -633,16 +633,40 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "FOI PRESO Homem receberia R$ 50 a cada R$ 400 em drogas vendidas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024977/policia/2026/12/homem-receberia-r-50-a-cada-r-400-em-drogas-vendidas-em-jundiai"
+     "titulo": "SAÚDE PÚBLICA Jundiaí inicia entrega de aparelhos auditivos a 1,5 mil pessoas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024965/jundiai/2026/12/jundiai-inicia-entrega-de-aparelhos-auditivos-a-15-mil-pessoas"
     },
     {
      "titulo": "CAMPINAS Polícia apreende 2.260 peças automotivas em loja irregular",
      "url": "https://sampi.net.br/jundiai/noticias/3024966/policia/2026/12/policia-apreende-2260-pecas-automotivas-em-loja-irregular"
     },
     {
+     "titulo": "AÇÕES EDUCATIVAS Nas férias, ciclistas devem redobrar a atenção nas rodovias",
+     "url": "https://sampi.net.br/jundiai/noticias/3025007/jundiai/2026/12/nas-ferias-ciclistas-devem-redobrar-a-atencao-nas-rodovias"
+    },
+    {
+     "titulo": "MORTE SUSPEITA Mulher morre após brigar com a filha e cair da janela",
+     "url": "https://sampi.net.br/jundiai/noticias/3024917/brasil-e-mundo/2026/12/mulher-morre-apos-brigar-com-a-filha-e-cair-da-janela"
+    },
+    {
      "titulo": "SEGURANÇA PÚBLICA Operação Natal Seguro fecha sete adegas irregulares em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3024976/jundiai/2026/12/operacao-natal-seguro-fecha-sete-adegas-irregulares-em-jundiai"
+    },
+    {
+     "titulo": "FLAGRANTE Traficante é cercado e preso por policiais do 2º DP em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024971/policia/2026/12/traficante-e-cercado-e-preso-por-policiais-do-2-dp-em-jundiai"
+    },
+    {
+     "titulo": "FOI PRESO Homem receberia R$ 50 a cada R$ 400 em drogas vendidas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024977/policia/2026/12/homem-receberia-r-50-a-cada-r-400-em-drogas-vendidas-em-jundiai"
+    },
+    {
+     "titulo": "JUSTA CAUSA MANTIDA ChatGPT 'dedura' funcionária grávida em fraude na empresa",
+     "url": "https://sampi.net.br/jundiai/noticias/3024952/brasil-e-mundo/2026/12/chatgpt-dedura-funcionaria-gravida-em-fraude-na-empresa"
+    },
+    {
+     "titulo": "POR CAUSA DE DÍVIDA Homem esquartejado foi morto em uma pensão em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024935/policia/2026/12/homem-esquartejado-foi-morto-em-uma-pensao-em-jundiai"
     },
     {
      "titulo": "CARNAVAL 2027 Escolha da Corte do Carnaval 2027 acontece neste sábado (12)",
@@ -653,20 +677,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024799/jundiai/2026/12/covid-soma-429-casos-e-mpox-tem-6-confirmacoes-na-regiao"
     },
     {
-     "titulo": "SAÚDE PÚBLICA Jundiaí inicia entrega de aparelhos auditivos a 1,5 mil pessoas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024965/jundiai/2026/12/jundiai-inicia-entrega-de-aparelhos-auditivos-a-15-mil-pessoas"
-    },
-    {
-     "titulo": "FLAGRANTE Traficante é cercado e preso por policiais do 2º DP em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024971/policia/2026/12/traficante-e-cercado-e-preso-por-policiais-do-2-dp-em-jundiai"
-    },
-    {
      "titulo": "AUMENTO Frutas típicas de Natal ficam até 75% mais caras neste fim de ano",
      "url": "https://sampi.net.br/jundiai/noticias/3024779/jundiai/2026/12/frutas-tipicas-de-natal-ficam-ate-75-mais-caras-neste-fim-de-ano"
-    },
-    {
-     "titulo": "POR CAUSA DE DÍVIDA Homem esquartejado foi morto em uma pensão em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024935/policia/2026/12/homem-esquartejado-foi-morto-em-uma-pensao-em-jundiai"
     },
     {
      "titulo": "TROCA DE INGRESSOS Fundo Social de Jundiaí e Hopi Hari promovem campanha solidária",
@@ -685,24 +697,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024773/jundiai/2026/12/jundiai-pode-ter-pancadas-de-chuva-no-fim-de-semana-e-na-segunda"
     },
     {
-     "titulo": "MAIS TEMPO Natal: comércio de Jundiaí abre das 9h às 18h neste fim de semana",
-     "url": "https://sampi.net.br/jundiai/noticias/3024770/jundiai/2026/12/natal-comercio-de-jundiai-abre-das-9h-as-18h-neste-fim-de-semana"
-    },
-    {
-     "titulo": "MOBILIDADE App Jundiaí oferece tecnologia para ciclistas planejarem rotas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024767/jundiai/2026/12/app-jundiai-oferece-tecnologia-para-ciclistas-planejarem-rotas"
-    },
-    {
-     "titulo": "DECORAÇÃO Como evitar acidentes elétricos com pets nas festas de fim de ano",
-     "url": "https://sampi.net.br/jundiai/noticias/3024733/jundiai/2026/12/como-evitar-acidentes-eletricos-com-pets-nas-festas-de-fim-de-ano"
-    },
-    {
-     "titulo": "JUSTA CAUSA MANTIDA ChatGPT 'dedura' funcionária grávida em fraude na empresa",
-     "url": "https://sampi.net.br/jundiai/noticias/3024952/brasil-e-mundo/2026/12/chatgpt-dedura-funcionaria-gravida-em-fraude-na-empresa"
-    },
-    {
-     "titulo": "MORTE SUSPEITA Mulher morre após brigar com a filha e cair da janela",
-     "url": "https://sampi.net.br/jundiai/noticias/3024917/brasil-e-mundo/2026/12/mulher-morre-apos-brigar-com-a-filha-e-cair-da-janela"
+     "titulo": "RECURSOS Rio aprova taxa de turismo; saiba como é em outros lugares",
+     "url": "https://sampi.net.br/jundiai/noticias/3024953/brasil-e-mundo/2026/12/rio-aprova-taxa-de-turismo-saiba-como-e-em-outros-lugares"
     },
     {
      "titulo": "NAUFRÁGIO NO RS Sobreviventes contraíram doença grave que afeta rins e coração",
@@ -723,6 +719,10 @@
     {
      "titulo": "TEMPESTADE Raio mata uma pessoa e deixa duas feridas em Praia Grande (SP)",
      "url": "https://sampi.net.br/jundiai/noticias/3024891/brasil-e-mundo/2026/12/raio-mata-uma-pessoa-e-deixa-duas-feridas-em-praia-grande-sp"
+    },
+    {
+     "titulo": "COPACABANA Homem é morto a tiros enquanto tomava café em padaria",
+     "url": "https://sampi.net.br/jundiai/noticias/3024900/brasil-e-mundo/2026/12/homem-e-morto-a-tiros-enquanto-tomava-cafe-em-padaria"
     },
     {
      "titulo": "Mário Maurici de Lima Moraes Trem Intercidades começa mal",
@@ -1273,7 +1273,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Saúde inaugura base em Recife para agilizar resposta a emergências Unidade integra um conjunto de nove bases em funcionamento no país, que aumentam em 20 vezes a capacidade de resposta imediata do SUS.",
+     "titulo": "Compras de Natal de última hora exigem atenção contra golpes online Levantamento da Serasa aponta que 22% já receberam tentativas de fraude neste fim de ano; veja cuidados para evitar prejuízos na internet.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online"
+    },
+    {
+     "titulo": "EUA abrem caminho para excluir migrantes ilegais do censo",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo"
+    },
+    {
+     "titulo": "Jogador de basquete palestino está entre mortos em ataques israelenses",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses"
+    },
+    {
+     "titulo": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica"
+    },
+    {
+     "titulo": "Defesa Civil alerta para temporais no estado de SP até domingo",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-no-estado-de-sp-ate-domingo"
+    },
+    {
+     "titulo": "Saúde inaugura base em Recife para agilizar resposta a emergências",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias"
     },
     {
@@ -1293,7 +1313,7 @@
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
     },
     {
-     "titulo": "Fim de semana tem previsão de chuva forte para Sul e Sudeste",
+     "titulo": "Fim de semana tem previsão de chuva forte para o Sul e Sudeste",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fim-de-semana-tem-previsao-de-chuva-forte-para-sul-e-sudeste"
     },
     {
@@ -1307,26 +1327,6 @@
     {
      "titulo": "TV Brasil: Cena Musical apresenta show exclusivo de jazz neste sábado",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-cena-musical-apresenta-show-exclusivo-de-jazz-neste-sabado"
-    },
-    {
-     "titulo": "São Paulo recebe primeira Virada Indígena neste fim de semana",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sao-paulo-recebe-primeira-virada-indigena-neste-fim-de-semana"
-    },
-    {
-     "titulo": "Mega-Sena sorteia prêmio de R$ 12 milhões neste domingo",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-sorteia-premio-de-r-12-milhoes-neste-domingo"
-    },
-    {
-     "titulo": "Prêmio de direitos humanos destaca Agência Brasil e Rádio Nacional",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/premio-de-direitos-humanos-destaca-agencia-brasil-e-radio-nacional"
-    },
-    {
-     "titulo": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria"
-    },
-    {
-     "titulo": "Prefeitura do Rio inicia neste domingo Operação Tolerância Zero",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero"
     }
    ]
   }
