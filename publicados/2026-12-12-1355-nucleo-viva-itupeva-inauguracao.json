@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-12T13:55:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Itupeva inaugura Núcleo V.I.V.A., novo espaço de atendimento a pessoas com deficiência e ostomizadas",
@@ -23,5 +23,20 @@
     "tags": [
       "Itupeva"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17966055278998896",
+      "link": "https://www.instagram.com/p/Dg2w7S3j4vF/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1815899043873859"
+    },
+    "site": {
+      "id": 12278,
+      "link": "https://arevistamoderna.com.br/itupeva-inaugura-nucleo-v-i-v-a-novo-espaco-de-atendimento-a-pessoas-com-deficiencia-e-ostomizadas/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T16:46:16.949844+00:00"
 }
