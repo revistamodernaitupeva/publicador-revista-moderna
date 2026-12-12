@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-12T09:42:25.670196+00:00",
+ "gerado_em": "2026-12-12T11:42:41.777819+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-12T07:46:00",
+     "titulo": "Jundiaí 370 anos: o tempo passa, as histórias continuam: Centro de Jundiaí se reinventa e conecta gerações",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/12/jundiai-370-anos-o-tempo-passa-as-historias-continuam-centro-de-jundiai-se-reinventa-e-conecta-geracoes/"
+    },
     {
      "data": "2026-12-11T18:41:00",
      "titulo": "Excelência Educacional: Jundiaí amplia em 10 o número de escolas premiadas por resultados na aprendizagem",
@@ -199,11 +204,6 @@
      "data": "2026-12-07T11:23:41",
      "titulo": "DAE Jundiaí reforça orientações para evitar problemas na rede de esgoto durante o período de chuvas",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/dae-jundiai-reforca-orientacoes-para-evitar-problemas-na-rede-de-esgoto-durante-o-periodo-de-chuvas/"
-    },
-    {
-     "data": "2026-12-07T10:49:54",
-     "titulo": "Jundiaí registra 92 mm de chuva em 12 horas. Força-tarefa atua em diversos pontos da cidade",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/jundiai-registra-92-mm-de-chuva-em-12-horas-forca-tarefa-atua-em-diversos-pontos-da-cidade/"
     }
    ]
   },
@@ -416,6 +416,61 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-12T08:20:40",
+     "titulo": "Veja quais jogos vão ocorrer na Neo Química Arena na Copa do Mundo Feminina",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/veja-quais-jogos-vao-ocorrer-na-neo-quimica-arena-na-copa-do-mundo-feminina/"
+    },
+    {
+     "data": "2026-12-12T07:51:20",
+     "titulo": "Copa Feminina 2027: Veja a data, horário e estádio de todos os jogos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/copa-feminina-2027-veja-a-data-horario-e-estadio-de-todos-os-jogos/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultados das loterias de sexta-feira (11/12/2026): Lotofácil tem cinco ganhadores e +Milionária chega a R$ 125 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-11-12-2026/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultado da +Milionária 415: aposta acerta as seis dezenas, ganha R$ 157 mil e prêmio chega a R$ 125 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-mais-milionaria-concurso-415/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Palmeiras x Mamelodi Sundowns vale um título oficial? Tem taça? Entenda",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-mamelodi-sundowns-vale-um-titulo-oficial-tem-taca-entenda/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultado do Super Sete 933: aposta de Belém ganha R$ 22 mil e prêmio principal acumula",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-super-sete-concurso-933/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultado do Dia de Sorte 1370: prêmio acumula pela quarta vez e chega a R$ 900 mil",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1370/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultado da Dupla Sena 3043: prêmio acumula em R$ 21 milhões e segunda quina vale mais que o dobro da primeira",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dupla-sena-concurso-3043/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultado da Lotomania 3010: três apostas ganham R$ 70 mil cada; duas são de SP",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotomania-concurso-3010/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultado da Quina 7184: prêmio acumula e chega a R$ 14 milhões para domingo",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7184/"
+    },
+    {
+     "data": "2026-12-12T06:30:00",
+     "titulo": "Resultado da Lotofácil 3852: cinco apostas ganham R$ 868 mil cada; veja de onde são os vencedores",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3852/"
+    },
+    {
      "data": "2026-12-12T04:30:00",
      "titulo": "Palmeiras x Mamelodi Sundowns: Veja como assistir ao vivo",
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-x-mamelodi-sundowns-veja-como-assistir-ao-vivo/"
@@ -559,61 +614,6 @@
      "data": "2026-12-11T10:43:45",
      "titulo": "FESTEJU 2027 abre inscrições gratuitas para espetáculos teatrais em Jundiaí",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/festeju-2027-inscricoes/"
-    },
-    {
-     "data": "2026-12-11T10:43:21",
-     "titulo": "Mostra PLAY! leva arte digital e jogos interativos gratuitos a Várzea Paulista em dezembro",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/mostra-play-2026-arte-digital-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-11T10:05:15",
-     "titulo": "DER vistoria rodovias estaduais em Jundiaí após cobrança da Prefeitura",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/rodovias-estaduais-jundiai/"
-    },
-    {
-     "data": "2026-12-11T10:02:39",
-     "titulo": "Corrida Encantada é sucesso de público e encerra calendário de corridas de 2026 em Itupeva",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/corrida-encantada-itupeva-650-inscritos-encerra-calendario-2026/"
-    },
-    {
-     "data": "2026-12-11T09:10:07",
-     "titulo": "Copa do Mundo Feminina 2027: Veja como assistir ao vivo ao sorteio",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/copa-do-mundo-feminina-2027-veja-como-assistir-ao-vivo-ao-sorteio/"
-    },
-    {
-     "data": "2026-12-11T09:02:52",
-     "titulo": "Moradores do Guanabara passam a contar com acompanhamento de saúde domiciliar em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ubs-guanabara-agentes-comunitarios-saude-jundiai/"
-    },
-    {
-     "data": "2026-12-11T08:29:20",
-     "titulo": "Jundiaí terá sexta-feira (11) de calor e chuva; fim de semana pode ter temporais",
-     "url": "https://tribunadejundiai.com.br/noticias/previsao-do-tempo-jundiai-11-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-11T07:43:46",
-     "titulo": "Corinthians deixa de lucrar R$ 84 milhões com rescisão de André",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-deixa-de-lucrar-r-84-milhoes-com-rescisao-de-andre/"
-    },
-    {
-     "data": "2026-12-11T07:12:52",
-     "titulo": "Presidente do São Paulo tem renovações como prioridade; veja os cenários",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-sao-paulo-tem-renovacoes-como-prioridade-veja-os-cenarios/"
-    },
-    {
-     "data": "2026-12-11T06:44:26",
-     "titulo": "Empresário de André explica processo na Justiça e culpa Janikian",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/empresario-de-andre-explica-processo-na-justica-e-culpa-janikian/"
-    },
-    {
-     "data": "2026-12-10T22:31:18",
-     "titulo": "Marcelo Portugal Gouvêa fala pela primeira vez como presidente eleito do São Paulo e detalha planos para 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/marcelo-portugal-gouvea-fala-pela-primeira-vez-como-presidente-eleito-do-sao-paulo-e-detalha-planos-para-2027/"
-    },
-    {
-     "data": "2026-12-10T22:07:49",
-     "titulo": "Resultados das loterias de quinta-feira (10/12/2026): todos os prêmios acumulam e estimativas chegam a R$ 62,4 milhões",
-     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-10-12-2026/"
     }
    ]
   },
@@ -697,6 +697,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024733/jundiai/2026/12/como-evitar-acidentes-eletricos-com-pets-nas-festas-de-fim-de-ano"
     },
     {
+     "titulo": "ENERGIA Conta de luz terá preços diferentes conforme horário",
+     "url": "https://sampi.net.br/jundiai/noticias/3024916/brasil-e-mundo/2026/12/conta-de-luz-tera-precos-diferentes-conforme-horario"
+    },
+    {
      "titulo": "TEMPESTADE Raio mata uma pessoa e deixa duas feridas em Praia Grande (SP)",
      "url": "https://sampi.net.br/jundiai/noticias/3024891/brasil-e-mundo/2026/12/raio-mata-uma-pessoa-e-deixa-duas-feridas-em-praia-grande-sp"
     },
@@ -719,10 +723,6 @@
     {
      "titulo": "REDUÇÃO DE GASTOS Aprovadas PEC do ajuste fiscal e doações eleitorais sem limites",
      "url": "https://sampi.net.br/jundiai/noticias/3024794/brasil-e-mundo/2026/12/aprovadas-pec-do-ajuste-fiscal-e-doacoes-eleitorais-sem-limites"
-    },
-    {
-     "titulo": "CORINTHIANS VEJA VÍDEO em que ex-presidente da Gaviões ameaça jogadores",
-     "url": "https://sampi.net.br/jundiai/noticias/3024765/brasil-e-mundo/2026/12/veja-video-em-que-expresidente-da-gavioes-ameaca-jogadores"
     },
     {
      "titulo": "Liciana Rossi A pressa de terminar logo o ano.",
@@ -1273,7 +1273,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia Edimilson de Almeida Pereira ganha com o livro Porte Étoile. Na categoria prosa, a vencedora foi a escritora portuguesa Judite Canha Fernandes, com O Mel sem Abelhas. Cada autor receberá R$ 150 mil.",
+     "titulo": "Ferroviária e Fluminense decidem título da Copinha F Petrobras Primeira equipe paulista na final, as Guerreiras Grenás miram título para coroar temporada quase perfeita na base.Já as tricolores cariocas, campeãs em 2024, querem o bicampeonato. A TV Brasil exibe a partida ao vivo, a partir de 17h (horário de Brasília)",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/ferroviaria-e-fluminense-decidem-titulo-da-copinha-f-petrobras"
+    },
+    {
+     "titulo": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia"
     },
     {
@@ -1323,10 +1327,6 @@
     {
      "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
-    },
-    {
-     "titulo": "Caminhos da Reportagem, da TV Brasil, vence prêmio FEAC de Jornalismo",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/caminhos-da-reportagem-da-tv-brasil-vence-premio-feac-de-jornalismo"
     }
    ]
   }
