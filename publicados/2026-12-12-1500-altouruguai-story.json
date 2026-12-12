@@ -11,7 +11,14 @@
   "horario": "2026-12-12T15:00:00-03:00",
   "origem": "2026-12-12-1300-altouruguai-severiano-de-almeida-estacoes-monitoram-rios-tigre-napoleao.json",
   "titulo": "Severiano de Almeida instala estações que medem em tempo real a chuva e o nível dos rios Tigre e Napoleão no centro",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-12T14:00:50.832811-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17985886356140812",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4050672754151440999"
+    }
+  },
+  "movido_em": "2026-12-12T17:50:55.549679+00:00"
 }

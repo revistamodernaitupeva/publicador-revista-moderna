@@ -16,7 +16,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-12T15:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Aos 16 anos, Maria Clara conclui tratamento contra linfoma e toca o sino da vitória no Grendacc, em Jundiaí",
@@ -26,5 +26,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17910563091346105",
+      "link": "https://www.instagram.com/p/Dg24aKdjBBG/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1815958917201205"
+    },
+    "site": {
+      "id": 12280,
+      "link": "https://arevistamoderna.com.br/aos-16-anos-maria-clara-conclui-tratamento-contra-linfoma-e-toca-o-sino-da-vitoria-no-grendacc-em-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T17:51:43.061263+00:00"
 }
