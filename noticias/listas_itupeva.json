@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T16:31:14.617900+00:00",
+ "gerado_em": "2026-12-12T17:42:38.322223+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -697,6 +697,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024733/jundiai/2026/12/como-evitar-acidentes-eletricos-com-pets-nas-festas-de-fim-de-ano"
     },
     {
+     "titulo": "JUSTA CAUSA MANTIDA ChatGPT 'dedura' funcionária grávida em fraude na empresa",
+     "url": "https://sampi.net.br/jundiai/noticias/3024952/brasil-e-mundo/2026/12/chatgpt-dedura-funcionaria-gravida-em-fraude-na-empresa"
+    },
+    {
      "titulo": "MORTE SUSPEITA Mulher morre após brigar com a filha e cair da janela",
      "url": "https://sampi.net.br/jundiai/noticias/3024917/brasil-e-mundo/2026/12/mulher-morre-apos-brigar-com-a-filha-e-cair-da-janela"
     },
@@ -719,10 +723,6 @@
     {
      "titulo": "TEMPESTADE Raio mata uma pessoa e deixa duas feridas em Praia Grande (SP)",
      "url": "https://sampi.net.br/jundiai/noticias/3024891/brasil-e-mundo/2026/12/raio-mata-uma-pessoa-e-deixa-duas-feridas-em-praia-grande-sp"
-    },
-    {
-     "titulo": "COPACABANA Homem é morto a tiros enquanto tomava café em padaria",
-     "url": "https://sampi.net.br/jundiai/noticias/3024900/brasil-e-mundo/2026/12/homem-e-morto-a-tiros-enquanto-tomava-cafe-em-padaria"
     },
     {
      "titulo": "Mário Maurici de Lima Moraes Trem Intercidades começa mal",
@@ -830,6 +830,10 @@
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
     },
     {
+     "titulo": "Prefeitura realiza melhorias na Estrada Hugo Picchi",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-melhorias-na-estrada-hugo-picchi"
+    },
+    {
      "titulo": "Alunos dos 5º anos celebram conquista e se preparam para uma nova fase escolar em Louveira",
      "url": "https://louveira.sp.gov.br/conteudo/alunos-dos-5-anos-celebram-conquista-e-se-preparam-para-uma-nova-fase-escolar-em-louveira"
     },
@@ -852,10 +856,6 @@
     {
      "titulo": "Trenzinho de Natal terá programação especial em Louveira",
      "url": "https://louveira.sp.gov.br/conteudo/trenzinho-de-natal-tera-programacao-especial-em-louveira"
-    },
-    {
-     "titulo": "EMEB Pequenos Brilhantes realiza última cerimônia de formatura da Fase 5",
-     "url": "https://louveira.sp.gov.br/conteudo/emeb-pequenos-brilhantes-realiza-ultima-cerimonia-de-formatura-da-fase-5"
     }
    ]
   },
@@ -1273,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios Em live no youtube com o deputado federal André Janones, presidente reafirmou que não haverá diminuição de recursos para programas sociais.",
+     "titulo": "Saúde inaugura base em Recife para agilizar resposta a emergências Unidade integra um conjunto de nove bases em funcionamento no país, que aumentam em 20 vezes a capacidade de resposta imediata do SUS.",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias"
+    },
+    {
+     "titulo": "Governo confirma mais 31 atrações musicais para a posse de Lula",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula"
+    },
+    {
+     "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
+    },
+    {
+     "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
+    },
+    {
+     "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
     },
     {
@@ -1311,22 +1327,6 @@
     {
      "titulo": "Prefeitura do Rio inicia neste domingo Operação Tolerância Zero",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero"
-    },
-    {
-     "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
-    },
-    {
-     "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica"
-    },
-    {
-     "titulo": "Pesquisadora defende trabalho permanente contra incêndios na Amazônia",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesquisadora-defende-trabalho-permanente-contra-incendios-na-amazonia"
-    },
-    {
-     "titulo": "Ferroviária e Fluminense decidem título da Copinha F Petrobras",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/ferroviaria-e-fluminense-decidem-titulo-da-copinha-f-petrobras"
     }
    ]
   }
