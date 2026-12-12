@@ -1,10 +1,125 @@
 {
- "gerado_em": "2026-12-11T08:42:44.878780+00:00",
+ "gerado_em": "2026-12-12T08:42:13.020661+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-11T18:46:09",
+     "titulo": "Lions Clube Erechim Cinquentenário celebra noite de homenagens, novas associadas e companheirismo",
+     "url": "https://jornalboavista.com.br/lions-clube-erechim-cinquentenario-celebra-noite-de-homenagens-novas-associadas-e-companheirismo/"
+    },
+    {
+     "data": "2026-12-11T18:41:48",
+     "titulo": "Sicredi amplia presença no futebol gaúcho e dá nome ao Gauchão 2027",
+     "url": "https://jornalboavista.com.br/sicredi-amplia-presenca-no-futebol-gaucho-e-da-nome-ao-gauchao-2027/"
+    },
+    {
+     "data": "2026-12-11T17:14:07",
+     "titulo": "Nota de Esclarecimento sobre o avistamento de Cervo-áxis em Erechim",
+     "url": "https://jornalboavista.com.br/nota-de-esclarecimento-sobre-o-avistamento-de-cervo-axis-em-erechim/"
+    },
+    {
+     "data": "2026-12-11T16:56:34",
+     "titulo": "Centros de Atenção Psiocossocial de Erechim desenvolvem atividades de multiplicação de colmeias e coleta de mel",
+     "url": "https://jornalboavista.com.br/centros-de-atencao-psiocossocial-de-erechim-desenvolvem-atividades-de-multiplicacao-de-colmeias-e-coleta-de-mel/"
+    },
+    {
+     "data": "2026-12-11T15:48:20",
+     "titulo": "Caminhão carregado de laranja tomba na ERS-420, em frente ao antigo prédio das Bebidas Balvedi em Erechim",
+     "url": "https://jornalboavista.com.br/caminhao-carregado-de-laranja-tomba-na-ers-420-em-frente-ao-antigo-predio-das-bebidas-balvedi-em-erechim/"
+    },
+    {
+     "data": "2026-12-11T15:21:47",
+     "titulo": "Cervo é avistado na área urbana de Erechim em meio aos moradores",
+     "url": "https://jornalboavista.com.br/cervo-e-avistado-na-area-urbana-de-erechim-em-meio-aos-moradores/"
+    },
+    {
+     "data": "2026-12-11T14:36:38",
+     "titulo": "Grupo de Saúde Mental da UBS Paiol Grande encerra atividades de 2026 com reflexão sobre caminhos, escolhas e novos começos",
+     "url": "https://jornalboavista.com.br/grupo-de-saude-mental-da-ubs-paiol-grande-encerra-atividades-de-2026-com-reflexao-sobre-caminhos-escolhas-e-novos-comecos/"
+    },
+    {
+     "data": "2026-12-11T10:46:44",
+     "titulo": "Grupo MultiArtes trabalha com plantas medicinais e fortalece Práticas Integrativas no SUS",
+     "url": "https://jornalboavista.com.br/grupo-multiartes-trabalha-com-plantas-medicinais-e-fortalece-praticas-integrativas-no-sus/"
+    },
+    {
+     "data": "2026-12-11T10:40:53",
+     "titulo": "As instituições financeiras como oportunidade de carreira para os formandos em Direito",
+     "url": "https://jornalboavista.com.br/as-instituicoes-financeiras-como-oportunidade-de-carreira-para-os-formandos-em-direito/"
+    },
+    {
+     "data": "2026-12-11T10:34:14",
+     "titulo": "Linha Turismo encerra 2026 com programação especial de passeios em Erechim",
+     "url": "https://jornalboavista.com.br/linha-turismo-encerra-2026-com-programacao-especial-de-passeios-em-erechim/"
+    },
+    {
+     "data": "2026-12-11T10:29:25",
+     "titulo": "Deputado Paparico Bacchi reforça compromisso com o desenvolvimento do RS",
+     "url": "https://jornalboavista.com.br/deputado-paparico-bacchi-reforca-compromisso-com-o-desenvolvimento-do-rs/"
+    },
+    {
+     "data": "2026-12-11T10:22:54",
+     "titulo": "Recesso de final de ano na URI inicia na quarta-feira, dia 16",
+     "url": "https://jornalboavista.com.br/recesso-de-final-de-ano-na-uri-inicia-na-quarta-feira-dia-16/"
+    },
+    {
+     "data": "2026-12-11T10:02:27",
+     "titulo": "Sindilojas Alto Uruguai reúne diretoria e imprensa em confraternização de final de ano",
+     "url": "https://jornalboavista.com.br/sindilojas-alto-uruguai-reune-diretoria-e-imprensa-em-confraternizacao-de-final-de-ano/"
+    },
+    {
+     "data": "2026-12-11T09:51:34",
+     "titulo": "Sancionada lei da Delegada Nadine que transforma o RS Seguro em política permanente de Estado",
+     "url": "https://jornalboavista.com.br/sancionada-lei-da-delegada-nadine-que-transforma-o-rs-seguro-em-politica-permanente-de-estado/"
+    },
+    {
+     "data": "2026-12-11T09:35:56",
+     "titulo": "Erechinense deve gastar entre R$ 201 e R$ 500 neste Natal e 50% vai comprar exclusivamente no comércio local",
+     "url": "https://jornalboavista.com.br/erechinense-deve-gastar-entre-r-201-e-r-500-neste-natal-e-50-vai-comprar-exclusivamente-no-comercio-local/"
+    },
+    {
+     "data": "2026-12-11T08:49:10",
+     "titulo": "Nova gestão da CIPA+A da URI Erechim capacita seus integrantes",
+     "url": "https://jornalboavista.com.br/nova-gestao-da-cipaa-da-uri-erechim-capacita-seus-integrantes/"
+    },
+    {
+     "data": "2026-12-11T08:45:22",
+     "titulo": "UBS Bela Vista promove visita à maternidade da Fundação Hospitalar Santa Terezinha com Grupo de Gestantes",
+     "url": "https://jornalboavista.com.br/ubs-bela-vista-promove-visita-a-maternidade-da-fundacao-hospitalar-santa-terezinha-com-grupo-de-gestantes/"
+    },
+    {
+     "data": "2026-12-11T08:21:50",
+     "titulo": "Produtor, faça inscrição para o incentivo à produção de milho destinado à silagem",
+     "url": "https://jornalboavista.com.br/produtor-faca-inscricao-para-o-incentivo-a-producao-de-milho-destinado-a-silagem/"
+    },
+    {
+     "data": "2026-12-11T07:29:47",
+     "titulo": "O que acontece com a escala 5×2 se o STF não decidir antes de ela entrar em vigor?",
+     "url": "https://jornalboavista.com.br/o-que-acontece-com-a-escala-5x2-se-o-stf-nao-decidir-antes-de-ela-entrar-em-vigor/"
+    },
+    {
+     "data": "2026-12-11T07:18:36",
+     "titulo": "Homem é preso por tráfico de drogas em Erechim",
+     "url": "https://jornalboavista.com.br/homem-e-preso-por-trafico-de-drogas-em-erechim-10/"
+    },
+    {
+     "data": "2026-12-11T06:56:50",
+     "titulo": "Cáritas entrega doações arrecadadas pela Diocese de Erexim a famílias atingidas por temporal em Tupanciretã",
+     "url": "https://jornalboavista.com.br/caritas-entrega-doacoes-arrecadadas-pela-diocese-de-erexim-a-familias-atingidas-por-temporal-em-tupancireta/"
+    },
+    {
+     "data": "2026-12-11T06:54:14",
+     "titulo": "Emater/RS-Ascar aponta diferenças nas produtividades da safra de inverno entre as regiões",
+     "url": "https://jornalboavista.com.br/emater-rs-ascar-aponta-diferencas-nas-produtividades-da-safra-de-inverno-entre-as-regioes/"
+    },
+    {
+     "data": "2026-12-11T06:43:30",
+     "titulo": "Seminário de Integração e Planejamento Estratégico reúne Zucco e equipe do futuro governo",
+     "url": "https://jornalboavista.com.br/seminario-de-integracao-e-planejamento-estrategico-reune-zucco-e-equipe-do-futuro-governo/"
+    },
     {
      "data": "2026-12-10T16:02:33",
      "titulo": "Erechim retoma licenciamento florestal para áreas de Mata Atlântica com assinatura de convênio com o Estado",
@@ -89,127 +204,42 @@
      "data": "2026-12-10T06:47:54",
      "titulo": "Taxa básica de juros é mantida em 13,75% ao ano pelo Copom",
      "url": "https://jornalboavista.com.br/taxa-basica-de-juros-e-mantida-em-1375-ao-ano-pelo-copom-2/"
-    },
-    {
-     "data": "2026-12-09T22:52:07",
-     "titulo": "Socorrista salva bebê de apenas 16 dias após engasgamento na base do GRAU em Erechim",
-     "url": "https://jornalboavista.com.br/socorrista-salva-bebe-de-apenas-16-dias-apos-engasgamento-na-base-do-grau-em-erechim/"
-    },
-    {
-     "data": "2026-12-09T22:04:02",
-     "titulo": "Ypiranga estreia no Gauchão 2027 contra o Grêmio na Arena",
-     "url": "https://jornalboavista.com.br/ypiranga-estreia-no-gauchao-2027-contra-o-gremio-na-arena/"
-    },
-    {
-     "data": "2026-12-09T17:41:01",
-     "titulo": "Professor de São Marcos (RS) fatura R$ 1 milhão na campanha Cooperar é Ganhar",
-     "url": "https://jornalboavista.com.br/professor-de-sao-marcos-rs-fatura-r-1-milhao-na-campanha-cooperar-e-ganhar/"
-    },
-    {
-     "data": "2026-12-09T17:30:41",
-     "titulo": "Federação Varejista destaca força do associativismo na Federasul",
-     "url": "https://jornalboavista.com.br/federacao-varejista-destaca-forca-do-associativismo-na-federasul/"
-    },
-    {
-     "data": "2026-12-09T17:09:44",
-     "titulo": "Conferência da Primeira Infância avança na construção de propostas para o futuro das crianças para os próximos dez anos em Erechim",
-     "url": "https://jornalboavista.com.br/conferencia-da-primeira-infancia-avanca-na-construcao-de-propostas-para-o-futuro-das-criancas-para-os-proximos-dez-anos-em-erechim/"
-    },
-    {
-     "data": "2026-12-09T17:04:52",
-     "titulo": "Educação Municipal é destaque na Alfabetização com a Escola Municipal Paiol Grande",
-     "url": "https://jornalboavista.com.br/educacao-municipal-e-destaque-na-alfabetizacao-com-a-escola-municipal-paiol-grande/"
-    },
-    {
-     "data": "2026-12-09T16:55:28",
-     "titulo": "Programa Jovem Empreendedor forma estudantes para inovação e desenvolvimento de novas ideias em Erechim",
-     "url": "https://jornalboavista.com.br/programa-jovem-empreendedor-forma-estudantes-para-inovacao-e-desenvolvimento-de-novas-ideias-em-erechim/"
-    },
-    {
-     "data": "2026-12-09T16:07:58",
-     "titulo": "Caminhão carregado de sucata e reciclável pega fogo próximo ao Goio-ên",
-     "url": "https://jornalboavista.com.br/caminhao-carregado-de-sucata-e-reciclavel-pega-fogo-proximo-ao-goio-en/"
-    },
-    {
-     "data": "2026-12-09T15:22:06",
-     "titulo": "Mais famílias com escritura na mão: Erechim amplia a regularização de imóveis",
-     "url": "https://jornalboavista.com.br/mais-familias-com-escritura-na-mao-erechim-amplia-a-regularizacao-de-imoveis/"
-    },
-    {
-     "data": "2026-12-09T15:15:43",
-     "titulo": "UBS Presidente Vargas encerra atividades do ano do Grupo de Saúde Mental",
-     "url": "https://jornalboavista.com.br/ubs-presidente-vargas-encerra-atividades-do-ano-do-grupo-de-saude-mental/"
-    },
-    {
-     "data": "2026-12-09T14:06:54",
-     "titulo": "Zucco propõe força-tarefa para combater facções e recuperar ativos do crime organizado",
-     "url": "https://jornalboavista.com.br/zucco-propoe-forca-tarefa-para-combater-faccoes-e-recuperar-ativos-do-crime-organizado/"
-    },
-    {
-     "data": "2026-12-09T13:52:35",
-     "titulo": "Entre o diagnóstico e o tratamento, um caminho que nenhuma mulher precisa percorrer sozinha",
-     "url": "https://jornalboavista.com.br/entre-o-diagnostico-e-o-tratamento-um-caminho-que-nenhuma-mulher-precisa-percorrer-sozinha/"
-    },
-    {
-     "data": "2026-12-09T13:47:24",
-     "titulo": "Comissão Pró-APAE se reúne para tratar da continuidade do apoio ao transporte em 2027",
-     "url": "https://jornalboavista.com.br/comissao-pro-apae-se-reune-para-tratar-da-continuidade-do-apoio-ao-transporte-em-2027/"
-    },
-    {
-     "data": "2026-12-09T11:32:57",
-     "titulo": "ExpoÁurea encerra edição de 2026 com programação cultural e grande participação do público",
-     "url": "https://jornalboavista.com.br/expoaurea-encerra-edicao-de-2026-com-programacao-cultural-e-grande-participacao-do-publico/"
-    },
-    {
-     "data": "2026-12-09T11:27:55",
-     "titulo": "Erechim realiza 1ª Conferência Municipal da Primeira Infância para construir políticas públicas para as crianças para os próximos dez anos",
-     "url": "https://jornalboavista.com.br/erechim-realiza-1a-conferencia-municipal-da-primeira-infancia-para-construir-politicas-publicas-para-as-criancas-para-os-proximos-dez-anos/"
-    },
-    {
-     "data": "2026-12-09T10:28:55",
-     "titulo": "Sesc Erechim promove programação de férias para crianças em janeiro",
-     "url": "https://jornalboavista.com.br/sesc-erechim-promove-programacao-de-ferias-para-criancas-em-janeiro/"
-    },
-    {
-     "data": "2026-12-09T08:13:15",
-     "titulo": "A grande final: Atlântico e ACBF decidem o título da Série Ouro nesta quarta",
-     "url": "https://jornalboavista.com.br/a-grande-final-atlantico-e-acbf-decidem-o-titulo-da-serie-ouro-nesta-quarta/"
-    },
-    {
-     "data": "2026-12-09T07:38:13",
-     "titulo": "Piso mínimo do frete impacta indústria e provoca insegurança jurídica, alerta Sistema FIERGS",
-     "url": "https://jornalboavista.com.br/piso-minimo-do-frete-impacta-industria-e-provoca-inseguranca-juridica-alerta-sistema-fiergs/"
-    },
-    {
-     "data": "2026-12-08T17:28:04",
-     "titulo": "Gravíssimo acidente de trânsito deixa uma vítima fatal na ERS-135, em Getúlio Vargas",
-     "url": "https://jornalboavista.com.br/gravissimo-acidente-de-transito-deixa-uma-vitima-fatal-na-ers-135-em-getulio-vargas/"
-    },
-    {
-     "data": "2026-12-08T17:15:16",
-     "titulo": "Estado confirma reforço de médicos legistas e técnico em perícias para o IGP de Erechim",
-     "url": "https://jornalboavista.com.br/estado-confirma-reforco-de-medicos-legistas-e-tecnico-em-pericias-para-o-igp-de-erechim/"
-    },
-    {
-     "data": "2026-12-08T16:41:08",
-     "titulo": "Prefeitura de Erechim registra 435 intervenções em ruas entre janeiro e novembro",
-     "url": "https://jornalboavista.com.br/prefeitura-de-erechim-registra-435-intervencoes-em-ruas-entre-janeiro-e-novembro/"
-    },
-    {
-     "data": "2026-12-08T16:30:27",
-     "titulo": "Erechim apresenta Programa de Pagamento por Serviços Ambientais: Produtor Amigo da Água no Transformar Juntos RS do Sebrae",
-     "url": "https://jornalboavista.com.br/erechim-apresenta-programa-de-pagamento-por-servicos-ambientais-produtor-amigo-da-agua-no-transformar-juntos-rs-do-sebrae/"
-    },
-    {
-     "data": "2026-12-08T15:56:14",
-     "titulo": "Acadêmicos de Odontologia da URI realizam ação de saúde bucal na Escola Sidney Guerra",
-     "url": "https://jornalboavista.com.br/academicos-de-odontologia-da-uri-realizam-acao-de-saude-bucal-na-escola-sidney-guerra/"
     }
    ]
   },
   "A": {
    "fonte": "Rádio Aratiba",
    "itens": [
+    {
+     "data": "2026-12-11T15:23:06",
+     "titulo": "Caminhão carregado de laranjas tomba na RS-420, em Erechim",
+     "url": "https://www.radioaratiba.com.br/caminhao-carregado-de-laranjas-tomba-na-rs-420-em-erechim/"
+    },
+    {
+     "data": "2026-12-11T14:52:16",
+     "titulo": "Cáritas entrega doações arrecadadas pela Diocese de Erexim a famílias atingidas por temporal em Tupanciretã",
+     "url": "https://www.radioaratiba.com.br/caritas-entrega-doacoes-arrecadadas-pela-diocese-de-erexim-a-familias-atingidas-por-temporal-em-tupancireta/"
+    },
+    {
+     "data": "2026-12-11T14:45:22",
+     "titulo": "Recital de Natal celebra talentos e marca o encerramento de ano das oficinas musicais em Aratiba",
+     "url": "https://www.radioaratiba.com.br/recital-de-natal-celebra-talentos-e-marca-o-encerramento-de-ano-das-oficinas-musicais-em-aratiba/"
+    },
+    {
+     "data": "2026-12-11T10:17:08",
+     "titulo": "Receita de Bolo de Maçã de Liquidificador",
+     "url": "https://www.radioaratiba.com.br/receita-de-bolo-de-maca-de-liquidificador/"
+    },
+    {
+     "data": "2026-12-11T08:46:17",
+     "titulo": "Mariano Moro prepara tradicional Réveillon na Praça para receber 2027",
+     "url": "https://www.radioaratiba.com.br/mariano-moro-prepara-tradicional-reveillon-na-praca-para-receber-2027/"
+    },
+    {
+     "data": "2026-12-11T08:22:44",
+     "titulo": "Evite tentações e mantenha o peso com ajuda da reprogramação mental",
+     "url": "https://www.radioaratiba.com.br/evite-tentacoes-e-mantenha-o-peso-com-ajuda-da-reprogramacao-mental/"
+    },
     {
      "data": "2026-12-10T14:00:03",
      "titulo": "Aratiba é destaque estadual e recebe o prêmio Alfabetiza Tchê em Porto Alegre",
@@ -379,36 +409,6 @@
      "data": "2026-12-04T15:33:41",
      "titulo": "Homem perde a vida após ser atingido por eucalipto em Itá/SC",
      "url": "https://www.radioaratiba.com.br/homem-perde-a-vida-apos-ser-atingido-por-eucalipto-em-ita-sc/"
-    },
-    {
-     "data": "2026-12-04T15:29:34",
-     "titulo": "Formatura dos alunos do PROERD",
-     "url": "https://www.radioaratiba.com.br/formatura-dos-alunos-do-proerd/"
-    },
-    {
-     "data": "2026-12-04T15:15:38",
-     "titulo": "Severiano de Almeida terá Caminhada pela Paz na próxima quarta, dia 9",
-     "url": "https://www.radioaratiba.com.br/severiano-de-almeida-tera-caminhada-pela-paz-na-proxima-quarta-dia-9/"
-    },
-    {
-     "data": "2026-12-04T15:08:08",
-     "titulo": "Sicoob Crediauc conquista a 20ª posição nacional no Sistema Sicoob",
-     "url": "https://www.radioaratiba.com.br/sicoob-crediauc-conquista-a-20a-posicao-nacional-no-sistema-sicoob/"
-    },
-    {
-     "data": "2026-12-04T10:12:13",
-     "titulo": "Receita de Mousse de Limão Verde",
-     "url": "https://www.radioaratiba.com.br/receita-de-mousse-de-limao-verde/"
-    },
-    {
-     "data": "2026-12-04T08:22:08",
-     "titulo": "Cuidados antes de começar a correr",
-     "url": "https://www.radioaratiba.com.br/cuidados-antes-de-comecar-a-correr/"
-    },
-    {
-     "data": "2026-12-03T16:06:17",
-     "titulo": "Prefeitura de Três Arroios abre concurso público com 88 vagas",
-     "url": "https://www.radioaratiba.com.br/prefeitura-de-tres-arroios-abre-concurso-publico-com-88-vagas/"
     }
    ]
   },
@@ -416,12 +416,116 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
-     "titulo": "Autorizações de viagem para menores crescem 70% e batem recorde no Rio Grande do Sul",
-     "url": "https://www.jornalbomdia.com.br/noticia/94135/autorizacoes-de-viagem-para-menores-crescem-70-e-batem-recorde-no-rio-grande-do-sul"
+     "titulo": "Prefeitura de Erechim divulga resultado preliminar da seleção de projetos do FAACE 2026",
+     "url": "https://www.jornalbomdia.com.br/noticia/94189/prefeitura-de-erechim-divulga-resultado-preliminar-da-selecao-de-projetos-do-faace-2026"
     },
     {
-     "titulo": "Entre Rios do Sul forma estudantes no Proerd 2026 em solenidade no Centro de Cultura",
-     "url": "https://www.jornalbomdia.com.br/noticia/94134/entre-rios-do-sul-forma-estudantes-no-proerd-2026-em-solenidade-no-centro-de-cultura"
+     "titulo": "CAIXA disponibiliza saque calamidade para moradores de Centenário, Sertão e Carlos Gomes",
+     "url": "https://www.jornalbomdia.com.br/noticia/94188/caixa-disponibiliza-saque-calamidade-para-moradores-de-centenario-sertao-e-carlos-gomes"
+    },
+    {
+     "titulo": "Memorial da Evolução Agrícola (MEA) completa três anos de história e impacto sociocultural.",
+     "url": "https://www.jornalbomdia.com.br/noticia/94187/memorial-da-evolucao-agricola-mea-completa-tres-anos-de-historia-e-impacto-sociocultural-"
+    },
+    {
+     "titulo": "18ª Mostra Cultural da Fundação ALB celebra dança e integração",
+     "url": "https://www.jornalbomdia.com.br/noticia/94186/18-mostra-cultural-da-fundacao-alb-celebra-danca-e-integracao"
+    },
+    {
+     "titulo": "Severiano de Almeida instala estações para monitorar chuvas e nível dos rios Tigre e Napoleão",
+     "url": "https://www.jornalbomdia.com.br/noticia/94185/severiano-de-almeida-instala-estacoes-para-monitorar-chuvas-e-nivel-dos-rios-tigre-e-napoleao"
+    },
+    {
+     "titulo": "Acessa Agro oferece benefícios na compra de produtos Syngenda da Alfa",
+     "url": "https://www.jornalbomdia.com.br/noticia/94184/acessa-agro-oferece-beneficios-na-compra-de-produtos-syngenda-da-alfa"
+    },
+    {
+     "titulo": "Barra do Rio Azul promove confraternização de fim de ano e anuncia nova corte dos idosos",
+     "url": "https://www.jornalbomdia.com.br/noticia/94183/barra-do-rio-azul-promove-confraternizacao-de-fim-de-ano-e-anuncia-nova-corte-dos-idosos"
+    },
+    {
+     "titulo": "Com articulação da Famurs, municípios conquistam ampliação na suinocultura e novas regras de regularização ambiental no Consema",
+     "url": "https://www.jornalbomdia.com.br/noticia/94182/com-articulacao-da-famurs-municipios-conquistam-ampliacao-na-suinocultura-e-novas-regras-de-regularizacao-ambiental-no-consema"
+    },
+    {
+     "titulo": "Em evento sobre economia circular, Sistema FIERGS lança mapeamento de resíduos sólidos recicláveis no RS",
+     "url": "https://www.jornalbomdia.com.br/noticia/94181/em-evento-sobre-economia-circular-sistema-fiergs-lanca-mapeamento-de-residuos-solidos-reciclaveis-no-rs"
+    },
+    {
+     "titulo": "Getúlio Vargas elege nova diretoria do Sindicato Rural para o triênio 2027/2029",
+     "url": "https://www.jornalbomdia.com.br/noticia/94180/getulio-vargas-elege-nova-diretoria-do-sindicato-rural-para-o-trienio-2027-2029"
+    },
+    {
+     "titulo": "Centros de Atenção Psiocossocial de Erechim desenvolvem atividades de multiplicação de colmeias e coleta de mel",
+     "url": "https://www.jornalbomdia.com.br/noticia/94179/centros-de-atencao-psiocossocial-de-erechim-desenvolvem-atividades-de-multiplicacao-de-colmeias-e-coleta-de-mel"
+    },
+    {
+     "titulo": "Áurea encerra oficinas do CRAS com recital de música, balé e troca de faixas no judô",
+     "url": "https://www.jornalbomdia.com.br/noticia/94178/aurea-encerra-oficinas-do-cras-com-recital-de-musica-bale-e-troca-de-faixas-no-judo"
+    },
+    {
+     "titulo": "Erebango conquista reconhecimento estadual no Prêmio Alfabetiza Tchê com a Escola 11 de Abril",
+     "url": "https://www.jornalbomdia.com.br/noticia/94177/erebango-conquista-reconhecimento-estadual-no-premio-alfabetiza-tche-com-a-escola-11-de-abril"
+    },
+    {
+     "titulo": "Severiano de Almeida conquista pelo segundo ano consecutivo o Certificado de Reconhecimento do Qualifica Vigilância RS",
+     "url": "https://www.jornalbomdia.com.br/noticia/94175/severiano-de-almeida-conquista-pelo-segundo-ano-consecutivo-o-certificado-de-reconhecimento-do-qualifica-vigilancia-rs"
+    },
+    {
+     "titulo": "Grupo de Saúde Mental da UBS Paiol Grande encerra atividades de 2026 com reflexão sobre caminhos, escolhas e novos começos",
+     "url": "https://www.jornalbomdia.com.br/noticia/94173/grupo-de-saude-mental-da-ubs-paiol-grande-encerra-atividades-de-2026-com-reflexao-sobre-caminhos-escolhas-e-novos-comecos"
+    },
+    {
+     "titulo": "Patrulha Ambiental tenta localizar cervo avistado em bairro de Erechim",
+     "url": "https://www.jornalbomdia.com.br/noticia/94172/patrulha-ambiental-tenta-localizar-cervo-avistado-em-bairro-de-erechim"
+    },
+    {
+     "titulo": "AEV realiza peneira para selecionar novos atletas para a temporada 2027",
+     "url": "https://www.jornalbomdia.com.br/noticia/94170/aev-realiza-peneira-para-selecionar-novos-atletas-para-a-temporada-2027"
+    },
+    {
+     "titulo": "Estudantes venezuelanos em Erechim apresentam cultura do seu país",
+     "url": "https://www.jornalbomdia.com.br/noticia/94166/estudantes-venezuelanos-em-erechim-apresentam-cultura-do-seu-pais"
+    },
+    {
+     "titulo": "Judoau encerra ano comemorando conquistas na temporada 2026",
+     "url": "https://www.jornalbomdia.com.br/noticia/94160/judoau-encerra-ano-comemorando-conquistas-na-temporada-2026"
+    },
+    {
+     "titulo": "Sancionada lei da Delegada Nadine que transforma o RS Seguro em política permanente de Estado",
+     "url": "https://www.jornalbomdia.com.br/noticia/94151/sancionada-lei-da-delegada-nadine-que-transforma-o-rs-seguro-em-politica-permanente-de-estado"
+    },
+    {
+     "titulo": "Nova gestão da CIPA+A da URI Erechim capacita seus integrantes",
+     "url": "https://www.jornalbomdia.com.br/noticia/94149/nova-gestao-da-cipa-a-da-uri-erechim-capacita-seus-integrantes"
+    },
+    {
+     "titulo": "Sindilojas Alto Uruguai reúne diretoria e imprensa em confraternização de final de ano",
+     "url": "https://www.jornalbomdia.com.br/noticia/94144/sindilojas-alto-uruguai-reune-diretoria-e-imprensa-em-confraternizacao-de-final-de-ano"
+    },
+    {
+     "titulo": "Tecnologia em expansão, novas oportunidades: Senac-RS oferece curso Técnico em Desenvolvimento de Sistemas em 14 cidades",
+     "url": "https://www.jornalbomdia.com.br/noticia/94143/tecnologia-em-expansao-novas-oportunidades-senacrs-oferece-curso-tecnico-em-desenvolvimento-de-sistemas-em-14-cidades"
+    },
+    {
+     "titulo": "Taciana Vendruscolo é escolhida Funcionária Destaque do Ano de 2026 da 15ª CRE",
+     "url": "https://www.jornalbomdia.com.br/noticia/94142/taciana-vendruscolo-e-escolhida-funcionaria-destaque-do-ano-de-2026-da-15-cre"
+    },
+    {
+     "titulo": "Deputado Paparico Bacchi faz prestação de contas em Ponte Preta",
+     "url": "https://www.jornalbomdia.com.br/noticia/94140/deputado-paparico-bacchi-faz-prestacao-de-contas-em-ponte-preta"
+    },
+    {
+     "titulo": "Batalhão Ambiental apreende serraria móvel e toras de madeira nativa em Erechim",
+     "url": "https://www.jornalbomdia.com.br/noticia/94138/batalhao-ambiental-apreende-serraria-movel-e-toras-de-madeira-nativa-em-erechim"
+    },
+    {
+     "titulo": "Depois de 23 anos, poderemos ter surpresas nas eleições do Legislativo",
+     "url": "https://www.jornalbomdia.com.br/noticia/94137/depois-de-23-anos-poderemos-ter-surpresas-nas-eleicoes-do-legislativo"
+    },
+    {
+     "titulo": "Transporte público em Erechim, poderá ter tarifa zero aos domingos",
+     "url": "https://www.jornalbomdia.com.br/noticia/94136/transporte-publico-em-erechim-podera-ter-tarifa-zero-aos-domingos"
     },
     {
      "titulo": "Erechim retoma licenciamento florestal para áreas de Mata Atlântica com assinatura de convênio com o Estado",
@@ -432,28 +536,8 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94132/sistema-fiergs-firma-acordo-com-aeromot-para-criar-plataforma-de-competencias-aeroespaciais-no-rs"
     },
     {
-     "titulo": "Barracão abre programação do Natal da União e Confraternização 2026 com procissão luminosa",
-     "url": "https://www.jornalbomdia.com.br/noticia/94131/barracao-abre-programacao-do-natal-da-uniao-e-confraternizacao-2026-com-procissao-luminosa"
-    },
-    {
      "titulo": "Concorra a uma viagem para Cancún: CCAA Erechim sorteia dez viagens para destino paradisíaco",
      "url": "https://www.jornalbomdia.com.br/noticia/94130/concorra-a-uma-viagem-para-cancun-ccaa-erechim-sorteia-dez-viagens-para-destino-paradisiaco"
-    },
-    {
-     "titulo": "Erebango celebra formatura das turmas de Pré 1 e Pré 2 da Escola Vó Alma",
-     "url": "https://www.jornalbomdia.com.br/noticia/94129/erebango-celebra-formatura-das-turmas-de-pre-1-e-pre-2-da-escola-vo-alma"
-    },
-    {
-     "titulo": "Cáritas entrega doações arrecadadas pela Diocese de Erexim a famílias atingidas por temporal em Tupanciretã",
-     "url": "https://www.jornalbomdia.com.br/noticia/94128/caritas-entrega-doacoes-arrecadadas-pela-diocese-de-erexim-a-familias-atingidas-por-temporal-em-tupancireta"
-    },
-    {
-     "titulo": "Estação conquista reconhecimento estadual no Prêmio Alfabetiza Tchê com a Escola Pedro Cecconelo",
-     "url": "https://www.jornalbomdia.com.br/noticia/94127/estacao-conquista-reconhecimento-estadual-no-premio-alfabetiza-tche-com-a-escola-pedro-cecconelo"
-    },
-    {
-     "titulo": "Carlos Gomes encerra ano letivo na EMEI João Paulo II com balanço de atividades pedagógicas",
-     "url": "https://www.jornalbomdia.com.br/noticia/94126/carlos-gomes-encerra-ano-letivo-na-emei-joao-paulo-ii-com-balanco-de-atividades-pedagogicas"
     },
     {
      "titulo": "Desfile de Natal transforma a magia das estrelas em espetáculo de fantasia e emoção em Erechim",
@@ -468,40 +552,8 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94123/com-cinco-novas-unidades-moveis-carretas-do-saber-amplia-qualificacao-profissional-gratuita-no-rs"
     },
     {
-     "titulo": "Dóra Cercena apresenta exposição de obras de arte em Erechim",
-     "url": "https://www.jornalbomdia.com.br/noticia/94122/dora-cercena-apresenta-exposicao-de-obras-de-arte-em-erechim"
-    },
-    {
-     "titulo": "Erval Grande conquista reconhecimento estadual no programa Qualifica Vigilância RS pelo segundo ano seguido",
-     "url": "https://www.jornalbomdia.com.br/noticia/94121/erval-grande-conquista-reconhecimento-estadual-no-programa-qualifica-vigilancia-rs-pelo-segundo-ano-seguido"
-    },
-    {
-     "titulo": "Consultoria financeira a associados da CrediCooperalfa",
-     "url": "https://www.jornalbomdia.com.br/noticia/94118/consultoria-financeira-a-associados-da-credicooperalfa"
-    },
-    {
-     "titulo": "Famurs e Undime/RS alertam para impactos do novo ajuste fiscal nos municípios e se posicionam contra transferência de despesas ao Fundeb sem custeio",
-     "url": "https://www.jornalbomdia.com.br/noticia/94114/famurs-e-undime-rs-alertam-para-impactos-do-novo-ajuste-fiscal-nos-municipios-e-se-posicionam-contra-transferencia-de-despesas-ao-fundeb-sem-custeio"
-    },
-    {
      "titulo": "Sesc/RS incentiva a leitura durante o verão com a campanha Livro nas Férias",
      "url": "https://www.jornalbomdia.com.br/noticia/94110/sesc-rs-incentiva-a-leitura-durante-o-verao-com-a-campanha-livro-nas-ferias"
-    },
-    {
-     "titulo": "Academia Erechinense de Letras elege diretoria para o biênio 2027-2029",
-     "url": "https://www.jornalbomdia.com.br/noticia/94109/academia-erechinense-de-letras-elege-diretoria-para-o-bienio-20272029"
-    },
-    {
-     "titulo": "Reforma Tributária é tema de palestra promovida pela Prefeitura de Erechim",
-     "url": "https://www.jornalbomdia.com.br/noticia/94108/reforma-tributaria-e-tema-de-palestra-promovida-pela-prefeitura-de-erechim"
-    },
-    {
-     "titulo": "Manutenção dos juros prolonga desafios ao setor produtivo e reforça necessidade de ajuste nas contas públicas, diz FIERGS",
-     "url": "https://www.jornalbomdia.com.br/noticia/94107/manutencao-dos-juros-prolonga-desafios-ao-setor-produtivo-e-reforca-necessidade-de-ajuste-nas-contas-publicas-diz-fiergs"
-    },
-    {
-     "titulo": "“Em meio a tempestades e trovões, literalmente falando, nós vamos avançando”",
-     "url": "https://www.jornalbomdia.com.br/noticia/94106/-em-meio-a-tempestades-e-trovoes-literalmente-falando-nos-vamos-avancando-"
     },
     {
      "titulo": "Polícia prende investigado por furtos a residências em Erechim",
@@ -512,34 +564,6 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94104/atlantico-e-vicecampeao-do-gauchao-serie-ouro"
     },
     {
-     "titulo": "Federação Varejista destaca força do associativismo na Federasul",
-     "url": "https://www.jornalbomdia.com.br/noticia/94102/federacao-varejista-destaca-forca-do-associativismo-na-federasul"
-    },
-    {
-     "titulo": "Comissão Externa aprova relatório final sobre enchentes no RS e aponta desafios para reconstrução e prevenção de novos desastres",
-     "url": "https://www.jornalbomdia.com.br/noticia/94099/comissao-externa-aprova-relatorio-final-sobre-enchentes-no-rs-e-aponta-desafios-para-reconstrucao-e-prevencao-de-novos-desastres"
-    },
-    {
-     "titulo": "Assembleia Geral aprova composição de novos departamentos da Famurs e amplia a representatividade dos municípios gaúchos",
-     "url": "https://www.jornalbomdia.com.br/noticia/94097/assembleia-geral-aprova-composicao-de-novos-departamentos-da-famurs-e-amplia-a-representatividade-dos-municipios-gauchos"
-    },
-    {
-     "titulo": "Educação Municipal é destaque na Alfabetização com a Escola Municipal Paiol Grande",
-     "url": "https://www.jornalbomdia.com.br/noticia/94095/educacao-municipal-e-destaque-na-alfabetizacao-com-a-escola-municipal-paiol-grande"
-    },
-    {
-     "titulo": "Programa Jovem Empreendedor forma estudantes para inovação e desenvolvimento de novas ideias em Erechim",
-     "url": "https://www.jornalbomdia.com.br/noticia/94094/programa-jovem-empreendedor-forma-estudantes-para-inovacao-e-desenvolvimento-de-novas-ideias-em-erechim"
-    },
-    {
-     "titulo": "UBS Presidente Vargas encerra atividades do ano do Grupo de Saúde Mental",
-     "url": "https://www.jornalbomdia.com.br/noticia/94090/ubs-presidente-vargas-encerra-atividades-do-ano-do-grupo-de-saude-mental"
-    },
-    {
-     "titulo": "Missão institucional à Polônia abre frentes de cooperação universitária, intercâmbio cultural e desenvolvimento para os municípios gaúchos",
-     "url": "https://www.jornalbomdia.com.br/noticia/94079/missao-institucional-a-polonia-abre-frentes-de-cooperacao-universitaria-intercambio-cultural-e-desenvolvimento-para-os-municipios-gauchos"
-    },
-    {
      "titulo": "Triatleta Tiago Perez encerra temporada com retorno ao Paraná e pódio",
      "url": "https://www.jornalbomdia.com.br/noticia/94075/triatleta-tiago-perez-encerra-temporada-com-retorno-ao-parana-e-podio"
     },
@@ -548,32 +572,8 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94073/atleta-de-erechim-segue-se-destacando-no-mundo-da-bocha"
     },
     {
-     "titulo": "UFFS Campus Erechim com inscrições abertas para 60 vagas em cursos de graduação",
-     "url": "https://www.jornalbomdia.com.br/noticia/94063/uffs-campus-erechim-com-inscricoes-abertas-para-60-vagas-em-cursos-de-graduacao"
-    },
-    {
      "titulo": "Milton Pagliosa e Vinicius Anziliero terminam temporada de rallys no alto do pódio",
      "url": "https://www.jornalbomdia.com.br/noticia/94062/milton-pagliosa-e-vinicius-anziliero-terminam-temporada-de-rallys-no-alto-do-podio"
-    },
-    {
-     "titulo": "A grande final: Atlântico e ACBF decidem o título da Série Ouro nesta quarta",
-     "url": "https://www.jornalbomdia.com.br/noticia/94061/a-grande-final-atlantico-e-acbf-decidem-o-titulo-da-serie-ouro-nesta-quarta"
-    },
-    {
-     "titulo": "Acadêmicos de Odontologia da URI realizam ação de saúde bucal na Escola Sidney Guerra",
-     "url": "https://www.jornalbomdia.com.br/noticia/94060/academicos-de-odontologia-da-uri-realizam-acao-de-saude-bucal-na-escola-sidney-guerra"
-    },
-    {
-     "titulo": "Estado confirma dois médicos legistas e técnico em perícias para o IGP de Erechim",
-     "url": "https://www.jornalbomdia.com.br/noticia/94057/estado-confirma-dois-medicos-legistas-e-tecnico-em-pericias-para-o-igp-de-erechim"
-    },
-    {
-     "titulo": "Erechim conhece campeões da Taça Erechim de Futsal Categorias de Base Sub-13 e Sub-15",
-     "url": "https://www.jornalbomdia.com.br/noticia/94050/erechim-conhece-campeoes-da-taca-erechim-de-futsal-categorias-de-base-sub13-e-sub15"
-    },
-    {
-     "titulo": "Erechim debate implantação do sistema de proteção antigranizo em Audiência Pública",
-     "url": "https://www.jornalbomdia.com.br/noticia/94035/erechim-debate-implantacao-do-sistema-de-protecao-antigranizo-em-audiencia-publica"
     }
    ]
   },
@@ -589,36 +589,36 @@
      "url": "https://www.oaltouruguai.com.br/noticia/natural-de-palmitinho-ex-policial-militar-e-detido-apos-ameaca-de-explosao-em-brasilia/"
     },
     {
-     "titulo": "Estudantes vão às ruas por melhorias no transporte universitário em Frederico Westphalen",
-     "url": "https://www.oaltouruguai.com.br/noticia/estudantes-vao-as-ruas-por-melhorias-no-transporte-universitario-em-frederico-westphalen/"
-    },
-    {
      "titulo": "Polícia Civil cumpre mandado de prisão por homicídio em Frederico Westphalen",
      "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-cumpre-mandado-de-prisao-por-homicidio-em-frederico-westphalen/"
     },
     {
-     "titulo": "Fim da escala 6×1: o que muda na jornada, nas folgas e no salário",
-     "url": "https://www.oaltouruguai.com.br/noticia/fim-da-escala-61-o-que-muda-na-jornada-nas-folgas-e-no-salario/"
+     "titulo": "Prefeito de Ametista do Sul recebe premiação estadual 05/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-recebe-premiacao-estadual/"
     },
     {
-     "titulo": "Região Sábado Pet da Cotrifred promove vacinação de animais de estimação 10/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/sabado-pet-da-cotrifred-promove-vacinacao-de-animais-de-estimacao/"
+     "titulo": "Da marmita do garimpeiro à mesa dos restaurantes: o sabor das raízes de Ametista do Sul",
+     "url": "https://www.oaltouruguai.com.br/noticia/da-marmita-do-garimpeiro-a-mesa-dos-restaurantes-o-sabor-das-raizes-de-ametista-do-sul/"
     },
     {
-     "titulo": "Esporte FW recebe final do Campeonato Brasileiro de Jeep e Gaiola Cross neste fim de semana 10/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/fw-recebe-final-do-campeonato-brasileiro-de-jeep-e-gaiola-cross-neste-fim-de-semana/"
+     "titulo": "Geral Presidente da Câmara assume interinamente Prefeitura de Seberi 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/presidente-da-camara-assume-interinamente-prefeitura-de-seberi/"
     },
     {
-     "titulo": "Exclusivo Geral Frederico Westphalen terá orçamento de R$ 238 milhões em 2027 10/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-tera-orcamento-de-r-238-milhoes-em-2027/"
+     "titulo": "Segurança Pública PRF reforça fiscalização nas rodovias federais até o Carnaval 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/prf-reforca-fiscalizacao-nas-rodovias-federais-ate-o-carnaval/"
     },
     {
-     "titulo": "Geral Frederico Westphalen recebe encontro sobre cultura nesta quinta-feira 10/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-recebe-encontro-sobre-cultura-nesta-quinta-feira/"
+     "titulo": "Segurança Pública BM prende dois motoristas por embriaguez ao volante em FW 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/bm-prende-dois-motoristas-por-embriaguez-ao-volante-em-fw/"
     },
     {
-     "titulo": "Geral Frederico Westphalen recebe 849 telhas para famílias atingidas pelo temporal 10/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-recebe-849-telhas-para-familias-atingidas-pelo-temporal/"
+     "titulo": "Geral Quintal Café e Bar inaugura com show de Juca Bala e renda parcial para a … 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/quintal-cafe-e-bar-inaugura-com-show-de-juca-bala-e-renda-parcial-para-a-causa-animal/"
+    },
+    {
+     "titulo": "Geral Ligação asfáltica entre Alpestre e Rio dos Índios avança 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/ligacao-asfaltica-entre-alpestre-e-rio-dos-indios-avanca/"
     },
     {
      "titulo": "ATRAÇÃO CULTURAL Quintal da Imitação retorna a Iraí e coloca talentos locais em cena 10/12/2026",
@@ -629,23 +629,31 @@
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
     },
     {
-     "titulo": "SAÚDE E INCLUSÃO Seberi lança cartilha bilíngue sobre acesso ao SUS 08/12/2026",
+     "titulo": "Municipal de Futsal de FW define semifinalistas neste sábado 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/municipal-de-futsal-de-fw-define-semifinalistas-neste-sabado/"
+    },
+    {
+     "titulo": "Serviço Posto Médico-Legal de FW retoma atendimentos na segunda-feira 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/posto-medico-legal-de-fw-retoma-atendimentos-na-segunda-feira/"
+    },
+    {
+     "titulo": "SERVIÇO PÚBLICO Prefeitura de Seberi adota turno único a partir de segunda-feira 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/prefeitura-de-seberi-adota-turno-unico-na-segunda-feira/"
+    },
+    {
+     "titulo": "Regional de Futsal de Seberi define finalistas nas três categorias 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/regional-de-futsal-de-seberi-define-finalistas-nas-tres-categorias/"
+    },
+    {
+     "titulo": "Seberi lança cartilha bilíngue sobre acesso ao SUS 08/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/seberi-lanca-cartilha-bilingue-sobre-acesso-ao-sus/"
     },
     {
-     "titulo": "Seberi prepara noite de atrações para as famílias nesta sexta-feira 08/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/seberi-prepara-noite-de-atracoes-para-as-familias-nesta-sexta-feira/"
+     "titulo": "Igor Kurek é reeleito presidente do Esporte Clube Iraí 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/igor-kurek-e-reeleito-presidente-do-esporte-clube-irai/"
     },
     {
-     "titulo": "Projeto Crianças do Futuro terá mais R$ 200 mil para ampliação em … 07/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/projeto-criancas-do-futuro-tera-mais-r-200-mil-para-ampliacao-em-seberi/"
-    },
-    {
-     "titulo": "Polícia Civil prende homem por tráfico de drogas durante operação em Seberi 07/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-prende-homem-por-trafico-de-drogas-durante-operacao-em-seberi/"
-    },
-    {
-     "titulo": "O jovem de Iraí que cresceu entre abelhas nativas 10/12/2026",
+     "titulo": "MELIPONICULTURA O jovem de Iraí que cresceu entre abelhas nativas 10/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/o-jovem-de-irai-que-cresceu-entre-abelhas-nativas/"
     },
     {
@@ -653,11 +661,7 @@
      "url": "https://www.oaltouruguai.com.br/noticia/3o-bpamb-realiza-operacao-ambiental-em-municipios-da-regiao/"
     },
     {
-     "titulo": "Natal Encantado das Águas leva magia às ruas no sábado 30/11/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/natal-encantado-das-aguas-leva-magia-as-ruas-no-sabado/"
-    },
-    {
-     "titulo": "Recreação reúne centenas de crianças em atividade de encerramento do ano letivo em Planalto 07/12/2026",
+     "titulo": "Recreação reúne centenas de crianças em atividade de encerramento do ano letivo … 07/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/recreacao-reune-centenas-de-criancas-em-atividade-de-encerramento-do-ano-letivo-em-planalto/"
     },
     {
@@ -667,10 +671,6 @@
     {
      "titulo": "Proerd forma 99 estudantes em Planalto 30/11/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/proerd-forma-99-estudantes-em-planalto/"
-    },
-    {
-     "titulo": "Educação de Planalto recebe novo veículo 30/11/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/educacao-de-planalto-recebe-novo-veiculo/"
     },
     {
      "titulo": "Polícia Civil de Rodeio Bonito recebe investimento para fortalecer investigações 04/12/2026",
@@ -705,23 +705,15 @@
      "url": "https://www.oaltouruguai.com.br/noticia/rompimento-de-rede-pode-afetar-abastecimento-em-caicara/"
     },
     {
-     "titulo": "Capra reassume mandato na Câmara de Ametista do Sul 10/12/2026",
+     "titulo": "Legislativo Capra reassume mandato na Câmara de Ametista do Sul 10/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/capra-reassume-mandato-na-camara-de-ametista-do-sul/"
-    },
-    {
-     "titulo": "Da marmita do garimpeiro à mesa dos restaurantes: o sabor das raízes … 08/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/da-marmita-do-garimpeiro-a-mesa-dos-restaurantes-o-sabor-das-raizes-de-ametista-do-sul/"
-    },
-    {
-     "titulo": "Prefeito de Ametista do Sul recebe premiação estadual 05/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-recebe-premiacao-estadual/"
     },
     {
      "titulo": "Sicredi Conexão reúne imprensa regional e projeta novos desafios para 2027 04/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/sicredi-conexao-reune-imprensa-regional-e-projeta-novos-desafios-para-2027/"
     },
     {
-     "titulo": "Cidadania Proerd forma 56 estudantes em Erval Seco 10/12/2026",
+     "titulo": "Proerd forma 56 estudantes em Erval Seco 10/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/proerd-forma-56-estudantes-em-erval-seco/"
     },
     {
@@ -739,6 +731,14 @@
     {
      "titulo": "10/12/2026 Centro de Arte e Cultura Italiana de FW homenageia dez cozinheiras que marcaram a história …",
      "url": "https://www.oaltouruguai.com.br/noticia/centro-de-arte-e-cultura-italiana-de-fw-homenageia-dez-cozinheiras-que-marcaram-a-historia-da-entidade/"
+    },
+    {
+     "titulo": "09/12/2026 Filme “Uma em Mil” será exibido no Cine Globo com presença dos diretores",
+     "url": "https://www.oaltouruguai.com.br/noticia/filme-uma-em-mil-sera-exibido-no-cine-globo-com-presenca-dos-diretores/"
+    },
+    {
+     "titulo": "08/12/2026 2ª Polski Fest acontece neste sábado",
+     "url": "https://www.oaltouruguai.com.br/noticia/2a-polski-fest-acontece-neste-sabado/"
     }
    ]
   },
