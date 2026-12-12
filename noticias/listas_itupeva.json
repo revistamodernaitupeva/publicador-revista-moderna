@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-12T11:42:41.777819+00:00",
+ "gerado_em": "2026-12-12T13:42:46.410213+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-12T10:42:00",
+     "titulo": "Pais da EMEB Ivo de Bona aprovam novo modelo de aquisição de uniformes escolares",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/12/pais-da-emeb-ivo-de-bona-aprovam-novo-modelo-de-aquisicao-de-uniformes-escolares/"
+    },
+    {
+     "data": "2026-12-12T09:57:00",
+     "titulo": "Jundiaí inicia entrega de aparelhos auditivos em ação que beneficiará mais de 1,5 mil pacientes",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/12/jundiai-inicia-entrega-de-aparelhos-auditivos-em-acao-que-beneficiara-mais-de-15-mil-pacientes/"
+    },
     {
      "data": "2026-12-12T07:46:00",
      "titulo": "Jundiaí 370 anos: o tempo passa, as histórias continuam: Centro de Jundiaí se reinventa e conecta gerações",
@@ -194,16 +204,6 @@
      "data": "2026-12-07T14:42:14",
      "titulo": "Com diagnóstico técnico, Prefeitura cobra o DER desde setembro por solução definitiva na Geraldo Dias",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/com-diagnostico-tecnico-prefeitura-cobra-desde-setembro-solucao-definitiva-na-geraldo-dias/"
-    },
-    {
-     "data": "2026-12-07T13:37:18",
-     "titulo": "Prefeitura presta contas dos 180 dias de suspensão de novos empreendimentos e apresenta o Pacto Jundiaí Crescimento Planejado para garantir qualidade de vida e infraestrutura",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/prefeitura-presta-contas-dos-180-dias-de-suspensao-de-novos-empreendimentos-e-apresenta-o-pacto-jundiai-crescimento-planejado-para-garantir-qualidade-de-vida-e-infraestrutura/"
-    },
-    {
-     "data": "2026-12-07T11:23:41",
-     "titulo": "DAE Jundiaí reforça orientações para evitar problemas na rede de esgoto durante o período de chuvas",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/dae-jundiai-reforca-orientacoes-para-evitar-problemas-na-rede-de-esgoto-durante-o-periodo-de-chuvas/"
     }
    ]
   },
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-12T10:25:17",
+     "titulo": "Copa do Brasil terá mudança nas semifinais a partir de 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/copa-do-brasil-tera-mudanca-nas-semifinais-a-partir-de-2027/"
+    },
+    {
+     "data": "2026-12-12T09:44:32",
+     "titulo": "Centro de Jundiaí preserva memórias e se transforma com o passar das gerações",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/centro-de-jundiai-historia-memoria-e-transformacao/"
+    },
+    {
+     "data": "2026-12-12T09:09:31",
+     "titulo": "Veja quanto o Palmeiras pode ganhar com o título da Copa Challenger e vaga na final do Intercontinental",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/veja-quanto-o-palmeiras-pode-ganhar-com-o-titulo-da-copa-challenger-e-vaga-na-final-do-intercontinental/"
+    },
+    {
+     "data": "2026-12-12T09:00:00",
+     "titulo": "Gatinho coberto de graxa é resgatado de ralo e surpreende com sua verdadeira cor",
+     "url": "https://tribunadejundiai.com.br/mais/mundo-pet/gatinho-coberto-graxa-resgatado/"
+    },
+    {
      "data": "2026-12-12T08:20:40",
      "titulo": "Veja quais jogos vão ocorrer na Neo Química Arena na Copa do Mundo Feminina",
      "url": "https://tribunadejundiai.com.br/mais/esportes/veja-quais-jogos-vao-ocorrer-na-neo-quimica-arena-na-copa-do-mundo-feminina/"
@@ -594,26 +614,6 @@
      "data": "2026-12-11T12:21:01",
      "titulo": "Raphael Veiga retorna ao Palmeiras em 2027, confirma Abel",
      "url": "https://tribunadejundiai.com.br/mais/esportes/raphael-veiga-retorna-ao-palmeiras-em-2027-confirma-abel/"
-    },
-    {
-     "data": "2026-12-11T12:09:38",
-     "titulo": "Pedale por Jundiaí: aplicativo permite consultar ciclovias e monitorar desempenho em tempo real",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/aplicativo-jundiai-mapa-ciclovias-monitoramento-desempenho/"
-    },
-    {
-     "data": "2026-12-11T11:32:24",
-     "titulo": "Santos rejeita oferta de mais de R$ 110 milhões",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-rejeita-oferta-de-mais-de-r-110-milhoes/"
-    },
-    {
-     "data": "2026-12-11T10:47:53",
-     "titulo": "Corinthians vive dia decisivo em caso de Yuri Alberto",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-vive-dia-decisivo-em-caso-de-yuri-alberto/"
-    },
-    {
-     "data": "2026-12-11T10:43:45",
-     "titulo": "FESTEJU 2027 abre inscrições gratuitas para espetáculos teatrais em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/festeju-2027-inscricoes/"
     }
    ]
   },
@@ -633,52 +633,52 @@
      "url": "https://sampi.net.br/jundiai/noticias/2191202/atendimento/2022/10/confira-todos-nossos-canais-de-atendimento"
     },
     {
-     "titulo": "IDENTIFICADO IML divulga nome de vítima esquartejada e espera por familiares",
-     "url": "https://sampi.net.br/jundiai/noticias/3024846/policia/2026/12/iml-divulga-nome-de-vitima-esquartejada-e-espera-por-familiares"
-    },
-    {
-     "titulo": "DIVERSÃO NO GELO Pista de patinação chega ao Maxi Shopping",
-     "url": "https://sampi.net.br/jundiai/noticias/3024791/cultura/2026/12/pista-de-patinacao-chega-ao-maxi-shopping-"
-    },
-    {
-     "titulo": "CONQUISTA Ginástica Artística é vice-campeã da Liga Intermunicipal 2026",
-     "url": "https://sampi.net.br/jundiai/noticias/3024841/regiao/2026/12/ginastica-artistica-e-vicecampea-da-liga-intermunicipal-2026-"
-    },
-    {
-     "titulo": "SESC JUNDIAÍ Palhaça Rubra apresenta espetáculo de improviso 'Vitrolinha 3000'",
-     "url": "https://sampi.net.br/jundiai/noticias/3024813/cultura/2026/12/palhaca-rubra-apresenta-espetaculo-de-improviso-vitrolinha-3000"
-    },
-    {
-     "titulo": "CELEBRAÇÃO Sincomercio Jundiaí e Região celebra 40 anos como sindicato",
-     "url": "https://sampi.net.br/jundiai/noticias/3024795/jundiai/2026/12/sincomercio-jundiai-e-regiao-celebra-40-anos-como-sindicato-"
-    },
-    {
-     "titulo": "AGENDA DEFINIDA Brasil estreia contra Nova Zelândia na Copa Feminina de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
-    },
-    {
-     "titulo": "REAÇÃO Dino pede a Fachin investigação sobre instituto de Mendonça",
-     "url": "https://sampi.net.br/jundiai/noticias/3024789/brasil-e-mundo/2026/12/dino-pede-a-fachin-investigacao-sobre-instituto-de-mendonca"
-    },
-    {
-     "titulo": "SERÁ INVESTIGADO Criminosos roubam carga de chips de celular avaliada em R$ 1,5 mi",
-     "url": "https://sampi.net.br/jundiai/noticias/3024778/policia/2026/12/criminosos-roubam-carga-de-chips-de-celular-avaliada-em-r-15-mi"
-    },
-    {
-     "titulo": "FINAL DO TRATAMENTO Maria Clara, de 16 anos, toca o sino da vitória no Grendacc",
-     "url": "https://sampi.net.br/jundiai/noticias/3024800/jundiai/2026/12/maria-clara-de-16-anos-toca-o-sino-da-vitoria-no-grendacc"
-    },
-    {
      "titulo": "ALERTA Covid soma 429 casos e mpox tem 6 confirmações na região",
      "url": "https://sampi.net.br/jundiai/noticias/3024799/jundiai/2026/12/covid-soma-429-casos-e-mpox-tem-6-confirmacoes-na-regiao"
+    },
+    {
+     "titulo": "SEGURANÇA VIÁRIA Edicarlos aciona MP e TCE por obras na Dom Gabriel",
+     "url": "https://sampi.net.br/jundiai/noticias/3024855/politica/2026/12/edicarlos-aciona-mp-e-tce-por-obras-na-dom-gabriel"
     },
     {
      "titulo": "AUMENTO Frutas típicas de Natal ficam até 75% mais caras neste fim de ano",
      "url": "https://sampi.net.br/jundiai/noticias/3024779/jundiai/2026/12/frutas-tipicas-de-natal-ficam-ate-75-mais-caras-neste-fim-de-ano"
     },
     {
+     "titulo": "POR CAUSA DE DÍVIDA Homem esquartejado foi morto em uma pensão em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024935/policia/2026/12/homem-esquartejado-foi-morto-em-uma-pensao-em-jundiai"
+    },
+    {
+     "titulo": "CONQUISTA Ginástica Artística é vice-campeã da Liga Intermunicipal 2026",
+     "url": "https://sampi.net.br/jundiai/noticias/3024841/regiao/2026/12/ginastica-artistica-e-vicecampea-da-liga-intermunicipal-2026-"
+    },
+    {
+     "titulo": "ENERGIA Conta de luz terá preços diferentes conforme horário",
+     "url": "https://sampi.net.br/jundiai/noticias/3024916/brasil-e-mundo/2026/12/conta-de-luz-tera-precos-diferentes-conforme-horario"
+    },
+    {
+     "titulo": "SESC JUNDIAÍ Palhaça Rubra apresenta espetáculo de improviso 'Vitrolinha 3000'",
+     "url": "https://sampi.net.br/jundiai/noticias/3024813/cultura/2026/12/palhaca-rubra-apresenta-espetaculo-de-improviso-vitrolinha-3000"
+    },
+    {
+     "titulo": "DIVERSÃO NO GELO Pista de patinação chega ao Maxi Shopping",
+     "url": "https://sampi.net.br/jundiai/noticias/3024791/cultura/2026/12/pista-de-patinacao-chega-ao-maxi-shopping-"
+    },
+    {
+     "titulo": "AGENDA DEFINIDA Brasil estreia contra Nova Zelândia na Copa Feminina de 2027",
+     "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
+    },
+    {
      "titulo": "TROCA DE INGRESSOS Fundo Social de Jundiaí e Hopi Hari promovem campanha solidária",
      "url": "https://sampi.net.br/jundiai/noticias/3024843/jundiai/2026/12/fundo-social-de-jundiai-e-hopi-hari-promovem-campanha-solidaria"
+    },
+    {
+     "titulo": "CELEBRAÇÃO Sincomercio Jundiaí e Região celebra 40 anos como sindicato",
+     "url": "https://sampi.net.br/jundiai/noticias/3024795/jundiai/2026/12/sincomercio-jundiai-e-regiao-celebra-40-anos-como-sindicato-"
+    },
+    {
+     "titulo": "FINAL DO TRATAMENTO Maria Clara, de 16 anos, toca o sino da vitória no Grendacc",
+     "url": "https://sampi.net.br/jundiai/noticias/3024800/jundiai/2026/12/maria-clara-de-16-anos-toca-o-sino-da-vitoria-no-grendacc"
     },
     {
      "titulo": "CLIMA Jundiaí pode ter pancadas de chuva no fim de semana e na segunda",
@@ -697,8 +697,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024733/jundiai/2026/12/como-evitar-acidentes-eletricos-com-pets-nas-festas-de-fim-de-ano"
     },
     {
-     "titulo": "ENERGIA Conta de luz terá preços diferentes conforme horário",
-     "url": "https://sampi.net.br/jundiai/noticias/3024916/brasil-e-mundo/2026/12/conta-de-luz-tera-precos-diferentes-conforme-horario"
+     "titulo": "INTERESSES Denúncia: Dono de laboratório criou norma da Anvisa para canetas",
+     "url": "https://sampi.net.br/jundiai/noticias/3024788/brasil-e-mundo/2026/12/denuncia-dono-de-laboratorio-criou-norma-da-anvisa-para-canetas"
     },
     {
      "titulo": "TEMPESTADE Raio mata uma pessoa e deixa duas feridas em Praia Grande (SP)",
@@ -713,16 +713,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024892/brasil-e-mundo/2026/12/barco-com-25-tripulantes-naufraga-no-rs-e-dez-sao-resgatados"
     },
     {
+     "titulo": "POLÍTICA 'Quem pode ser contra redução da maioridade penal?, diz Tarcísio",
+     "url": "https://sampi.net.br/jundiai/noticias/3024905/brasil-e-mundo/2026/12/quem-pode-ser-contra-reducao-da-maioridade-penal-diz-tarcisio"
+    },
+    {
      "titulo": "CLIMA Chuva em São Paulo cresce 82,4% entre novembro de 2025 e 2026",
      "url": "https://sampi.net.br/jundiai/noticias/3024907/brasil-e-mundo/2026/12/chuva-em-sao-paulo-cresce-824-entre-novembro-de-2025-e-2026"
     },
     {
      "titulo": "URBANISMO Rio aprova projeto torres de 70 andares na zona portuária",
      "url": "https://sampi.net.br/jundiai/noticias/3024910/brasil-e-mundo/2026/12/rio-aprova-projeto-torres-de-70-andares-na-zona-portuaria"
-    },
-    {
-     "titulo": "REDUÇÃO DE GASTOS Aprovadas PEC do ajuste fiscal e doações eleitorais sem limites",
-     "url": "https://sampi.net.br/jundiai/noticias/3024794/brasil-e-mundo/2026/12/aprovadas-pec-do-ajuste-fiscal-e-doacoes-eleitorais-sem-limites"
     },
     {
      "titulo": "Liciana Rossi A pressa de terminar logo o ano.",
@@ -1273,7 +1273,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Ferroviária e Fluminense decidem título da Copinha F Petrobras Primeira equipe paulista na final, as Guerreiras Grenás miram título para coroar temporada quase perfeita na base.Já as tricolores cariocas, campeãs em 2024, querem o bicampeonato. A TV Brasil exibe a partida ao vivo, a partir de 17h (horário de Brasília)",
+     "titulo": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária Transmissão da decisão direta do estádio do Canindé, em São Paulo, começa às 16h50 deste sábado.",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria"
+    },
+    {
+     "titulo": "Prefeitura do Rio inicia neste domingo Operação Tolerância Zero",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero"
+    },
+    {
+     "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+    },
+    {
+     "titulo": "Primeira fábrica de tratores da agricultura familiar ficará em Maricá",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica"
+    },
+    {
+     "titulo": "Pesquisadora defende trabalho permanente contra incêndios na Amazônia",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesquisadora-defende-trabalho-permanente-contra-incendios-na-amazonia"
+    },
+    {
+     "titulo": "Ferroviária e Fluminense decidem título da Copinha F Petrobras",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/ferroviaria-e-fluminense-decidem-titulo-da-copinha-f-petrobras"
     },
     {
@@ -1307,26 +1327,6 @@
     {
      "titulo": "Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj"
-    },
-    {
-     "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao"
-    },
-    {
-     "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo"
-    },
-    {
-     "titulo": "Homem morre após ser atingido por raio em Praia Grande, litoral de SP",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/homem-morre-apos-ser-atingido-por-raio-em-praia-grande-litoral-de-sp"
-    },
-    {
-     "titulo": "Confiança da indústria sobe 2 pontos em dezembro, mas segue baixa",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa"
-    },
-    {
-     "titulo": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026"
     }
    ]
   }
