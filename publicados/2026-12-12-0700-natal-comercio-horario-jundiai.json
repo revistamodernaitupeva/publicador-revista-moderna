@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-12T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Natal em Jundiaí: comércio abre das 9h às 18h neste sábado (12) e domingo (13)",
     "texto": "Quem vai às compras de Natal em Jundiaí neste fim de semana encontra o comércio aberto das 9h às 18h no sábado (12) e no domingo (13). O horário especial vale para as lojas do Centro e dos bairros e está em vigor desde 1º de dezembro, segundo o Sindicato do Comércio Varejista de Jundiaí e Região (Sincomercio).\n\nDe segunda a sexta-feira, as lojas podem funcionar das 9h às 22h, e os shopping centers, das 9h às 23h. Na véspera de Natal, 24 de dezembro, o atendimento nas lojas vai das 9h às 18h. O horário estendido está previsto na Convenção Coletiva de Trabalho.\n\nPara os lojistas, é a chance de ampliar o atendimento no período mais importante do ano para as vendas; para os consumidores, mais flexibilidade para escolher os presentes. Pix, cartão de crédito parcelado, dinheiro e cartão de débito estão entre as formas de pagamento mais usadas.\n\nContribuintes do Sincomercio e associados da CDL Jundiaí também recebem gratuitamente kits com adesivos natalinos para decorar as vitrines, além do calendário de 2027.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-12-0700-natal-comercio-horario-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18125686847589215",
+      "link": "https://www.instagram.com/p/Dg2BcCADMkk/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1815464663917297"
+    },
+    "site": {
+      "id": 12270,
+      "link": "https://arevistamoderna.com.br/natal-em-jundiai-comercio-abre-das-9h-as-18h-neste-sabado-12-e-domingo-13/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T09:51:11.901643+00:00"
 }
