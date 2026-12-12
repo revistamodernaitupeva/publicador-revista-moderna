@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-12T09:55:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "PGR pede ao STF que adie a primeira etapa da escala 5x2, prevista para 16 de dezembro; decisão cabe a Dino",
@@ -23,5 +23,20 @@
     "tags": [
       "Brasil"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18394132624238399",
+      "link": "https://www.instagram.com/p/Dg2VfK8DPAL/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1815632583900505"
+    },
+    "site": {
+      "id": 12272,
+      "link": "https://arevistamoderna.com.br/pgr-pede-ao-stf-que-adie-a-primeira-etapa-da-escala-5x2-prevista-para-16-de-dezembro-decisao-cabe-a-dino/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-12T12:46:25.654268+00:00"
 }
