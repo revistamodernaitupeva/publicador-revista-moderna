@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-12T20:21:17.868192+00:00",
+ "gerado_em": "2026-12-13T08:43:07.785943+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-12T19:29:27",
+     "titulo": "Roberto Melo é eleito presidente do Internacional para o triênio 2027-2029",
+     "url": "https://jornalboavista.com.br/roberto-melo-e-eleito-presidente-do-internacional-para-o-trienio-2027-2029/"
+    },
+    {
+     "data": "2026-12-12T17:58:10",
+     "titulo": "Mega-Sena tem prêmio de R$ 12 milhões neste domingo",
+     "url": "https://jornalboavista.com.br/mega-sena-tem-premio-de-r-12-milhoes-neste-domingo/"
+    },
     {
      "data": "2026-12-12T08:31:24",
      "titulo": "Grave acidente de trânsito deixa uma vítima fatal e três feridos no centro de Erechim",
@@ -194,16 +204,6 @@
      "data": "2026-12-10T11:23:13",
      "titulo": "Vereador Lindomar Kossmann destaca resultados de atletas que representam Erechim no tradicionalismo gaúcho",
      "url": "https://jornalboavista.com.br/vereador-lindomar-kossmann-destaca-resultados-de-atletas-que-representam-erechim-no-tradicionalismo-gaucho/"
-    },
-    {
-     "data": "2026-12-10T11:14:20",
-     "titulo": "Lindomar Kossmann encaminha pedidos de melhorias na infraestrutura viária de Erechim",
-     "url": "https://jornalboavista.com.br/lindomar-kossmann-encaminha-pedidos-de-melhorias-na-infraestrutura-viaria-de-erechim/"
-    },
-    {
-     "data": "2026-12-10T11:02:41",
-     "titulo": "Serginho Alves Bento destaca trajetória de pioneiro e propõe homenagem por sua contribuição ao bairro São José",
-     "url": "https://jornalboavista.com.br/serginho-alves-bento-destaca-trajetoria-de-pioneiro-e-propoe-homenagem-por-sua-contribuicao-ao-bairro-sao-jose/"
     }
    ]
   },
@@ -416,6 +416,10 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
+     "titulo": "Atlântico perde para o Ibira e decidirá em casa o título da Série A",
+     "url": "https://www.jornalbomdia.com.br/noticia/94197/atlantico-perde-para-o-ibira-e-decidira-em-casa-o-titulo-da-serie-a"
+    },
+    {
      "titulo": "Acidente provoca uma morte e deixa três feridos no centro de Erechim",
      "url": "https://www.jornalbomdia.com.br/noticia/94196/acidente-provoca-uma-morte-e-deixa-tres-feridos-no-centro-de-erechim"
     },
@@ -500,10 +504,6 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94170/aev-realiza-peneira-para-selecionar-novos-atletas-para-a-temporada-2027"
     },
     {
-     "titulo": "OCE encerra as atividades de 2026 com o concerto Sinfonia de Talentos",
-     "url": "https://www.jornalbomdia.com.br/noticia/94169/oce-encerra-as-atividades-de-2026-com-o-concerto-sinfonia-de-talentos"
-    },
-    {
      "titulo": "Desfile de Natal tem última edição neste domingo, 13",
      "url": "https://www.jornalbomdia.com.br/noticia/94168/desfile-de-natal-tem-ultima-edicao-neste-domingo-13"
     },
@@ -518,10 +518,6 @@
     {
      "titulo": "Dezembro",
      "url": "https://www.jornalbomdia.com.br/noticia/94165/dezembro"
-    },
-    {
-     "titulo": "Quando o mundo muda de mundo (final)",
-     "url": "https://www.jornalbomdia.com.br/noticia/94164/quando-o-mundo-muda-de-mundo-final-"
     },
     {
      "titulo": "Judoau encerra ano comemorando conquistas na temporada 2026",
@@ -574,6 +570,10 @@
     {
      "titulo": "Concorra a uma viagem para Cancún: CCAA Erechim sorteia dez viagens para destino paradisíaco",
      "url": "https://www.jornalbomdia.com.br/noticia/94130/concorra-a-uma-viagem-para-cancun-ccaa-erechim-sorteia-dez-viagens-para-destino-paradisiaco"
+    },
+    {
+     "titulo": "Desfile de Natal transforma a magia das estrelas em espetáculo de fantasia e emoção em Erechim",
+     "url": "https://www.jornalbomdia.com.br/noticia/94125/desfile-de-natal-transforma-a-magia-das-estrelas-em-espetaculo-de-fantasia-e-emocao-em-erechim"
     }
    ]
   },
