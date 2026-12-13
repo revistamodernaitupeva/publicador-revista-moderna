@@ -11,7 +11,14 @@
   "horario": "2026-12-13T09:00:00-03:00",
   "origem": "2026-12-13-0700-altouruguai-erechim-acidente-carro-arvore-avenida-mauricio-cardoso.json",
   "titulo": "Motorista morre e três ficam gravemente feridas após carro sair da pista e bater em árvore no Centro de Erechim",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-13T08:00:39.687622-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18226110439349939",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4051216178227723426"
+    }
+  },
+  "movido_em": "2026-12-13T11:50:34.849396+00:00"
 }
