@@ -513,6 +513,10 @@ def main():
           f"{' | SIMULACAO' if SIMULACAO else ''}")
 
     for jf in arquivos:
+        # Protecao contra duplicata: se o mesmo post ja esta em publicados/, nao publica de novo.
+        if (RAIZ / "publicados" / jf.name).exists():
+            print(f"[{jf.name}] ja esta em publicados/: nao publica de novo.")
+            continue
         try:
             post = json.loads(jf.read_text(encoding="utf-8"))
             horario = datetime.fromisoformat(post["horario"])
