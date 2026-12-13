@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-13T01:45:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Jundiaí tem 31 escolas municipais premiadas pelo Prêmio Excelência Educacional, 10 a mais que em 2025",
@@ -23,5 +23,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17930832672440876",
+      "link": "https://www.instagram.com/p/Dg4CNlSDoo9/"
+    },
+    "facebook": {
+      "id": "464166133630381_1714958893329849"
+    },
+    "site": {
+      "id": 12294,
+      "link": "https://arevistamoderna.com.br/jundiai-tem-31-escolas-municipais-premiadas-pelo-premio-excelencia-educacional-10-a-mais-que-em-2025/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-13T04:36:29.807984+00:00"
 }
