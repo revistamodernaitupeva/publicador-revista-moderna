@@ -486,6 +486,8 @@ def main():
         if ("site" not in post and "plataformas" not in post
                 and CFG.get("site_para_todos", False) and SITE_URL):
             post["site"] = derivar_site(post)
+        if "site" in post.get("plataformas", []) and "site" not in post:
+            post["site"] = derivar_site(post)
 
         erro = validar(post)
         if erro:

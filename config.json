@@ -33,17 +33,15 @@
       "instagram_id": "17841402372000934",
       "pagina_id": "",
       "plataformas": [
-        "instagram"
+        "instagram",
+        "site"
       ],
       "plataformas_prontas": [
         "instagram",
         "facebook",
         "site"
       ],
-      "site_url": "",
-      "wp_usuario_env": "WP_USUARIO_ITUPEVA2",
-      "wp_senha_env": "WP_SENHA_ITUPEVA2",
-      "obs": "Por enquanto só Instagram (pedido do dono em 12/12/2026). Para ligar o Facebook: preencher pagina_id e pôr \"facebook\" em plataformas. Para ligar o site: preencher site_url, criar os Secrets WP_USUARIO_ITUPEVA2/WP_SENHA_ITUPEVA2 (ou apagar wp_usuario_env/wp_senha_env para usar o site e a senha da Itupeva) e pôr \"site\" em plataformas. Sem token_env: usa META_TOKEN (usuário do sistema Publicador), que precisa ter acesso ao Instagram desta conta.",
+      "obs": "Instagram + site arevistamoderna.com.br (pedido do dono em 13/12/2026; usa site_url e WP_USUARIO/WP_SENHA da Itupeva). Facebook pronto para ligar: preencher pagina_id e pôr \"facebook\" em plataformas. Sem token_env: usa META_TOKEN (Publicador), que já tem acesso ao perfil desde 13/12/2026.",
       "portfolio_dono": "Claudio Juninho Braghini's Business (pedido de acesso do portfólio Revista Moderna Itupeva enviado em 13/12/2026)"
     }
   },
