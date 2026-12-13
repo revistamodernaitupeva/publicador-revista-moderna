@@ -124,6 +124,28 @@ jobs:
                   T = os.environ.get(c.get("token_env") or "META_TOKEN", "")
                   if T:
                       saida["teste_paginas"][nome] = pode_postar(T, c["pagina_id"])
+          # Últimos posts de cada Instagram e Página (para conferir duplicatas)
+          saida["ultimos_posts"] = {}
+          alvos = []
+          if T0 and cfg.get("instagram_id"):
+              alvos.append(("ig_padrao", T0, cfg["instagram_id"], "ig"))
+          if T0 and cfg.get("pagina_id"):
+              alvos.append(("fb_padrao", T0, cfg["pagina_id"], "fb"))
+          for nome, c in cfg.get("contas", {}).items():
+              T = os.environ.get(c.get("token_env") or "META_TOKEN", "")
+              if T and c.get("instagram_id"):
+                  alvos.append((f"ig_{nome}", T, c["instagram_id"], "ig"))
+              if T and c.get("pagina_id"):
+                  alvos.append((f"fb_{nome}", T, c["pagina_id"], "fb"))
+          for rot, T, ident, tipo in alvos:
+              if tipo == "ig":
+                  r = get(T, f"{ident}/media", fields="id,timestamp,permalink,caption,username", limit=6)
+              else:
+                  r = get(T, f"{ident}/posts", fields="id,created_time,message,permalink_url", limit=6)
+              itens = []
+              for m in r.get("data", []):
+                  itens.append({k: (v[:70] if isinstance(v, str) and k in ("caption", "message") else v) for k, v in m.items()})
+              saida["ultimos_posts"][rot] = itens or r
           if mudou:
               json.dump(cfg, open("config.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
           os.makedirs("relatorio", exist_ok=True)
