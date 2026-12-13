@@ -14,7 +14,14 @@
   "licenca_verificada": false,
   "criado_em": "2026-12-13T05:58:18-03:00",
   "horario": "2026-12-13T17:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-13T05:58:18-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "resultado": {
+    "instagram": {
+      "id": "17921381568514609",
+      "link": "https://www.instagram.com/p/Dg5uTtwDLJ0/"
+    }
+  },
+  "movido_em": "2026-12-13T20:20:45.878603+00:00"
 }
