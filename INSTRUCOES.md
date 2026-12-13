@@ -143,3 +143,6 @@ Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna�
 - Todo post do @revistamodernaitupeva (feed, carrossel e Reels; story não aceita) sai com **@arevistamoderna como colaborador**: `config.json > contas > revistamodernaitupeva > "colaboradores_padrao": ["arevistamoderna"]`. Não precisa pôr nada no JSON do post. Para um post sair SEM colaboração, use `"colaboradores": []` no JSON; para outro colaborador, `"colaboradores": ["perfil"]` (até 3).
 - O robô tenta aceitar o convite sozinho pelo @arevistamoderna (endpoint collaboration_invites). O resultado fica em publicados/ → resultado.instagram.colaboracao. Se aparecer "aceitar no app", o dono aceita o convite no app do Instagram do @arevistamoderna (notificações / Atividade).
 - Se a Meta recusar o convite na criação, o post sai sem colaborador (não trava a publicação).
+
+## Carrossel: tarja em todas as fotos (pedido do dono em 13/12/2026)
+- Em carrosséis, TODAS as telas levam a tarja da Revista Moderna (faixa azul com título, logo e patrocinadores), não só a capa. Monte cada tela com `arte/montar_arte.py` e um título próprio de 80 a 110 caracteres que resuma aquela parte da matéria (ex.: a história de cada pessoa). Nada de telas só com foto ou com faixa improvisada.
