@@ -13,7 +13,7 @@
   "foto_credito": "SMCULT/Prefeitura de Jundiaí",
   "licenca_verificada": true,
   "horario": "2026-12-13T18:45:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo dono (postar)",
   "site": {
     "titulo": "Presépio Vivo volta ao Solar do Barão, em Jundiaí, com apresentações gratuitas a partir desta segunda (14)",
@@ -23,5 +23,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18045222137890155",
+      "link": "https://www.instagram.com/p/Dg524INDAFw/"
+    },
+    "facebook": {
+      "id": "464166133630381_1715798453245893"
+    },
+    "site": {
+      "id": 12314,
+      "link": "https://arevistamoderna.com.br/presepio-vivo-volta-ao-solar-do-barao-em-jundiai-com-apresentacoes-gratuitas-a-partir-desta-segunda-14/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-13T21:35:54.631397+00:00"
 }
