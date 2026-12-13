@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-13T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Compras de Natal de última hora aumentam o risco de golpes online",
     "texto": "Quem deixou os presentes de Natal para a última hora precisa redobrar a atenção na internet. Segundo especialistas ouvidos pela Agência Brasil, o fim de ano é o período em que os golpistas mais agem, justamente quando há pressa e busca por preços imperdíveis.\n\nUma pesquisa da Serasa Experian apontou mais de 155 mil tentativas de fraude no comércio online em dezembro de 2025. Em levantamento feito em novembro deste ano, 22% dos entrevistados disseram já ter recebido alguma tentativa de golpe ligada às compras ou aos presentes de Natal.\n\nOs especialistas orientam desconfiar de descontos fora do comum e de prêmios ou cashback inesperados, não comprar por impulso diante de ofertas que valem só por poucas horas e comparar preços, pesquisando a reputação do vendedor. Eles lembram ainda que golpistas usam inteligência artificial para clonar sites de lojas e bancos, o que torna difícil notar o site falso por erros de português ou de design.\n\nA forma mais segura de comprar, segundo o professor do Senac Evandro Teruel, é pelo aplicativo oficial da loja, que é mais difícil de ser clonado do que uma página da internet.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
     "imagem": "2026-12-13-0700-golpes-compras-natal-brasil-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18112704800251690",
+      "link": "https://www.instagram.com/p/Dg4mN2hjL36/"
+    },
+    "facebook": {
+      "id": "464166133630381_1715195146639557"
+    },
+    "site": {
+      "id": 12296,
+      "link": "https://arevistamoderna.com.br/compras-de-natal-de-ultima-hora-aumentam-o-risco-de-golpes-online/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-13T09:50:55.897841+00:00"
 }
