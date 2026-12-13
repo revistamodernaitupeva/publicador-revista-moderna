@@ -59,7 +59,8 @@ FONTES = {
     "P": {"grupo": "itupeva", "nome": "Prefeitura de Itupeva", "tipo": "wp", "base": "https://itupeva.sp.gov.br",
           "home": "https://itupeva.sp.gov.br/", "padrao": "generico"},
     "JJ": {"grupo": "itupeva", "nome": "Jornal de Jundiaí (Sampi)", "tipo": "html", "base": "https://www.sampi.net.br",
-           "home": "https://www.sampi.net.br/jundiai", "padrao": "generico"},
+           "home": "https://www.sampi.net.br/jundiai", "padrao": r"/jundiai/noticias/\d+/[a-z0-9-]+/\d{4}/\d{2}/",
+           "ordem": r"/noticias/(\d+)/"},
     "CB": {"grupo": "itupeva", "nome": "Prefeitura de Cabreúva", "tipo": "html", "base": "https://cabreuva.sp.gov.br",
            "home": "https://cabreuva.sp.gov.br/", "padrao": "generico"},
     "LV": {"grupo": "itupeva", "nome": "Prefeitura de Louveira", "tipo": "html", "base": "https://louveira.sp.gov.br",
@@ -70,6 +71,51 @@ FONTES = {
            "consulta": "&search=pesar"},
     "G": {"grupo": "itupeva", "nome": "Agência Brasil", "tipo": "html", "base": "https://agenciabrasil.ebc.com.br",
           "home": "https://agenciabrasil.ebc.com.br/ultimas", "padrao": r"/[a-z-]+/noticia/\d{4}-\d{2}/[a-z0-9-]+"},
+    # ---- Itupeva: fontes novas (dez/2026) – mais engajamento: gente, conquistas, negócios, serviços
+    "TE": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Empreenda (negócios e gente)", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+           "categoria": "empreenda"},
+    "TS": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Esportes", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+           "categoria": "esportes"},
+    "TC": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Cultura", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+           "categoria": "cultura"},
+    "TV": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Vagas e concursos", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+           "categoria": "empregos"},
+    "TLV": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Louveira", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+            "categoria": "louveira"},
+    "TCB": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Cabreúva", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+            "categoria": "cabreuva"},
+    "TVP": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Várzea Paulista", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+            "categoria": "varzea-paulista"},
+    "TCL": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Campo Limpo Paulista", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+            "categoria": "campo-limpo-paulista"},
+    "TJA": {"grupo": "itupeva", "nome": "Tribuna de Jundiaí – Jarinu", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+            "categoria": "jarinu"},
+    "G1": {"grupo": "itupeva", "nome": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)", "tipo": "rss",
+           "home": "https://g1.globo.com/rss/g1/sp/sorocaba-jundiai/"},
+    "CM": {"grupo": "itupeva", "nome": "Câmara de Itupeva", "tipo": "html", "base": "https://www.itupeva.sp.leg.br",
+           "home": "https://www.itupeva.sp.leg.br/", "padrao": "generico"},
+    "SP": {"grupo": "itupeva", "nome": "Agência SP (Governo do Estado)", "tipo": "wp", "base": "https://www.agenciasp.sp.gov.br",
+           "home": "https://www.agenciasp.sp.gov.br/", "padrao": "generico"},
+    "VP": {"grupo": "itupeva", "nome": "Prefeitura de Várzea Paulista", "tipo": "html", "base": "https://www.varzeapaulista.sp.gov.br",
+           "home": "https://www.varzeapaulista.sp.gov.br/", "padrao": "generico"},
+    "CL": {"grupo": "itupeva", "nome": "Prefeitura de Campo Limpo Paulista", "tipo": "html", "base": "https://www.campolimpopaulista.sp.gov.br",
+           "home": "https://www.campolimpopaulista.sp.gov.br/", "padrao": "generico"},
+    "JA": {"grupo": "itupeva", "nome": "Prefeitura de Jarinu", "tipo": "html", "base": "https://www.jarinu.sp.gov.br",
+           "home": "https://www.jarinu.sp.gov.br/", "padrao": "generico"},
+    "PC": {"grupo": "itupeva", "nome": "Portal da Cidade Cabreúva", "tipo": "html", "base": "https://cabreuva.portaldacidade.com",
+           "home": "https://cabreuva.portaldacidade.com/", "padrao": "generico"},
+    "PI": {"grupo": "itupeva", "nome": "Portal da Cidade Itupeva", "tipo": "html", "base": "https://itupeva.portaldacidade.com",
+           "home": "https://itupeva.portaldacidade.com/", "padrao": "generico"},
+    "CX": {"grupo": "itupeva", "nome": "Conexão Itupeva", "tipo": "wp", "base": "https://conexaoitupeva.com.br",
+           "home": "https://conexaoitupeva.com.br/", "padrao": "generico"},
+    "VR": {"grupo": "itupeva", "nome": "A Voz da Região", "tipo": "wp", "base": "https://avozdaregiao.com.br",
+           "home": "https://avozdaregiao.com.br/", "padrao": "generico"},
+    "PT": {"grupo": "itupeva", "nome": "Pop TV", "tipo": "wp", "base": "https://poptvweb.com.br",
+           "home": "https://poptvweb.com.br/", "padrao": "generico"},
+    "JE": {"grupo": "itupeva", "nome": "Jornal Expressão", "tipo": "wp", "base": "https://jornalexpressao.com.br",
+           "home": "https://jornalexpressao.com.br/", "padrao": "generico"},
+    "FJ": {"grupo": "itupeva", "nome": "Folha Jundiaiense", "tipo": "wp", "base": "https://folhajundiaiense.com.br",
+           "home": "https://folhajundiaiense.com.br/", "padrao": "generico"},
     # ---- Valinhos e Vinhedo
     "FV": {"grupo": "valinhosvinhedo", "nome": "Folha de Valinhos", "tipo": "wp", "base": "https://www.folhadevalinhos.com.br",
            "consulta": "&search=Valinhos&orderby=date&order=desc",
@@ -225,6 +271,22 @@ def lista_html(f, k):
     return itens[:40]
 
 
+def lista_rss(f):
+    """Feed RSS: título, endereço e data de cada item."""
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    raiz = ET.fromstring(baixar(f["home"]).encode("utf-8"))
+    itens = []
+    for it in raiz.iter("item"):
+        d = it.findtext("pubDate") or ""
+        try:
+            d = parsedate_to_datetime(d).isoformat()
+        except Exception:
+            pass
+        itens.append({"data": d, "titulo": limpa(it.findtext("title")), "url": (it.findtext("link") or "").strip()})
+    return itens[:40]
+
+
 def listas(grupo):
     saida = {}
     for k, f in FONTES.items():
@@ -232,9 +294,17 @@ def listas(grupo):
             continue
         itens = []
         try:
-            if f["tipo"] == "wp":
+            if f["tipo"] == "rss":
+                itens = lista_rss(f)
+            elif f["tipo"] == "wp":
                 try:
-                    dados = json.loads(baixar(f["base"] + "/wp-json/wp/v2/posts?per_page=40&_fields=id,date,link,title" + f.get("consulta", "")))
+                    consulta = f.get("consulta", "")
+                    if f.get("categoria"):
+                        cats = json.loads(baixar(f["base"] + "/wp-json/wp/v2/categories?_fields=id,slug&slug=" + f["categoria"]))
+                        if not cats:
+                            raise ValueError(f"categoria {f['categoria']} não encontrada")
+                        consulta += f"&categories={cats[0]['id']}"
+                    dados = json.loads(baixar(f["base"] + "/wp-json/wp/v2/posts?per_page=40&_fields=id,date,link,title" + consulta))
                     itens = [{"data": p["date"], "titulo": limpa(p["title"]["rendered"]), "url": p["link"]} for p in dados]
                 except Exception as e:
                     if not f.get("home"):
