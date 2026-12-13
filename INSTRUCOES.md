@@ -132,3 +132,9 @@ Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna�
 - **Conteúdo sensível:** sem violência gráfica, corpos, menores identificados em situação negativa, suicídio, violência sexual; crime só com fonte oficial e sem expor suspeito.
 - **Conteúdo pago** (empresa que pagou pelo post): usar o rótulo de parceria paga do Instagram; nunca apresentar publicidade como notícia.
 - 3 a 5 hashtags relevantes (o padrão da casa é 5). Sem hashtags genéricas em massa.
+
+## Troca de Páginas do Facebook (13/12/2026)
+- Página **Revista Moderna - Itupeva e região** (1048345461884189) → ligada ao **@revistamodernaitupeva**. Posts dele saem em Instagram + Facebook + site.
+- **@arevistamoderna** (conta padrão, sem campo "conta") → ligado à Página **Revista Moderninha** (464166133630381, do portfólio Claudio Juninho Braghini's Business, compartilhada como parceira com o portfólio Revista Moderna Itupeva e atribuída ao Publicador) **só para o robô acessar o perfil**. Ele **não publica no Facebook**: `"facebook_padrao": false` no config.json tira o Facebook de todo post sem "conta". Posts dele saem em Instagram + site.
+- Para publicar algo na Página Revista Moderna - Itupeva e região, use `"conta": "revistamodernaitupeva"` (com `"plataformas": ["facebook"]` se for só Facebook).
+- Atenção: uma Página só aceita um Instagram ligado. Se o @revistamoderninha precisar da Página Revista Moderninha, o @arevistamoderna precisa de outra Página (senão o robô deixa de enxergá-lo).

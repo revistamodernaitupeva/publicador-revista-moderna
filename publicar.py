@@ -499,6 +499,12 @@ def main():
 
         padrao = ["instagram", "facebook"] + (["site"] if "site" in post else [])
         plataformas = post.get("plataformas", padrao)
+        # Conta padrao (@arevistamoderna) sem Facebook: config.json > "facebook_padrao": false
+        if not post.get("conta") and not CFG.get("facebook_padrao", True):
+            plataformas = [p for p in plataformas if p != "facebook"]
+            if not plataformas:
+                print(f"[{jf.name}] sem plataforma depois de tirar o Facebook da conta padrao; use \"conta\" para outra Pagina.")
+                continue
         resultado = post.setdefault("resultado", {})
         falhou = False
         for nome, funcao in (("instagram", publicar_instagram),

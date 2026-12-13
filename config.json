@@ -122,5 +122,6 @@
     "portaldacidade.com",
     "poptvweb.com.br"
   ],
-  "obs_padrao": "13/12/2026: a Página 1048345461884189 passou para o @revistamodernaitupeva. O @arevistamoderna (instagram_id do topo) ficou sem Página e a chave do Publicador deixou de enxergá-lo; falta ligar outra Página a ele e trocar o pagina_id do topo."
+  "obs_padrao": "13/12/2026: @arevistamoderna (conta padrão) ficou ligado à Página Revista Moderninha (464166133630381, compartilhada como parceira com o Publicador) só para o robô acessar o perfil; NÃO publica no Facebook (facebook_padrao false). A Página Revista Moderna - Itupeva e região (pagina_id do topo, 1048345461884189) agora é do @revistamodernaitupeva: para postar nela use \"conta\": \"revistamodernaitupeva\".",
+  "facebook_padrao": false
 }
