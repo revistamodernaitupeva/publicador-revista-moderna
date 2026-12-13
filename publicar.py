@@ -116,12 +116,19 @@ def enviar_binario(url, token, caminho, extras=None):
         raise MetaError(f"upload: falha de rede: {e}")
 
 
-def publicar_instagram_reel(post, IG, T):
+def publicar_instagram_reel(post, IG, T, colab=None):
     """Reels: container resumable, envio do .mp4 direto para a Meta e publicacao."""
     video = RAIZ / "fila" / post["video"]
-    c = api("POST", f"{IG}/media", T, media_type="REELS", upload_type="resumable",
-            caption=post["legenda"], share_to_feed="true",
-            cover_url=url_imagem(post["capa"]) if post.get("capa") else None)
+    args = dict(media_type="REELS", upload_type="resumable",
+                caption=post["legenda"], share_to_feed="true",
+                cover_url=url_imagem(post["capa"]) if post.get("capa") else None)
+    try:
+        c = api("POST", f"{IG}/media", T, collaborators=json.dumps(colab) if colab else None, **args)
+    except MetaError:
+        if not colab:
+            raise
+        colab = None
+        c = api("POST", f"{IG}/media", T, **args)
     cid = c["id"]
     uri = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{V}/{cid}"
     enviar_binario(uri, T, video)
@@ -131,7 +138,12 @@ def publicar_instagram_reel(post, IG, T):
         link = api("GET", media_id, T, fields="permalink").get("permalink")
     except MetaError:
         link = None
-    return {"id": media_id, "link": link}
+    r = {"id": media_id, "link": link}
+    if colab:
+        r["colaboracao"] = aceitar_colaboracao(media_id, colab)
+    else:
+        r["colaboracao"] = {}
+    return r
 
 
 def publicar_facebook_reel(post, PAGINA, tp):
@@ -148,18 +160,57 @@ def publicar_facebook_reel(post, PAGINA, tp):
     return {"id": vid, "link": f"https://www.facebook.com/reel/{vid}"}
 
 
+def colaboradores_do_post(post):
+    """Campo "colaboradores" do post; se nao houver, os "colaboradores_padrao" da conta.
+    "colaboradores": [] no post desliga a colaboracao daquele post."""
+    if "colaboradores" in post:
+        return post["colaboradores"] or None
+    c = CONTAS.get(post.get("conta") or "", {})
+    return c.get("colaboradores_padrao") or None
+
+
+def aceitar_colaboracao(media_id, colab):
+    """Se o colaborador e uma conta nossa (mesmo robo), aceita o convite sozinho.
+    Melhor esforco: se a Meta recusar, o convite fica para aceitar no app."""
+    res = {}
+    perfis = {}
+    if CFG.get("instagram_id"):
+        perfis[(CFG.get("perfil") or "@arevistamoderna").lstrip("@").lower()] = (CFG["instagram_id"], TOKEN)
+    for nome, c in CONTAS.items():
+        if c.get("instagram_id") and c.get("perfil"):
+            tk = os.environ.get(c["token_env"], "") if c.get("token_env") else TOKEN
+            perfis[c["perfil"].lstrip("@").lower()] = (c["instagram_id"], tk)
+    for u in colab or []:
+        alvo = perfis.get(u.lstrip("@").lower())
+        if not alvo or not alvo[1]:
+            res[u] = "convite enviado (aceitar no app)"
+            continue
+        for tentativa in range(3):
+            try:
+                api("POST", f"{alvo[0]}/collaboration_invites", alvo[1], media_id=media_id, accept="true")
+                res[u] = "aceito automaticamente"
+                break
+            except MetaError as e:
+                res[u] = f"convite enviado (aceitar no app): {str(e)[:120]}"
+                time.sleep(10)
+    return res
+
+
 def publicar_instagram(post):
     IG, _ = conta_do_post(post)
     T = token_da_conta(post)
+    colab = colaboradores_do_post(post)
     if post["tipo"] == "reel":
-        return publicar_instagram_reel(post, IG, T)
+        r = publicar_instagram_reel(post, IG, T, colab)
+        if colab and r.get("colaboracao") is None:
+            r["colaboracao"] = aceitar_colaboracao(r["id"], colab)
+        return r
     imgs, legenda = post["imagens"], post["legenda"]
     if post["tipo"] == "story":
         c = api("POST", f"{IG}/media", T,
                 image_url=url_imagem(imgs[0]), media_type="STORIES")["id"]
         esperar_pronto(c, token=T)
     elif len(imgs) == 1:
-        colab = post.get("colaboradores")
         try:
             c = api("POST", f"{IG}/media", T, image_url=url_imagem(imgs[0]),
                     caption=legenda,
@@ -168,6 +219,7 @@ def publicar_instagram(post):
             if not colab:
                 raise
             # convite de colaboracao falhou: publica sem colaborador
+            colab = None
             c = api("POST", f"{IG}/media", T,
                     image_url=url_imagem(imgs[0]), caption=legenda)["id"]
         esperar_pronto(c, token=T)
@@ -179,7 +231,6 @@ def publicar_instagram(post):
             filhos.append(f)
         for f in filhos:
             esperar_pronto(f, token=T)
-        colab = post.get("colaboradores")
         try:
             c = api("POST", f"{IG}/media", T, media_type="CAROUSEL",
                     children=",".join(filhos), caption=legenda,
@@ -187,6 +238,7 @@ def publicar_instagram(post):
         except MetaError:
             if not colab:
                 raise
+            colab = None
             c = api("POST", f"{IG}/media", T, media_type="CAROUSEL",
                     children=",".join(filhos), caption=legenda)["id"]
         esperar_pronto(c, token=T)
@@ -195,7 +247,10 @@ def publicar_instagram(post):
         link = api("GET", media_id, T, fields="permalink").get("permalink")
     except MetaError:
         link = None
-    return {"id": media_id, "link": link}
+    r = {"id": media_id, "link": link}
+    if colab and post["tipo"] != "story":
+        r["colaboracao"] = aceitar_colaboracao(media_id, colab)
+    return r
 
 
 def token_pagina(PAGINA, base=None):

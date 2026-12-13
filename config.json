@@ -43,7 +43,10 @@
         "site"
       ],
       "obs": "Instagram + Facebook (Página Revista Moderna - Itupeva e região, ligada a este perfil desde 13/12/2026) + site arevistamoderna.com.br. Sem token_env: usa META_TOKEN (Publicador).",
-      "portfolio_dono": "Claudio Juninho Braghini's Business (pedido de acesso do portfólio Revista Moderna Itupeva enviado em 13/12/2026)"
+      "portfolio_dono": "Claudio Juninho Braghini's Business (pedido de acesso do portfólio Revista Moderna Itupeva enviado em 13/12/2026)",
+      "colaboradores_padrao": [
+        "arevistamoderna"
+      ]
     }
   },
   "dominios_foto": [
@@ -123,5 +126,6 @@
     "poptvweb.com.br"
   ],
   "obs_padrao": "13/12/2026: @arevistamoderna (conta padrão) está ligado à Página Revista Moderninha (464166133630381, compartilhada como parceira com o portfólio Revista Moderna Itupeva e atribuída ao Publicador) e, por pedido do dono, publica nela também (Instagram + Facebook Revista Moderninha + site). A Página Revista Moderna - Itupeva e região (1048345461884189) é do @revistamodernaitupeva: para postar nela use \"conta\": \"revistamodernaitupeva\".",
-  "facebook_padrao": true
+  "facebook_padrao": true,
+  "perfil": "@arevistamoderna"
 }
