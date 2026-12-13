@@ -110,6 +110,20 @@ jobs:
                   "perfil": get(T, ig, fields="id,username"),
                   "limite": get(T, f"{ig}/content_publishing_limit", fields="quota_usage,config"),
               }
+          # Pode publicar nas Páginas? (só diz sim/não; nunca grava a chave)
+          def pode_postar(T, pg):
+              r = get(T, pg, fields="id,name,access_token")
+              if "erro" in r:
+                  return {"erro": r["erro"]}
+              return {"id": r.get("id"), "name": r.get("name"), "chave_da_pagina_ok": bool(r.get("access_token"))}
+          saida["teste_paginas"] = {}
+          if T0 and cfg.get("pagina_id"):
+              saida["teste_paginas"]["padrao"] = pode_postar(T0, cfg["pagina_id"])
+          for nome, c in cfg.get("contas", {}).items():
+              if c.get("pagina_id"):
+                  T = os.environ.get(c.get("token_env") or "META_TOKEN", "")
+                  if T:
+                      saida["teste_paginas"][nome] = pode_postar(T, c["pagina_id"])
           if mudou:
               json.dump(cfg, open("config.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
           os.makedirs("relatorio", exist_ok=True)

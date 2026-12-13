@@ -1,5 +1,5 @@
 {
-  "pagina_id": "1048345461884189",
+  "pagina_id": "464166133630381",
   "instagram_id": "17841446260670260",
   "versao_api": "v26.0",
   "antecedencia_minutos": 10,
@@ -122,6 +122,6 @@
     "portaldacidade.com",
     "poptvweb.com.br"
   ],
-  "obs_padrao": "13/12/2026: @arevistamoderna (conta padrão) ficou ligado à Página Revista Moderninha (464166133630381, compartilhada como parceira com o Publicador) só para o robô acessar o perfil; NÃO publica no Facebook (facebook_padrao false). A Página Revista Moderna - Itupeva e região (pagina_id do topo, 1048345461884189) agora é do @revistamodernaitupeva: para postar nela use \"conta\": \"revistamodernaitupeva\".",
-  "facebook_padrao": false
+  "obs_padrao": "13/12/2026: @arevistamoderna (conta padrão) está ligado à Página Revista Moderninha (464166133630381, compartilhada como parceira com o portfólio Revista Moderna Itupeva e atribuída ao Publicador) e, por pedido do dono, publica nela também (Instagram + Facebook Revista Moderninha + site). A Página Revista Moderna - Itupeva e região (1048345461884189) é do @revistamodernaitupeva: para postar nela use \"conta\": \"revistamodernaitupeva\".",
+  "facebook_padrao": true
 }
