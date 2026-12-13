@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-12T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "CCI de Itupeva forma 2ª turma do curso de informática básica para idosos",
     "texto": "O Centro de Convivência do Idoso (CCI) de Itupeva realizou a formatura da 2ª turma do curso de informática básica, voltado à inclusão digital de idosos.\n\nAs aulas foram ministradas pela professora Tula Pauser, que também atua no Fundo Social de Solidariedade. O conteúdo incluiu uso do Windows, organização de arquivos e pastas, digitação e edição básica de imagens.\n\nO objetivo é dar mais autonomia aos participantes no uso da tecnologia, para acessar informações, conversar com familiares e amigos e utilizar ferramentas digitais no dia a dia.\n\nOs formandos receberam certificados em uma cerimônia com café da manhã e brindes de parceiros do CCI. O evento contou com a presença de representantes da Prefeitura de Itupeva.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-12-2200-cci-informatica-idosos-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17916554886592103",
+      "link": "https://www.instagram.com/p/Dg3ocoSie15/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1816283693835394"
+    },
+    "site": {
+      "id": 12286,
+      "link": "https://arevistamoderna.com.br/cci-de-itupeva-forma-2a-turma-do-curso-de-informatica-basica-para-idosos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-13T00:51:20.105957+00:00"
 }
