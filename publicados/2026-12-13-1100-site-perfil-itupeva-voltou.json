@@ -19,6 +19,14 @@
   "licenca_verificada": true,
   "criado_em": "2026-12-13T03:16:16.033998+00:00",
   "horario": "2026-12-13T11:00:00-03:00",
-  "status": "aprovado",
-  "aprovado_em": "2026-12-13T00:16:16-03:00"
+  "status": "publicado",
+  "aprovado_em": "2026-12-13T00:16:16-03:00",
+  "resultado": {
+    "site": {
+      "id": 12300,
+      "link": "https://arevistamoderna.com.br/perfil-revistamodernaitupeva-volta-ao-ar-depois-de-quatro-meses/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-13T13:51:00.366206+00:00"
 }
