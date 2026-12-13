@@ -1,0 +1,10 @@
+Rodada 13/12/2026 05:46 (rotina diaria Itupeva, direto na fila)
+ROBO (listas_itupeva): J ok, TI ok, T ok, JJ ok, G ok, TE ok, TV ok, TLV/TVP/TCL/TJA ok, G1 ok (so texto), SP ok, PT ok, LV ok; P (Prefeitura de Itupeva) e CB: 403 -> usei WebSearch/WebFetch no site itupeva.sp.gov.br (ok).
+Materias pelo robo: Agencia Brasil golpes, Tribuna CIEE, Mostra PLAY, cursinho Varzea, Complexo Saude Vila Progresso, Festa da Uva, Guardinha (ok).
+ENFILEIRADO:
+07:00 Brasil - Agencia Brasil: golpes em compras de Natal de ultima hora (arte sem foto: foto da AB nao baixou)
+12:30 Itupeva (gente e conquistas) - Prefeitura de Itupeva: basquete feminino Sub-16 campeao invicto ARB (foto da equipe da Prefeitura; menores em contexto positivo, sem nomear)
+19:00 Itupeva/regiao - Tribuna de Jundiai: vagas CIEE com vagas em Itupeva (arte sem foto: imagem da Tribuna era arte do CIEE com logo)
+22:00 Itupeva - Prefeitura de Itupeva: recesso de fim de ano (foto da fachada da Prefeitura)
+DESCARTES: comercio/Papai Noel Itupeva (foto com texto/logo embutidos; fica para outra rodada); alerta de temporais e vagas Shopee (ja feitos na conta itupeva2 hoje); Natal Encantado, Corrida Encantada, CCI informatica, V.I.V.A., PNAB (ja publicados); Mostra PLAY Varzea (foto com criancas, menor prioridade); Complexo Saude Vila Progresso (foco politico/prefeito); policiais e luto (temas proibidos); esporte nacional.
+FOTOS: it-basquete-sub16-itupeva, it-recesso-itupeva (baixadas e removidas do repo apos uso).
