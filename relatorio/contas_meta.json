@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T02:27:34.636143+00:00",
+ "gerado_em": "2026-12-13T03:11:10.940571+00:00",
  "chaves": {
   "META_TOKEN": {
    "eu": {
@@ -33,12 +33,20 @@
        "id": "17841446260670260",
        "username": "arevistamoderna"
       }
+     },
+     {
+      "id": "142904865902676",
+      "name": "Toques legais",
+      "instagram_business_account": {
+       "id": "17841402372000934",
+       "username": "revistamodernaitupeva"
+      }
      }
     ],
     "paging": {
      "cursors": {
       "before": "QVFIVGo4UHlOUTlFYVhrRzFBUzRwNVBwZAFpGTnhxbXpFdXVzNW9leDltVTFfdER2UUlFN2psQ2tES05LVXVkcmtFc2hvb1JZAUmNOczJHQUFHN1lfV2lPd09zZAVlLcjF2SjZAWdl9CVlZAVemp5YzBMS3FLeWlEUlZAyTHdoWGpYdWJnWW9X",
-      "after": "QVFIVGo4UHlOUTlFYVhrRzFBUzRwNVBwZAFpGTnhxbXpFdXVzNW9leDltVTFfdER2UUlFN2psQ2tES05LVXVkcmtFc2hvb1JZAUmNOczJHQUFHN1lfV2lPd09zZAVlLcjF2SjZAWdl9CVlZAVemp5YzBMS3FLeWlEUlZAyTHdoWGpYdWJnWW9X"
+      "after": "QVFIVExKckgzaElRbVVqekplRW1yQWx6cjVPVW02NlRUMUlDU3pXc1VhLUFkVFBNZAkJLWm04eGFBS0NZAbUJKQlFmTDNSVVhrUXp4U1VtREdOYjJIemRYUHl3"
      }
     }
    },
@@ -77,5 +85,58 @@
   },
   "META_TOKEN_VALINHOSVINHEDO": "nao configurada",
   "META_TOKEN_ITUPEVA2": "nao configurada"
+ },
+ "teste_contas": {
+  "altouruguai": {
+   "perfil": {
+    "id": "17841445115474597",
+    "username": "revistamoderna.altouruguai"
+   },
+   "limite": {
+    "data": [
+     {
+      "quota_usage": 18,
+      "config": {
+       "quota_total": 100,
+       "quota_duration": 86400
+      }
+     }
+    ]
+   }
+  },
+  "valinhosvinhedo": {
+   "perfil": {
+    "id": "17841473757388386",
+    "username": "revistamoderna.valinhosvinhedo"
+   },
+   "limite": {
+    "data": [
+     {
+      "quota_usage": 11,
+      "config": {
+       "quota_total": 100,
+       "quota_duration": 86400
+      }
+     }
+    ]
+   }
+  },
+  "revistamodernaitupeva": {
+   "perfil": {
+    "id": "17841402372000934",
+    "username": "revistamodernaitupeva"
+   },
+   "limite": {
+    "data": [
+     {
+      "quota_usage": 0,
+      "config": {
+       "quota_total": 100,
+       "quota_duration": 86400
+      }
+     }
+    ]
+   }
+  }
  }
 }
