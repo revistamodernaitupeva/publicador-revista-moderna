@@ -91,6 +91,13 @@ jobs:
                       break
           # Teste direto de cada conta com instagram_id: a chave dela enxerga o perfil?
           saida["teste_contas"] = {}
+          T0 = os.environ.get("META_TOKEN", "")
+          if T0 and cfg.get("instagram_id"):
+              saida["teste_contas"]["padrao_itupeva"] = {
+                  "perfil": get(T0, cfg["instagram_id"], fields="id,username"),
+                  "limite": get(T0, f"{cfg['instagram_id']}/content_publishing_limit", fields="quota_usage,config"),
+                  "pagina": get(T0, cfg["pagina_id"], fields="id,name,instagram_business_account{id,username}") if cfg.get("pagina_id") else None,
+              }
           for nome, c in cfg.get("contas", {}).items():
               ig = c.get("instagram_id")
               if not ig:
