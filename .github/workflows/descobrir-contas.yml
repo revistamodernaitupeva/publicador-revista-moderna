@@ -52,6 +52,45 @@ jobs:
               r["negocios"] = get(T, "me/businesses", fields="id,name,owned_instagram_accounts{id,username},instagram_accounts{id,username},owned_pages{id,name,instagram_business_account{id,username}}", limit=50)
               r["permissoes"] = [p.get("permission") for p in get(T, "me/permissions").get("data", []) if p.get("status") == "granted"]
               saida["chaves"][VAR] = r
+          # Preenche sozinho o instagram_id das contas do config.json que ainda estão vazias
+          # (procura pelo @ do campo "perfil" em tudo o que cada chave enxerga).
+          cfg = json.load(open("config.json", encoding="utf-8"))
+          def achar(r, usuario):
+              for bloco in ("paginas", "paginas_atribuidas"):
+                  for pg in (r.get(bloco) or {}).get("data", []) if isinstance(r.get(bloco), dict) else []:
+                      ig = pg.get("instagram_business_account") or {}
+                      if ig.get("username", "").lower() == usuario:
+                          return ig["id"], pg.get("id")
+              for b in (r.get("negocios") or {}).get("data", []):
+                  for campo in ("owned_instagram_accounts", "instagram_accounts"):
+                      for ig in (b.get(campo) or {}).get("data", []):
+                          if ig.get("username", "").lower() == usuario:
+                              return ig["id"], None
+                  for pg in (b.get("owned_pages") or {}).get("data", []):
+                      ig = pg.get("instagram_business_account") or {}
+                      if ig.get("username", "").lower() == usuario:
+                          return ig["id"], pg.get("id")
+              return None, None
+          mudou = False
+          for nome, c in cfg.get("contas", {}).items():
+              usuario = (c.get("perfil") or "").lstrip("@").lower()
+              if not usuario or c.get("instagram_id"):
+                  continue
+              for VAR, r in saida["chaves"].items():
+                  if not isinstance(r, dict):
+                      continue
+                  ig, pg = achar(r, usuario)
+                  if ig:
+                      c["instagram_id"] = ig
+                      if VAR != "META_TOKEN":
+                          c["token_env"] = VAR
+                      if pg:
+                          c["pagina_id_encontrada"] = pg
+                      saida.setdefault("preenchido", {})[nome] = {"instagram_id": ig, "chave": VAR, "pagina": pg}
+                      mudou = True
+                      break
+          if mudou:
+              json.dump(cfg, open("config.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
           os.makedirs("relatorio", exist_ok=True)
           json.dump(saida, open("relatorio/contas_meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           print(json.dumps(saida, ensure_ascii=False)[:4000])
@@ -61,7 +100,7 @@ jobs:
         run: |
           git config user.name "publicador-bot"
           git config user.email "publicador-bot@users.noreply.github.com"
-          git add relatorio/contas_meta.json
+          git add relatorio/contas_meta.json config.json
           if git diff --cached --quiet; then echo "Nada a salvar."; else
             git commit -m "Descobrir contas Meta"
             for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 8 + 3)); done

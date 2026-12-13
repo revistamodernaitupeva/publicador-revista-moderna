@@ -30,6 +30,8 @@ jobs:
           META_TOKEN_VALINHOSVINHEDO: ${{ secrets.META_TOKEN_VALINHOSVINHEDO }}
           WP_USUARIO: ${{ secrets.WP_USUARIO }}
           WP_SENHA: ${{ secrets.WP_SENHA }}
+          WP_USUARIO_ITUPEVA2: ${{ secrets.WP_USUARIO_ITUPEVA2 }}
+          WP_SENHA_ITUPEVA2: ${{ secrets.WP_SENHA_ITUPEVA2 }}
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}

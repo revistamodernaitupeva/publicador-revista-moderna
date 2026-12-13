@@ -228,20 +228,34 @@ def publicar_facebook(post):
     return {"id": r.get("id")}
 
 
+# Site em uso no post atual: (url, usuario, senha). Padrao: site da Itupeva.
+# Uma conta pode ter site proprio em config.json > contas: "site_url",
+# "wp_usuario_env" e "wp_senha_env" (nomes dos Secrets).
+_SITE = (SITE_URL, WP_USUARIO, WP_SENHA)
+
+
+def site_da_conta(post):
+    c = CONTAS.get(post.get("conta") or "", {})
+    url = (c.get("site_url") or SITE_URL).rstrip("/")
+    usuario = os.environ.get(c["wp_usuario_env"], "") if c.get("wp_usuario_env") else WP_USUARIO
+    senha = os.environ.get(c["wp_senha_env"], "") if c.get("wp_senha_env") else WP_SENHA
+    return url, usuario, senha
+
+
 def _wp_auth():
-    cred = f"{WP_USUARIO}:{WP_SENHA}".encode()
+    cred = f"{_SITE[1]}:{_SITE[2]}".encode()
     return "Basic " + base64.b64encode(cred).decode()
 
 
 def wp(metodo, caminho, corpo=None, cabecalhos=None):
     """Chama a API REST do WordPress (senha de aplicativo no cabecalho)."""
-    if not (SITE_URL and WP_USUARIO and WP_SENHA):
+    if not all(_SITE):
         raise MetaError("site: falta site_url no config.json ou os Secrets "
-                        "WP_USUARIO/WP_SENHA")
+                        "do WordPress (WP_USUARIO/WP_SENHA ou os da conta)")
     h = {"Authorization": _wp_auth(), "User-Agent": "publicador-revista-moderna/1.0",
          "Accept": "application/json"}
     h.update(cabecalhos or {})
-    req = urllib.request.Request(f"{SITE_URL}/wp-json/wp/v2/{caminho}",
+    req = urllib.request.Request(f"{_SITE[0]}/wp-json/wp/v2/{caminho}",
                                  data=corpo, method=metodo, headers=h)
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
@@ -260,6 +274,8 @@ def texto_para_html(texto):
 
 
 def publicar_site(post):
+    global _SITE
+    _SITE = site_da_conta(post)
     cfg = post["site"]
     # imagem destacada
     nome = cfg.get("imagem") or (post.get("capa") if post["tipo"] == "reel" else post["imagens"][0])

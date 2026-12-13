@@ -104,3 +104,31 @@ Quando o texto enviado pelo dono COMEÇAR com a palavra "Colunista" (ex.: "Colun
 
 ## Layout com Invictus Barbearia (regra do dono, 12/12/2026)
 O rodapé do template passou a ter a Invictus Barbearia no lugar do último "SUA MARCA AQUI" (arte/template.png e arte/template_colunista.png). Backup do anterior fora do repositório. Posts já na fila não são refeitos; os próximos usam o novo layout automaticamente.
+
+## Revista Moderna Itupeva – perfil @revistamodernaitupeva (pedido do dono em 12/12/2026)
+- Segunda conta de Itupeva, com o MESMO fluxo, layout (`arte/template.png`, `montar_arte.py`, `foto_site.py`) e linha editorial da @arevistamoderna. No JSON do post: `"conta": "revistamodernaitupeva"`.
+- **Por enquanto publica só no Instagram** (`plataformas: ["instagram"]` em `config.json > contas`). Facebook e site já estão prontos para ligar:
+  - Facebook: preencher `pagina_id` da conta (o workflow "Descobrir contas Meta" grava a Página encontrada em `pagina_id_encontrada`) e acrescentar `"facebook"` em `plataformas`.
+  - Site: preencher `site_url` e criar os Secrets `WP_USUARIO_ITUPEVA2`/`WP_SENHA_ITUPEVA2` (senha de aplicativo do WordPress); para usar o mesmo site da Itupeva, apague `wp_usuario_env`/`wp_senha_env` e deixe `site_url` vazio. Depois acrescente `"site"` em `plataformas`. Os posts já trazem o bloco `site` pronto.
+- **Acesso da Meta (pendente em 12/12/2026):** nenhuma chave enxergava o @revistamodernaitupeva. O perfil precisa ser Profissional (Empresa ou Criador de conteúdo), estar ligado a uma Página do Facebook e ser atribuído ao usuário do sistema "Publicador" (chave `META_TOKEN`) no Gerenciador de Negócios, com permissão de publicar conteúdo. Depois, altere `pedidos/contas.json` (mude o "t"): o workflow "Descobrir contas Meta" lista o que cada chave enxerga em `relatorio/contas_meta.json` e **preenche sozinho** o `instagram_id` (e `token_env`, se for outra chave).
+- Legenda: igual à da Itupeva, mas a primeira linha é `Siga: @revistamodernaitupeva`.
+- Nome dos arquivos: `AAAA-MM-DD-HHMM-itupeva2-assunto`.
+- Grade: 07:30, 13:00, 19:30 e 22:30 (meia hora depois da @arevistamoderna). **Assuntos diferentes dos da @arevistamoderna no mesmo dia e no dia anterior:** a Meta reduz o alcance de conteúdo repetido/não original entre contas.
+
+## Fontes da busca – grupo itupeva (atualizado em 12/12/2026)
+Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna–Itupeva · T Tribuna geral · JJ Jornal de Jundiaí (Sampi; corrigido) · LV Louveira · G Agência Brasil · TE Tribuna–Empreenda (perfis de gente e negócios) · TV Tribuna–Vagas e concursos · TLV/TVP/TCL/TJA Tribuna–Louveira, Várzea Paulista, Campo Limpo Paulista e Jarinu · G1 g1 Sorocaba e Jundiaí (RSS; **só texto, foto do g1 nunca**) · SP Agência SP (Governo do Estado: serviços, vagas, Poupatempo, operações de feriado) · PC Portal da Cidade Cabreúva · PT Pop TV (muito conteúdo policial: usar só serviço, gente e cidade). Bloqueadas ao robô (403): P Prefeitura de Itupeva, CB Cabreúva, Campo Limpo e Jarinu → usar WebSearch/WebFetch. Sem site acessível: Conexão Itupeva, A Voz da Região, Câmara de Itupeva, Jornal Expressão.
+
+## O que dá engajamento (relatório de métricas até 07/12/2026, 107 posts da @arevistamoderna)
+- **Perfis de gente da região** (empreendedor, profissional, criador de conteúdo, "conheça a trajetória de…") tiveram de 85 a 187 interações, contra 0 a 5 da média. Prioridade máxima; fonte TE e material enviado pelo dono/leitores.
+- Depois: **conquistas** (campeão, formatura, coral, concurso), **Itupeva crescendo** (população, empresas e lojas novas, vagas de emprego), **mudanças que afetam o bolso/rotina** (leis, escala, feriado, o que abre e fecha), **Natal e eventos gratuitos com data**.
+- Fontes por média de interações: Divulgação/perfis enviados > A Voz da Região > Pop TV > Prefeitura de Itupeva > Conexão Itupeva > Jornal da Região > Tribuna > Agência Brasil > Prefeitura de Jundiaí (quase zero). Brasil/mundo e releases institucionais de Jundiaí rendem pouco.
+- Título e primeira linha da legenda com o nome do lugar/pessoa e o benefício concreto (o quê, quando, onde, quanto).
+
+## Regras da Meta (valem para todas as contas)
+- **Conteúdo original:** sempre reescrever com palavras próprias e arte própria; nunca repostar arte, vídeo ou foto de outro perfil/veículo com marca d'água. Repetir o mesmo post em várias contas reduz o alcance.
+- **Nada de isca de engajamento** ("comente SIM", "marque 3 amigos", "curta se concorda", "compartilhe para ganhar"): a Meta rebaixa esses posts. A pergunta final deve ser sobre o assunto (opinião ou experiência).
+- **Sem título enganoso** (caça-clique) e sem informação não confirmada; corrigir erro rapidamente.
+- **Direitos autorais:** só fotos da própria fonte oficial, Agência Brasil ou Wikimedia Commons com licença; nunca Reuters/AFP/Getty, g1, redes sociais ou fotos de pessoas públicas.
+- **Conteúdo sensível:** sem violência gráfica, corpos, menores identificados em situação negativa, suicídio, violência sexual; crime só com fonte oficial e sem expor suspeito.
+- **Conteúdo pago** (empresa que pagou pelo post): usar o rótulo de parceria paga do Instagram; nunca apresentar publicidade como notícia.
+- 3 a 5 hashtags relevantes (o padrão da casa é 5). Sem hashtags genéricas em massa.
