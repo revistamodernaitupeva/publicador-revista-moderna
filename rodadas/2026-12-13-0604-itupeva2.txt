@@ -1,0 +1,23 @@
+Rodada itupeva2 – 13/12/2026 (início 06:04 BRT) – @revistamodernaitupeva (Instagram + Facebook + site, conforme config.json)
+
+Fontes (listas_itupeva, gerado 09:05 UTC):
+- ok: J, TI, T, JJ, LV (lista sem datas; matérias de LV voltaram vazias no modo materias), TL, J2, G, TE (nada recente), TV, TLV, TVP, TCL, TJA, G1, SP, PC, PT
+- erro 403: P (Prefeitura de Itupeva) e CB -> usado WebSearch/WebFetch em itupeva.sp.gov.br (ok)
+- Tribuna de Itupeva/7cidades/comandonoticia/jr.jor.br: sem datas, conteúdo político/policial ou fora do ar
+
+Consideradas e descartadas:
+- RD Saúde 30 vagas Itupeva (já publicada pela @arevistamoderna em 09/12)
+- Concurso Prefeitura de Itupeva 79 vagas (já publicado em 24/11 e suspenso pelo TCE, post de 01/12)
+- Edson Júnior ordenado padre em Cabreúva (texto é anúncio prévio, não confirma a ordenação; foto "Internet")
+- Corrida Encantada, Núcleo V.I.V.A., CCI informática, aparelhos auditivos, escolas premiadas, CIEE, Shopee, recesso, golpes de Natal, basquete Sub-16, temporais: já publicados/na fila
+- Massa do elefante/Cica (g1, sem foto utilizável), Jundiaí 370 anos (sem foto), Fusca natalino São Roque (g1, longe), Procon idosos (reserva)
+- Policiais (PT, G1, JJ), luto, Comissão do Hospital Municipal (polêmica): temas proibidos
+
+Fila:
+- 07:30 Mostra PLAY! Várzea Paulista (Tribuna de Jundiaí; foto Divulgação/Tribuna) – região/evento gratuito
+- 13:00 Comércio de Itupeva horário especial + Papai Noel no Centro (Prefeitura de Itupeva; arte sem foto, imagem oficial tinha texto embutido) – Itupeva
+- 19:30 Malu, de Cabreúva a Berlim, Rede Jovem Anne Frank (Portal da Cidade Cabreúva; foto arquivo pessoal) – gente e conquistas
+- 22:30 Natal Solidário Fundo Social + SEG Automotive, 70 crianças (Prefeitura de Itupeva; foto da prefeitura, criança de costas) – Itupeva
+
+Fotos baixadas (it2-*) apagadas após a montagem. Simulação: todos aceitos (instagram, facebook, site).
+Obs.: config.json > contas > revistamodernaitupeva > plataformas agora inclui "facebook" (alterado em 13/12); seguido o config.
