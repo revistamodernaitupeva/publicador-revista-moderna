@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T03:43:17.486170+00:00",
+ "gerado_em": "2026-12-13T03:44:15.210653+00:00",
  "chaves": {
   "META_TOKEN": {
    "eu": {
@@ -79,6 +79,22 @@
   "META_TOKEN_ITUPEVA2": "nao configurada"
  },
  "teste_contas": {
+  "padrao_itupeva": {
+   "perfil": {
+    "erro": "Unsupported get request. Object with ID '17841446260670260' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+   },
+   "limite": {
+    "erro": "Unsupported get request. Object with ID '17841446260670260' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+   },
+   "pagina": {
+    "id": "1048345461884189",
+    "name": "Revista Moderna - Itupeva e região",
+    "instagram_business_account": {
+     "id": "17841402372000934",
+     "username": "revistamodernaitupeva"
+    }
+   }
+  },
   "altouruguai": {
    "perfil": {
     "id": "17841445115474597",
