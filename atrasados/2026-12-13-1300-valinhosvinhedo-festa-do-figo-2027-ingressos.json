@@ -15,9 +15,11 @@
   "licenca_verificada": true,
   "criado_em": "2026-12-13T06:23:35-03:00",
   "horario": "2026-12-13T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "aprovado_em": "2026-12-13T06:23:35-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "resultado": {},
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-13T16:00:57.732934+00:00"
 }
