@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-13T11:42:19.692692+00:00",
+ "gerado_em": "2026-12-13T13:42:18.115844+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-13T09:33:00",
+     "titulo": "Presépio Vivo, da Cia. Um do Outro, retorna aos jardins do Solar do Barão em peça interativa de Natal",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/13/presepio-vivo-da-cia-um-do-outro-retorna-aos-jardins-do-solar-do-barao-em-peca-interativa-de-natal/"
+    },
     {
      "data": "2026-12-13T07:47:00",
      "titulo": "Jundiaí 370 anos: histórias de pessoas que vieram de longe e encontraram aqui um lugar para chamar de lar",
@@ -199,11 +204,6 @@
      "data": "2026-12-08T07:45:00",
      "titulo": "Crescimento planejado: entenda as seis medidas propostas para proteger os bairros e ordenar o desenvolvimento de Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/crescimento-planejado-entenda-as-seis-medidas-propostas-para-proteger-os-bairros-e-ordenar-o-desenvolvimento-de-jundiai/"
-    },
-    {
-     "data": "2026-12-07T17:30:00",
-     "titulo": "Jundiaí terá semana de calor e instabilidade, com previsão de temporais a partir de quarta-feira",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/07/jundiai-tera-semana-de-calor-e-instabilidade-com-previsao-de-temporais-a-partir-de-quarta-feira/"
     }
    ]
   },
@@ -629,6 +629,22 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "CULINÁRIA Fatias Húngaras",
+     "url": "https://sampi.net.br/jundiai/noticias/3025072/receitas-da-sonia/2026/12/fatias-hungaras-"
+    },
+    {
+     "titulo": "EM JUNDIAÍ GMs recuperam bike de trabalho de estudante de educação física",
+     "url": "https://sampi.net.br/jundiai/noticias/3025054/policia/2026/12/gms-recuperam-bike-de-trabalho-de-estudante-de-educacao-fisica"
+    },
+    {
+     "titulo": "68 ANOS DE CARREIRA Morre aos 82 anos o jornalista investigativo Luarlindo Ernesto",
+     "url": "https://sampi.net.br/jundiai/noticias/3025039/brasil-e-mundo/2026/12/morre-aos-82-anos-o-jornalista-investigativo-luarlindo-ernesto"
+    },
+    {
+     "titulo": "CHOQUE Em vez da filha bebê, mãe encontra osso de adulto no túmulo",
+     "url": "https://sampi.net.br/jundiai/noticias/3025038/brasil-e-mundo/2026/12/em-vez-da-filha-bebe-mae-encontra-osso-de-adulto-no-tumulo"
+    },
+    {
      "titulo": "CASO MASTER PF encerra inquérito de fraude em universidade sem ouvir ninguém",
      "url": "https://sampi.net.br/jundiai/noticias/3025036/brasil-e-mundo/2026/12/pf-encerra-inquerito-de-fraude-em-universidade-sem-ouvir-ninguem"
     },
@@ -687,10 +703,6 @@
     {
      "titulo": "2 POR CAUSA DE DÍVIDA Homem esquartejado foi morto em uma pensão em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3024935/geral/2026/12/homem-esquartejado-foi-morto-em-uma-pensao-em-jundiai"
-    },
-    {
-     "titulo": "MORTE SUSPEITA Mulher morre após brigar com a filha e cair da janela",
-     "url": "https://sampi.net.br/jundiai/noticias/3024917/brasil-e-mundo/2026/12/mulher-morre-apos-brigar-com-a-filha-e-cair-da-janela"
     },
     {
      "titulo": "FUTEBOLMirassol anuncia permanência de Reinaldo para 2027",
@@ -765,10 +777,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024839/celebridades/2026/12/documentos-de-harry-e-politicos-sao-expostos-em-ataque-virtual"
     },
     {
-     "titulo": "ANTES DO NATAL Ilhabela: Travessia terá mais balsas e novos pontos de embarque",
-     "url": "https://sampi.net.br/jundiai/noticias/3024831/brasil-e-mundo/2026/12/ilhabela-travessia-tera-mais-balsas-e-novos-pontos-de-embarque"
-    },
-    {
      "titulo": "José Milagre Muse: a inteligência artificial da Meta; o que você precisa saber",
      "url": "https://sampi.net.br/jundiai/noticias/3024822/colunistas-sampi/2026/12/muse-a-inteligencia-artificial-da-meta-o-que-voce-precisa-saber"
     },
@@ -779,14 +787,6 @@
     {
      "titulo": "BMX Racing Andrey Toledo fecha 2026 com pentacampeonato paulista",
      "url": "https://sampi.net.br/jundiai/noticias/3024816/esporte/2026/12/andrey-toledo-fecha-2026-com-pentacampeonato-paulista"
-    },
-    {
-     "titulo": "AGENDA DEFINIDABrasil estreia contra Nova Zelândia na Copa Feminina de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
-    },
-    {
-     "titulo": "NAUFRÁGIO NO RS Sobreviventes contraíram doença grave que afeta rins e coração",
-     "url": "https://sampi.net.br/jundiai/noticias/3024801/brasil-e-mundo/2026/12/sobreviventes-contrairam-doenca-grave-que-afeta-rins-e-coracao"
     }
    ]
   },
@@ -1273,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Palácio do Alvorada inaugura árvore e programação especial de Natal A área de visitação do Palácio da Alvorada, em Brasília, recebeu neste sábado (12), pela primeira vez, uma programação especial de Natal, gratuita e aberta ao público. O projeto acontece a céu aberto",
+     "titulo": "Saiba como escolher brinquedos seguros para as crianças neste Natal Pressa, fraudes e falta de cuidado podem levar à aquisição de presentes que causam engasgo e intoxicação.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal"
+    },
+    {
+     "titulo": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes"
+    },
+    {
+     "titulo": "Palácio do Alvorada inaugura árvore e programação especial de Natal",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal"
     },
     {
@@ -1319,14 +1327,6 @@
     {
      "titulo": "Saúde inaugura base em Recife para agilizar resposta a emergências",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias"
-    },
-    {
-     "titulo": "Governo confirma mais 31 atrações musicais para a posse de Lula",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula"
-    },
-    {
-     "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
     }
    ]
   },
@@ -2946,204 +2946,7 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
-     "data": "2026-12-12T20:55:13",
-     "titulo": "Juizado da Infância e Juventude realiza fiscalização em bares, adegas e narguilarias com apoio da Guarda Municipal",
-     "url": "https://poptvweb.com.br/juizado-da-infancia-e-juventude-realiza-fiscalizacao-em-bares-adegas-e-narguilarias-com-apoio-da-guarda-municipal/"
-    },
-    {
-     "data": "2026-12-12T10:58:49",
-     "titulo": "Homem é preso após dar tapa no rosto da própria sobrinha em Várzea Paulista",
-     "url": "https://poptvweb.com.br/homem-e-preso-apos-dar-tapa-no-rosto-da-propria-sobrinha-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-11T22:02:54",
-     "titulo": "Homem causa confusão em comércio, desacata GCM e acaba preso",
-     "url": "https://poptvweb.com.br/homem-causa-confusao-em-comercio-desacata-gcm-e-acaba-preso/"
-    },
-    {
-     "data": "2026-12-11T19:39:00",
-     "titulo": "Guarda Municipal prende casal de idosos após furtos em dois supermercados de Jundiaí",
-     "url": "https://poptvweb.com.br/guarda-municipal-prende-casal-de-idosos-apos-furtos-em-dois-supermercados-de-jundiai/"
-    },
-    {
-     "data": "2026-12-11T11:04:56",
-     "titulo": "Homem de 40 anos sofre tentativa de homicídio na Vila Popular, em Várzea Paulista; Polícia Civil investiga o caso",
-     "url": "https://poptvweb.com.br/homem-de-40-anos-sofre-tentativa-de-homicidio-na-vila-popular-em-varzea-paulista-policia-civil-investiga-o-caso/"
-    },
-    {
-     "data": "2026-12-11T10:52:31",
-     "titulo": "Investigação da DIG -DEIC de Campinas leva à prisão de duas mulheres que furtavam lojas e supermercados na região",
-     "url": "https://poptvweb.com.br/investigacao-da-dig-deic-de-campinas-leva-a-prisao-de-duas-mulheres-que-furtavam-lojas-e-supermercados-na-regiao/"
-    },
-    {
-     "data": "2026-12-11T10:23:27",
-     "titulo": "Equipes do 1º DP prendem dupla que comercializava diferentes tipos de drogas na região central de Jundiaí",
-     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-dupla-que-comercializava-diferentes-tipos-de-drogas-na-regiao-central-de-jundiai/"
-    },
-    {
-     "data": "2026-12-11T10:08:11",
-     "titulo": "Equipes do 1º DP prendem pedófilo na região central de Jundiaí; tablet do acusado tinha centenas de arquivos envolvendo crianças",
-     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-pedofilo-na-regiao-central-de-jundiai-tablet-do-acusado-tinha-centenas-de-arquivos-envolvendo-criancas/"
-    },
-    {
-     "data": "2026-12-11T09:14:23",
-     "titulo": "Suspeita é que corpo encontrado em malas seja de uma travesti; caso é investigado pela DIG de Jundiaí",
-     "url": "https://poptvweb.com.br/suspeita-e-que-corpo-encontrado-em-malas-seja-de-uma-travesti-caso-e-investigado-pela-dig-de-jundiai/"
-    },
-    {
-     "data": "2026-12-11T08:49:05",
-     "titulo": "Mulher é presa em flagrante após ameaças e agressões contra ex-companheira e familiares em Jundia",
-     "url": "https://poptvweb.com.br/mulher-e-presa-em-flagrante-apos-ameacas-e-agressoes-contra-ex-companheira-e-familiares-em-jundia/"
-    },
-    {
-     "data": "2026-12-11T08:19:07",
-     "titulo": "Perseguição na Anhanguera termina com drogas apreendidas, maior preso e menor apreendido",
-     "url": "https://poptvweb.com.br/perseguicao-na-anhanguera-termina-com-drogas-apreendidas-maior-preso-e-menor-apreendido/"
-    },
-    {
-     "data": "2026-12-11T08:07:29",
-     "titulo": "Falsos funcionários da Vivo trocam tiros com a PM na Dom Gabriel; três criminosos são presos",
-     "url": "https://poptvweb.com.br/falsos-funcionarios-da-vivo-trocam-tiros-com-a-pm-na-dom-gabriel-tres-criminosos-sao-presos/"
-    },
-    {
-     "data": "2026-12-10T17:30:56",
-     "titulo": "Corpo esquartejado é encontrado dentro de três malas às margens da Rodovia Edgard Máximo Zambotto, em Campo Limpo Paulista",
-     "url": "https://poptvweb.com.br/corpo-esquartejado-e-encontrado-dentro-de-tres-malas-as-margens-da-rodovia-edgard-maximo-zambotto-em-campo-limpo-paulista/"
-    },
-    {
-     "data": "2026-12-10T12:36:24",
-     "titulo": "Transportador escolar é preso pela DDM de Jundiaí suspeito de estuprar criança de 10 anos; armas ilegais são apreendidas",
-     "url": "https://poptvweb.com.br/transportador-escolar-e-preso-pela-ddm-de-jundiai-suspeito-de-estuprar-crianca-de-10-anos-armas-ilegais-sao-apreendidas/"
-    },
-    {
-     "data": "2026-12-10T08:42:22",
-     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
-     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso-2/"
-    },
-    {
-     "data": "2026-12-10T08:38:17",
-     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
-     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso/"
-    },
-    {
-     "data": "2026-12-09T20:48:38",
-     "titulo": "Atraso da Prefeitura nos repasses deixa equipe médica do hospital sem pagamento",
-     "url": "https://poptvweb.com.br/atraso-da-prefeitura-nos-repasses-deixa-equipe-medica-do-hospital-sem-pagamento/"
-    },
-    {
-     "data": "2026-12-09T20:43:40",
-     "titulo": "Operação Natal da Polícia Civil termina com prisão de traficante no Jardim América, em Várzea Paulista",
-     "url": "https://poptvweb.com.br/operacao-natal-da-policia-civil-termina-com-prisao-de-traficante-no-jardim-america-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-09T19:48:08",
-     "titulo": "Força Tática prende no Jardim Tamoio homem que matou ex-companheira com quase 50 facadas",
-     "url": "https://poptvweb.com.br/forca-tatica-prende-no-jardim-tamoio-homem-que-matou-ex-companheira-com-quase-50-facadas/"
-    },
-    {
-     "data": "2026-12-09T15:12:19",
-     "titulo": "PRF prende motorista sem habilitação com carro furtado e adulterado na Rodovia Fernão Dias, em Vargem (SP)",
-     "url": "https://poptvweb.com.br/prf-prende-motorista-sem-habilitacao-com-carro-furtado-e-adulterado-na-rodovia-fernao-dias-em-vargem-sp/"
-    },
-    {
-     "data": "2026-12-09T11:59:42",
-     "titulo": "Apontado como chefe do tráfico em Alagoas, integrante de facção é preso pela DIG em Jundiaí",
-     "url": "https://poptvweb.com.br/apontado-como-chefe-do-trafico-em-alagoas-integrante-de-faccao-e-preso-pela-dig-em-jundiai/"
-    },
-    {
-     "data": "2026-12-09T08:58:53",
-     "titulo": "Com apoio do 1º BAEP, GAECO deflagra operação contra o jogo do bicho",
-     "url": "https://poptvweb.com.br/com-apoio-do-1o-baep-gaeco-deflagra-operacao-contra-o-jogo-do-bicho/"
-    },
-    {
-     "data": "2026-12-09T08:21:23",
-     "titulo": "“Socos, chutes e puxões de cabelo: mulher agride funcionárias de UPA e acaba presa”",
-     "url": "https://poptvweb.com.br/socos-chutes-e-puxoes-de-cabelo-mulher-agride-funcionarias-de-upa-e-acaba-presa/"
-    },
-    {
-     "data": "2026-12-08T20:57:08",
-     "titulo": "Motorista é preso após atropelar idosa na faixa de pedestres em Itupeva",
-     "url": "https://poptvweb.com.br/motorista-e-preso-apos-atropelar-idosa-na-faixa-de-pedestres-em-itupeva/"
-    },
-    {
-     "data": "2026-12-08T20:34:38",
-     "titulo": "Motorista é preso após acidente envolvendo quatro veículos na Marginal do Rio Jundiaí, em Várzea Paulista",
-     "url": "https://poptvweb.com.br/motorista-e-preso-apos-acidente-envolvendo-quatro-veiculos-na-marginal-do-rio-jundiai-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-08T18:34:52",
-     "titulo": "Funcionários encontram motorista morto dentro de carreta em Cabreúva",
-     "url": "https://poptvweb.com.br/funcionarios-encontram-motorista-morto-dentro-de-carreta-em-cabreuva/"
-    },
-    {
-     "data": "2026-12-08T15:25:59",
-     "titulo": "Operação Last Game: suspeito de aliciar crianças pelo Roblox e Free Fire é preso em Várzea Paulista",
-     "url": "https://poptvweb.com.br/operacao-last-game-suspeito-de-aliciar-criancas-pelo-roblox-e-free-fire-e-preso-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-08T08:13:35",
-     "titulo": "Tio ameaça matar a sobrinha com facas e acaba preso pela Guarda Municipal",
-     "url": "https://poptvweb.com.br/tio-ameaca-matar-a-sobrinha-com-facas-e-acaba-preso-pela-guarda-municipal/"
-    },
-    {
-     "data": "2026-12-08T07:35:37",
-     "titulo": "Após ser atingido por carro, motociclista luta pela vida, mas não resiste",
-     "url": "https://poptvweb.com.br/apos-ser-atingido-por-carro-motociclista-luta-pela-vida-mas-nao-resiste/"
-    },
-    {
-     "data": "2026-12-07T10:33:40",
-     "titulo": "Quadrilha invade empresa, faz vigilante refém e PM prende um dos suspeitos em Jundiaí",
-     "url": "https://poptvweb.com.br/quadrilha-invade-empresa-faz-vigilante-refem-e-pm-prende-um-dos-suspeitos-em-jundiai/"
-    },
-    {
-     "data": "2026-12-06T11:17:51",
-     "titulo": "Casal briga por benefício do governo e confusão termina na delegacia",
-     "url": "https://poptvweb.com.br/casal-briga-por-beneficio-do-governo-e-confusao-termina-na-delegacia/"
-    },
-    {
-     "data": "2026-12-06T11:02:18",
-     "titulo": "Homem é preso após dar soco no rosto da companheira no Jardim Santa Gertrudes, em Jundiaí",
-     "url": "https://poptvweb.com.br/homem-e-preso-apos-dar-soco-no-rosto-da-companheira-no-jardim-santa-gertrudes-em-jundiai/"
-    },
-    {
-     "data": "2026-12-05T23:53:09",
-     "titulo": "Perseguição termina com motorista preso e quase 1 kg de cocaína apreendido em Jundiaí",
-     "url": "https://poptvweb.com.br/perseguicao-termina-com-motorista-preso-e-quase-1-kg-de-cocaina-apreendido-em-jundiai/"
-    },
-    {
-     "data": "2026-12-05T19:12:48",
-     "titulo": "Após sair do baile funk, motociclista bate de frente com a viatura e acaba preso",
-     "url": "https://poptvweb.com.br/apos-sair-do-baile-funk-motociclista-bate-de-frente-com-a-viatura-e-acaba-preso/"
-    },
-    {
-     "data": "2026-12-05T10:26:52",
-     "titulo": "Grávida foge após receber ameaças de morte do companheiro em Várzea Paulista",
-     "url": "https://poptvweb.com.br/gravida-foge-apos-receber-ameacas-de-morte-do-companheiro-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-05T09:48:06",
-     "titulo": "Com sinais de embriaguez, motorista atropela mulher e acaba preso em Jarinu",
-     "url": "https://poptvweb.com.br/com-sinais-de-embriaguez-motorista-atropela-mulher-e-acaba-preso-em-jarinu/"
-    },
-    {
-     "data": "2026-12-05T09:40:41",
-     "titulo": "Ciclista morre após ser atingido por carro em Campo Limpo Paulista",
-     "url": "https://poptvweb.com.br/ciclista-morre-apos-ser-atingido-por-carro-em-campo-limpo-paulista/"
-    },
-    {
-     "data": "2026-12-04T21:07:15",
-     "titulo": "Criminoso tenta roubar celular e esfaqueia vítima no Terminal Central de Jundiaí",
-     "url": "https://poptvweb.com.br/criminoso-tenta-roubar-celular-e-esfaqueia-vitima-no-terminal-central-de-jundiai/"
-    },
-    {
-     "data": "2026-12-04T17:06:49",
-     "titulo": "Página que fazia apologia a roubos e furtos de motos nas redes sociais é alvo da DIG em Jundiaí",
-     "url": "https://poptvweb.com.br/pagina-que-fazia-apologia-a-roubos-e-furtos-de-motos-nas-redes-sociais-e-alvo-da-dig-em-jundiai/"
-    },
-    {
-     "data": "2026-12-04T12:02:26",
-     "titulo": "Corpo em avançado estado de decomposição é encontrado em área de mata no Jardim Tamoio",
-     "url": "https://poptvweb.com.br/corpo-em-avancado-estado-de-decomposicao-e-encontrado-em-area-de-mata-no-jardim-tamoio/"
+     "erro": "<urlopen error [Errno 101] Network is unreachable>"
     }
    ]
   }
