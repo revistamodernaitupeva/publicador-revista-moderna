@@ -1,0 +1,68 @@
+name: Descobrir contas Meta
+# Lista, para cada chave da Meta guardada nos Secrets, as Páginas e os perfis do
+# Instagram que ela enxerga. Grava só nomes, @ e IDs (nunca a chave) em
+# relatorio/contas_meta.json. Disparo: alterar pedidos/contas.json (mude o "t").
+on:
+  push:
+    paths:
+      - "pedidos/contas.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  descobrir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Consultar a Meta
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_TOKEN_ALTOURUGUAI: ${{ secrets.META_TOKEN_ALTOURUGUAI }}
+          META_TOKEN_VALINHOSVINHEDO: ${{ secrets.META_TOKEN_VALINHOSVINHEDO }}
+          META_TOKEN_ITUPEVA2: ${{ secrets.META_TOKEN_ITUPEVA2 }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse, urllib.error
+          from datetime import datetime, timezone
+          V = json.load(open("config.json"))["versao_api"]
+          def get(T, path, **p):
+              url = f"https://graph.facebook.com/{V}/{path}?" + urllib.parse.urlencode(p)
+              req = urllib.request.Request(url, headers={"Authorization": "Bearer " + T})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  try:
+                      err = json.load(e).get("error", {})
+                  except Exception:
+                      err = {}
+                  return {"erro": err.get("message", str(e.code))}
+          saida = {"gerado_em": datetime.now(timezone.utc).isoformat(), "chaves": {}}
+          for VAR in ("META_TOKEN", "META_TOKEN_ALTOURUGUAI", "META_TOKEN_VALINHOSVINHEDO", "META_TOKEN_ITUPEVA2"):
+              T = os.environ.get(VAR, "")
+              if not T:
+                  saida["chaves"][VAR] = "nao configurada"
+                  continue
+              r = {"eu": get(T, "me", fields="id,name")}
+              r["paginas"] = get(T, "me/accounts", fields="id,name,instagram_business_account{id,username}", limit=100)
+              r["paginas_atribuidas"] = get(T, "me/assigned_pages", fields="id,name,instagram_business_account{id,username}", limit=100)
+              r["negocios"] = get(T, "me/businesses", fields="id,name,owned_instagram_accounts{id,username},instagram_accounts{id,username},owned_pages{id,name,instagram_business_account{id,username}}", limit=50)
+              r["permissoes"] = [p.get("permission") for p in get(T, "me/permissions").get("data", []) if p.get("status") == "granted"]
+              saida["chaves"][VAR] = r
+          os.makedirs("relatorio", exist_ok=True)
+          json.dump(saida, open("relatorio/contas_meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          print(json.dumps(saida, ensure_ascii=False)[:4000])
+          PY
+
+      - name: Salvar no repositorio
+        run: |
+          git config user.name "publicador-bot"
+          git config user.email "publicador-bot@users.noreply.github.com"
+          git add relatorio/contas_meta.json
+          if git diff --cached --quiet; then echo "Nada a salvar."; else
+            git commit -m "Descobrir contas Meta"
+            for i in 1 2 3 4 5 6; do git pull --rebase && git push && break; sleep $((RANDOM % 8 + 3)); done
+          fi
