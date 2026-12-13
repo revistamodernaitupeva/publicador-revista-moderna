@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T21:21:52.707895+00:00",
+ "gerado_em": "2026-12-13T21:42:40.601354+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -661,6 +661,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025071/policia/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
     },
     {
+     "titulo": "Bandido perigoso, condenado a 40 anos, se escondia na região",
+     "url": "https://sampi.net.br/jundiai/noticias/3025071/geral/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
+    },
+    {
      "titulo": "CUIDADO Inmet emite alerta de grande perigo para tempestades no Brasil",
      "url": "https://sampi.net.br/jundiai/noticias/3025070/brasil-e-mundo/2026/12/inmet-emite-alerta-de-grande-perigo-para-tempestades-no-brasil"
     },
@@ -783,10 +787,6 @@
     {
      "titulo": "José Milagre Muse: a inteligência artificial da Meta; o que você precisa saber",
      "url": "https://sampi.net.br/jundiai/noticias/3024822/colunistas-sampi/2026/12/muse-a-inteligencia-artificial-da-meta-o-que-voce-precisa-saber"
-    },
-    {
-     "titulo": "LIBERDADE Soltos e presos novamente geram debate sobre reiteração criminal",
-     "url": "https://sampi.net.br/jundiai/noticias/3024817/jundiai/2026/12/soltos-e-presos-novamente-geram-debate-sobre-reiteracao-criminal"
     }
    ]
   },
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "Programação - Fim de Ano Especial 2026",
+     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Prefeitura realiza melhorias na Estrada Hugo Picchi",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-melhorias-na-estrada-hugo-picchi"
+    },
+    {
+     "titulo": "Alunos dos 5º anos celebram conquista e se preparam para uma nova fase escolar em Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/alunos-dos-5-anos-celebram-conquista-e-se-preparam-para-uma-nova-fase-escolar-em-louveira"
+    },
+    {
+     "titulo": "Formaturas dos 5º anos marcam o encerramento de uma etapa e o início de novos caminhos na educação de Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/formaturas-dos-5-anos-marcam-o-encerramento-de-uma-etapa-e-o-inicio-de-novos-caminhos-na-educacao-de-louveira"
+    },
+    {
+     "titulo": "Louveira recebe exposição de pintura em tela “Olhares em Arte” neste sábado (12)",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-recebe-exposicao-de-pintura-em-tela-olhares-em-arte-neste-sabado-12"
+    },
+    {
+     "titulo": "Taekwondo de Louveira celebra conquista de 94 alunos em exame de graduação",
+     "url": "https://louveira.sp.gov.br/conteudo/taekwondo-de-louveira-celebra-conquista-de-94-alunos-em-exame-de-graduacao"
+    },
+    {
+     "titulo": "Prefeitura interdita ponte da Vila Pasti para obra de manutenção",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-interdita-ponte-da-vila-pasti-para-obra-de-manutencao"
+    },
+    {
+     "titulo": "Trenzinho de Natal terá programação especial em Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/trenzinho-de-natal-tera-programacao-especial-em-louveira"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -2402,6 +2459,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-13T21:30:10",
+     "titulo": "Transporte coletivo de Sorocaba passa a aceitar pagamentos por Pix em ônibus e terminais",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/transporte-coletivo-de-sorocaba-passa-a-aceitar-pagamentos-por-pix-em-onibus-e-terminais.ghtml"
+    },
+    {
      "data": "2026-12-13T19:21:43",
      "titulo": "Campanha alerta para riscos de fogos com estampido a autistas, idosos e animais em Sorocaba; saiba denunciar",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/campanha-alerta-para-riscos-de-fogos-com-estampido-a-autistas-idosos-e-animais-em-sorocaba-saiba-denunciar.ghtml"
@@ -2595,11 +2657,6 @@
      "data": "2026-12-10T15:25:56",
      "titulo": "Câmara de Sorocaba antecipa eleição da Mesa Diretora; oposição acusa presidência de 'golpe'",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/camara-de-sorocaba-antecipa-eleicao-da-mesa-diretora.ghtml"
-    },
-    {
-     "data": "2026-12-10T15:15:47",
-     "titulo": "Calor intenso exige cuidados com a hidratação dos pets; veja principais orientações",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/10/calor-intenso-exige-cuidados-com-a-hidratacao-dos-pets-veja-principais-orientacoes.ghtml"
     }
    ]
   },
@@ -2889,7 +2946,204 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
-     "erro": "<urlopen error [Errno 101] Network is unreachable>"
+     "data": "2026-12-13T14:03:44",
+     "titulo": "Motorista embriagado bate em motocicleta, deixa passageira com fratura exposta e acaba preso em Jundiaí",
+     "url": "https://poptvweb.com.br/motorista-embriagado-bate-em-motocicleta-deixa-passageira-com-fratura-exposta-e-acaba-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T12:14:44",
+     "titulo": "Pedestre morre após ser atropelado por dois carros na Rodovia Dom Pedro I, em Itatiba",
+     "url": "https://poptvweb.com.br/pedestre-morre-apos-ser-atropelado-por-dois-carros-na-rodovia-dom-pedro-i-em-itatiba/"
+    },
+    {
+     "data": "2026-12-13T12:06:49",
+     "titulo": "Motociclista morre após bater contra defensa metálica na Rodovia Anhanguera",
+     "url": "https://poptvweb.com.br/motociclista-morre-apos-bater-contra-defensa-metalica-na-rodovia-anhanguera/"
+    },
+    {
+     "data": "2026-12-13T10:52:30",
+     "titulo": "Homem agride companheira em adega, queima as roupas dela e acaba preso",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-em-adega-queima-as-roupas-dela-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-13T10:38:25",
+     "titulo": "Briga por chave de carro termina com mulher agredida e homem preso em Jundiaí",
+     "url": "https://poptvweb.com.br/briga-por-chave-de-carro-termina-com-mulher-agredida-e-homem-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T10:15:19",
+     "titulo": "Motorista admite ter bebido cerveja após provocar acidente em Cabreúva",
+     "url": "https://poptvweb.com.br/motorista-admite-ter-bebido-cerveja-apos-provocar-acidente-em-cabreuva/"
+    },
+    {
+     "data": "2026-12-13T10:06:45",
+     "titulo": "Homem é preso suspeito de abusar sexualmente do próprio filho de 4 anos em Jarinu",
+     "url": "https://poptvweb.com.br/homem-e-preso-suspeito-de-abusar-sexualmente-do-proprio-filho-de-4-anos-em-jarinu/"
+    },
+    {
+     "data": "2026-12-12T20:55:13",
+     "titulo": "Juizado da Infância e Juventude realiza fiscalização em bares, adegas e narguilarias com apoio da Guarda Municipal",
+     "url": "https://poptvweb.com.br/juizado-da-infancia-e-juventude-realiza-fiscalizacao-em-bares-adegas-e-narguilarias-com-apoio-da-guarda-municipal/"
+    },
+    {
+     "data": "2026-12-12T10:58:49",
+     "titulo": "Homem é preso após dar tapa no rosto da própria sobrinha em Várzea Paulista",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-dar-tapa-no-rosto-da-propria-sobrinha-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-11T22:02:54",
+     "titulo": "Homem causa confusão em comércio, desacata GCM e acaba preso",
+     "url": "https://poptvweb.com.br/homem-causa-confusao-em-comercio-desacata-gcm-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-11T19:39:00",
+     "titulo": "Guarda Municipal prende casal de idosos após furtos em dois supermercados de Jundiaí",
+     "url": "https://poptvweb.com.br/guarda-municipal-prende-casal-de-idosos-apos-furtos-em-dois-supermercados-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T11:04:56",
+     "titulo": "Homem de 40 anos sofre tentativa de homicídio na Vila Popular, em Várzea Paulista; Polícia Civil investiga o caso",
+     "url": "https://poptvweb.com.br/homem-de-40-anos-sofre-tentativa-de-homicidio-na-vila-popular-em-varzea-paulista-policia-civil-investiga-o-caso/"
+    },
+    {
+     "data": "2026-12-11T10:52:31",
+     "titulo": "Investigação da DIG -DEIC de Campinas leva à prisão de duas mulheres que furtavam lojas e supermercados na região",
+     "url": "https://poptvweb.com.br/investigacao-da-dig-deic-de-campinas-leva-a-prisao-de-duas-mulheres-que-furtavam-lojas-e-supermercados-na-regiao/"
+    },
+    {
+     "data": "2026-12-11T10:23:27",
+     "titulo": "Equipes do 1º DP prendem dupla que comercializava diferentes tipos de drogas na região central de Jundiaí",
+     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-dupla-que-comercializava-diferentes-tipos-de-drogas-na-regiao-central-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T10:08:11",
+     "titulo": "Equipes do 1º DP prendem pedófilo na região central de Jundiaí; tablet do acusado tinha centenas de arquivos envolvendo crianças",
+     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-pedofilo-na-regiao-central-de-jundiai-tablet-do-acusado-tinha-centenas-de-arquivos-envolvendo-criancas/"
+    },
+    {
+     "data": "2026-12-11T09:14:23",
+     "titulo": "Suspeita é que corpo encontrado em malas seja de uma travesti; caso é investigado pela DIG de Jundiaí",
+     "url": "https://poptvweb.com.br/suspeita-e-que-corpo-encontrado-em-malas-seja-de-uma-travesti-caso-e-investigado-pela-dig-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T08:49:05",
+     "titulo": "Mulher é presa em flagrante após ameaças e agressões contra ex-companheira e familiares em Jundia",
+     "url": "https://poptvweb.com.br/mulher-e-presa-em-flagrante-apos-ameacas-e-agressoes-contra-ex-companheira-e-familiares-em-jundia/"
+    },
+    {
+     "data": "2026-12-11T08:19:07",
+     "titulo": "Perseguição na Anhanguera termina com drogas apreendidas, maior preso e menor apreendido",
+     "url": "https://poptvweb.com.br/perseguicao-na-anhanguera-termina-com-drogas-apreendidas-maior-preso-e-menor-apreendido/"
+    },
+    {
+     "data": "2026-12-11T08:07:29",
+     "titulo": "Falsos funcionários da Vivo trocam tiros com a PM na Dom Gabriel; três criminosos são presos",
+     "url": "https://poptvweb.com.br/falsos-funcionarios-da-vivo-trocam-tiros-com-a-pm-na-dom-gabriel-tres-criminosos-sao-presos/"
+    },
+    {
+     "data": "2026-12-10T17:30:56",
+     "titulo": "Corpo esquartejado é encontrado dentro de três malas às margens da Rodovia Edgard Máximo Zambotto, em Campo Limpo Paulista",
+     "url": "https://poptvweb.com.br/corpo-esquartejado-e-encontrado-dentro-de-tres-malas-as-margens-da-rodovia-edgard-maximo-zambotto-em-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-10T12:36:24",
+     "titulo": "Transportador escolar é preso pela DDM de Jundiaí suspeito de estuprar criança de 10 anos; armas ilegais são apreendidas",
+     "url": "https://poptvweb.com.br/transportador-escolar-e-preso-pela-ddm-de-jundiai-suspeito-de-estuprar-crianca-de-10-anos-armas-ilegais-sao-apreendidas/"
+    },
+    {
+     "data": "2026-12-10T08:42:22",
+     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
+     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso-2/"
+    },
+    {
+     "data": "2026-12-10T08:38:17",
+     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
+     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso/"
+    },
+    {
+     "data": "2026-12-09T20:48:38",
+     "titulo": "Atraso da Prefeitura nos repasses deixa equipe médica do hospital sem pagamento",
+     "url": "https://poptvweb.com.br/atraso-da-prefeitura-nos-repasses-deixa-equipe-medica-do-hospital-sem-pagamento/"
+    },
+    {
+     "data": "2026-12-09T20:43:40",
+     "titulo": "Operação Natal da Polícia Civil termina com prisão de traficante no Jardim América, em Várzea Paulista",
+     "url": "https://poptvweb.com.br/operacao-natal-da-policia-civil-termina-com-prisao-de-traficante-no-jardim-america-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-09T19:48:08",
+     "titulo": "Força Tática prende no Jardim Tamoio homem que matou ex-companheira com quase 50 facadas",
+     "url": "https://poptvweb.com.br/forca-tatica-prende-no-jardim-tamoio-homem-que-matou-ex-companheira-com-quase-50-facadas/"
+    },
+    {
+     "data": "2026-12-09T15:12:19",
+     "titulo": "PRF prende motorista sem habilitação com carro furtado e adulterado na Rodovia Fernão Dias, em Vargem (SP)",
+     "url": "https://poptvweb.com.br/prf-prende-motorista-sem-habilitacao-com-carro-furtado-e-adulterado-na-rodovia-fernao-dias-em-vargem-sp/"
+    },
+    {
+     "data": "2026-12-09T11:59:42",
+     "titulo": "Apontado como chefe do tráfico em Alagoas, integrante de facção é preso pela DIG em Jundiaí",
+     "url": "https://poptvweb.com.br/apontado-como-chefe-do-trafico-em-alagoas-integrante-de-faccao-e-preso-pela-dig-em-jundiai/"
+    },
+    {
+     "data": "2026-12-09T08:58:53",
+     "titulo": "Com apoio do 1º BAEP, GAECO deflagra operação contra o jogo do bicho",
+     "url": "https://poptvweb.com.br/com-apoio-do-1o-baep-gaeco-deflagra-operacao-contra-o-jogo-do-bicho/"
+    },
+    {
+     "data": "2026-12-09T08:21:23",
+     "titulo": "“Socos, chutes e puxões de cabelo: mulher agride funcionárias de UPA e acaba presa”",
+     "url": "https://poptvweb.com.br/socos-chutes-e-puxoes-de-cabelo-mulher-agride-funcionarias-de-upa-e-acaba-presa/"
+    },
+    {
+     "data": "2026-12-08T20:57:08",
+     "titulo": "Motorista é preso após atropelar idosa na faixa de pedestres em Itupeva",
+     "url": "https://poptvweb.com.br/motorista-e-preso-apos-atropelar-idosa-na-faixa-de-pedestres-em-itupeva/"
+    },
+    {
+     "data": "2026-12-08T20:34:38",
+     "titulo": "Motorista é preso após acidente envolvendo quatro veículos na Marginal do Rio Jundiaí, em Várzea Paulista",
+     "url": "https://poptvweb.com.br/motorista-e-preso-apos-acidente-envolvendo-quatro-veiculos-na-marginal-do-rio-jundiai-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-08T18:34:52",
+     "titulo": "Funcionários encontram motorista morto dentro de carreta em Cabreúva",
+     "url": "https://poptvweb.com.br/funcionarios-encontram-motorista-morto-dentro-de-carreta-em-cabreuva/"
+    },
+    {
+     "data": "2026-12-08T15:25:59",
+     "titulo": "Operação Last Game: suspeito de aliciar crianças pelo Roblox e Free Fire é preso em Várzea Paulista",
+     "url": "https://poptvweb.com.br/operacao-last-game-suspeito-de-aliciar-criancas-pelo-roblox-e-free-fire-e-preso-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-08T08:13:35",
+     "titulo": "Tio ameaça matar a sobrinha com facas e acaba preso pela Guarda Municipal",
+     "url": "https://poptvweb.com.br/tio-ameaca-matar-a-sobrinha-com-facas-e-acaba-preso-pela-guarda-municipal/"
+    },
+    {
+     "data": "2026-12-08T07:35:37",
+     "titulo": "Após ser atingido por carro, motociclista luta pela vida, mas não resiste",
+     "url": "https://poptvweb.com.br/apos-ser-atingido-por-carro-motociclista-luta-pela-vida-mas-nao-resiste/"
+    },
+    {
+     "data": "2026-12-07T10:33:40",
+     "titulo": "Quadrilha invade empresa, faz vigilante refém e PM prende um dos suspeitos em Jundiaí",
+     "url": "https://poptvweb.com.br/quadrilha-invade-empresa-faz-vigilante-refem-e-pm-prende-um-dos-suspeitos-em-jundiai/"
+    },
+    {
+     "data": "2026-12-06T11:17:51",
+     "titulo": "Casal briga por benefício do governo e confusão termina na delegacia",
+     "url": "https://poptvweb.com.br/casal-briga-por-beneficio-do-governo-e-confusao-termina-na-delegacia/"
+    },
+    {
+     "data": "2026-12-06T11:02:18",
+     "titulo": "Homem é preso após dar soco no rosto da companheira no Jardim Santa Gertrudes, em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-dar-soco-no-rosto-da-companheira-no-jardim-santa-gertrudes-em-jundiai/"
+    },
+    {
+     "data": "2026-12-05T23:53:09",
+     "titulo": "Perseguição termina com motorista preso e quase 1 kg de cocaína apreendido em Jundiaí",
+     "url": "https://poptvweb.com.br/perseguicao-termina-com-motorista-preso-e-quase-1-kg-de-cocaina-apreendido-em-jundiai/"
     }
    ]
   }
