@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T04:11:23.086445+00:00",
+ "gerado_em": "2026-12-13T04:15:37.880306+00:00",
  "chaves": {
   "META_TOKEN": {
    "eu": {
@@ -112,11 +112,11 @@
     ]
    },
    "pagina": {
-    "id": "1048345461884189",
-    "name": "Revista Moderna - Itupeva e região",
+    "id": "464166133630381",
+    "name": "Revista Moderninha",
     "instagram_business_account": {
-     "id": "17841402372000934",
-     "username": "revistamodernaitupeva"
+     "id": "17841446260670260",
+     "username": "arevistamoderna"
     }
    }
   },
@@ -170,6 +170,18 @@
      }
     ]
    }
+  }
+ },
+ "teste_paginas": {
+  "padrao": {
+   "id": "464166133630381",
+   "name": "Revista Moderninha",
+   "chave_da_pagina_ok": true
+  },
+  "revistamodernaitupeva": {
+   "id": "1048345461884189",
+   "name": "Revista Moderna - Itupeva e região",
+   "chave_da_pagina_ok": true
   }
  }
 }
