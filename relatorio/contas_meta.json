@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T03:11:10.940571+00:00",
+ "gerado_em": "2026-12-13T03:43:17.486170+00:00",
  "chaves": {
   "META_TOKEN": {
    "eu": {
@@ -12,8 +12,8 @@
       "id": "1048345461884189",
       "name": "Revista Moderna - Itupeva e região",
       "instagram_business_account": {
-       "id": "17841446260670260",
-       "username": "arevistamoderna"
+       "id": "17841402372000934",
+       "username": "revistamodernaitupeva"
       }
      }
     ],
@@ -30,14 +30,6 @@
       "id": "1048345461884189",
       "name": "Revista Moderna - Itupeva e região",
       "instagram_business_account": {
-       "id": "17841446260670260",
-       "username": "arevistamoderna"
-      }
-     },
-     {
-      "id": "142904865902676",
-      "name": "Toques legais",
-      "instagram_business_account": {
        "id": "17841402372000934",
        "username": "revistamodernaitupeva"
       }
@@ -46,7 +38,7 @@
     "paging": {
      "cursors": {
       "before": "QVFIVGo4UHlOUTlFYVhrRzFBUzRwNVBwZAFpGTnhxbXpFdXVzNW9leDltVTFfdER2UUlFN2psQ2tES05LVXVkcmtFc2hvb1JZAUmNOczJHQUFHN1lfV2lPd09zZAVlLcjF2SjZAWdl9CVlZAVemp5YzBMS3FLeWlEUlZAyTHdoWGpYdWJnWW9X",
-      "after": "QVFIVExKckgzaElRbVVqekplRW1yQWx6cjVPVW02NlRUMUlDU3pXc1VhLUFkVFBNZAkJLWm04eGFBS0NZAbUJKQlFmTDNSVVhrUXp4U1VtREdOYjJIemRYUHl3"
+      "after": "QVFIVGo4UHlOUTlFYVhrRzFBUzRwNVBwZAFpGTnhxbXpFdXVzNW9leDltVTFfdER2UUlFN2psQ2tES05LVXVkcmtFc2hvb1JZAUmNOczJHQUFHN1lfV2lPd09zZAVlLcjF2SjZAWdl9CVlZAVemp5YzBMS3FLeWlEUlZAyTHdoWGpYdWJnWW9X"
      }
     }
    },
@@ -129,7 +121,7 @@
    "limite": {
     "data": [
      {
-      "quota_usage": 0,
+      "quota_usage": 1,
       "config": {
        "quota_total": 100,
        "quota_duration": 86400
