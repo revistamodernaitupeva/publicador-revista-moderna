@@ -31,9 +31,10 @@
       "nome": "Revista Moderna Itupeva (@revistamodernaitupeva)",
       "perfil": "@revistamodernaitupeva",
       "instagram_id": "17841402372000934",
-      "pagina_id": "",
+      "pagina_id": "1048345461884189",
       "plataformas": [
         "instagram",
+        "facebook",
         "site"
       ],
       "plataformas_prontas": [
@@ -41,7 +42,7 @@
         "facebook",
         "site"
       ],
-      "obs": "Instagram + site arevistamoderna.com.br (pedido do dono em 13/12/2026; usa site_url e WP_USUARIO/WP_SENHA da Itupeva). Facebook pronto para ligar: preencher pagina_id e pôr \"facebook\" em plataformas. Sem token_env: usa META_TOKEN (Publicador), que já tem acesso ao perfil desde 13/12/2026.",
+      "obs": "Instagram + Facebook (Página Revista Moderna - Itupeva e região, ligada a este perfil desde 13/12/2026) + site arevistamoderna.com.br. Sem token_env: usa META_TOKEN (Publicador).",
       "portfolio_dono": "Claudio Juninho Braghini's Business (pedido de acesso do portfólio Revista Moderna Itupeva enviado em 13/12/2026)"
     }
   },
@@ -120,5 +121,6 @@
     "agenciasp.sp.gov.br",
     "portaldacidade.com",
     "poptvweb.com.br"
-  ]
+  ],
+  "obs_padrao": "13/12/2026: a Página 1048345461884189 passou para o @revistamodernaitupeva. O @arevistamoderna (instagram_id do topo) ficou sem Página e a chave do Publicador deixou de enxergá-lo; falta ligar outra Página a ele e trocar o pagina_id do topo."
 }
