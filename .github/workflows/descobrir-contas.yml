@@ -89,6 +89,20 @@ jobs:
                       saida.setdefault("preenchido", {})[nome] = {"instagram_id": ig, "chave": VAR, "pagina": pg}
                       mudou = True
                       break
+          # Teste direto de cada conta com instagram_id: a chave dela enxerga o perfil?
+          saida["teste_contas"] = {}
+          for nome, c in cfg.get("contas", {}).items():
+              ig = c.get("instagram_id")
+              if not ig:
+                  continue
+              T = os.environ.get(c.get("token_env") or "META_TOKEN", "")
+              if not T:
+                  saida["teste_contas"][nome] = "chave nao configurada"
+                  continue
+              saida["teste_contas"][nome] = {
+                  "perfil": get(T, ig, fields="id,username"),
+                  "limite": get(T, f"{ig}/content_publishing_limit", fields="quota_usage,config"),
+              }
           if mudou:
               json.dump(cfg, open("config.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
           os.makedirs("relatorio", exist_ok=True)
