@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-13T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "CIEE tem vagas de estágio e jovem aprendiz em Itupeva, Jundiaí e região",
     "texto": "O Centro de Integração Empresa-Escola (CIEE) divulgou novas vagas de estágio e de jovem aprendiz para moradores de Itupeva, Jundiaí, Louveira, Itatiba e região. As bolsas-auxílio chegam a R$ 2 mil.\n\nEm Itupeva, há vagas de jovem aprendiz nas áreas administrativa, de comércio e varejo e de logística, com salários a partir de R$ 937,67. Uma delas é na logística do Mercado Livre, com salário de R$ 1.142,33, jornada de seis horas diárias, idade de 16 a 22 anos e benefícios como transporte, assistência médica e odontológica e refeições.\n\nHá ainda estágios para estudantes do ensino superior, técnico e médio, além de processo seletivo para estágio no Tribunal de Justiça de São Paulo, aberto a quem tem 16 anos completos.\n\nPara se candidatar, o interessado deve enviar o código da vaga pelo WhatsApp do CIEE, (11) 94158-2074, ou consultar a Vitrine de Vagas no site da instituição. A disponibilidade das oportunidades deve ser confirmada com o CIEE.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-13-1900-vagas-ciee-itupeva-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18142631911727919",
+      "link": "https://www.instagram.com/p/Dg54pwhDOFn/"
+    },
+    "facebook": {
+      "id": "464166133630381_1715808263244912"
+    },
+    "site": {
+      "id": 12316,
+      "link": "https://arevistamoderna.com.br/ciee-tem-vagas-de-estagio-e-jovem-aprendiz-em-itupeva-jundiai-e-regiao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-13T21:51:31.359860+00:00"
 }
