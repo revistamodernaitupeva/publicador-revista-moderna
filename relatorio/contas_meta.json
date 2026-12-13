@@ -1,0 +1,81 @@
+{
+ "gerado_em": "2026-12-13T02:22:27.309262+00:00",
+ "chaves": {
+  "META_TOKEN": {
+   "eu": {
+    "id": "122096281839554827",
+    "name": "Publicador"
+   },
+   "paginas": {
+    "data": [
+     {
+      "id": "1048345461884189",
+      "name": "Revista Moderna - Itupeva e região",
+      "instagram_business_account": {
+       "id": "17841446260670260",
+       "username": "arevistamoderna"
+      }
+     }
+    ],
+    "paging": {
+     "cursors": {
+      "before": "QVFIVGwyeFZAacVNOcVFLR1hFeUlobXZArdmdDSmFtbGVNNFEtZA0ItQmxIdFJTWl9QN0JnUXdPcE4yNndUMXVwVDV1RElSeFNvSktkTEotNUFtMzVZAbHlid2VR",
+      "after": "QVFIVGwyeFZAacVNOcVFLR1hFeUlobXZArdmdDSmFtbGVNNFEtZA0ItQmxIdFJTWl9QN0JnUXdPcE4yNndUMXVwVDV1RElSeFNvSktkTEotNUFtMzVZAbHlid2VR"
+     }
+    }
+   },
+   "paginas_atribuidas": {
+    "data": [
+     {
+      "id": "1048345461884189",
+      "name": "Revista Moderna - Itupeva e região",
+      "instagram_business_account": {
+       "id": "17841446260670260",
+       "username": "arevistamoderna"
+      }
+     }
+    ],
+    "paging": {
+     "cursors": {
+      "before": "QVFIVGo4UHlOUTlFYVhrRzFBUzRwNVBwZAFpGTnhxbXpFdXVzNW9leDltVTFfdER2UUlFN2psQ2tES05LVXVkcmtFc2hvb1JZAUmNOczJHQUFHN1lfV2lPd09zZAVlLcjF2SjZAWdl9CVlZAVemp5YzBMS3FLeWlEUlZAyTHdoWGpYdWJnWW9X",
+      "after": "QVFIVGo4UHlOUTlFYVhrRzFBUzRwNVBwZAFpGTnhxbXpFdXVzNW9leDltVTFfdER2UUlFN2psQ2tES05LVXVkcmtFc2hvb1JZAUmNOczJHQUFHN1lfV2lPd09zZAVlLcjF2SjZAWdl9CVlZAVemp5YzBMS3FLeWlEUlZAyTHdoWGpYdWJnWW9X"
+     }
+    }
+   },
+   "negocios": {
+    "erro": "(#100) Missing Permission"
+   },
+   "permissoes": [
+    "pages_show_list",
+    "instagram_basic",
+    "instagram_content_publish",
+    "pages_read_engagement",
+    "pages_manage_posts",
+    "public_profile"
+   ]
+  },
+  "META_TOKEN_ALTOURUGUAI": {
+   "eu": {
+    "id": "122101593975551977",
+    "name": "Publicador Alto Uruguai"
+   },
+   "paginas": {
+    "data": []
+   },
+   "paginas_atribuidas": {
+    "erro": "(#100) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS and https://developers.facebook.com/docs/apps/review/feature#page-public-metadata-access for details."
+   },
+   "negocios": {
+    "data": []
+   },
+   "permissoes": [
+    "business_management",
+    "instagram_basic",
+    "instagram_content_publish",
+    "public_profile"
+   ]
+  },
+  "META_TOKEN_VALINHOSVINHEDO": "nao configurada",
+  "META_TOKEN_ITUPEVA2": "nao configurada"
+ }
+}
