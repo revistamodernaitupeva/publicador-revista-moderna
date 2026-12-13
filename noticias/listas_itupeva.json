@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T23:42:28.308943+00:00",
+ "gerado_em": "2026-12-13T01:23:05.720453+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -697,6 +697,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024773/jundiai/2026/12/jundiai-pode-ter-pancadas-de-chuva-no-fim-de-semana-e-na-segunda"
     },
     {
+     "titulo": "1 SÉCULO DE HISTÓRIA Morre aos 117 anos a pessoa mais velha do mundo",
+     "url": "https://sampi.net.br/jundiai/noticias/3025024/brasil-e-mundo/2026/12/morre-aos-117-anos-a-pessoa-mais-velha-do-mundo"
+    },
+    {
      "titulo": "'MADE IN PARAGUAI' PF encontra fungos e bactérias em 'canetas' contrabandeadas",
      "url": "https://sampi.net.br/jundiai/noticias/3025023/brasil-e-mundo/2026/12/pf-encontra-fungos-e-bacterias-em-canetas-contrabandeadas"
     },
@@ -719,10 +723,6 @@
     {
      "titulo": "NO SHOPPING Papai Noel é flagrado olhando foto íntima no expediente",
      "url": "https://sampi.net.br/jundiai/noticias/3024960/brasil-e-mundo/2026/12/papai-noel-e-flagrado-olhando-foto-intima-no-expediente"
-    },
-    {
-     "titulo": "MUNDO Explosão em fábrica mata, fere 700 e destrói cidade; VÍDEO",
-     "url": "https://sampi.net.br/jundiai/noticias/3024949/brasil-e-mundo/2026/12/explosao-em-fabrica-mata-fere-700-e-destroi-cidade-video"
     },
     {
      "titulo": "Mário Maurici de Lima Moraes Trem Intercidades começa mal",
@@ -1273,7 +1273,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição Empolgada com sua participação na capital paulista, apesar da derrota, Venus sorriu e dançou na quadra, arrancando aplausos e gritos da torcida",
+     "titulo": "Palácio do Alvorada inaugura árvore e programação especial de Natal A área de visitação do Palácio da Alvorada, em Brasília, recebeu neste sábado (12), pela primeira vez, uma programação especial de Natal, gratuita e aberta ao público. O projeto acontece a céu aberto",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal"
+    },
+    {
+     "titulo": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao"
     },
     {
@@ -1281,7 +1285,7 @@
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aldeia-marakana-recebe-caciques-do-pais-em-apoio-demarcacao"
     },
     {
-     "titulo": "Santarém tem 2ª morte causada por intoxicação causada por queimadas",
+     "titulo": "Santarém tem segunda morte por intoxicação causada por queimadas",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas"
     },
     {
@@ -1323,10 +1327,6 @@
     {
      "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2"
-    },
-    {
-     "titulo": "Lula contesta pedidos de adiamento da escala 5x2",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
     }
    ]
   }
