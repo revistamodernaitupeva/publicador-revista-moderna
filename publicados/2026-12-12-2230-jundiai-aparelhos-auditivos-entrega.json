@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-12T22:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario",
   "site": {
     "titulo": "Jundiaí inicia entrega de aparelhos auditivos e deve beneficiar mais de 1,5 mil pacientes até o fim de 2027",
@@ -23,5 +23,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18117084146129598",
+      "link": "https://www.instagram.com/p/Dg3r3I1jMyq/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1816309300499500"
+    },
+    "site": {
+      "id": 12288,
+      "link": "https://arevistamoderna.com.br/jundiai-inicia-entrega-de-aparelhos-auditivos-e-deve-beneficiar-mais-de-15-mil-pacientes-ate-o-fim-de-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-13T01:21:10.064779+00:00"
 }
