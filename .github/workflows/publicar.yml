@@ -22,6 +22,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Execucao que ficou esperando na fila (concurrency) pode ter sido disparada
+      # antes da anterior salvar: pega SEMPRE a versao mais nova do repositorio,
+      # senao republica posts que ja foram para publicados/ (duplicata de 13/12/2026).
+      - name: Atualizar para a versao mais nova
+        run: |
+          git fetch -q origin main
+          git reset -q --hard origin/main
+          git log -1 --format="Rodando sobre %h %s"
 
       - name: Publicar o que esta na hora
         env:
