@@ -1,10 +1,35 @@
 {
- "gerado_em": "2026-12-13T08:43:07.785943+00:00",
+ "gerado_em": "2026-12-14T08:42:31.011094+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-13T23:25:35",
+     "titulo": "Novo CEP Digital vai integrar localização a dados sociais, econômicos e geográficos",
+     "url": "https://jornalboavista.com.br/novo-cep-digital-vai-integrar-localizacao-a-dados-sociais-economicos-e-geograficos/"
+    },
+    {
+     "data": "2026-12-13T21:39:27",
+     "titulo": "Domingo de Desfile de Natal – Viva a Magia das Estrelas",
+     "url": "https://jornalboavista.com.br/domingo-de-desfile-de-natal-viva-a-magia-das-estrelas/"
+    },
+    {
+     "data": "2026-12-13T17:43:52",
+     "titulo": "Deputado Paparico Bacchi entrega emenda parlamentar para CTG Galpão Campeiro de Erechim",
+     "url": "https://jornalboavista.com.br/deputado-paparico-bacchi-entrega-emenda-parlamentar-para-ctg-galpao-campeiro-de-erechim/"
+    },
+    {
+     "data": "2026-12-13T10:00:00",
+     "titulo": "35 Voluntários Mirins recebem certificação da Força Voluntária Alto Uruguai",
+     "url": "https://jornalboavista.com.br/35-voluntarios-mirins-recebem-certificacao-da-forca-voluntaria-alto-uruguai/"
+    },
+    {
+     "data": "2026-12-13T08:43:46",
+     "titulo": "Mulher é presa por tráfico de entorpecentes em Erechim",
+     "url": "https://jornalboavista.com.br/mulher-e-presa-por-trafico-de-entorpecentes-em-erechim-4/"
+    },
     {
      "data": "2026-12-12T19:29:27",
      "titulo": "Roberto Melo é eleito presidente do Internacional para o triênio 2027-2029",
@@ -179,31 +204,6 @@
      "data": "2026-12-10T11:43:12",
      "titulo": "Grupo de Saúde Morada do Sol encerra atividades de 2026 com confraternização e orientações de saúde",
      "url": "https://jornalboavista.com.br/grupo-de-saude-morada-do-sol-encerra-atividades-de-2026-com-confraternizacao-e-orientacoes-de-saude/"
-    },
-    {
-     "data": "2026-12-10T11:39:29",
-     "titulo": "Gustavo Zin Farina propõe homenagem a erechinense que marca sua comunidade pela solidariedade",
-     "url": "https://jornalboavista.com.br/gustavo-zin-farina-propoe-homenagem-a-erechinense-que-marca-sua-comunidade-pela-solidariedade/"
-    },
-    {
-     "data": "2026-12-10T11:37:23",
-     "titulo": "Vereador Araújo encaminha novos pedidos de melhorias em diferentes bairros de Erechim",
-     "url": "https://jornalboavista.com.br/vereador-araujo-encaminha-novos-pedidos-de-melhorias-em-diferentes-bairros-de-erechim/"
-    },
-    {
-     "data": "2026-12-10T11:34:40",
-     "titulo": "Vereador Fifo Parenti propõe criação de Frente Parlamentar de Proteção e Defesa Civil",
-     "url": "https://jornalboavista.com.br/vereador-fifo-parenti-propoe-criacao-de-frente-parlamentar-de-protecao-e-defesa-civil/"
-    },
-    {
-     "data": "2026-12-10T11:30:56",
-     "titulo": "Gustavo Zin Farina solicita pavimentação e melhorias na infraestrutura de bairros",
-     "url": "https://jornalboavista.com.br/gustavo-zin-farina-solicita-pavimentacao-e-melhorias-na-infraestrutura-de-bairros/"
-    },
-    {
-     "data": "2026-12-10T11:23:13",
-     "titulo": "Vereador Lindomar Kossmann destaca resultados de atletas que representam Erechim no tradicionalismo gaúcho",
-     "url": "https://jornalboavista.com.br/vereador-lindomar-kossmann-destaca-resultados-de-atletas-que-representam-erechim-no-tradicionalismo-gaucho/"
     }
    ]
   },
@@ -589,6 +589,10 @@
      "url": "https://www.oaltouruguai.com.br/noticia/natural-de-palmitinho-ex-policial-militar-e-detido-apos-ameaca-de-explosao-em-brasilia/"
     },
     {
+     "titulo": "Geral Defesa Civil alerta para tempestades no Norte gaúcho 13/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/defesa-civil-alerta-para-tempestades-no-norte-gaucho/"
+    },
+    {
      "titulo": "Da marmita do garimpeiro à mesa dos restaurantes: o sabor das raízes de Ametista do Sul",
      "url": "https://www.oaltouruguai.com.br/noticia/da-marmita-do-garimpeiro-a-mesa-dos-restaurantes-o-sabor-das-raizes-de-ametista-do-sul/"
     },
@@ -597,8 +601,8 @@
      "url": "https://www.oaltouruguai.com.br/noticia/autor-do-atropelamento-de-motociclista-em-fw-presta-depoimento-a-policia-civil/"
     },
     {
-     "titulo": "Região terá temporais até sábado e Defesa Civil alerta para risco de cheias",
-     "url": "https://www.oaltouruguai.com.br/noticia/regiao-tera-temporais-ate-sabado-e-defesa-civil-alerta-para-risco-de-cheias/"
+     "titulo": "Geral Natal em Ametista do Sul tem apresentações neste domingo 13/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/natal-em-ametista-do-sul-tem-apresentacoes-neste-domingo/"
     },
     {
      "titulo": "Geral Rompimento de adutora afeta abastecimento em FW e Caiçara 12/12/2026",
@@ -613,14 +617,6 @@
      "url": "https://www.oaltouruguai.com.br/noticia/presidente-da-camara-assume-interinamente-prefeitura-de-seberi/"
     },
     {
-     "titulo": "Segurança Pública PRF reforça fiscalização nas rodovias federais até o Carnaval 11/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/prf-reforca-fiscalizacao-nas-rodovias-federais-ate-o-carnaval/"
-    },
-    {
-     "titulo": "Segurança Pública BM prende dois motoristas por embriaguez ao volante em FW 11/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/bm-prende-dois-motoristas-por-embriaguez-ao-volante-em-fw/"
-    },
-    {
      "titulo": "Quintal da Imitação retorna a Iraí e coloca talentos locais em cena 10/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/quintal-da-imitacao-retorna-em-irai-e-coloca-talentos-locais-em-cena/"
     },
@@ -629,7 +625,11 @@
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
     },
     {
-     "titulo": "11/12/2026 Quintal Café e Bar inaugura com show de Juca Bala e renda parcial para a …",
+     "titulo": "BM prende dois motoristas por embriaguez ao volante em FW 11/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/bm-prende-dois-motoristas-por-embriaguez-ao-volante-em-fw/"
+    },
+    {
+     "titulo": "Cultura e solidariedade Quintal Café e Bar inaugura com show de Juca Bala e renda parcial para a causa animal 11/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/quintal-cafe-e-bar-inaugura-com-show-de-juca-bala-e-renda-parcial-para-a-causa-animal/"
     },
     {
@@ -657,7 +657,7 @@
      "url": "https://www.oaltouruguai.com.br/noticia/o-jovem-de-irai-que-cresceu-entre-abelhas-nativas/"
     },
     {
-     "titulo": "Ligação asfáltica entre Alpestre e Rio dos Índios avança 11/12/2026",
+     "titulo": "Infraestrutura regional Ligação asfáltica entre Alpestre e Rio dos Índios avança 11/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/ligacao-asfaltica-entre-alpestre-e-rio-dos-indios-avanca/"
     },
     {
@@ -689,7 +689,7 @@
      "url": "https://www.oaltouruguai.com.br/noticia/rodeio-futsal-busca-virada-sobre-a-aes-e-vence-primeiro-jogo-da-final-da-serie-c/"
     },
     {
-     "titulo": "Cooperativismo Conexão Mulher reúne cerca de 170 associadas em Caiçara 10/12/2026",
+     "titulo": "Conexão Mulher reúne cerca de 170 associadas em Caiçara 10/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/conexao-mulher-reune-cerca-de-170-associadas-em-caicara/"
     },
     {
@@ -707,10 +707,6 @@
     {
      "titulo": "Prefeito de Ametista do Sul recebe premiação estadual 05/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-recebe-premiacao-estadual/"
-    },
-    {
-     "titulo": "Sicredi Conexão reúne imprensa regional e projeta novos desafios para 2027 04/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/sicredi-conexao-reune-imprensa-regional-e-projeta-novos-desafios-para-2027/"
     },
     {
      "titulo": "Proerd forma 56 estudantes em Erval Seco 10/12/2026",
@@ -739,6 +735,10 @@
     {
      "titulo": "08/12/2026 2ª Polski Fest acontece neste sábado",
      "url": "https://www.oaltouruguai.com.br/noticia/2a-polski-fest-acontece-neste-sabado/"
+    },
+    {
+     "titulo": "08/12/2026 Recital Harmonia de Natal reúne cerca de 150 musicistas em FW",
+     "url": "https://www.oaltouruguai.com.br/noticia/recital-harmonia-de-natal-reune-cerca-de-150-musicistas-em-fw/"
     }
    ]
   },
