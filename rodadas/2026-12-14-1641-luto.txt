@@ -1,0 +1,7 @@
+Rodada luto 2026-12-14 16:41 (America/Sao_Paulo)
+Fontes: robo listas itupeva ok (gerado 16:42); fontes TL, J2, J, TI, JJ, T, CB, LV sem nota nova da regiao (LV vazia); WebSearch standard: Velorio Municipal Jundiai hoje, nota de pesar Prefeitura de Itupeva, nota de pesar Cabreuva/Louveira (so resultados antigos).
+Notas de falecimento ja existentes hoje (fila/publicados/atrasados): 0. Limite 3/dia: nao atingido.
+Achados novos: nenhum. Ultima lista Tribuna/Velorio: 12 dez (antiga, ja tratada); sem lista de 13/14 dez.
+Descartados: Cacique Raoni (fora da regiao); cantora sertaneja (fora da regiao); acidentes/atropelamentos sem comunicado oficial; Valeria (rascunho aguardando "postar"), Fumaca e Levi ja tratados.
+Enfileirado: nada. Rascunhado: nada.
+Obs.: clone estava em HEAD destacado; recolocado em main = origin/main.
