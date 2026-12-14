@@ -16,7 +16,7 @@
   "foto_credito": "Prefeitura de Itupeva (enviada pelo dono)",
   "licenca_verificada": true,
   "criado_em": "2026-12-14T18:32:50-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "enquadramento": "Itupeva / gestão pública (material enviado pelo dono)",
   "site": {
     "titulo": "Itupeva: gestão municipal conquista avanços em 100% das áreas avaliadas pelo Tribunal de Contas",
@@ -34,7 +34,15 @@
       "id": 12376,
       "link": "https://arevistamoderna.com.br/itupeva-gestao-municipal-conquista-avancos-em-100-das-areas-avaliadas-pelo-tribunal-de-contas/",
       "status": "publish"
+    },
+    "instagram": {
+      "id": "18102638444434388",
+      "link": "https://www.instagram.com/p/Dg8c2DXkr4d/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-14T21:45:58.488968+00:00"
 }
