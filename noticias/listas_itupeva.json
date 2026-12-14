@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T23:42:25.330123+00:00",
+ "gerado_em": "2026-12-14T03:00:11.997733+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "FIM DA 6X1 Dino vota por manter início da escala 5x2 em 16 de dezembro",
+     "url": "https://sampi.net.br/jundiai/noticias/3025141/brasil-e-mundo/2026/12/dino-vota-por-manter-inicio-da-escala-5x2-em-16-de-dezembro"
+    },
+    {
+     "titulo": "MORTE SUSPEITA Cantora sertaneja morre depois de ficar desacordada em casa",
+     "url": "https://sampi.net.br/jundiai/noticias/3025125/celebridades/2026/12/cantora-sertaneja-morre-depois-de-ficar-desacordada-em-casa"
+    },
+    {
      "titulo": "CONSUMO RECORDE Brasileiro deve trocar carne bovina por frango em 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3025116/brasil-e-mundo/2026/12/brasileiro-deve-trocar-carne-bovina-por-frango-em-2027"
     },
@@ -661,16 +669,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025073/brasil-e-mundo/2026/12/veja-o-resultado-do-concurso-3098-da-megasena-deste-domingo-13"
     },
     {
+     "titulo": "CULINÁRIA Fatias Húngaras",
+     "url": "https://sampi.net.br/jundiai/noticias/3025072/receitas-da-sonia/2026/12/fatias-hungaras-"
+    },
+    {
      "titulo": "FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
      "url": "https://sampi.net.br/jundiai/noticias/3025071/policia/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
     },
     {
      "titulo": "3 FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
      "url": "https://sampi.net.br/jundiai/noticias/3025071/geral/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
-    },
-    {
-     "titulo": "CUIDADO Inmet emite alerta de grande perigo para tempestades no Brasil",
-     "url": "https://sampi.net.br/jundiai/noticias/3025070/brasil-e-mundo/2026/12/inmet-emite-alerta-de-grande-perigo-para-tempestades-no-brasil"
     },
     {
      "titulo": "EM JUNDIAÍ GMs recuperam bike de trabalho de estudante de educação física",
@@ -703,6 +711,10 @@
     {
      "titulo": "1 SEGURANÇA PÚBLICA Operação Natal Seguro fecha sete adegas irregulares em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3024976/jundiai/2026/12/operacao-natal-seguro-fecha-sete-adegas-irregulares-em-jundiai"
+    },
+    {
+     "titulo": "Traficante é cercado e preso por policiais do 2º DP em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024971/geral/2026/12/traficante-e-cercado-e-preso-por-policiais-do-2-dp-em-jundiai"
     },
     {
      "titulo": "CARNAVAL 2027 Escolha da Corte do Carnaval 2027 acontece neste sábado (12)",
@@ -775,18 +787,6 @@
     {
      "titulo": "Mário Maurici de Lima Moraes Trem Intercidades começa mal",
      "url": "https://sampi.net.br/jundiai/noticias/3024864/opinioes/2026/12/trem-intercidades-comeca-mal"
-    },
-    {
-     "titulo": "'HACKER ÉTICO' Documentos de Harry e políticos são expostos em ataque virtual",
-     "url": "https://sampi.net.br/jundiai/noticias/3024839/celebridades/2026/12/documentos-de-harry-e-politicos-sao-expostos-em-ataque-virtual"
-    },
-    {
-     "titulo": "José Milagre Muse: a inteligência artificial da Meta; o que você precisa saber",
-     "url": "https://sampi.net.br/jundiai/noticias/3024822/colunistas-sampi/2026/12/muse-a-inteligencia-artificial-da-meta-o-que-voce-precisa-saber"
-    },
-    {
-     "titulo": "LIBERDADE Soltos e presos novamente geram debate sobre reiteração criminal",
-     "url": "https://sampi.net.br/jundiai/noticias/3024817/jundiai/2026/12/soltos-e-presos-novamente-geram-debate-sobre-reiteracao-criminal"
     }
    ]
   },
@@ -2664,6 +2664,11 @@
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
     {
+     "data": "2026-12-13T22:54:34",
+     "titulo": "Maior pista de skate do mundo: Ginásio do Ibirapuera lota para finais da SLS Super Crown",
+     "url": "https://www.agenciasp.sp.gov.br/esportes/maior-pista-de-skate-do-mundo-ginasio-do-ibirapuera-lota-para-finais-da-sls-super-crown/"
+    },
+    {
      "data": "2026-12-13T16:22:00",
      "titulo": "Reversão de vasectomia pode ser feita por meio de cirurgia de duas horas; entenda",
      "url": "https://www.agenciasp.sp.gov.br/saude/reversao-de-vasectomia-pode-ser-feita-por-meio-de-cirurgia-de-duas-horas-entenda/"
@@ -2857,11 +2862,6 @@
      "data": "2026-12-11T10:46:15",
      "titulo": "SP promove mentoria com Amazon MGM Studios e escola britânica NFTS para impulsionar séries paulistas no mercado global",
      "url": "https://www.agenciasp.sp.gov.br/cultura/sp-promove-mentoria-amazon/"
-    },
-    {
-     "data": "2026-12-11T10:06:20",
-     "titulo": "Polícia Civil de SP apreende 58 kg de maconha e materiais usados no preparo de drogas destinadas a presídios em Botucatu",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-de-sp-apreende-58-kg-de-maconha-e-materiais-usados-no-preparo-de-drogas-destinadas-a-presidios-em-botucatu/"
     }
    ]
   },
@@ -2945,6 +2945,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-13T22:22:03",
+     "titulo": "Homem agride companheira, quebra móveis e coloca bebê em situação de risco em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-quebra-moveis-e-coloca-bebe-em-situacao-de-risco-em-jundiai/"
+    },
     {
      "data": "2026-12-13T19:01:05",
      "titulo": "Homem é preso após ameaçar matar a própria mãe e irmã em Jundiaí",
@@ -3139,11 +3144,6 @@
      "data": "2026-12-06T11:17:51",
      "titulo": "Casal briga por benefício do governo e confusão termina na delegacia",
      "url": "https://poptvweb.com.br/casal-briga-por-beneficio-do-governo-e-confusao-termina-na-delegacia/"
-    },
-    {
-     "data": "2026-12-06T11:02:18",
-     "titulo": "Homem é preso após dar soco no rosto da companheira no Jardim Santa Gertrudes, em Jundiaí",
-     "url": "https://poptvweb.com.br/homem-e-preso-apos-dar-soco-no-rosto-da-companheira-no-jardim-santa-gertrudes-em-jundiai/"
     }
    ]
   }
