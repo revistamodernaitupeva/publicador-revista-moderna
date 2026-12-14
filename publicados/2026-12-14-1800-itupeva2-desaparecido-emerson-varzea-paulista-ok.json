@@ -16,7 +16,7 @@
   "foto_credito": "Arquivo da família (enviada pelo dono)",
   "licenca_verificada": true,
   "criado_em": "2026-12-14T17:54:06-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "enquadramento": "região / utilidade pública (desaparecido)",
   "site": {
     "titulo": "Família procura Emerson, de 32 anos, desaparecido desde quinta-feira (10) em Várzea Paulista",
@@ -34,7 +34,15 @@
       "id": 12374,
       "link": "https://arevistamoderna.com.br/familia-procura-emerson-de-32-anos-desaparecido-desde-quinta-feira-10-em-varzea-paulista/",
       "status": "publish"
+    },
+    "instagram": {
+      "id": "18131183290807623",
+      "link": "https://www.instagram.com/p/Dg8YPKjjeFw/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-14T21:05:42.782747+00:00"
 }
