@@ -11,7 +11,14 @@
   "horario": "2026-12-14T09:00:00-03:00",
   "origem": "2026-12-14-0700-altouruguai-erechim-390-mil-consultas-rede-publica-saude.json",
   "titulo": "Erechim soma quase 390 mil consultas na rede pública de saúde entre janeiro e novembro de 2026",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-14T08:00:41.427446-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18139972753665572",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4051941123374795037"
+    }
+  },
+  "movido_em": "2026-12-14T11:50:54.472449+00:00"
 }
