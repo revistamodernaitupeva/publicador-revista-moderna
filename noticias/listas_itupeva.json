@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T16:22:03.742741+00:00",
+ "gerado_em": "2026-12-14T17:42:22.716527+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "QUEDA GRAVE Menina de 10 anos tem traumatismo craniano ao cair de patinete",
+     "url": "https://sampi.net.br/jundiai/noticias/3025280/brasil-e-mundo/2026/12/menina-de-10-anos-tem-traumatismo-craniano-ao-cair-de-patinete"
+    },
+    {
+     "titulo": "SALVA VIDAS Parque da Cidade recebe campanha de incentivo à doação de sangue",
+     "url": "https://sampi.net.br/jundiai/noticias/3025272/jundiai/2026/12/parque-da-cidade-recebe-campanha-de-incentivo-a-doacao-de-sangue"
+    },
+    {
      "titulo": "PF FORA DO STF STF tem maioria para vetar policiais em gabinetes de ministros",
      "url": "https://sampi.net.br/jundiai/noticias/3025262/brasil-e-mundo/2026/12/stf-tem-maioria-para-vetar-policiais-em-gabinetes-de-ministros"
     },
@@ -709,11 +717,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025122/brasil-e-mundo/2026/12/picada-de-formiga-comparada-a-tiro-faz-parte-de-ritual-indigena"
     },
     {
-     "titulo": "FAMÍLIA ASSUSTADA Vizinho totalmente nu invade quarto de menina de 6 anos",
-     "url": "https://sampi.net.br/jundiai/noticias/3025114/brasil-e-mundo/2026/12/vizinho-totalmente-nu-invade-quarto-de-menina-de-6-anos"
-    },
-    {
-     "titulo": "2 MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
+     "titulo": "3 MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
      "url": "https://sampi.net.br/jundiai/noticias/3025112/jundiai/2026/12/jundiai-celebra-370-anos-com-renovacao-historica-da-frota-"
     },
     {
@@ -783,10 +787,6 @@
     {
      "titulo": "Soltos e presos novamente geram debate sobre reiteração criminal",
      "url": "https://sampi.net.br/jundiai/noticias/3024817/jundiai/2026/12/soltos-e-presos-novamente-geram-debate-sobre-reiteracao-criminal"
-    },
-    {
-     "titulo": "BMX Racing Andrey Toledo fecha 2026 com pentacampeonato paulista",
-     "url": "https://sampi.net.br/jundiai/noticias/3024816/geral/2026/12/andrey-toledo-fecha-2026-com-pentacampeonato-paulista"
     }
    ]
   },
@@ -1277,7 +1277,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano Para 2027, a projeção da inflação permaneceu em 5,32%. Para 2028 e 2029, as estimativas são de 4,02% e 4%, respectivamente, segundo Banco Central.",
+     "titulo": "Conheça os vencedores do 17º Festival de Música Rádio Nacional Competidores foram contemplados nas categorias melhor música, melhor intérprete, melhor letra, melhor arranjo e música mais votada na internet.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conheca-os-vencedores-do-17o-festival-de-musica-radio-nacional"
+    },
+    {
+     "titulo": "Dario Durigan descarta compra do BRB pela Caixa",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dario-durigan-descarta-compra-do-brb-pela-caixa"
+    },
+    {
+     "titulo": "Lucas Pinheiro fatura dobradinha nos Alpes Franceses no fim de semana",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-fatura-dobradinha-nos-alpes-franceses-no-fim-de-semana"
+    },
+    {
+     "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano"
     },
     {
@@ -1285,8 +1297,8 @@
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje"
     },
     {
-     "titulo": "Peru declara emergência sanitária por 90 dias",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/peru-declara-emergencia-sanitaria-por-90-dias"
+     "titulo": "Peru declara 90 dias de emergência sanitária por casos de dengue",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/peru-declara-90-dias-de-emergencia-sanitaria-por-casos-de-dengue"
     },
     {
      "titulo": "Instagram, Facebook e WhatsApp voltam a funcionar",
@@ -1297,8 +1309,8 @@
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-comeca-avaliar-imoveis-afetados-por-incendio"
     },
     {
-     "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta"
+     "titulo": "Dino vota para manter início da escala 5x2 nesta quarta",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta"
     },
     {
      "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
@@ -1319,18 +1331,6 @@
     {
      "titulo": "Violência política mundial aumenta em 2026 e afeta 1,4 bi de pessoas",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/violencia-politica-mundial-aumenta-em-2026-e-afeta-14-bi-de-pessoas"
-    },
-    {
-     "titulo": "Incêndio atinge prédios no centro de São Paulo, próximo à 25 de Março",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-atinge-predio-na-regiao-central-de-sao-paulo"
-    },
-    {
-     "titulo": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas”",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas"
-    },
-    {
-     "titulo": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-14T17:31:48",
+     "titulo": "Adolescente suspeito de matar idosa e desenhar símbolo com sangue na parede riu durante abordagem da PM",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/adolescente-suspeito-de-matar-idosa-e-desenhar-simbolo-com-sangue-na-parede-riu-durante-abordagem-da-pm.ghtml"
+    },
+    {
      "data": "2026-12-14T16:17:05",
      "titulo": "Crianças das regiões de Sorocaba e Jundiaí recebem brinquedos arrecadados pela campanha Árvore Solidária",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/criancas-das-regioes-de-sorocaba-e-jundiai-recebem-brinquedos-arrecadados-pela-campanha-arvore-solidaria.ghtml"
@@ -2451,17 +2456,17 @@
      "data": "2026-12-10T21:28:26",
      "titulo": "Condenado por matar ex-companheira com 50 facadas em Alagoas é preso em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/condenado-por-matar-ex-companheira-a-facadas-em-alagoas-e-preso-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-10T20:37:54",
-     "titulo": "Justiça manda Câmara de Sorocaba abrir CPI para investigar contas públicas do município",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/justica-manda-camara-de-sorocaba-abrir-cpi-para-investigar-contas-publicas-do-municipio.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-14T13:26:18",
+     "titulo": "Drones e helicópteros reforçam a segurança no litoral durante a Operação Verão Integrada",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/drones-e-helicopteros-reforcam-a-seguranca-no-litoral-durante-a-operacao-verao-integrada/"
+    },
     {
      "data": "2026-12-14T13:04:15",
      "titulo": "Grande SP recebe mais de R$ 4 bilhões da Tabela SUS Paulista e ganha quase 3 mil leitos hospitalares desde 2022",
@@ -2656,11 +2661,6 @@
      "data": "2026-12-11T16:28:10",
      "titulo": "Operação Verão Integrada reforça segurança, destina R$ 54 milhões à saúde e amplia abastecimento no litoral de SP",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-verao-integrada-reforca-seguranca-e-protecao-de-criancas-destina-r-54-milhoes-a-saude-e-amplia-abastecimento-no-litoral-de-sp/"
-    },
-    {
-     "data": "2026-12-11T16:14:54",
-     "titulo": "Tabela SUS Paulista destina mais de R$ 1 bilhão à região de Campinas e R$ 309,6 milhões a São João da Boa Vista",
-     "url": "https://www.agenciasp.sp.gov.br/saude/tabela-sus-paulista-1-bi-campinas/"
     }
    ]
   },
