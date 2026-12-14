@@ -11,7 +11,14 @@
   "horario": "2026-12-13T22:00:00-03:00",
   "origem": "2026-12-13-2030-altouruguai-erechim-maior-avanco-retorno-icms-2027.json",
   "titulo": "Erechim tem o maior avanço do Alto Uruguai no retorno do ICMS para 2027, com alta de 8,3%, e sobe para 17º no RS",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-13T21:00:47.841204-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18137894200701671",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4051609031395069600"
+    }
+  },
+  "movido_em": "2026-12-14T00:51:02.038589+00:00"
 }

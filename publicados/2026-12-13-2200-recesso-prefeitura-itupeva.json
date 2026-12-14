@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-13T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Recesso de fim de ano em Itupeva: veja o que abre e fecha na Prefeitura",
     "texto": "A Prefeitura de Itupeva divulgou, pelo Decreto nº 4.311/26, o que abre e fecha no recesso de fim de ano, de 19 de dezembro de 2026 a 3 de janeiro de 2027. O atendimento volta ao normal na segunda-feira, 4 de janeiro.\n\nFicam fechados no período o Paço Municipal, o Agiliza, o CRAS, o CREAS, o CCI, a Casa da Cultura, a Biblioteca, a Secretaria de Esportes, as UBSs, o Posto de Vacinação e as escolas municipais. O Conselho Tutelar não tem atendimento presencial, mas mantém plantão quando acionado.\n\nO Hospital Municipal Nossa Senhora Aparecida funciona normalmente, com a farmácia aberta das 7h às 20h. A pista de skate funciona todos os dias, e o Parque da Cidade fecha em 24, 25 e 31 de dezembro e em 1º de janeiro. Piscina e ginásios têm fechamentos em dias específicos entre 24/12 e 3/1.\n\nNão haverá coleta de lixo em 25 de dezembro e 1º de janeiro. Em 24 e 31 de dezembro, a coleta noturna começa às 14h. Emergências: Bombeiros 193, GCM 153, PM 190 e ambulância 192 ou (11) 4591-9292.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-13-2200-recesso-prefeitura-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18125025982952575",
+      "link": "https://www.instagram.com/p/Dg6NQDoEXtR/"
+    },
+    "facebook": {
+      "id": "464166133630381_1715916546567417"
+    },
+    "site": {
+      "id": 12320,
+      "link": "https://arevistamoderna.com.br/recesso-de-fim-de-ano-em-itupeva-veja-o-que-abre-e-fecha-na-prefeitura/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-14T00:51:19.009875+00:00"
 }
