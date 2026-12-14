@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-14T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Galpão Criativo prepara empreendedores de Jundiaí para a Festa da Uva 2027",
     "texto": "A preparação dos empreendedores que integram o Galpão Criativo de Jundiaí para a Festa da Uva 2027 já está em andamento. Além de oferecer espaço para a venda de produtos, a iniciativa da Prefeitura de Jundiaí investe na orientação dos participantes, para fortalecer os pequenos negócios da cidade.\n\nPor meio do eixo +Negócios, da Secretaria de Desenvolvimento Econômico, Ciência e Tecnologia, os empreendedores participaram de um encontro com orientações sobre comercialização dos produtos, organização dos estandes, atendimento ao público e funcionamento do evento.\n\nUma das participantes é Edmara Barros, da Mellow Crochê, que vê na iniciativa a chance de ampliar o alcance do seu trabalho. Segundo ela, estar na Festa da Uva é mais uma possibilidade de crescimento e de valorização do que produz.\n\nNa edição de 2027, o Galpão Criativo ficará na parte superior do Parque da Uva, perto do estacionamento do Bolão e da Praça de Alimentação. A 42ª Festa da Uva e 13ª Expo Vinhos de Jundiaí acontece entre 14 de janeiro e 7 de fevereiro de 2027, no Parque Comendador Antônio Carbonari, em quatro fins de semana: de 14 a 17 de janeiro, de 22 a 24 de janeiro, de 29 a 31 de janeiro e de 5 a 7 de fevereiro.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-14-1900-galpao-criativo-festa-uva-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18137704142505993",
+      "link": "https://www.instagram.com/p/Dg8dbVEjjOr/"
+    },
+    "facebook": {
+      "id": "464166133630381_1716852306473841"
+    },
+    "site": {
+      "id": 12378,
+      "link": "https://arevistamoderna.com.br/galpao-criativo-prepara-empreendedores-de-jundiai-para-a-festa-da-uva-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-14T21:51:07.068752+00:00"
 }
