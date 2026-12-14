@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T15:42:21.651271+00:00",
+ "gerado_em": "2026-12-14T16:22:03.742741+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,41 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-14T13:11:28",
+     "titulo": "Interesse de Santos em Renato Gaúcho balança treinador",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/interesse-de-santos-em-renato-gaucho-balanca-treinador/"
+    },
+    {
+     "data": "2026-12-14T12:47:18",
+     "titulo": "Dorival se torna alvo de dois clubes da Série A",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/dorival-se-torna-alvo-de-dois-clubes-da-serie-a/"
+    },
+    {
+     "data": "2026-12-14T12:08:47",
+     "titulo": "Polícia Militar captura procurado pela Justiça por furto qualificado em Várzea Paulista",
+     "url": "https://tribunadejundiai.com.br/policia/procurado-justica-capturado-varzea-paulista-furto-qualificado/"
+    },
+    {
+     "data": "2026-12-14T12:03:59",
+     "titulo": "Homem é atingido por diversos tiros durante tentativa de homicídio em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/tentativa-de-homicidio-torres-de-sao-jose-jundiai/"
+    },
+    {
+     "data": "2026-12-14T12:00:00",
+     "titulo": "Férias com crianças: veja 15 lugares para passear na região de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/mais/turismo/ferias-com-criancas-veja-15-lugares-para-passear-na-regiao-de-jundiai/"
+    },
+    {
+     "data": "2026-12-14T11:36:20",
+     "titulo": "São Paulo pode fechar 2026 com um dos piores resultados financeiros da história",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-pode-fechar-2026-com-um-dos-piores-resultados-financeiros-da-historia/"
+    },
+    {
+     "data": "2026-12-14T11:31:36",
+     "titulo": "Aos 80 anos, Zé Dias atravessa gerações da política jundiaiense sem perder as raízes comunitárias",
+     "url": "https://tribunadejundiai.com.br/politica/ze-dias-vereador-jundiai-trajetoria-80-anos/"
+    },
+    {
      "data": "2026-12-14T10:36:14",
      "titulo": "Startups de Jundiaí faturam mais de R$ 4,8 milhões por ano; incubadora terá 30 novas vagas",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/startups-de-jundiai-faturamento-incubadora-vagas/"
@@ -579,41 +614,6 @@
      "data": "2026-12-13T10:34:08",
      "titulo": "Jundiaí forma sete novos faixas pretas de taekwondo",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-forma-sete-novos-faixas-pretas-taekwondo/"
-    },
-    {
-     "data": "2026-12-13T10:31:56",
-     "titulo": "São Paulo inicia 2027 com problemas na defesa",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-inicia-2027-com-problemas-na-defesa/"
-    },
-    {
-     "data": "2026-12-13T10:15:41",
-     "titulo": "Emprega Cajamar divulga 260 vagas de emprego em logística, limpeza e comércio",
-     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cajamar-divulga-260-vagas-de-emprego/"
-    },
-    {
-     "data": "2026-12-13T10:00:59",
-     "titulo": "São Paulo e Lucas começam a negociar renovação",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-lucas-comecam-a-negociar-renovacao/"
-    },
-    {
-     "data": "2026-12-13T09:24:44",
-     "titulo": "Natal Cajamar Feliz: entrega de presentes será realizada em quatro pontos da cidade no dia 19",
-     "url": "https://tribunadejundiai.com.br/cidades/cajamar/natal-cajamar-feliz-entrega-presentes-2026/"
-    },
-    {
-     "data": "2026-12-13T09:01:08",
-     "titulo": "Abel Ferreira confirma ausência nos primeiros jogos do Paulistão e indica prioridade do Palmeiras em 2027",
-     "url": "https://tribunadejundiai.com.br/noticias/abel-ferreira-confirma-ausencia-nos-primeiros-jogos-do-paulistao-e-indica-prioridade-do-palmeiras-em-2027/"
-    },
-    {
-     "data": "2026-12-13T09:00:00",
-     "titulo": "Jundiaí registra mais casos de Covid-19 em novembro do que nos dez primeiros meses do ano",
-     "url": "https://tribunadejundiai.com.br/saude/saude-publica/jundiai-casos-de-covid-19-em-novembro/"
-    },
-    {
-     "data": "2026-12-13T08:57:24",
-     "titulo": "Jundiaí 370 anos: histórias de pessoas que vieram de longe e encontraram aqui um lugar para chamar de lar",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/historias-moradores-jundiai-370-anos/"
     }
    ]
   },
@@ -629,16 +629,32 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
-     "titulo": "JULGAMENTO Moraes vota para manter início da escala 5x2 em 16/12",
-     "url": "https://sampi.net.br/jundiai/noticias/3025256/brasil-e-mundo/2026/12/moraes-vota-para-manter-inicio-da-escala-5x2-em-16-12"
+     "titulo": "PF FORA DO STF STF tem maioria para vetar policiais em gabinetes de ministros",
+     "url": "https://sampi.net.br/jundiai/noticias/3025262/brasil-e-mundo/2026/12/stf-tem-maioria-para-vetar-policiais-em-gabinetes-de-ministros"
+    },
+    {
+     "titulo": "O NAMORADO FOI PRESO Mulher é agredida após terminar o namoro; populares o detiveram",
+     "url": "https://sampi.net.br/jundiai/noticias/3025260/policia/2026/12/mulher-e-agredida-apos-terminar-o-namoro-populares-o-detiveram"
     },
     {
      "titulo": "SENTIDO CAMPO LIMPO Prefeitura de Várzea Paulista interdita trecho da marginal",
      "url": "https://sampi.net.br/jundiai/noticias/3025248/regiao/2026/12/prefeitura-de-varzea-paulista-interdita-trecho-da-marginal"
     },
     {
+     "titulo": "PARA ALÉM DO CENTRO Em um ano, comércio em Jundiaí cresce 14% com foco nos bairros",
+     "url": "https://sampi.net.br/jundiai/noticias/3025247/jundiai/2026/12/em-um-ano-comercio-em-jundiai-cresce-14-com-foco-nos-bairros"
+    },
+    {
+     "titulo": "DE MADRUGADA Homem é baleado em tentativa de execução em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3025242/policia/2026/12/homem-e-baleado-em-tentativa-de-execucao-em-jundiai"
+    },
+    {
      "titulo": "FIM DA ESCALA 6X1 Transporte público de Jundiaí e região vai precisar contratar",
      "url": "https://sampi.net.br/jundiai/noticias/3025238/jundiai/2026/12/transporte-publico-de-jundiai-e-regiao-vai-precisar-contratar"
+    },
+    {
+     "titulo": "FERROVIA Aos 370 anos, Jundiaí revisita sua história pelos trilhos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025235/jundiai/2026/12/aos-370-anos-jundiai-revisita-sua-historia-pelos-trilhos"
     },
     {
      "titulo": "BRIGA DE FACA Homem e mulher se esfaqueiam e ele acaba preso em flagrante",
@@ -649,16 +665,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025223/jundiai/2026/12/inss-de-jundiai-paga-42215-beneficios-de-prestacao-continuada"
     },
     {
-     "titulo": "ARTE Oficinas culturais atendem mais de 800 pessoas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3025222/cultura/2026/12/oficinas-culturais-atendem-mais-de-800-pessoas-em-jundiai"
-    },
-    {
      "titulo": "Alexandro Zavarizi Jundiaí, uma cidade que cresce com a força de quem produz",
      "url": "https://sampi.net.br/jundiai/noticias/3025220/opinioes/2026/12/jundiai-uma-cidade-que-cresce-com-a-forca-de-quem-produz"
-    },
-    {
-     "titulo": "CRIANÇADA DE FÉRIAS Sesc Jundiaí tem programação especial na segunda quinzena",
-     "url": "https://sampi.net.br/jundiai/noticias/3025219/cultura/2026/12/sesc-jundiai-tem-programacao-especial-na-segunda-quinzena"
     },
     {
      "titulo": "POLÍCIA MILITAR Uma ligação e uma faca na mão, e ex-marido acaba preso em Jundiaí",
@@ -693,16 +701,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025129/celebridades/2026/12/mae-de-marilia-mendonca-e-criticada-por-festa-com-sosia-da-filha"
     },
     {
-     "titulo": "DESAFIO DE INTERNET Homem esfaqueia 12 vezes jovem desconhecida ao descer de ônibus",
-     "url": "https://sampi.net.br/jundiai/noticias/3025127/brasil-e-mundo/2026/12/homem-esfaqueia-12-vezes-jovem-desconhecida-ao-descer-de-onibus"
-    },
-    {
      "titulo": "MORTE SUSPEITA Cantora sertaneja morre depois de ficar desacordada em casa",
      "url": "https://sampi.net.br/jundiai/noticias/3025125/celebridades/2026/12/cantora-sertaneja-morre-depois-de-ficar-desacordada-em-casa"
     },
     {
-     "titulo": "CONSUMO RECORDE Brasileiro deve trocar carne bovina por frango em 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3025116/brasil-e-mundo/2026/12/brasileiro-deve-trocar-carne-bovina-por-frango-em-2027"
+     "titulo": "BRASIL Picada de formiga comparada a tiro faz parte de ritual indígena",
+     "url": "https://sampi.net.br/jundiai/noticias/3025122/brasil-e-mundo/2026/12/picada-de-formiga-comparada-a-tiro-faz-parte-de-ritual-indigena"
+    },
+    {
+     "titulo": "FAMÍLIA ASSUSTADA Vizinho totalmente nu invade quarto de menina de 6 anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025114/brasil-e-mundo/2026/12/vizinho-totalmente-nu-invade-quarto-de-menina-de-6-anos"
     },
     {
      "titulo": "2 MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
@@ -779,14 +787,6 @@
     {
      "titulo": "BMX Racing Andrey Toledo fecha 2026 com pentacampeonato paulista",
      "url": "https://sampi.net.br/jundiai/noticias/3024816/geral/2026/12/andrey-toledo-fecha-2026-com-pentacampeonato-paulista"
-    },
-    {
-     "titulo": "AGENDA DEFINIDABrasil estreia contra Nova Zelândia na Copa Feminina de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
-    },
-    {
-     "titulo": "Em 2025, Jundiaí tem menor taxa de natalidade da série histórica",
-     "url": "https://sampi.net.br/jundiai/noticias/3024763/jundiai/2026/12/em-2025-jundiai-tem-menor-taxa-de-natalidade-da-serie-historica"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-14T16:17:05",
+     "titulo": "Crianças das regiões de Sorocaba e Jundiaí recebem brinquedos arrecadados pela campanha Árvore Solidária",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/criancas-das-regioes-de-sorocaba-e-jundiai-recebem-brinquedos-arrecadados-pela-campanha-arvore-solidaria.ghtml"
+    },
+    {
      "data": "2026-12-14T15:28:19",
      "titulo": "Explosão em fábrica de produtos químicos em Salto completa 1 mês; relembre",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/explosao-fabrica-de-produtos-quimicos-em-salto-completa-1-mes-relembre.ghtml"
@@ -2451,17 +2456,32 @@
      "data": "2026-12-10T20:37:54",
      "titulo": "Justiça manda Câmara de Sorocaba abrir CPI para investigar contas públicas do município",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/justica-manda-camara-de-sorocaba-abrir-cpi-para-investigar-contas-publicas-do-municipio.ghtml"
-    },
-    {
-     "data": "2026-12-10T20:04:40",
-     "titulo": "Motorista invade pista contrária, bate em carro e deixa dois feridos graves em Salto",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/motorista-invade-pista-contraria-bate-em-carro-e-deixa-dois-feridos-em-salto.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-14T13:04:15",
+     "titulo": "Grande SP recebe mais de R$ 4 bilhões da Tabela SUS Paulista e ganha quase 3 mil leitos hospitalares desde 2022",
+     "url": "https://www.agenciasp.sp.gov.br/saude/grande-sp-r-4-bi-tabela-sus-paulista/"
+    },
+    {
+     "data": "2026-12-14T13:03:59",
+     "titulo": "Tabela SUS Paulista investe R$ 326,7 milhões em 57 hospitais da Baixada Santista e Registro",
+     "url": "https://www.agenciasp.sp.gov.br/saude/tabela-sus-paulista-investe-r-3267-milhoes-em-57-hospitais-da-baixada-santista-e-registro/"
+    },
+    {
+     "data": "2026-12-14T13:01:08",
+     "titulo": "Região de Presidente Prudente recebe R$ 202,7 milhões da Tabela SUS Paulista e ganha 221 leitos hospitalares",
+     "url": "https://www.agenciasp.sp.gov.br/saude/presidente-prudente-r-202-mi-tabela-sus-paulista/"
+    },
+    {
+     "data": "2026-12-14T13:00:36",
+     "titulo": "Região de Sorocaba ganha 513 leitos e terá novo hospital estadual com 240 leitos em Itapetininga",
+     "url": "https://www.agenciasp.sp.gov.br/saude/regiao-de-sorocaba-ganha-513-leitos-e-tera-novo-hospital-estadual-com-240-leitos-em-itapetininga/"
+    },
     {
      "data": "2026-12-14T11:42:17",
      "titulo": "Novo terminal de ônibus integrado à Estação da Luz entra em fase de preparação no centro de SP",
@@ -2641,26 +2661,6 @@
      "data": "2026-12-11T16:14:54",
      "titulo": "Tabela SUS Paulista destina mais de R$ 1 bilhão à região de Campinas e R$ 309,6 milhões a São João da Boa Vista",
      "url": "https://www.agenciasp.sp.gov.br/saude/tabela-sus-paulista-1-bi-campinas/"
-    },
-    {
-     "data": "2026-12-11T16:09:02",
-     "titulo": "Centro Lucy Montoro de Presidente Prudente supera 63 mil atendimentos no primeiro ano de funcionamento",
-     "url": "https://www.agenciasp.sp.gov.br/saude/centro-lucy-montoro-63-atendimentos/"
-    },
-    {
-     "data": "2026-12-11T16:02:14",
-     "titulo": "BRAvO mobiliza 191 policiais em operação contra furtos e roubos na Zona Sul de SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/bravo-mobiliza-191-policiais-em-operacao-contra-furtos-e-roubos-na-zona-sul-de-sp/"
-    },
-    {
-     "data": "2026-12-11T15:24:26",
-     "titulo": "Com 31 medalhas em 38 olimpíadas, aluna da rede estadual conquista vaga na Unicamp sem vestibular",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/aluna-olimpiadas-vaga-na-unicamp/"
-    },
-    {
-     "data": "2026-12-11T15:21:35",
-     "titulo": "Adesão ao almoço nas férias da rede estadual de SP termina nesta sexta-feira (11)",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/almoco-nas-ferias-sexta-11/"
     }
    ]
   },
