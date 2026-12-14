@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-14T11:21:19.356326+00:00",
+ "gerado_em": "2026-12-14T11:42:48.854524+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-14T08:26:00",
+     "titulo": "Jundiaí tem startups faturando mais de R$ 4,8 milhões no ano e Incubadora é porta de entrada para o setor",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-tem-startups-faturando-mais-de-r-48-milhoes-no-ano-e-incubadora-e-porta-de-entrada-para-o-setor/"
+    },
     {
      "data": "2026-12-14T07:50:00",
      "titulo": "Jundiaí 370 anos: memórias de quem acompanhou a transformação da cidade",
@@ -199,11 +204,6 @@
      "data": "2026-12-08T16:05:00",
      "titulo": "Maior renovação de frota da história: com a entrega de 74 ônibus neste domingo (13), Jundiaí chega à marca de 144 veículos zero-quilômetro em 2026",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/maior-renovacao-de-frota-da-historia-com-a-entrega-de-74-onibus-neste-domingo-13-jundiai-chega-a-marca-de-144-veiculos-zero-quilometro-em-2026/"
-    },
-    {
-     "data": "2026-12-08T14:04:00",
-     "titulo": "Jundiaí amplia acesso à vacinação com ação especial no Maxi Shopping neste sábado (12)",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/jundiai-amplia-acesso-a-vacinacao-com-acao-especial-no-maxi-shopping-neste-sabado-12/"
     }
    ]
   },
@@ -629,12 +629,20 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "RISCO DE DESABAMENTO Incêndio atinge 4 prédios na região da 25 de Março",
+     "url": "https://sampi.net.br/jundiai/noticias/3025179/brasil-e-mundo/2026/12/incendio-atinge-4-predios-na-regiao-da-25-de-marco"
+    },
+    {
      "titulo": "PRANCHA ENCONTRADA Buscas continuam por socorrista desaparecido no mar; VÍDEO",
      "url": "https://sampi.net.br/jundiai/noticias/3025145/brasil-e-mundo/2026/12/buscas-continuam-por-socorrista-desaparecido-no-mar-video"
     },
     {
      "titulo": "FIM DA 6X1 Dino vota por manter início da escala 5x2 em 16 de dezembro",
      "url": "https://sampi.net.br/jundiai/noticias/3025141/brasil-e-mundo/2026/12/dino-vota-por-manter-inicio-da-escala-5x2-em-16-de-dezembro"
+    },
+    {
+     "titulo": "INVASÃO Em fuga, esposa de músico pula de janela com bebê de 3 meses",
+     "url": "https://sampi.net.br/jundiai/noticias/3025130/celebridades/2026/12/em-fuga-esposa-de-musico-pula-de-janela-com-bebe-de-3-meses"
     },
     {
      "titulo": "DESAFIO DE INTERNET Homem esfaqueia 12 vezes jovem desconhecida ao descer de ônibus",
@@ -661,7 +669,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025113/brasil-e-mundo/2026/12/lula-diz-que-tera-alianca-com-partidos-contrarios-a-sua-eleicao"
     },
     {
-     "titulo": "MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
+     "titulo": "3 MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
      "url": "https://sampi.net.br/jundiai/noticias/3025112/jundiai/2026/12/jundiai-celebra-370-anos-com-renovacao-historica-da-frota-"
     },
     {
@@ -669,24 +677,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025098/jundiai/2026/12/presepio-vivo-volta-ao-solar-do-barao-com-peca-gratuita"
     },
     {
-     "titulo": "PRESO Homem rouba carro de mulher para pagar dívida de 'Tigrinho'",
-     "url": "https://sampi.net.br/jundiai/noticias/3025081/brasil-e-mundo/2026/12/homem-rouba-carro-de-mulher-para-pagar-divida-de-tigrinho"
-    },
-    {
      "titulo": "CULINÁRIA Fatias Húngaras",
      "url": "https://sampi.net.br/jundiai/noticias/3025072/receitas-da-sonia/2026/12/fatias-hungaras-"
     },
     {
-     "titulo": "FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
-     "url": "https://sampi.net.br/jundiai/noticias/3025071/policia/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
-    },
-    {
-     "titulo": "3 FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
+     "titulo": "2 FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
      "url": "https://sampi.net.br/jundiai/noticias/3025071/geral/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
-    },
-    {
-     "titulo": "EM JUNDIAÍ GMs recuperam bike de trabalho de estudante de educação física",
-     "url": "https://sampi.net.br/jundiai/noticias/3025054/policia/2026/12/gms-recuperam-bike-de-trabalho-de-estudante-de-educacao-fisica"
     },
     {
      "titulo": "CUIDADO COM O BEBÊ Gestantes jundiaienses participam de pesquisa da Fapesp",
@@ -705,8 +701,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024976/jundiai/2026/12/operacao-natal-seguro-fecha-sete-adegas-irregulares-em-jundiai"
     },
     {
-     "titulo": "2 POR CAUSA DE DÍVIDA Homem esquartejado foi morto em uma pensão em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024935/geral/2026/12/homem-esquartejado-foi-morto-em-uma-pensao-em-jundiai"
+     "titulo": "Traficante é cercado e preso por policiais do 2º DP em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3024971/geral/2026/12/traficante-e-cercado-e-preso-por-policiais-do-2-dp-em-jundiai"
     },
     {
      "titulo": "FUTEBOLMirassol anuncia permanência de Reinaldo para 2027",
@@ -731,10 +727,6 @@
     {
      "titulo": "FIM DE UMA ERA SBT encerra 'A Praça é Nossa' após 39 anos no ar",
      "url": "https://sampi.net.br/jundiai/noticias/3024904/celebridades/2026/12/sbt-encerra-a-praca-e-nossa-apos-39-anos-no-ar"
-    },
-    {
-     "titulo": "JUSTIÇA Ministério Público recorre contra semiaberto a Robinho",
-     "url": "https://sampi.net.br/jundiai/noticias/3024903/celebridades/2026/12/ministerio-publico-recorre-contra-semiaberto-a-robinho"
     },
     {
      "titulo": "FUTEBOL FEMININOBrasil escapa de grandes da Europa; Copa fica sem grupo da morte",
@@ -769,12 +761,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024864/opinioes/2026/12/trem-intercidades-comeca-mal"
     },
     {
-     "titulo": "LIBERDADE Soltos e presos novamente geram debate sobre reiteração criminal",
-     "url": "https://sampi.net.br/jundiai/noticias/3024817/jundiai/2026/12/soltos-e-presos-novamente-geram-debate-sobre-reiteracao-criminal"
-    },
-    {
      "titulo": "BMX Racing Andrey Toledo fecha 2026 com pentacampeonato paulista",
-     "url": "https://sampi.net.br/jundiai/noticias/3024816/esporte/2026/12/andrey-toledo-fecha-2026-com-pentacampeonato-paulista"
+     "url": "https://sampi.net.br/jundiai/noticias/3024816/geral/2026/12/andrey-toledo-fecha-2026-com-pentacampeonato-paulista"
     },
     {
      "titulo": "AGENDA DEFINIDABrasil estreia contra Nova Zelândia na Copa Feminina de 2027",
@@ -787,6 +775,18 @@
     {
      "titulo": "CULPADOAstro da NFL é suspenso até fim da temporada após agressão",
      "url": "https://sampi.net.br/jundiai/noticias/3024646/esporte/2026/12/astro-da-nfl-e-suspenso-ate-fim-da-temporada-apos-agressao"
+    },
+    {
+     "titulo": "MUNDIAL NO BRASILFutebol feminino invade as telas às vésperas da Copa do Mundo",
+     "url": "https://sampi.net.br/jundiai/noticias/3024645/esporte/2026/12/futebol-feminino-invade-as-telas-as-vesperas-da-copa-do-mundo"
+    },
+    {
+     "titulo": "FUTEBOLAndré obtém liminar na Justiça e deve deixar o Corinthians",
+     "url": "https://sampi.net.br/jundiai/noticias/3024639/esporte/2026/12/andre-obtem-liminar-na-justica-e-deve-deixar-o-corinthians"
+    },
+    {
+     "titulo": "VIOLÊNCIAPolícia prende dois suspeitos de morte de torcedor do Santos",
+     "url": "https://sampi.net.br/jundiai/noticias/3024638/esporte/2026/12/policia-prende-dois-suspeitos-de-morte-de-torcedor-do-santos"
     }
    ]
   },
@@ -802,60 +802,7 @@
    "fonte": "Prefeitura de Louveira",
    "itens": [
     {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "Programação - Fim de Ano Especial 2026",
-     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Prefeitura realiza melhorias na Estrada Hugo Picchi",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-melhorias-na-estrada-hugo-picchi"
-    },
-    {
-     "titulo": "Alunos dos 5º anos celebram conquista e se preparam para uma nova fase escolar em Louveira",
-     "url": "https://louveira.sp.gov.br/conteudo/alunos-dos-5-anos-celebram-conquista-e-se-preparam-para-uma-nova-fase-escolar-em-louveira"
-    },
-    {
-     "titulo": "Formaturas dos 5º anos marcam o encerramento de uma etapa e o início de novos caminhos na educação de Louveira",
-     "url": "https://louveira.sp.gov.br/conteudo/formaturas-dos-5-anos-marcam-o-encerramento-de-uma-etapa-e-o-inicio-de-novos-caminhos-na-educacao-de-louveira"
-    },
-    {
-     "titulo": "Louveira recebe exposição de pintura em tela “Olhares em Arte” neste sábado (12)",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-recebe-exposicao-de-pintura-em-tela-olhares-em-arte-neste-sabado-12"
-    },
-    {
-     "titulo": "Taekwondo de Louveira celebra conquista de 94 alunos em exame de graduação",
-     "url": "https://louveira.sp.gov.br/conteudo/taekwondo-de-louveira-celebra-conquista-de-94-alunos-em-exame-de-graduacao"
-    },
-    {
-     "titulo": "Prefeitura interdita ponte da Vila Pasti para obra de manutenção",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-interdita-ponte-da-vila-pasti-para-obra-de-manutencao"
-    },
-    {
-     "titulo": "Trenzinho de Natal terá programação especial em Louveira",
-     "url": "https://louveira.sp.gov.br/conteudo/trenzinho-de-natal-tera-programacao-especial-em-louveira"
+     "erro": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     }
    ]
   },
@@ -1273,7 +1220,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Violência política mundial aumenta em 2026 e afeta 1,4 bi de pessoas Numa lista de 156 países divulgada pela organização nesse domingo (13), Myanmar (antiga Birmânia) substituiu, em 2026, a Palestina como o território com o conflito mais extremo.",
+     "titulo": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20 Politicamente enfraquecido após derrotas nas eleições de meio de mandato, presidente republicano dos EUA tenta promover clima de boa vontade na cúpula.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20"
+    },
+    {
+     "titulo": "Violência política mundial aumenta em 2026 e afeta 1,4 bi de pessoas",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/violencia-politica-mundial-aumenta-em-2026-e-afeta-14-bi-de-pessoas"
     },
     {
@@ -1323,10 +1274,6 @@
     {
      "titulo": "Anatel abre inscrições para concurso de fotos e vídeos",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/anatel-abre-inscricoes-para-concurso-de-fotos-e-videos"
-    },
-    {
-     "titulo": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas"
     }
    ]
   },
@@ -1427,211 +1374,6 @@
      "data": "2024-06-26T18:00:00",
      "titulo": "Empreendendo em Jundiaí: dono do salão Prime Professional conquistou negócios em 50 países",
      "url": "https://tribunadejundiai.com.br/economia/empreenda/prime-professional/"
-    }
-   ]
-  },
-  "TV": {
-   "fonte": "Tribuna de Jundiaí – Vagas e concursos",
-   "itens": [
-    {
-     "data": "2026-12-11T14:49:41",
-     "titulo": "GNX Group oferece 40 vagas para trabalhar na operação da Shopee em Louveira; confira",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/shopee-vagas-de-emprego-em-louveira/"
-    },
-    {
-     "data": "2026-12-11T14:00:09",
-     "titulo": "Vagas de emprego em Jundiaí: empresa oferece quatro oportunidades de trabalho; saiba mais",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-9/"
-    },
-    {
-     "data": "2026-12-10T16:23:34",
-     "titulo": "CIEE divulga vagas de estágio e jovem aprendiz em Jundiaí e região com bolsas de até R$ 2 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-ciee-jundiai-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-10T10:17:00",
-     "titulo": "Tem 17 anos ou mais? Guardinha promove mutirão de vagas para Astra, Japi e Cerâmica Zeta em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/mutirao-vagas-jundiai-guardinha/"
-    },
-    {
-     "data": "2026-12-09T14:14:54",
-     "titulo": "RD Saúde abre 30 vagas de emprego em Itupeva com salário de R$ 2.363",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-itupeva-rd-saude-2/"
-    },
-    {
-     "data": "2026-12-08T13:19:20",
-     "titulo": "Super Estágios abre vagas para estudantes do ensino médio em Jundiaí e região; saiba mais",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-estagio-ensino-medio-jundiai-2/"
-    },
-    {
-     "data": "2026-12-07T15:14:07",
-     "titulo": "Ministério da Saúde abre processo seletivo com 300 vagas e ganhos de até R$ 11,5 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/processo-seletivo-ministerio-saude/"
-    },
-    {
-     "data": "2026-12-07T11:31:50",
-     "titulo": "Boa Supermercados abre 200 vagas de emprego em Jundiaí e Francisco Morato",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/boa-supermercados-200-vagas-emprego/"
-    },
-    {
-     "data": "2026-11-30T15:24:24",
-     "titulo": "Maratona de Vagas do CIEE oferece mais de 300 oportunidades em Itupeva e Jundiaí",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/maratona-vagas-ciee-itupeva-jundiai/"
-    },
-    {
-     "data": "2026-11-30T13:54:38",
-     "titulo": "Vagas de emprego em Jundiaí e região oferecem salário de R$ 2,1 mil e home office",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-regiao-3/"
-    },
-    {
-     "data": "2026-11-30T13:27:31",
-     "titulo": "Jundiaí oferece mais de 600 vagas de emprego nesta semana; veja como participar",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-600/"
-    },
-    {
-     "data": "2026-11-30T09:13:59",
-     "titulo": "CIEE divulga vagas de estágio e jovem aprendiz em Jundiaí e região; confira",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/ciee-vagas-jundiai-novembro-2026/"
-    },
-    {
-     "data": "2026-11-29T11:08:36",
-     "titulo": "Prefeitura de Itu abre concurso público com 94 vagas e salários de até R$ 18,8 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/concurso-publico-itu-94-vagas-salarios-ate-18-mil/"
-    },
-    {
-     "data": "2026-11-26T19:45:23",
-     "titulo": "Emprega Cajamar oferece 220 vagas de emprego nas áreas de logística, gastronomia e atendimento",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/emprega-cajamar-oferece-220-vagas-de-emprego-nas-areas-de-logistica-gastronomia-e-atendimento/"
-    },
-    {
-     "data": "2026-11-25T10:56:35",
-     "titulo": "Boa Supermercados oferece 100 vagas de emprego em Jundiaí com seleção até as 13h desta quarta (25)",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/boa-supermercados-100-vagas-emprego-jundiai/"
-    },
-    {
-     "data": "2026-11-25T10:51:19",
-     "titulo": "Vagas de emprego em Jundiaí e região têm remuneração de até R$ 6 mil; veja como participar",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-8/"
-    },
-    {
-     "data": "2026-11-23T10:11:35",
-     "titulo": "Jundiaí tem mais de 2,3 mil vagas de emprego abertas nesta segunda-feira (23); confira",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-2336-oportunidades/"
-    },
-    {
-     "data": "2026-11-21T09:26:19",
-     "titulo": "Wet’n Wild abre 82 vagas de emprego em Itupeva; veja como se candidatar",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-wet-n-wild-itupeva/"
-    },
-    {
-     "data": "2026-11-19T16:07:41",
-     "titulo": "Dexco abre 60 vagas em Jundiaí e realiza processo seletivo presencial no dia 26",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/processo-seletivo-dexco-jundiai-60-vagas/"
-    },
-    {
-     "data": "2026-11-19T15:19:09",
-     "titulo": "Murcia Pinturas Técnicas abre vagas de emprego em Jundiaí com salário de até R$ 2,2 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-murcia/"
-    },
-    {
-     "data": "2026-11-19T10:13:39",
-     "titulo": "Jundiaí e região têm oportunidades de estágio para universitários de Marketing e Publicidade",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/jundiai-e-regiao-estagio-marketing-e-publicidade/"
-    },
-    {
-     "data": "2026-11-18T16:11:44",
-     "titulo": "Havan abre vaga de emprego com salário de R$ 2.290 e benefícios em Jundiaí; confira",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/havan-jundiai-vaga-emprego/"
-    },
-    {
-     "data": "2026-11-17T11:25:34",
-     "titulo": "Empresa de Operações Ambientais abre vaga de emprego em Indaiatuba; não é necessário ter experiência",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/opersan-vaga-emprego-indaiatuba-sem-experiencia/"
-    },
-    {
-     "data": "2026-11-16T13:55:15",
-     "titulo": "Mercado Livre abre 50 vagas com salário de R$ 2,3 mil e sem exigir experiência em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/mercado-livre-50-vagas-emprego-jundiai/"
-    },
-    {
-     "data": "2026-11-16T09:46:14",
-     "titulo": "Vagas de emprego em Jundiaí e região têm salários de até R$ 6 mil; veja oportunidades",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-7/"
-    },
-    {
-     "data": "2026-11-15T16:40:15",
-     "titulo": "140 vagas de emprego: Boa Supermercados realiza novo mutirão de entrevistas em Jundiaí e Várzea Paulista",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/boa-supermercados-mutirao-140-vagas-jundiai-varzea-paulista/"
-    },
-    {
-     "data": "2026-11-13T16:41:54",
-     "titulo": "CIEE oferece vagas de estágio e jovem aprendiz em Jundiaí com bolsas de até R$ 2,2 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/ciee-vagas-estagio-jovem-aprendiz-jundiai/"
-    },
-    {
-     "data": "2026-11-12T12:03:34",
-     "titulo": "Magalog abre 150 vagas de emprego para moradores de Jundiaí e região",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/magalog-abre-150-vagas-emprego-jundiai-regiao/"
-    },
-    {
-     "data": "2026-11-11T14:31:26",
-     "titulo": "CIC Jundiaí oferece 135 vagas de emprego na Ad’oro com salários de até R$ 2,2 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-adoro-jundiai/"
-    },
-    {
-     "data": "2026-11-11T10:44:11",
-     "titulo": "PAT de Várzea Paulista abre vagas de emprego com ganhos de até R$ 4,1 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/pat-varzea-paulista-vagas-logistica/"
-    },
-    {
-     "data": "2026-11-10T11:58:54",
-     "titulo": "Governo de SP lança concurso público para a Cetesb com 107 vagas em 12 regiões do estado",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/concurso-publico-cetesb-107-vagas-sao-paulo-2026/"
-    },
-    {
-     "data": "2026-11-09T16:35:41",
-     "titulo": "Dexco anuncia 60 vagas para auxiliar de produção em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/auxiliar-producao-jundiai-dexco/"
-    },
-    {
-     "data": "2026-11-09T10:39:36",
-     "titulo": "Procurando emprego em Jundiaí? Empresas oferecem 37 oportunidades em diferentes áreas",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-6/"
-    },
-    {
-     "data": "2026-11-09T08:52:56",
-     "titulo": "Trabalhe de casa: confira vagas remotas em engenharia, vendas e educação em Jundiaí e região",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-remoto-home-office-jundiai-regiao/"
-    },
-    {
-     "data": "2026-11-08T14:36:50",
-     "titulo": "Caminhão do Mercado Livre chega a Itupeva nesta segunda (9) com vagas de emprego; participe",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/caminhao-do-mercado-livre-chega-a-itupeva-com-vagas-de-emprego/"
-    },
-    {
-     "data": "2026-11-07T12:14:05",
-     "titulo": "Quer trabalhar no Hopi Hari? Seleção para vagas de emprego acontece no Maxi Shopping nesta segunda (9)",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/selecao-para-vagas-de-emprego-hopi-hari-no-maxi-shopping/"
-    },
-    {
-     "data": "2026-11-07T09:51:12",
-     "titulo": "Boa Supermercados abre 100 vagas de emprego em Jundiaí para candidatos a partir dos 16 anos",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/boa-supermercados-100-vagas-de-emprego-mutirao-jundiai/"
-    },
-    {
-     "data": "2026-11-06T17:21:03",
-     "titulo": "Defensoria Pública de SP abre concurso com 70 vagas e salário de R$ 29,7 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/concurso-defensoria-publica-sp-70-vagas-salario-29-mil/"
-    },
-    {
-     "data": "2026-11-06T10:34:31",
-     "titulo": "CIEE oferece vagas em Jundiaí com bolsas de até R$ 2,2 mil; confira",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-ciee-jundiai-2/"
-    },
-    {
-     "data": "2026-11-05T11:42:13",
-     "titulo": "Randstad e Mercado Livre abrem vagas em Itupeva sem exigir experiência; veja como se candidatar",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-mercado-livre-itupeva-sem-experiencia/"
     }
    ]
   },
@@ -2664,6 +2406,11 @@
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
     {
+     "data": "2026-12-14T08:32:57",
+     "titulo": "Governo de SP entrega condomínio em Tatuí para pessoas idosas em situação de vulnerabilidade social",
+     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-entrega-condominio-em-tatui-para-pessoas-idosas-em-situacao-de-vulnerabilidade-social/"
+    },
+    {
      "data": "2026-12-14T08:13:00",
      "titulo": "Pedregulho recebe Ônibus SP Por Todas e Carreta da Mamografia com serviços de saúde e proteção às mulheres",
      "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/"
@@ -2857,11 +2604,6 @@
      "data": "2026-12-11T11:42:24",
      "titulo": "Polícia de SP reforça ações contra roubos de celulares, joias e veículos na capital em dezembro",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/garra-acoes-contra-roubos/"
-    },
-    {
-     "data": "2026-12-11T11:21:10",
-     "titulo": "Poupatempo é bicampeão do Prêmio Reclame AQUI",
-     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/poupatempo-reclame-aqui/"
     }
    ]
   },
