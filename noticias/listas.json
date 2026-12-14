@@ -1,10 +1,30 @@
 {
- "gerado_em": "2026-12-14T08:42:31.011094+00:00",
+ "gerado_em": "2026-12-14T11:21:28.517612+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-14T06:51:54",
+     "titulo": "Atlântico perde para o Ibira na primeira partida da final do Gauchão Série A",
+     "url": "https://jornalboavista.com.br/atlantico-perde-para-o-ibira-na-primeira-partida-da-final-do-gauchao-serie-a/"
+    },
+    {
+     "data": "2026-12-14T06:45:08",
+     "titulo": "Chegada do Papai Noel reúne crianças e famílias no Parque do CER Atlântico",
+     "url": "https://jornalboavista.com.br/chegada-do-papai-noel-reune-criancas-e-familias-no-parque-do-cer-atlantico/"
+    },
+    {
+     "data": "2026-12-14T06:30:42",
+     "titulo": "ACCIE encerra gestão 2025/2026 com balanço de realizações e reconhecimento ao trabalho coletivo",
+     "url": "https://jornalboavista.com.br/accie-encerra-gestao-2025-2026-com-balanco-de-realizacoes-e-reconhecimento-ao-trabalho-coletivo/"
+    },
+    {
+     "data": "2026-12-14T06:30:18",
+     "titulo": "Mega-Sena acumula novamente e prêmio do próximo sorteio será de R$ 16 milhões",
+     "url": "https://jornalboavista.com.br/mega-sena-acumula-novamente-e-premio-do-proximo-sorteio-sera-de-r-16-milhoes/"
+    },
     {
      "data": "2026-12-13T23:25:35",
      "titulo": "Novo CEP Digital vai integrar localização a dados sociais, econômicos e geográficos",
@@ -184,26 +204,6 @@
      "data": "2026-12-10T14:55:15",
      "titulo": "Formação Esportiva do Sesc Erechim promove jogos de integração entre alunos de futsal",
      "url": "https://jornalboavista.com.br/formacao-esportiva-do-sesc-erechim-promove-jogos-de-integracao-entre-alunos-de-futsal/"
-    },
-    {
-     "data": "2026-12-10T14:44:40",
-     "titulo": "OCE encerra as atividades de 2026 com o concerto Sinfonia de Talentos",
-     "url": "https://jornalboavista.com.br/oce-encerra-as-atividades-de-2026-com-o-concerto-sinfonia-de-talentos/"
-    },
-    {
-     "data": "2026-12-10T14:42:21",
-     "titulo": "Turismo Social do Sesc Erechim leva participantes a passeio natalino na Serra Gaúcha",
-     "url": "https://jornalboavista.com.br/turismo-social-do-sesc-erechim-leva-participantes-a-passeio-natalino-na-serra-gaucha/"
-    },
-    {
-     "data": "2026-12-10T14:39:23",
-     "titulo": "Desfile de Natal transforma a magia das estrelas em espetáculo de fantasia e emoção em Erechim",
-     "url": "https://jornalboavista.com.br/desfile-de-natal-transforma-a-magia-das-estrelas-em-espetaculo-de-fantasia-e-emocao-em-erechim/"
-    },
-    {
-     "data": "2026-12-10T11:43:12",
-     "titulo": "Grupo de Saúde Morada do Sol encerra atividades de 2026 com confraternização e orientações de saúde",
-     "url": "https://jornalboavista.com.br/grupo-de-saude-morada-do-sol-encerra-atividades-de-2026-com-confraternizacao-e-orientacoes-de-saude/"
     }
    ]
   },
@@ -416,6 +416,14 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
+     "titulo": "ACCIE encerra gestão 2025/2026 com balanço de realizações e reconhecimento ao trabalho coletivo",
+     "url": "https://www.jornalbomdia.com.br/noticia/94199/accie-encerra-gestao-2025-2026-com-balanco-de-realizacoes-e-reconhecimento-ao-trabalho-coletivo"
+    },
+    {
+     "titulo": "Chegada do Papai Noel reúne crianças e famílias no Parque do CER Atlântico",
+     "url": "https://www.jornalbomdia.com.br/noticia/94198/chegada-do-papai-noel-reune-criancas-e-familias-no-parque-do-cer-atlantico"
+    },
+    {
      "titulo": "Atlântico perde para o Ibira e decidirá em casa o título da Série A",
      "url": "https://www.jornalbomdia.com.br/noticia/94197/atlantico-perde-para-o-ibira-e-decidira-em-casa-o-titulo-da-serie-a"
     },
@@ -492,16 +500,16 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94175/severiano-de-almeida-conquista-pelo-segundo-ano-consecutivo-o-certificado-de-reconhecimento-do-qualifica-vigilancia-rs"
     },
     {
-     "titulo": "Apenas memória ou presença?",
-     "url": "https://www.jornalbomdia.com.br/noticia/94174/apenas-memoria-ou-presenca-"
-    },
-    {
      "titulo": "Patrulha Ambiental tenta localizar cervo avistado em bairro de Erechim",
      "url": "https://www.jornalbomdia.com.br/noticia/94172/patrulha-ambiental-tenta-localizar-cervo-avistado-em-bairro-de-erechim"
     },
     {
      "titulo": "AEV realiza peneira para selecionar novos atletas para a temporada 2027",
      "url": "https://www.jornalbomdia.com.br/noticia/94170/aev-realiza-peneira-para-selecionar-novos-atletas-para-a-temporada-2027"
+    },
+    {
+     "titulo": "OCE encerra as atividades de 2026 com o concerto Sinfonia de Talentos",
+     "url": "https://www.jornalbomdia.com.br/noticia/94169/oce-encerra-as-atividades-de-2026-com-o-concerto-sinfonia-de-talentos"
     },
     {
      "titulo": "Desfile de Natal tem última edição neste domingo, 13",
@@ -514,10 +522,6 @@
     {
      "titulo": "Estudantes venezuelanos em Erechim apresentam cultura do seu país",
      "url": "https://www.jornalbomdia.com.br/noticia/94166/estudantes-venezuelanos-em-erechim-apresentam-cultura-do-seu-pais"
-    },
-    {
-     "titulo": "Dezembro",
-     "url": "https://www.jornalbomdia.com.br/noticia/94165/dezembro"
     },
     {
      "titulo": "Judoau encerra ano comemorando conquistas na temporada 2026",
@@ -570,10 +574,6 @@
     {
      "titulo": "Concorra a uma viagem para Cancún: CCAA Erechim sorteia dez viagens para destino paradisíaco",
      "url": "https://www.jornalbomdia.com.br/noticia/94130/concorra-a-uma-viagem-para-cancun-ccaa-erechim-sorteia-dez-viagens-para-destino-paradisiaco"
-    },
-    {
-     "titulo": "Desfile de Natal transforma a magia das estrelas em espetáculo de fantasia e emoção em Erechim",
-     "url": "https://www.jornalbomdia.com.br/noticia/94125/desfile-de-natal-transforma-a-magia-das-estrelas-em-espetaculo-de-fantasia-e-emocao-em-erechim"
     }
    ]
   },
