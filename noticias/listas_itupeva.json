@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-14T13:42:25.249136+00:00",
+ "gerado_em": "2026-12-14T15:14:02.386890+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-14T11:59:00",
+     "titulo": "Jovens de Jundiaí têm acesso à qualificação profissional por meio de projeto social",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jovens-de-jundiai-tem-acesso-a-qualificacao-profissional-por-meio-de-projeto-social/"
+    },
     {
      "data": "2026-12-14T10:23:00",
      "titulo": "Cultura mais perto da população: oficinas culturais atendem mais de 800 pessoas em Jundiaí",
@@ -199,11 +204,6 @@
      "data": "2026-12-09T07:20:00",
      "titulo": "Da alfabetização ao Ideb: Educação de Jundiaí coleciona prêmios estaduais e nacionais em 2026",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/da-alfabetizacao-ao-ideb-educacao-de-jundiai-coleciona-premios-estaduais-e-nacionais-em-2026/"
-    },
-    {
-     "data": "2026-12-08T17:22:00",
-     "titulo": "Festival da Coxinha de Queijo e da Cerveja Artesanal movimenta o Parque da Uva neste fim de semana",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/festival-da-coxinha-de-queijo-e-da-cerveja-artesanal-movimenta-o-parque-da-uva-neste-fim-de-semana/"
     }
    ]
   },
@@ -629,6 +629,34 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "SENTIDO CAMPO LIMPO Prefeitura de Várzea Paulista interdita trecho da marginal",
+     "url": "https://sampi.net.br/jundiai/noticias/3025248/regiao/2026/12/prefeitura-de-varzea-paulista-interdita-trecho-da-marginal"
+    },
+    {
+     "titulo": "FIM DA ESCALA 6X1 Transporte público de Jundiaí e região vai precisar contratar",
+     "url": "https://sampi.net.br/jundiai/noticias/3025238/jundiai/2026/12/transporte-publico-de-jundiai-e-regiao-vai-precisar-contratar"
+    },
+    {
+     "titulo": "BRIGA DE FACA Homem e mulher se esfaqueiam e ele acaba preso em flagrante",
+     "url": "https://sampi.net.br/jundiai/noticias/3025229/policia/2026/12/homem-e-mulher-se-esfaqueiam-e-ele-acaba-preso-em-flagrante"
+    },
+    {
+     "titulo": "NESTE ANO INSS de Jundiaí paga 42.215 benefícios de prestação continuada",
+     "url": "https://sampi.net.br/jundiai/noticias/3025223/jundiai/2026/12/inss-de-jundiai-paga-42215-beneficios-de-prestacao-continuada"
+    },
+    {
+     "titulo": "ARTE Oficinas culturais atendem mais de 800 pessoas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3025222/cultura/2026/12/oficinas-culturais-atendem-mais-de-800-pessoas-em-jundiai"
+    },
+    {
+     "titulo": "Alexandro Zavarizi Jundiaí, uma cidade que cresce com a força de quem produz",
+     "url": "https://sampi.net.br/jundiai/noticias/3025220/opinioes/2026/12/jundiai-uma-cidade-que-cresce-com-a-forca-de-quem-produz"
+    },
+    {
+     "titulo": "CRIANÇADA DE FÉRIAS Sesc Jundiaí tem programação especial na segunda quinzena",
+     "url": "https://sampi.net.br/jundiai/noticias/3025219/cultura/2026/12/sesc-jundiai-tem-programacao-especial-na-segunda-quinzena"
+    },
+    {
      "titulo": "POLÍCIA MILITAR Uma ligação e uma faca na mão, e ex-marido acaba preso em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3025214/policia/2026/12/uma-ligacao-e-uma-faca-na-mao-e-exmarido-acaba-preso-em-jundiai"
     },
@@ -637,20 +665,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025205/jundiai/2026/12/startups-de-jundiai-faturam-mais-de-r-48-milhoes-no-ano"
     },
     {
-     "titulo": "MANDADO DE PRISÃO Ladrão procurado pela Justiça é preso pela Força Tática",
-     "url": "https://sampi.net.br/jundiai/noticias/3025203/policia/2026/12/ladrao-procurado-pela-justica-e-preso-pela-forca-tatica"
-    },
-    {
-     "titulo": "DE NOVO Homem volta a ser preso por furto em loja de shopping em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3025185/policia/2026/12/homem-volta-a-ser-preso-por-furto-em-loja-de-shopping-em-jundiai"
-    },
-    {
-     "titulo": "RISCO DE DESABAMENTO Incêndio atinge 4 prédios na região da 25 de Março",
-     "url": "https://sampi.net.br/jundiai/noticias/3025179/brasil-e-mundo/2026/12/incendio-atinge-4-predios-na-regiao-da-25-de-marco"
-    },
-    {
-     "titulo": "FORÇA TÁTICA Farmácia é assaltada e suspeito do crime é preso pela PM",
-     "url": "https://sampi.net.br/jundiai/noticias/3025174/policia/2026/12/farmacia-e-assaltada-e-suspeito-do-crime-e-preso-pela-pm"
+     "titulo": "RISCO DE DESABAMENTO Incêndio atinge 6 prédios na região da 25 de Março",
+     "url": "https://sampi.net.br/jundiai/noticias/3025179/brasil-e-mundo/2026/12/incendio-atinge-6-predios-na-regiao-da-25-de-marco"
     },
     {
      "titulo": "PRANCHA ENCONTRADA Buscas continuam por socorrista desaparecido no mar; VÍDEO",
@@ -713,10 +729,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024976/jundiai/2026/12/operacao-natal-seguro-fecha-sete-adegas-irregulares-em-jundiai"
     },
     {
-     "titulo": "Traficante é cercado e preso por policiais do 2º DP em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024971/geral/2026/12/traficante-e-cercado-e-preso-por-policiais-do-2-dp-em-jundiai"
-    },
-    {
      "titulo": "FUTEBOLMirassol anuncia permanência de Reinaldo para 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3024912/esporte/2026/12/mirassol-anuncia-permanencia-de-reinaldo-para-2027"
     },
@@ -775,18 +787,6 @@
     {
      "titulo": "AGENDA DEFINIDABrasil estreia contra Nova Zelândia na Copa Feminina de 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
-    },
-    {
-     "titulo": "CULPADOAstro da NFL é suspenso até fim da temporada após agressão",
-     "url": "https://sampi.net.br/jundiai/noticias/3024646/esporte/2026/12/astro-da-nfl-e-suspenso-ate-fim-da-temporada-apos-agressao"
-    },
-    {
-     "titulo": "MUNDIAL NO BRASILFutebol feminino invade as telas às vésperas da Copa do Mundo",
-     "url": "https://sampi.net.br/jundiai/noticias/3024645/esporte/2026/12/futebol-feminino-invade-as-telas-as-vesperas-da-copa-do-mundo"
-    },
-    {
-     "titulo": "FUTEBOLAndré obtém liminar na Justiça e deve deixar o Corinthians",
-     "url": "https://sampi.net.br/jundiai/noticias/3024639/esporte/2026/12/andre-obtem-liminar-na-justica-e-deve-deixar-o-corinthians"
     }
    ]
   },
@@ -818,7 +818,7 @@
      "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
     },
     {
-     "titulo": "Programação - Fim de Ano Especial 2026",
+     "titulo": "",
      "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
     },
     {
@@ -828,6 +828,10 @@
     {
      "titulo": "",
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa interrupção temporária de abastecimento de água",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-interrupcao-temporaria-de-abastecimento-de-agua"
     },
     {
      "titulo": "Prefeitura realiza melhorias na Estrada Hugo Picchi",
@@ -1273,7 +1277,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta Ações movidas pelas Confederações Nacionais do Comércio de Bens, Serviços e Turismo (CNC), da Indústria (CNI) e os sindicatos patronais pedem mais tempo.",
+     "titulo": "Enade: prazo para preencher questionário do coordenador termina hoje Profissionais foram indicados pela Instituição de Ensino Superior para responder pela organização acadêmica e pedagógica de cursos específicos.",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje"
+    },
+    {
+     "titulo": "Peru declara emergência sanitária por 90 dias",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/peru-declara-emergencia-sanitaria-por-90-dias"
+    },
+    {
+     "titulo": "Defesa Civil de SP começa a avaliar imóveis afetados por incêndio",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-comeca-avaliar-imoveis-afetados-por-incendio"
+    },
+    {
+     "titulo": "Instagram, Facebook e WhatsApp voltam a funcionar",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/instagram-facebook-e-whatsapp-voltam-funcionar-apos-interrupcao"
+    },
+    {
+     "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta"
     },
     {
@@ -1311,22 +1331,6 @@
     {
      "titulo": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
-    },
-    {
-     "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao"
-    },
-    {
-     "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas"
-    },
-    {
-     "titulo": "Brasil terá CEP Digital para identificar endereços com mais precisão",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao"
-    },
-    {
-     "titulo": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo"
     }
    ]
   },
@@ -2254,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-14T14:08:46",
+     "titulo": "Cursinho pré-vestibular abre 80 vagas gratuitas para alunos de baixa renda em Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/cursinho-pre-vestibular-abre-80-vagas-gratuitas-para-alunos-de-baixa-renda-em-jundiai.ghtml"
+    },
+    {
      "data": "2026-12-14T12:26:17",
      "titulo": "Estrelas de Jundiaí: veja famosos da TV e do esporte ligados à cidade",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/estrelas-de-jundiai-veja-famosos-da-tv-e-do-esporte-ligados-a-cidade.ghtml"
@@ -2447,17 +2456,22 @@
      "data": "2026-12-10T20:00:37",
      "titulo": "Suspeito de armazenar conteúdo de abuso sexual infantil e induzir vítimas à automutilação é preso",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/suspeito-de-armazenar-conteudo-de-abuso-sexual-infantil-e-induzir-vitimas-a-automutilacao-e-preso.ghtml"
-    },
-    {
-     "data": "2026-12-10T19:16:49",
-     "titulo": "Motorista de van escolar é preso suspeito de estuprar criança de 10 anos em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/motorista-de-van-escolar-e-preso-suspeito-de-estuprar-crianca-em-jundiai.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-14T11:42:17",
+     "titulo": "Novo terminal de ônibus integrado à Estação da Luz entra em fase de preparação no centro de SP",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/novo-terminal-luz/"
+    },
+    {
+     "data": "2026-12-14T11:27:46",
+     "titulo": "Dia Nacional de Combate à Pobreza: SP promove autonomia de famílias em situação de vulnerabilidade",
+     "url": "https://www.agenciasp.sp.gov.br/social/dia-combate-pobreza-sp/"
+    },
     {
      "data": "2026-12-14T10:18:33",
      "titulo": "Rotas do Café de São Paulo: Região Vulcânica ganha cinco novos empreendimentos na segunda edição do guia",
@@ -2647,16 +2661,6 @@
      "data": "2026-12-11T15:21:35",
      "titulo": "Adesão ao almoço nas férias da rede estadual de SP termina nesta sexta-feira (11)",
      "url": "https://www.agenciasp.sp.gov.br/educacao/almoco-nas-ferias-sexta-11/"
-    },
-    {
-     "data": "2026-12-11T14:23:19",
-     "titulo": "Turismo paulista deve movimentar R$ 370 bilhões em 2026 e superar marca de 1 milhão de empregos formais diretos",
-     "url": "https://www.agenciasp.sp.gov.br/turismo/turismo-paulista-r-370-bilhoes/"
-    },
-    {
-     "data": "2026-12-11T14:12:20",
-     "titulo": "Carretão da Alegria, Mercado de Natal, presépio vivo, feira gastronômica: regiões de São José do Rio Preto e Barretos comemoram Natal e Ano Novo",
-     "url": "https://www.agenciasp.sp.gov.br/turismo/sao-jose-do-rio-preto-barretos-comemoram-natal-e-ano-novo/"
     }
    ]
   },
@@ -2672,7 +2676,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias",
+     "titulo": "Cerveja amarga Da chácara ao xilindró: cervejinha sai cara para mulher em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-chacara-ao-xilindro-cervejinha-sai-cara-para-mulher-em-cabreuva-3449"
+    },
+    {
+     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias Mãe de três filhos e avó de nove netos, dona Valéria é lembrada pela família pelo coração acolh...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despediu-de-valeria-aparecida-do-prado-lossani-dias-4007"
     },
     {
@@ -2680,7 +2688,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/ceu-de-cabreuva-podera-ser-palco-de-uma-das-maiores-chuvas-de-meteoros-do-ano-2447"
     },
     {
-     "titulo": "FÉ E VOCAÇÃO Da comunidade de Cabreúva ao sacerdócio: Edson Júnior será ordenado padre nesta sexta Diocese de Jundiaí confirmou a ordenação para o dia 11 de dezembro, na Paróquia Jesus de Nazaré...",
+     "titulo": "FÉ E VOCAÇÃO Da comunidade de Cabreúva ao sacerdócio: Edson Júnior será ordenado padre nesta sexta",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-comunidade-de-cabreuva-ao-sacerdocio-edson-junior-sera-ordenado-padre-nesta-sexta-4255"
     },
     {
@@ -2726,16 +2734,22 @@
     {
      "titulo": "DESAPARECIMENTO Família procura por adolescente de 16 anos que desapareceu no Novo Bonfim",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-procura-por-adolescente-de-16-anos-que-desapareceu-no-novo-bonfim-0908"
-    },
-    {
-     "titulo": "CAPTURADO Condenado por estupro é localizado e preso pela Força Tática em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/condenado-por-estupro-e-localizado-e-preso-pela-forca-tatica-em-cabreuva-4637"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-14T11:02:54",
+     "titulo": "Tenente-coronel Marcelo Estevão de Oliveira deixa o comando do 4º BPRv após mais de 30 anos na Polícia Militar",
+     "url": "https://poptvweb.com.br/tenente-coronel-marcelo-estevao-de-oliveira-deixa-o-comando-do-4o-bprv-apos-mais-de-30-anos-na-policia-militar/"
+    },
+    {
+     "data": "2026-12-14T10:50:24",
+     "titulo": "Coronel PM Turolla assume o comando do CPI-2 e Coronel Takahashi segue para nova missão na Polícia Militar",
+     "url": "https://poptvweb.com.br/coronel-pm-turolla-assume-o-comando-do-cpi-2-e-coronel-takahashi-segue-para-nova-missao-na-policia-militar/"
+    },
     {
      "data": "2026-12-14T08:08:52",
      "titulo": "Mulher é presa após abandonar quatro cães em ponto de ônibus em Jundiaí",
@@ -2925,16 +2939,6 @@
      "data": "2026-12-08T15:25:59",
      "titulo": "Operação Last Game: suspeito de aliciar crianças pelo Roblox e Free Fire é preso em Várzea Paulista",
      "url": "https://poptvweb.com.br/operacao-last-game-suspeito-de-aliciar-criancas-pelo-roblox-e-free-fire-e-preso-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-08T08:13:35",
-     "titulo": "Tio ameaça matar a sobrinha com facas e acaba preso pela Guarda Municipal",
-     "url": "https://poptvweb.com.br/tio-ameaca-matar-a-sobrinha-com-facas-e-acaba-preso-pela-guarda-municipal/"
-    },
-    {
-     "data": "2026-12-08T07:35:37",
-     "titulo": "Após ser atingido por carro, motociclista luta pela vida, mas não resiste",
-     "url": "https://poptvweb.com.br/apos-ser-atingido-por-carro-motociclista-luta-pela-vida-mas-nao-resiste/"
     }
    ]
   }
