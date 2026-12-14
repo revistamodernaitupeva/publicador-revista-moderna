@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T15:14:02.386890+00:00",
+ "gerado_em": "2026-12-14T15:42:21.651271+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,10 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "JULGAMENTO Moraes vota para manter início da escala 5x2 em 16/12",
+     "url": "https://sampi.net.br/jundiai/noticias/3025256/brasil-e-mundo/2026/12/moraes-vota-para-manter-inicio-da-escala-5x2-em-16-12"
+    },
+    {
      "titulo": "SENTIDO CAMPO LIMPO Prefeitura de Várzea Paulista interdita trecho da marginal",
      "url": "https://sampi.net.br/jundiai/noticias/3025248/regiao/2026/12/prefeitura-de-varzea-paulista-interdita-trecho-da-marginal"
     },
@@ -701,11 +705,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025116/brasil-e-mundo/2026/12/brasileiro-deve-trocar-carne-bovina-por-frango-em-2027"
     },
     {
-     "titulo": "FAMÍLIA ASSUSTADA Vizinho totalmente nu invade quarto de menina de 6 anos",
-     "url": "https://sampi.net.br/jundiai/noticias/3025114/brasil-e-mundo/2026/12/vizinho-totalmente-nu-invade-quarto-de-menina-de-6-anos"
-    },
-    {
-     "titulo": "3 MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
+     "titulo": "2 MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
      "url": "https://sampi.net.br/jundiai/noticias/3025112/jundiai/2026/12/jundiai-celebra-370-anos-com-renovacao-historica-da-frota-"
     },
     {
@@ -713,20 +713,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025072/receitas-da-sonia/2026/12/fatias-hungaras-"
     },
     {
-     "titulo": "2 FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
+     "titulo": "1 FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
      "url": "https://sampi.net.br/jundiai/noticias/3025071/geral/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
     },
     {
      "titulo": "INTERCONTINENTAL Palmeiras é eliminado pelo Mamelodi Sundowns nos pênaltis",
      "url": "https://sampi.net.br/jundiai/noticias/3025010/esporte/2026/12/-palmeiras-e-eliminado-pelo-mamelodi-sundowns-nos-penaltis"
-    },
-    {
-     "titulo": "Homem receberia R$ 50 a cada R$ 400 em drogas vendidas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024977/geral/2026/12/homem-receberia-r-50-a-cada-r-400-em-drogas-vendidas-em-jundiai"
-    },
-    {
-     "titulo": "1 SEGURANÇA PÚBLICA Operação Natal Seguro fecha sete adegas irregulares em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3024976/jundiai/2026/12/operacao-natal-seguro-fecha-sete-adegas-irregulares-em-jundiai"
     },
     {
      "titulo": "FUTEBOLMirassol anuncia permanência de Reinaldo para 2027",
@@ -781,12 +773,20 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024864/opinioes/2026/12/trem-intercidades-comeca-mal"
     },
     {
+     "titulo": "Soltos e presos novamente geram debate sobre reiteração criminal",
+     "url": "https://sampi.net.br/jundiai/noticias/3024817/jundiai/2026/12/soltos-e-presos-novamente-geram-debate-sobre-reiteracao-criminal"
+    },
+    {
      "titulo": "BMX Racing Andrey Toledo fecha 2026 com pentacampeonato paulista",
      "url": "https://sampi.net.br/jundiai/noticias/3024816/geral/2026/12/andrey-toledo-fecha-2026-com-pentacampeonato-paulista"
     },
     {
      "titulo": "AGENDA DEFINIDABrasil estreia contra Nova Zelândia na Copa Feminina de 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
+    },
+    {
+     "titulo": "Em 2025, Jundiaí tem menor taxa de natalidade da série histórica",
+     "url": "https://sampi.net.br/jundiai/noticias/3024763/jundiai/2026/12/em-2025-jundiai-tem-menor-taxa-de-natalidade-da-serie-historica"
     }
    ]
   },
@@ -1277,7 +1277,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Enade: prazo para preencher questionário do coordenador termina hoje Profissionais foram indicados pela Instituição de Ensino Superior para responder pela organização acadêmica e pedagógica de cursos específicos.",
+     "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano Para 2027, a projeção da inflação permaneceu em 5,32%. Para 2028 e 2029, as estimativas são de 4,02% e 4%, respectivamente, segundo Banco Central.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano"
+    },
+    {
+     "titulo": "Enade: prazo para preencher questionário do coordenador termina hoje",
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje"
     },
     {
@@ -1285,12 +1289,12 @@
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/peru-declara-emergencia-sanitaria-por-90-dias"
     },
     {
-     "titulo": "Defesa Civil de SP começa a avaliar imóveis afetados por incêndio",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-comeca-avaliar-imoveis-afetados-por-incendio"
-    },
-    {
      "titulo": "Instagram, Facebook e WhatsApp voltam a funcionar",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/instagram-facebook-e-whatsapp-voltam-funcionar-apos-interrupcao"
+    },
+    {
+     "titulo": "Defesa Civil de SP começa a avaliar imóveis afetados por incêndio",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-comeca-avaliar-imoveis-afetados-por-incendio"
     },
     {
      "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
@@ -1327,10 +1331,6 @@
     {
      "titulo": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas"
-    },
-    {
-     "titulo": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-14T15:28:19",
+     "titulo": "Explosão em fábrica de produtos químicos em Salto completa 1 mês; relembre",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/explosao-fabrica-de-produtos-quimicos-em-salto-completa-1-mes-relembre.ghtml"
+    },
+    {
      "data": "2026-12-14T14:08:46",
      "titulo": "Cursinho pré-vestibular abre 80 vagas gratuitas para alunos de baixa renda em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/cursinho-pre-vestibular-abre-80-vagas-gratuitas-para-alunos-de-baixa-renda-em-jundiai.ghtml"
@@ -2451,11 +2456,6 @@
      "data": "2026-12-10T20:04:40",
      "titulo": "Motorista invade pista contrária, bate em carro e deixa dois feridos graves em Salto",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/motorista-invade-pista-contraria-bate-em-carro-e-deixa-dois-feridos-em-salto.ghtml"
-    },
-    {
-     "data": "2026-12-10T20:00:37",
-     "titulo": "Suspeito de armazenar conteúdo de abuso sexual infantil e induzir vítimas à automutilação é preso",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/suspeito-de-armazenar-conteudo-de-abuso-sexual-infantil-e-induzir-vitimas-a-automutilacao-e-preso.ghtml"
     }
    ]
   },
