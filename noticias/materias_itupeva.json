@@ -1,30 +1,13 @@
 {
- "gerado_em": "2026-12-14T11:24:51.706611+00:00",
+ "gerado_em": "2026-12-14T11:25:28.595990+00:00",
  "grupo": "itupeva",
  "materias": [
   {
-   "url": "https://commons.wikimedia.org/wiki/File:Tomada_Brasileira_-_NBR_14136",
-   "erro": "HTTP Error 404: Not Found"
-  },
-  {
-   "url": "_20A",
-   "erro": "domínio não autorizado: _20A"
-  },
-  {
-   "url": "_250V.jpg",
-   "erro": "domínio não autorizado: _250V.jpg"
-  },
-  {
-   "url": "https://commons.wikimedia.org/w/index.php?title=File:Tomada_Brasileira_-_NBR_14136",
-   "erro": "HTTP Error 404: Not Found"
-  },
-  {
-   "url": "_20A",
-   "erro": "domínio não autorizado: _20A"
-  },
-  {
-   "url": "_250V.jpg&action=raw",
-   "erro": "domínio não autorizado: _250V.jpg&action=raw"
+   "titulo": null,
+   "data": null,
+   "foto": null,
+   "texto": "== {{int:filedesc}} == {{Information |Description={{en|1=Brazilian 20 A, 250 V socket-outlet with 4.8mm pin apertures to NBR 14136 standard. Photo taken in Campinas, Brazil.}} {{pt|1=Tomada brasileira, no padrão NBR 14136, para corrente de até 20A e tensão de até 250V, com pinos de 4,8mm. Foto tirada em Campinas, SP.}} |Source={{own}} |Author=[[User:Fasouzafreitas|Fasouzafreitas]] |Date=2009-12-23 |Permission= |other_versions= }} == {{int:license-header}} == {{self|cc-by-3.0|GFDL}} [[Category:NBR 14136 sockets]]",
+   "url": "https://commons.wikimedia.org/w/index.php?title=File:Tomada_Brasileira_-_NBR_14136%2C_20A%2C_250V.jpg&action=raw"
   }
  ]
 }
