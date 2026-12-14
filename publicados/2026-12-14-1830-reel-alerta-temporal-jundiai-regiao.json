@@ -15,7 +15,24 @@
   "foto_credito": "Arte: Revista Moderna",
   "licenca_verificada": true,
   "criado_em": "2026-12-14T18:10:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-14T18:01:00-03:00",
-  "aprovado_em": "2026-12-14T17:55:00-03:00"
+  "aprovado_em": "2026-12-14T17:55:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "17918482773288807",
+      "link": "https://www.instagram.com/reel/Dg8XGzpKBPu/",
+      "colaboracao": {}
+    },
+    "facebook": {
+      "id": "29509377688718081",
+      "link": "https://www.facebook.com/reel/29509377688718081"
+    },
+    "site": {
+      "id": 12372,
+      "link": "https://arevistamoderna.com.br/alerta-de-tempestade-do-inmet-segue-ate-terca-em-jundiai-e-regiao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-14T20:56:31.087148+00:00"
 }
