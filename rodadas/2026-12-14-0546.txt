@@ -1,0 +1,6 @@
+Rodada 14/12/2026 05:46 (rotina diária Itupeva)
+ROBÔ: listas itupeva ok (J, TI, T, JJ, LV, G, TE, TV, TLV, TVP, TCL, TJA, G1, SP, PC, PT); P Prefeitura de Itupeva e CB: HTTP 403. materias: ok, exceto Portal da Cidade Cabreúva (403). Fotos: ok (1).
+Prefeitura de Itupeva: WebSearch (festival de música já passou); concurso conferido em Ache Concursos.
+Considerações/descartes: RD Saúde (mutirão foi 10/12, passado); Proerd (05/12, antigo); Óculos do Futuro (21/11, antigo); Cetesb (concurso estadual, só Grande SP; encerra hoje); CEP Digital (Brasil, menos urgente que 5x2); Coral Municipal Jundiaí (nicho); chuva de meteoros Cabreúva (robô 403); notícias policiais/obituários/violência (temas proibidos); Jundiaí 370 anos e Presépio Vivo (já postados).
+Enfileirado: 07:00 IPTU/ISS prazo Itupeva (Tribuna, arte sem foto); 12:30 Concurso Prefeitura de Itupeva 79 vagas (Ache Concursos, arte sem foto); 19:00 Galpão Criativo/Festa da Uva Jundiaí (Prefeitura de Jundiaí, foto oficial, gente e negócios); 22:00 Escala 5x2 STF (Jornal de Jundiaí, Brasil, arte sem foto).
+Observação: só 2 posts de Itupeva (pouco material fresco local); local main estava divergente, usei branch a partir de origin/main.
