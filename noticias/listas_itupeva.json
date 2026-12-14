@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-14T09:42:33.176466+00:00",
+ "gerado_em": "2026-12-14T11:21:19.356326+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-14T07:50:00",
+     "titulo": "Jundiaí 370 anos: memórias de quem acompanhou a transformação da cidade",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-370-anos-memorias-de-quem-acompanhou-a-transformacao-da-cidade/"
+    },
     {
      "data": "2026-12-13T16:18:44",
      "titulo": "Jundiaí celebra 370 anos com gastronomia, cultura, valorização da produção local e entrega histórica",
@@ -199,11 +204,6 @@
      "data": "2026-12-08T14:04:00",
      "titulo": "Jundiaí amplia acesso à vacinação com ação especial no Maxi Shopping neste sábado (12)",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/jundiai-amplia-acesso-a-vacinacao-com-acao-especial-no-maxi-shopping-neste-sabado-12/"
-    },
-    {
-     "data": "2026-12-08T09:44:00",
-     "titulo": "Solar do Barão recebe tradicional Coral nas Janelas entre os dias 8 e 11 de dezembro",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/solar-do-barao-recebe-tradicional-coral-nas-janelas-entre-os-dias-8-e-11-de-dezembro/"
     }
    ]
   },
@@ -416,6 +416,66 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-14T08:16:14",
+     "titulo": "Palmeiras inicia planejamento para negociar jogadores emprestados",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-inicia-planejamento-para-negociar-jogadores-emprestados/"
+    },
+    {
+     "data": "2026-12-14T07:02:58",
+     "titulo": "Santos vive dia decisivo para manter Cuca",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-vive-dia-decisivo-para-manter-cuca/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Timemania se aproxima de 80 sorteios consecutivos sem ganhador e prêmio chega a R$ 36,2 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/timemania-79-sorteios-sem-ganhador/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Bolão de Louveira conquista três prêmios na Mega-Sena com uma única aposta",
+     "url": "https://tribunadejundiai.com.br/loterias/mega-sena-3098-bolao-louveira/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Jundiaí, Louveira e Várzea Paulista somam mais de R$ 12 mil em prêmios na Mega-Sena e na Lotofácil neste domingo",
+     "url": "https://tribunadejundiai.com.br/loterias/loterias-regiao-jundiai-13-12-2026/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Resultados das loterias de domingo (13/12/2026): Lotofácil tem ganhador de R$ 1,5 milhão e Mega-Sena acumula",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-13-12-2026/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Resultado da Loteria Federal 6125: bilhete de Londrina ganha o primeiro prêmio de R$ 500 mil",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-loteria-federal-concurso-6125/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Resultado do Dia de Sorte 1371: prêmio acumula pela quinta vez e ultrapassa R$ 1 milhão",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1371/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Resultado da Timemania 2480: prêmio chega a R$ 36,2 milhões e aposta de Campinas ganha R$ 52 mil",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-timemania-concurso-2480/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Resultado da Quina 7185: prêmio acumula em R$ 15,2 milhões e dois bolões ganham R$ 27 mil cada",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7185/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Resultado da Lotofácil 3853: aposta pela internet ganha sozinha R$ 1,5 milhão",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3853/"
+    },
+    {
+     "data": "2026-12-14T07:00:00",
+     "titulo": "Resultado da Mega-Sena 3098: prêmio acumula pela terceira vez e chega a R$ 16 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-mega-sena-concurso-3098/"
+    },
+    {
      "data": "2026-12-13T15:32:36",
      "titulo": "Jundiaí celebra 370 anos com renovação histórica da frota e 144 ônibus zero-quilômetro em 2026",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-renova-frota-144-onibus-zero-quilometro-2026/"
@@ -554,66 +614,6 @@
      "data": "2026-12-12T18:53:46",
      "titulo": "Palmeiras volta ao Brasil ainda neste sábado",
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-volta-ao-brasil-ainda-neste-sabado/"
-    },
-    {
-     "data": "2026-12-12T18:27:25",
-     "titulo": "Abel Ferreira diz que se sente orgulho e lamenta chances perdidas: “Fizemos tudo, menos o gol”",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/abel-ferreira-diz-que-se-sente-orgulho-e-lamenta-chances-perdidas-fizemos-tudo-menos-o-gol/"
-    },
-    {
-     "data": "2026-12-12T18:03:14",
-     "titulo": "Santos reelege Marcelo Teixeira para seu 8º mandato",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-reelege-marcelo-teixeira-para-seu-8o-mandato/"
-    },
-    {
-     "data": "2026-12-12T17:42:20",
-     "titulo": "Corinthians se mantém como último campeão mundial do Brasil e provoca: “Para poucos”",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-se-mantem-como-ultimo-campeao-mundial-do-brasil-e-provoca-para-poucos/"
-    },
-    {
-     "data": "2026-12-12T17:24:08",
-     "titulo": "Palmeiras deixa a Copa Intercontinental com premiação estimada de R$ 11,5 milhões",
-     "url": "https://tribunadejundiai.com.br/noticias/palmeiras-deixa-a-copa-intercontinental-com-premiacao-estimada-de-r-115-milhoes/"
-    },
-    {
-     "data": "2026-12-12T17:07:18",
-     "titulo": "Corinthians paga R$ 6 milhões ao Toluca para evitar novo transfer ban",
-     "url": "https://tribunadejundiai.com.br/noticias/corinthians-paga-r-6-milhoes-ao-toluca-para-evitar-novo-transfer-ban/"
-    },
-    {
-     "data": "2026-12-12T16:53:23",
-     "titulo": "Palmeiras perde chances e cai nos pênaltis para o Mamelodi no Intercontinental",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-perde-chances-e-cai-nos-penaltis-para-o-mamelodi-no-intercontinental/"
-    },
-    {
-     "data": "2026-12-12T16:45:00",
-     "titulo": "Silvio Santos faria 96 anos: o legado do mestre que criou a TV popular no Brasil",
-     "url": "https://tribunadejundiai.com.br/curiosidades/silvio-santos-faria-96-anos-legado-historia-sbt/"
-    },
-    {
-     "data": "2026-12-12T15:17:03",
-     "titulo": "Pais da EMEB Ivo de Bona aprovam novo modelo de aquisição de uniformes escolares",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/novo-modelo-uniformes-escolares-jundiai/"
-    },
-    {
-     "data": "2026-12-12T14:52:55",
-     "titulo": "São Paulo: Guanaes quer manter Lucas Moura e Artur",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-guanaes-quer-manter-lucas-moura-e-artur/"
-    },
-    {
-     "data": "2026-12-12T13:27:40",
-     "titulo": "Yuri Alberto diz que Corinthians deve 13 meses de direitos de imagem",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/yuri-alberto-diz-que-corinthians-deve-13-meses-de-direitos-de-imagem/"
-    },
-    {
-     "data": "2026-12-12T13:25:36",
-     "titulo": "Pix MEI: governo quer dar até R$ 5 mil para pequenos negócios em 2027",
-     "url": "https://tribunadejundiai.com.br/politica/pix-mei-governo-ate-5-mil-pequenos-negocios-2027/"
-    },
-    {
-     "data": "2026-12-12T12:59:51",
-     "titulo": "Palmeiras está definido para enfrentar o Mamelodi",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-esta-definido-para-enfrentar-o-mamelodi/"
     }
    ]
   },
@@ -635,6 +635,10 @@
     {
      "titulo": "FIM DA 6X1 Dino vota por manter início da escala 5x2 em 16 de dezembro",
      "url": "https://sampi.net.br/jundiai/noticias/3025141/brasil-e-mundo/2026/12/dino-vota-por-manter-inicio-da-escala-5x2-em-16-de-dezembro"
+    },
+    {
+     "titulo": "DESAFIO DE INTERNET Homem esfaqueia 12 vezes jovem desconhecida ao descer de ônibus",
+     "url": "https://sampi.net.br/jundiai/noticias/3025127/brasil-e-mundo/2026/12/homem-esfaqueia-12-vezes-jovem-desconhecida-ao-descer-de-onibus"
     },
     {
      "titulo": "MORTE SUSPEITA Cantora sertaneja morre depois de ficar desacordada em casa",
@@ -685,14 +689,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025054/policia/2026/12/gms-recuperam-bike-de-trabalho-de-estudante-de-educacao-fisica"
     },
     {
-     "titulo": "MARINHA Moraes mantém afastada ex-oficial que fez transição de gênero",
-     "url": "https://sampi.net.br/jundiai/noticias/3025040/brasil-e-mundo/2026/12/moraes-mantem-afastada-exoficial-que-fez-transicao-de-genero"
-    },
-    {
-     "titulo": "MOBILIDADE Obras do TIC alteram Linha 7-Rubi neste domingo (13)",
-     "url": "https://sampi.net.br/jundiai/noticias/3025029/jundiai/2026/12/obras-do-tic-alteram-linha-7rubi-neste-domingo-13"
-    },
-    {
      "titulo": "CUIDADO COM O BEBÊ Gestantes jundiaienses participam de pesquisa da Fapesp",
      "url": "https://sampi.net.br/jundiai/noticias/3025019/jundiai/2026/12/gestantes-jundiaienses-participam-de-pesquisa-da-fapesp"
     },
@@ -701,24 +697,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025010/esporte/2026/12/-palmeiras-e-eliminado-pelo-mamelodi-sundowns-nos-penaltis"
     },
     {
-     "titulo": "AÇÕES EDUCATIVAS Nas férias, ciclistas devem redobrar a atenção nas rodovias",
-     "url": "https://sampi.net.br/jundiai/noticias/3025007/jundiai/2026/12/nas-ferias-ciclistas-devem-redobrar-a-atencao-nas-rodovias"
-    },
-    {
      "titulo": "Homem receberia R$ 50 a cada R$ 400 em drogas vendidas em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3024977/geral/2026/12/homem-receberia-r-50-a-cada-r-400-em-drogas-vendidas-em-jundiai"
     },
     {
      "titulo": "1 SEGURANÇA PÚBLICA Operação Natal Seguro fecha sete adegas irregulares em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3024976/jundiai/2026/12/operacao-natal-seguro-fecha-sete-adegas-irregulares-em-jundiai"
-    },
-    {
-     "titulo": "CARNAVAL 2027 Escolha da Corte do Carnaval 2027 acontece neste sábado (12)",
-     "url": "https://sampi.net.br/jundiai/noticias/3024968/jundiai/2026/12/escolha-da-corte-do-carnaval-2027-acontece-neste-sabado-12"
-    },
-    {
-     "titulo": "SAÚDE PÚBLICA Jundiaí inicia entrega de aparelhos auditivos a 1,5 mil pessoas",
-     "url": "https://sampi.net.br/jundiai/noticias/3024965/jundiai/2026/12/jundiai-inicia-entrega-de-aparelhos-auditivos-a-15-mil-pessoas"
     },
     {
      "titulo": "2 POR CAUSA DE DÍVIDA Homem esquartejado foi morto em uma pensão em Jundiaí",
@@ -787,6 +771,22 @@
     {
      "titulo": "LIBERDADE Soltos e presos novamente geram debate sobre reiteração criminal",
      "url": "https://sampi.net.br/jundiai/noticias/3024817/jundiai/2026/12/soltos-e-presos-novamente-geram-debate-sobre-reiteracao-criminal"
+    },
+    {
+     "titulo": "BMX Racing Andrey Toledo fecha 2026 com pentacampeonato paulista",
+     "url": "https://sampi.net.br/jundiai/noticias/3024816/esporte/2026/12/andrey-toledo-fecha-2026-com-pentacampeonato-paulista"
+    },
+    {
+     "titulo": "AGENDA DEFINIDABrasil estreia contra Nova Zelândia na Copa Feminina de 2027",
+     "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
+    },
+    {
+     "titulo": "REGISTRO CIVIL IBGE Em 2025, Jundiaí tem menor taxa de natalidade da série histórica",
+     "url": "https://sampi.net.br/jundiai/noticias/3024763/jundiai/2026/12/em-2025-jundiai-tem-menor-taxa-de-natalidade-da-serie-historica"
+    },
+    {
+     "titulo": "CULPADOAstro da NFL é suspenso até fim da temporada após agressão",
+     "url": "https://sampi.net.br/jundiai/noticias/3024646/esporte/2026/12/astro-da-nfl-e-suspenso-ate-fim-da-temporada-apos-agressao"
     }
    ]
   },
@@ -1273,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas” Cria da favela, o engenheiro físico Gregory Ferreira quer ser professor universitário e o próximo passo é o pós-doutorado. Ele aguarda o resultado para a USP.",
+     "titulo": "Violência política mundial aumenta em 2026 e afeta 1,4 bi de pessoas Numa lista de 156 países divulgada pela organização nesse domingo (13), Myanmar (antiga Birmânia) substituiu, em 2026, a Palestina como o território com o conflito mais extremo.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/violencia-politica-mundial-aumenta-em-2026-e-afeta-14-bi-de-pessoas"
+    },
+    {
+     "titulo": "Incêndio atinge prédios no centro de São Paulo, próximo à 25 de Março",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-atinge-predio-na-regiao-central-de-sao-paulo"
+    },
+    {
+     "titulo": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas”",
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas"
     },
     {
@@ -1319,14 +1327,6 @@
     {
      "titulo": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas"
-    },
-    {
-     "titulo": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada"
-    },
-    {
-     "titulo": "Dia do Forró: Rio de Janeiro ganha \"mapa\" dos forrozeiros no estado",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/dia-do-forro-rio-de-janeiro-ganha-mapa-dos-forrozeiros-no-estado"
     }
    ]
   },
@@ -2459,6 +2459,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-14T10:28:25",
+     "titulo": "Pesquisador de Sorocaba entra em lista dos cientistas mais influentes do mundo pelo 3º ano seguido",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/pesquisador-de-sorocaba-entra-em-lista-dos-cientistas-mais-influentes-do-mundo-pelo-3o-ano-seguido.ghtml"
+    },
+    {
+     "data": "2026-12-14T10:15:04",
+     "titulo": "Homem suspeito de aplicar 'golpe do amor' em app é reconhecido por mais vítimas após reportagem: 'Mudei minha vida'",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-suspeito-de-aplicar-golpe-do-amor-em-app-e-reconhecido-por-mais-vitimas-apos-reportagem-mudei-minha-vida.ghtml"
+    },
+    {
      "data": "2026-12-13T21:30:10",
      "titulo": "Transporte coletivo de Sorocaba passa a aceitar pagamentos por Pix em ônibus e terminais",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/transporte-coletivo-de-sorocaba-passa-a-aceitar-pagamentos-por-pix-em-onibus-e-terminais.ghtml"
@@ -2647,22 +2657,22 @@
      "data": "2026-12-10T17:56:32",
      "titulo": "Estação afetada por enchente volta a funcionar e abastecimento de água é retomado em Salto",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/retoma-estacao-em-salto.ghtml"
-    },
-    {
-     "data": "2026-12-10T16:28:39",
-     "titulo": "Homem é preso suspeito de tentar roubar caminhão em Itatiba; comparsa fugiu",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/homem-e-preso-suspeito-de-tentar-roubar-caminhao-em-itatiba.ghtml"
-    },
-    {
-     "data": "2026-12-10T15:25:56",
-     "titulo": "Câmara de Sorocaba antecipa eleição da Mesa Diretora; oposição acusa presidência de 'golpe'",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/camara-de-sorocaba-antecipa-eleicao-da-mesa-diretora.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-14T08:13:00",
+     "titulo": "Pedregulho recebe Ônibus SP Por Todas e Carreta da Mamografia com serviços de saúde e proteção às mulheres",
+     "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/"
+    },
+    {
+     "data": "2026-12-14T07:39:26",
+     "titulo": "Corpo de Bombeiros de SP combate incêndio na região da 25 de Março; acompanhe as atualizações",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/corpo-de-bombeiros-de-sp-combate-incendio-na-regiao-da-25-de-marco/"
+    },
     {
      "data": "2026-12-13T22:54:34",
      "titulo": "Maior pista de skate do mundo: Ginásio do Ibirapuera lota para finais da SLS Super Crown",
@@ -2852,16 +2862,6 @@
      "data": "2026-12-11T11:21:10",
      "titulo": "Poupatempo é bicampeão do Prêmio Reclame AQUI",
      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/poupatempo-reclame-aqui/"
-    },
-    {
-     "data": "2026-12-11T11:10:18",
-     "titulo": "Governo de SP entrega 17 obras do FID no interior com investimento de R$ 16,3 milhões",
-     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/sp-entrega-17-obra-fid/"
-    },
-    {
-     "data": "2026-12-11T10:46:15",
-     "titulo": "SP promove mentoria com Amazon MGM Studios e escola britânica NFTS para impulsionar séries paulistas no mercado global",
-     "url": "https://www.agenciasp.sp.gov.br/cultura/sp-promove-mentoria-amazon/"
     }
    ]
   },
@@ -2893,7 +2893,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/acidente-na-rodovia-dom-gabriel-deixa-transito-lento-no-sentido-jacare-1947"
     },
     {
-     "titulo": "6 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
+     "titulo": "5 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-fumaca-morador-do-vilarejo-1032"
     },
     {
@@ -2935,16 +2935,22 @@
     {
      "titulo": "Beleza e bem-estar Verão à vista: Clínica de Estética no Jacaré tem bronzeamento por R$ 135",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/verao-a-vista-bela-viso-estetica-tem-bronzeamento-de-r-150-por-r-135-4334"
-    },
-    {
-     "titulo": "5 PLANTÃO Chuva eleva nível do Ribeirão Cabreúva e provoca transtornos na cidade (Veja vídeo)",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/chuva-eleva-nivel-do-ribeirao-cabreuva-e-provoca-transtornos-na-cidade-veja-video-2424"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-14T08:08:52",
+     "titulo": "Mulher é presa após abandonar quatro cães em ponto de ônibus em Jundiaí",
+     "url": "https://poptvweb.com.br/mulher-e-presa-apos-abandonar-quatro-caes-em-ponto-de-onibus-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T08:01:06",
+     "titulo": "Dupla em moto atira várias vezes contra homem de 28 anos na Vila Marlene, em Jundiaí",
+     "url": "https://poptvweb.com.br/dupla-em-moto-atira-varias-vezes-contra-homem-de-28-anos-na-vila-marlene-em-jundiai/"
+    },
     {
      "data": "2026-12-13T22:22:03",
      "titulo": "Homem agride companheira, quebra móveis e coloca bebê em situação de risco em Jundiaí",
@@ -3134,16 +3140,6 @@
      "data": "2026-12-08T07:35:37",
      "titulo": "Após ser atingido por carro, motociclista luta pela vida, mas não resiste",
      "url": "https://poptvweb.com.br/apos-ser-atingido-por-carro-motociclista-luta-pela-vida-mas-nao-resiste/"
-    },
-    {
-     "data": "2026-12-07T10:33:40",
-     "titulo": "Quadrilha invade empresa, faz vigilante refém e PM prende um dos suspeitos em Jundiaí",
-     "url": "https://poptvweb.com.br/quadrilha-invade-empresa-faz-vigilante-refem-e-pm-prende-um-dos-suspeitos-em-jundiai/"
-    },
-    {
-     "data": "2026-12-06T11:17:51",
-     "titulo": "Casal briga por benefício do governo e confusão termina na delegacia",
-     "url": "https://poptvweb.com.br/casal-briga-por-beneficio-do-governo-e-confusao-termina-na-delegacia/"
     }
    ]
   }
