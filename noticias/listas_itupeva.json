@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-14T11:42:48.854524+00:00",
+ "gerado_em": "2026-12-14T13:42:25.249136+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-14T10:23:00",
+     "titulo": "Cultura mais perto da população: oficinas culturais atendem mais de 800 pessoas em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/cultura-mais-perto-da-populacao-oficinas-culturais-atendem-mais-de-800-pessoas-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T09:00:00",
+     "titulo": "Jundiaí, 370 anos: tradição que orgulha, trabalho que transforma",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-370-anos-tradicao-que-orgulha-trabalho-que-transforma/"
+    },
     {
      "data": "2026-12-14T08:26:00",
      "titulo": "Jundiaí tem startups faturando mais de R$ 4,8 milhões no ano e Incubadora é porta de entrada para o setor",
@@ -194,16 +204,6 @@
      "data": "2026-12-08T17:22:00",
      "titulo": "Festival da Coxinha de Queijo e da Cerveja Artesanal movimenta o Parque da Uva neste fim de semana",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/festival-da-coxinha-de-queijo-e-da-cerveja-artesanal-movimenta-o-parque-da-uva-neste-fim-de-semana/"
-    },
-    {
-     "data": "2026-12-08T16:58:00",
-     "titulo": "Perguntou, a Ju responde! Assistente virtual chega ao WhatsApp e atende 24 horas por dia em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/perguntou-a-ju-responde-assistente-virtual-chega-ao-whatsapp-e-atende-24-horas-por-dia-em-jundiai/"
-    },
-    {
-     "data": "2026-12-08T16:05:00",
-     "titulo": "Maior renovação de frota da história: com a entrega de 74 ônibus neste domingo (13), Jundiaí chega à marca de 144 veículos zero-quilômetro em 2026",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/08/maior-renovacao-de-frota-da-historia-com-a-entrega-de-74-onibus-neste-domingo-13-jundiai-chega-a-marca-de-144-veiculos-zero-quilometro-em-2026/"
     }
    ]
   },
@@ -416,6 +416,36 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-14T10:36:14",
+     "titulo": "Startups de Jundiaí faturam mais de R$ 4,8 milhões por ano; incubadora terá 30 novas vagas",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/startups-de-jundiai-faturamento-incubadora-vagas/"
+    },
+    {
+     "data": "2026-12-14T10:32:52",
+     "titulo": "Palmeiras prepara nova investida por Danilo e aposta em três fatores para contratar volante",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-prepara-nova-investida-por-danilo-e-aposta-em-tres-fatores-para-contratar-volante/"
+    },
+    {
+     "data": "2026-12-14T10:06:21",
+     "titulo": "Polícia Militar prende suspeito de roubo a farmácia em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/roubo-farmacia-jundiai-suspeito-preso/"
+    },
+    {
+     "data": "2026-12-14T09:58:45",
+     "titulo": "São Paulo começa transição para gestão de Portugal gouvêa",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-comeca-transicao-para-gestao-de-portugal-gouvea/"
+    },
+    {
+     "data": "2026-12-14T09:23:40",
+     "titulo": "Jundiaí 370 anos: histórias e memórias de famílias que acompanharam as transformações da cidade",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-370-anos-historias-memorias-moradores/"
+    },
+    {
+     "data": "2026-12-14T08:30:51",
+     "titulo": "Jundiaí terá calor de 32°C, risco de temporal e queda na temperatura; confira a previsão do tempo",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-do-tempo-jundiai-14-de-dezembro/"
+    },
+    {
      "data": "2026-12-14T08:16:14",
      "titulo": "Palmeiras inicia planejamento para negociar jogadores emprestados",
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-inicia-planejamento-para-negociar-jogadores-emprestados/"
@@ -584,36 +614,6 @@
      "data": "2026-12-13T08:57:24",
      "titulo": "Jundiaí 370 anos: histórias de pessoas que vieram de longe e encontraram aqui um lugar para chamar de lar",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/historias-moradores-jundiai-370-anos/"
-    },
-    {
-     "data": "2026-12-13T07:39:54",
-     "titulo": "Libertadores 2027: Restam apenas duas vagas; veja quem está garantido",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/libertadores-2027-restam-apenas-duas-vagas-veja-quem-esta-garantido/"
-    },
-    {
-     "data": "2026-12-13T07:15:07",
-     "titulo": "Mundial: Veja quais brasileiros já ganharam o título e lista de vencedores",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/mundial-veja-quais-brasileiros-ja-ganharam-o-titulo-e-lista-de-vencedores/"
-    },
-    {
-     "data": "2026-12-13T06:54:05",
-     "titulo": "Santos inicia novo mandato de Marcelo Teixeira com dívida bilionária e desafios no futebol",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-inicia-novo-mandato-de-marcelo-teixeira-com-divida-bilionaria-e-desafios-no-futebol/"
-    },
-    {
-     "data": "2026-12-13T06:26:19",
-     "titulo": "Palmeiras tem melhor temporada na história",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-tem-melhor-temporada-na-historia/"
-    },
-    {
-     "data": "2026-12-12T19:20:52",
-     "titulo": "Intercontinental 2026: Veja os detalhes da final",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/intercontinental-2026-veja-os-detalhes-da-final/"
-    },
-    {
-     "data": "2026-12-12T18:53:46",
-     "titulo": "Palmeiras volta ao Brasil ainda neste sábado",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-volta-ao-brasil-ainda-neste-sabado/"
     }
    ]
   },
@@ -629,12 +629,36 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "POLÍCIA MILITAR Uma ligação e uma faca na mão, e ex-marido acaba preso em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3025214/policia/2026/12/uma-ligacao-e-uma-faca-na-mao-e-exmarido-acaba-preso-em-jundiai"
+    },
+    {
+     "titulo": "INOVAÇÃO Startups de Jundiaí faturam mais de R$ 4,8 milhões no ano",
+     "url": "https://sampi.net.br/jundiai/noticias/3025205/jundiai/2026/12/startups-de-jundiai-faturam-mais-de-r-48-milhoes-no-ano"
+    },
+    {
+     "titulo": "MANDADO DE PRISÃO Ladrão procurado pela Justiça é preso pela Força Tática",
+     "url": "https://sampi.net.br/jundiai/noticias/3025203/policia/2026/12/ladrao-procurado-pela-justica-e-preso-pela-forca-tatica"
+    },
+    {
+     "titulo": "DE NOVO Homem volta a ser preso por furto em loja de shopping em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3025185/policia/2026/12/homem-volta-a-ser-preso-por-furto-em-loja-de-shopping-em-jundiai"
+    },
+    {
      "titulo": "RISCO DE DESABAMENTO Incêndio atinge 4 prédios na região da 25 de Março",
      "url": "https://sampi.net.br/jundiai/noticias/3025179/brasil-e-mundo/2026/12/incendio-atinge-4-predios-na-regiao-da-25-de-marco"
     },
     {
+     "titulo": "FORÇA TÁTICA Farmácia é assaltada e suspeito do crime é preso pela PM",
+     "url": "https://sampi.net.br/jundiai/noticias/3025174/policia/2026/12/farmacia-e-assaltada-e-suspeito-do-crime-e-preso-pela-pm"
+    },
+    {
      "titulo": "PRANCHA ENCONTRADA Buscas continuam por socorrista desaparecido no mar; VÍDEO",
      "url": "https://sampi.net.br/jundiai/noticias/3025145/brasil-e-mundo/2026/12/buscas-continuam-por-socorrista-desaparecido-no-mar-video"
+    },
+    {
+     "titulo": "COMANDO DE JANONES 'Imbecil', diz Lula do jornalista que criticou 'exército' online",
+     "url": "https://sampi.net.br/jundiai/noticias/3025142/brasil-e-mundo/2026/12/imbecil-diz-lula-do-jornalista-que-criticou-exercito-online"
     },
     {
      "titulo": "FIM DA 6X1 Dino vota por manter início da escala 5x2 em 16 de dezembro",
@@ -643,6 +667,10 @@
     {
      "titulo": "INVASÃO Em fuga, esposa de músico pula de janela com bebê de 3 meses",
      "url": "https://sampi.net.br/jundiai/noticias/3025130/celebridades/2026/12/em-fuga-esposa-de-musico-pula-de-janela-com-bebe-de-3-meses"
+    },
+    {
+     "titulo": "ANIVERSÁRIO DO NETO Mãe de Marília Mendonça é criticada por festa com sósia da filha",
+     "url": "https://sampi.net.br/jundiai/noticias/3025129/celebridades/2026/12/mae-de-marilia-mendonca-e-criticada-por-festa-com-sosia-da-filha"
     },
     {
      "titulo": "DESAFIO DE INTERNET Homem esfaqueia 12 vezes jovem desconhecida ao descer de ônibus",
@@ -657,24 +685,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025116/brasil-e-mundo/2026/12/brasileiro-deve-trocar-carne-bovina-por-frango-em-2027"
     },
     {
-     "titulo": "SAÚDE Distúrbios do sono a partir dos 50 anos afetam força muscular",
-     "url": "https://sampi.net.br/jundiai/noticias/3025115/jundiai/2026/12/disturbios-do-sono-a-partir-dos-50-anos-afetam-forca-muscular-"
-    },
-    {
      "titulo": "FAMÍLIA ASSUSTADA Vizinho totalmente nu invade quarto de menina de 6 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3025114/brasil-e-mundo/2026/12/vizinho-totalmente-nu-invade-quarto-de-menina-de-6-anos"
     },
     {
-     "titulo": "POLÍTICA DE COALISÃO Lula diz que terá aliança com partidos contrários à sua eleição",
-     "url": "https://sampi.net.br/jundiai/noticias/3025113/brasil-e-mundo/2026/12/lula-diz-que-tera-alianca-com-partidos-contrarios-a-sua-eleicao"
-    },
-    {
      "titulo": "3 MOBILIDADE Jundiaí celebra 370 anos com renovação histórica da frota",
      "url": "https://sampi.net.br/jundiai/noticias/3025112/jundiai/2026/12/jundiai-celebra-370-anos-com-renovacao-historica-da-frota-"
-    },
-    {
-     "titulo": "NATAL ENCANTADO Presépio Vivo volta ao Solar do Barão com peça gratuita",
-     "url": "https://sampi.net.br/jundiai/noticias/3025098/jundiai/2026/12/presepio-vivo-volta-ao-solar-do-barao-com-peca-gratuita"
     },
     {
      "titulo": "CULINÁRIA Fatias Húngaras",
@@ -683,10 +699,6 @@
     {
      "titulo": "2 FINALMENTE PRESO Bandido perigoso, condenado a 40 anos, se escondia na região",
      "url": "https://sampi.net.br/jundiai/noticias/3025071/geral/2026/12/bandido-perigoso-condenado-a-40-anos-se-escondia-na-regiao"
-    },
-    {
-     "titulo": "CUIDADO COM O BEBÊ Gestantes jundiaienses participam de pesquisa da Fapesp",
-     "url": "https://sampi.net.br/jundiai/noticias/3025019/jundiai/2026/12/gestantes-jundiaienses-participam-de-pesquisa-da-fapesp"
     },
     {
      "titulo": "INTERCONTINENTAL Palmeiras é eliminado pelo Mamelodi Sundowns nos pênaltis",
@@ -723,10 +735,6 @@
     {
      "titulo": "FUTEBOLAbel Ferreira diz que Raphael Veiga vai retornar ao Palmeiras",
      "url": "https://sampi.net.br/jundiai/noticias/3024906/esporte/2026/12/abel-ferreira-diz-que-raphael-veiga-vai-retornar-ao-palmeiras"
-    },
-    {
-     "titulo": "FIM DE UMA ERA SBT encerra 'A Praça é Nossa' após 39 anos no ar",
-     "url": "https://sampi.net.br/jundiai/noticias/3024904/celebridades/2026/12/sbt-encerra-a-praca-e-nossa-apos-39-anos-no-ar"
     },
     {
      "titulo": "FUTEBOL FEMININOBrasil escapa de grandes da Europa; Copa fica sem grupo da morte",
@@ -769,10 +777,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024803/esporte/2026/12/brasil-estreia-contra-nova-zelandia-na-copa-feminina-de-2027"
     },
     {
-     "titulo": "REGISTRO CIVIL IBGE Em 2025, Jundiaí tem menor taxa de natalidade da série histórica",
-     "url": "https://sampi.net.br/jundiai/noticias/3024763/jundiai/2026/12/em-2025-jundiai-tem-menor-taxa-de-natalidade-da-serie-historica"
-    },
-    {
      "titulo": "CULPADOAstro da NFL é suspenso até fim da temporada após agressão",
      "url": "https://sampi.net.br/jundiai/noticias/3024646/esporte/2026/12/astro-da-nfl-e-suspenso-ate-fim-da-temporada-apos-agressao"
     },
@@ -783,10 +787,6 @@
     {
      "titulo": "FUTEBOLAndré obtém liminar na Justiça e deve deixar o Corinthians",
      "url": "https://sampi.net.br/jundiai/noticias/3024639/esporte/2026/12/andre-obtem-liminar-na-justica-e-deve-deixar-o-corinthians"
-    },
-    {
-     "titulo": "VIOLÊNCIAPolícia prende dois suspeitos de morte de torcedor do Santos",
-     "url": "https://sampi.net.br/jundiai/noticias/3024638/esporte/2026/12/policia-prende-dois-suspeitos-de-morte-de-torcedor-do-santos"
     }
    ]
   },
@@ -802,13 +802,76 @@
    "fonte": "Prefeitura de Louveira",
    "itens": [
     {
-     "erro": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "Programação - Fim de Ano Especial 2026",
+     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Prefeitura realiza melhorias na Estrada Hugo Picchi",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-melhorias-na-estrada-hugo-picchi"
+    },
+    {
+     "titulo": "Alunos dos 5º anos celebram conquista e se preparam para uma nova fase escolar em Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/alunos-dos-5-anos-celebram-conquista-e-se-preparam-para-uma-nova-fase-escolar-em-louveira"
+    },
+    {
+     "titulo": "Formaturas dos 5º anos marcam o encerramento de uma etapa e o início de novos caminhos na educação de Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/formaturas-dos-5-anos-marcam-o-encerramento-de-uma-etapa-e-o-inicio-de-novos-caminhos-na-educacao-de-louveira"
+    },
+    {
+     "titulo": "Louveira recebe exposição de pintura em tela “Olhares em Arte” neste sábado (12)",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-recebe-exposicao-de-pintura-em-tela-olhares-em-arte-neste-sabado-12"
+    },
+    {
+     "titulo": "Taekwondo de Louveira celebra conquista de 94 alunos em exame de graduação",
+     "url": "https://louveira.sp.gov.br/conteudo/taekwondo-de-louveira-celebra-conquista-de-94-alunos-em-exame-de-graduacao"
+    },
+    {
+     "titulo": "Prefeitura interdita ponte da Vila Pasti para obra de manutenção",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-interdita-ponte-da-vila-pasti-para-obra-de-manutencao"
+    },
+    {
+     "titulo": "Trenzinho de Natal terá programação especial em Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/trenzinho-de-natal-tera-programacao-especial-em-louveira"
     }
    ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
    "itens": [
+    {
+     "data": "2026-12-12T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (12)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-12-dez-26/"
+    },
+    {
+     "data": "2026-12-11T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (11)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-11-dez-26/"
+    },
     {
      "data": "2026-12-10T17:23:07",
      "titulo": "Falecimentos em Jundiaí nesta quinta-feira (10)",
@@ -998,16 +1061,6 @@
      "data": "2026-11-01T18:00:00",
      "titulo": "Falecimentos em Jundiaí neste domingo (1º)",
      "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-1-nov-26/"
-    },
-    {
-     "data": "2026-10-31T18:00:00",
-     "titulo": "Falecimentos em Jundiaí neste sábado (31)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-31-out-26/"
-    },
-    {
-     "data": "2026-10-30T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (30)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-30-out-26/"
     }
    ]
   },
@@ -1220,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20 Politicamente enfraquecido após derrotas nas eleições de meio de mandato, presidente republicano dos EUA tenta promover clima de boa vontade na cúpula.",
+     "titulo": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta Ações movidas pelas Confederações Nacionais do Comércio de Bens, Serviços e Turismo (CNC), da Indústria (CNI) e os sindicatos patronais pedem mais tempo.",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta"
+    },
+    {
+     "titulo": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas"
+    },
+    {
+     "titulo": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco"
+    },
+    {
+     "titulo": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-grande-do-sul-tem-aviso-de-grande-perigo-de-tempestades"
+    },
+    {
+     "titulo": "Trump reúne líderes mundiais no sul da Flórida para cúpula do G20",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-reune-lideres-mundiais-no-sul-da-florida-para-cupula-do-g20"
     },
     {
@@ -1258,22 +1327,6 @@
     {
      "titulo": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo"
-    },
-    {
-     "titulo": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo"
-    },
-    {
-     "titulo": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano"
-    },
-    {
-     "titulo": "Rio: lenda do jornalismo policial, Luarlindo Ernesto morre aos 82 anos",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos"
-    },
-    {
-     "titulo": "Anatel abre inscrições para concurso de fotos e vídeos",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/anatel-abre-inscricoes-para-concurso-de-fotos-e-videos"
     }
    ]
   },
@@ -2201,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-14T12:26:17",
+     "titulo": "Estrelas de Jundiaí: veja famosos da TV e do esporte ligados à cidade",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/estrelas-de-jundiai-veja-famosos-da-tv-e-do-esporte-ligados-a-cidade.ghtml"
+    },
+    {
+     "data": "2026-12-14T11:13:12",
+     "titulo": "Operação contra desvio de dinheiro prende ex-assessora e faz buscas na casa do ex-secretário de Saúde de Rio Preto",
+     "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/operacao-contra-desvio-de-dinheiro-publico-faz-buscas-na-casa-do-ex-secretario-de-saude-de-rio-preto.ghtml"
+    },
+    {
      "data": "2026-12-14T10:28:25",
      "titulo": "Pesquisador de Sorocaba entra em lista dos cientistas mais influentes do mundo pelo 3º ano seguido",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/pesquisador-de-sorocaba-entra-em-lista-dos-cientistas-mais-influentes-do-mundo-pelo-3o-ano-seguido.ghtml"
@@ -2389,22 +2452,32 @@
      "data": "2026-12-10T19:16:49",
      "titulo": "Motorista de van escolar é preso suspeito de estuprar criança de 10 anos em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/motorista-de-van-escolar-e-preso-suspeito-de-estuprar-crianca-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-10T18:03:38",
-     "titulo": "De Black a Pepito e Penélope: relembre animais que deixaram zoo de Sorocaba após decisões judiciais",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/de-black-a-pepito-e-penelope-relembre-animais-que-deixaram-zoo-de-sorocaba-apos-decisoes-judiciais.ghtml"
-    },
-    {
-     "data": "2026-12-10T17:56:32",
-     "titulo": "Estação afetada por enchente volta a funcionar e abastecimento de água é retomado em Salto",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/retoma-estacao-em-salto.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-14T10:18:33",
+     "titulo": "Rotas do Café de São Paulo: Região Vulcânica ganha cinco novos empreendimentos na segunda edição do guia",
+     "url": "https://www.agenciasp.sp.gov.br/turismo/rotas-do-cafe-de-sao-paulo-regiao-vulcanica-ganha-cinco-novos-empreendimentos-na-segunda-edicao-do-guia/"
+    },
+    {
+     "data": "2026-12-14T10:15:00",
+     "titulo": "Sud Mennucci amplia rede de água e esgoto e leva mais qualidade de vida a centenas de famílias",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sud-mennucci-amplia-rede-de-agua-e-esgoto-e-leva-mais-qualidade-de-vida-a-centenas-de-familias/"
+    },
+    {
+     "data": "2026-12-14T09:45:59",
+     "titulo": "Evaní Soares e Maciel Santos, atletas do Time São Paulo, são campeões brasileiros de bocha paralímpica",
+     "url": "https://www.agenciasp.sp.gov.br/esportes/evani-soares-e-maciel-santos-atletas-do-time-sao-paulo-sao-campeoes-brasileiros-de-bocha-paralimpica/"
+    },
+    {
+     "data": "2026-12-14T09:16:00",
+     "titulo": "Parques estaduais de SP terão programação gratuita sobre mudanças climáticas",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/parques-estaduais-de-sp-terao-programacao-gratuita-sobre-mudancas-climaticas/"
+    },
     {
      "data": "2026-12-14T08:32:57",
      "titulo": "Governo de SP entrega condomínio em Tatuí para pessoas idosas em situação de vulnerabilidade social",
@@ -2584,26 +2657,6 @@
      "data": "2026-12-11T14:12:20",
      "titulo": "Carretão da Alegria, Mercado de Natal, presépio vivo, feira gastronômica: regiões de São José do Rio Preto e Barretos comemoram Natal e Ano Novo",
      "url": "https://www.agenciasp.sp.gov.br/turismo/sao-jose-do-rio-preto-barretos-comemoram-natal-e-ano-novo/"
-    },
-    {
-     "data": "2026-12-11T13:04:35",
-     "titulo": "Governo de SP detalha o passo a passo do atendimento às famílias atingidas pelas chuvas",
-     "url": "https://www.agenciasp.sp.gov.br/social/sp-familias-chuvas/"
-    },
-    {
-     "data": "2026-12-11T12:55:57",
-     "titulo": "SP Produz fortalece cadeias produtivas de frutas presentes nas ceias de fim de ano",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/sp-produz-fortalece-ceia/"
-    },
-    {
-     "data": "2026-12-11T12:54:25",
-     "titulo": "Região de Taubaté ganha 736 novos leitos e marca expansão de 43,2% de internações",
-     "url": "https://www.agenciasp.sp.gov.br/saude/regiao-de-taubate-ganha-736-novos-leitos-e-marca-expansao-de-432-de-internacoes/"
-    },
-    {
-     "data": "2026-12-11T11:42:24",
-     "titulo": "Polícia de SP reforça ações contra roubos de celulares, joias e veículos na capital em dezembro",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/garra-acoes-contra-roubos/"
     }
    ]
   },
@@ -2619,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "NO CÉU Céu de Cabreúva poderá ser palco de uma das maiores chuvas de meteoros do ano",
+     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despediu-de-valeria-aparecida-do-prado-lossani-dias-4007"
+    },
+    {
+     "titulo": "NO CÉU Céu de Cabreúva poderá ser palco de uma das maiores chuvas de meteoros do ano Fenômeno conhecido como Geminídeas terá sua melhor noite de observação entre os dias 13 e 14 de...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/ceu-de-cabreuva-podera-ser-palco-de-uma-das-maiores-chuvas-de-meteoros-do-ano-2447"
     },
     {
@@ -2627,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-comunidade-de-cabreuva-ao-sacerdocio-edson-junior-sera-ordenado-padre-nesta-sexta-4255"
     },
     {
-     "titulo": "LUTO Cabreúva se despede de Levi dos Santos Filha Bruna relembra o amor do pai pela família, a dedicação ao trabalho e a solidariedade com...",
+     "titulo": "6 LUTO Cabreúva se despede de Levi dos Santos",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-levi-dos-santos-0353-1"
     },
     {
@@ -2673,10 +2730,6 @@
     {
      "titulo": "CAPTURADO Condenado por estupro é localizado e preso pela Força Tática em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/condenado-por-estupro-e-localizado-e-preso-pela-forca-tatica-em-cabreuva-4637"
-    },
-    {
-     "titulo": "Beleza e bem-estar Verão à vista: Clínica de Estética no Jacaré tem bronzeamento por R$ 135",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/verao-a-vista-bela-viso-estetica-tem-bronzeamento-de-r-150-por-r-135-4334"
     }
    ]
   },
