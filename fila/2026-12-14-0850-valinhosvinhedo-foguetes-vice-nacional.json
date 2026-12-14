@@ -16,5 +16,7 @@
   "criado_em": "2026-12-14T08:40:00-03:00",
   "status": "aprovado",
   "horario": "2026-12-14T08:50:00-03:00",
-  "aprovado_em": "2026-12-14T08:44:00-03:00"
+  "aprovado_em": "2026-12-14T08:44:00-03:00",
+  "resultado": {},
+  "tentativas": 1
 }
