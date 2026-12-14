@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-14T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Prefeitura de Itupeva abre concurso com 79 vagas e salários de até R$ 13,2 mil",
     "texto": "A Prefeitura de Itupeva abriu concurso público com 79 vagas imediatas, mais cadastro de reserva, distribuídas em dois editais: 72 vagas no Edital 04/2026 e 7 no Edital 05/2026. A banca organizadora é o Instituto de Desenvolvimento e Capacitação (IDCAP).\n\nOs salários vão de R$ 2.693,36, para cargos como agente de infraestrutura e ajudante geral, até R$ 13.289,01, para advogado do CREAS. As vagas abrangem níveis fundamental, médio, técnico e superior. O Edital 05 inclui condutor de veículos de urgência, motorista de veículos leves e pesados e operador de empilhadeira.\n\nAs inscrições seguem até 27 de dezembro, somente pela internet, no portal do IDCAP (idcap.org.br). A taxa é de R$ 70 para os níveis fundamental e médio, R$ 90 para o superior e R$ 100 para o superior em áreas médicas. O pagamento pode ser feito até 28 de dezembro.\n\nA prova objetiva está marcada para 7 de março de 2027, em Itupeva. Os cargos de condutor, motorista e operador terão ainda prova prática, em 17 e 18 de abril de 2027. O resultado final está previsto para 25 de maio de 2027. Os editais completos devem ser conferidos antes da inscrição.\n\nFonte: Ache Concursos | Texto de Revista Moderna",
     "imagem": "2026-12-14-1230-concurso-prefeitura-itupeva-79-vagas-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18121647221006211",
+      "link": "https://www.instagram.com/p/Dg7wzDIJXyX/"
+    },
+    "facebook": {
+      "id": "464166133630381_1716549079837497"
+    },
+    "site": {
+      "id": 12357,
+      "link": "https://arevistamoderna.com.br/prefeitura-de-itupeva-abre-concurso-com-79-vagas-e-salarios-de-ate-r-132-mil/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-14T15:21:12.504043+00:00"
 }
