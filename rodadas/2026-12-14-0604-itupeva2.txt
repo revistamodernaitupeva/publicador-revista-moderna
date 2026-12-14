@@ -1,0 +1,33 @@
+Rodada itupeva2 (@revistamodernaitupeva) - 14/12/2026, inicio 06:04 BRT (rotina diaria, aprovacao automatica)
+
+Preparacao: clone local estava com o branch main divergente de origin/main (commits antigos nao enviados); renomeado para main-local-antigo e trabalho feito sobre origin/main. Nada foi enviado do branch antigo.
+config.json > contas > revistamodernaitupeva: instagram_id 17841402372000934 ok; plataformas = instagram, facebook, site (usado exatamente isso).
+
+FONTES (workflow Buscar noticias, grupo itupeva, listas 09:05 UTC):
+ok: J, TI, T, JJ, LV, G, TE, TV, TLV, TVP, TCL, TJA, G1, SP, PC, PT, TL, J2
+erro/403: P (Prefeitura de Itupeva), CB (Cabreuva) -> WebSearch/WebFetch
+Materias (robo): ok para Jundiai, Tribuna, Louveira (1 timeout SSL), Agencia SP, Portal da Cidade; 403 para itupeva.sp.gov.br.
+WebSearch/WebFetch: itupeva.sp.gov.br/noticias (lista em cache de 13/12), Diario de Itupeva, ianoticias, Tribuna de Itupeva (sem datas), novodia (desatualizado), jr.jor.br (erro).
+
+CONSIDERADAS E DESCARTADAS:
+- Hopi Hari + Fundo Social Jundiai (troca de ingresso por fralda): ja publicado pela @arevistamoderna em 11/12 (evitar duplicar no site).
+- Concurso Prefeitura de Itupeva: @arevistamoderna tem na fila hoje 12:30; alem disso o Edital 04/2026 (72 vagas) esta suspenso pelo TCE-SP (ver aviso ao dono).
+- RD Saude 30 vagas Itupeva: mutirao foi em 10/12 (vencido).
+- Itupeva top 10 IPS / 10 onibus: materias de maio/2026 e dez/2025.
+- Comissao do Hospital Municipal (comida): tema de disputa politica (vereador rebate).
+- Edson Junior ordenado padre (Cabreuva, 11/12): ordenacao ja ocorreu na sexta, sem foto utilizavel.
+- Geminidas (Cabreuva): pico foi na madrugada de hoje, post ficaria velho.
+- Juracy Leopardi / Centro de Jundiai 370 anos: itupeva2 publicou serie "Jundiai 370 anos" ontem.
+- Pop TV / g1 / JJ: maioria policial, acidentes ou politica.
+- Louveira formaturas 5o ano: menores identificaveis em fotos e foco em autoridades.
+
+FOTOS: it2-cetesb (Agencia SP), it2-geisy (Agencia SP). it2-natal-itupeva (Tribuna) baixada e NAO usada: imagem ilustrativa feita com IA e "reproducao proibida". Futsal: foto so de rede social -> arte sem foto. Natal: arte sem foto. Fotos it2 removidas de fotos/.
+
+FILA (instagram + facebook + site, colaborador @arevistamoderna padrao):
+07:30 Cetesb: concurso com 107 vagas encerra inscricoes hoje 23h59 (Agencia SP) - Brasil/estado
+13:00 Itupevense campea paulista Sub-14 de futsal estreia hoje no Mundial Sesc Menores, Foz do Iguacu (Diario de Itupeva) - gente e conquistas / Itupeva
+19:30 Natal Encantado de Itupeva entra na ultima semana (Tribuna de Jundiai, info Prefeitura) - Itupeva
+22:30 Geisy, de Indaiatuba: 31 medalhas em 38 olimpiadas e vaga na Unicamp sem vestibular (Agencia SP) - gente e conquistas / regiao
+Simulacao: todos aceitos (instagram, facebook, site).
+
+Ontem (13/12): todos os posts itupeva2 publicados com links de Instagram, Facebook e site; nada em atrasados/.
