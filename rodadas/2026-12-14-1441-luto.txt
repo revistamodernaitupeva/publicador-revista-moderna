@@ -1,0 +1,7 @@
+Rodada luto 2026-12-14 14:41 (America/Sao_Paulo)
+Fontes: robo listas itupeva ok (gerado 14:43); WebSearch standard: Velorio Municipal Jundiai hoje, nota de pesar Prefeitura de Itupeva, nota de pesar Cabreuva/Louveira, falecimento Itupeva (so resultados antigos).
+Notas de falecimento ja existentes hoje (fila/publicados/atrasados): 0. Limite 3/dia: nao atingido. Rascunho de Valeria (Cabreuva) segue aguardando "postar" do dono.
+Achados novos: nenhum. Ultima lista Tribuna/Velorio disponivel: 12 dez (antiga, ja tratada). Sem lista de 13/14 dez.
+Descartados: acidentes/atropelamentos sem comunicado oficial; cantora sertaneja (fora da regiao); Valeria, Fumaca e Levi (ja tratados).
+Enfileirado: nada. Rascunhado: nada.
+Obs.: clone local estava em HEAD destacado e main local divergente; main foi realinhada a origin/main (backup local em branch backup-main-local).
