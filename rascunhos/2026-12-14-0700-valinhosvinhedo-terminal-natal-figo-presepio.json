@@ -14,10 +14,7 @@
   "foto_credito": "Grupo Expresso News/Divulgação",
   "licenca_verificada": false,
   "criado_em": "2026-12-14T06:02:04-03:00",
-  "horario": "2026-12-14T07:00:00-03:00",
-  "status": "aprovado",
-  "aprovado_em": "2026-12-14T06:02:04-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
-  "resultado": {},
-  "tentativas": 1
+  "status": "rascunho",
+  "horario_sugerido": "2026-12-14T07:00:00-03:00",
+  "observacao": "retirado da fila em 14/12: Instagram da conta com acao bloqueada pela Meta (erro 2207051)"
 }
