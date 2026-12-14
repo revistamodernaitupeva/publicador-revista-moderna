@@ -19,7 +19,7 @@
     "erisnete_santos_"
   ],
   "horario": "2026-12-14T11:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar)",
   "site": {
     "titulo": "Erisnete Santos deixou o Maranhão rumo a São Paulo e hoje, aos 28 anos, vive em Itupeva com as duas filhas",
@@ -29,5 +29,23 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18136477846828461",
+      "link": "https://www.instagram.com/p/Dg7p9evjflk/",
+      "colaboracao": {
+        "erisnete_santos_": "convite enviado (aceitar no app)"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1716486479843757"
+    },
+    "site": {
+      "id": 12346,
+      "link": "https://arevistamoderna.com.br/erisnete-santos-deixou-o-maranhao-rumo-a-sao-paulo-e-hoje-aos-28-anos-vive-em-itupeva-com-as-duas-filhas/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-14T14:21:39.030539+00:00"
 }
