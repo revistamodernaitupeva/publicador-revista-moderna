@@ -13,7 +13,7 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": true,
   "horario": "2026-12-14T08:45:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo dono (postar)",
   "site": {
     "titulo": "Jundiaí 370 anos: famílias da Vila Alvorada e da Região Oeste contam memórias de quem viu a cidade mudar",
@@ -23,5 +23,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18591318367075297",
+      "link": "https://www.instagram.com/p/Dg7W__YjyiT/"
+    },
+    "facebook": {
+      "id": "464166133630381_1716329296526142"
+    },
+    "site": {
+      "id": 12337,
+      "link": "https://arevistamoderna.com.br/jundiai-370-anos-familias-da-vila-alvorada-e-da-regiao-oeste-contam-memorias-de-quem-viu-a-cidade-mudar/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-14T11:35:44.038656+00:00"
 }
