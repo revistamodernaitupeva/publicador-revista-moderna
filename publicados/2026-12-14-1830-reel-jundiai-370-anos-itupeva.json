@@ -15,7 +15,24 @@
   "foto_credito": "Arte: Revista Moderna",
   "licenca_verificada": true,
   "criado_em": "2026-12-14T18:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-14T20:00:00-03:00",
-  "aprovado_em": "2026-12-14T18:12:00-03:00"
+  "aprovado_em": "2026-12-14T18:12:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18101124512691140",
+      "link": "https://www.instagram.com/reel/Dg8kQWkNtcZ/",
+      "colaboracao": {}
+    },
+    "facebook": {
+      "id": "1138366288814008",
+      "link": "https://www.facebook.com/reel/1138366288814008"
+    },
+    "site": {
+      "id": 12382,
+      "link": "https://arevistamoderna.com.br/jundiai-completa-370-anos-relembre-quando-itupeva-fazia-parte-da-cidade/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-14T22:51:18.128601+00:00"
 }
