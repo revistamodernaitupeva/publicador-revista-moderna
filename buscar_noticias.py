@@ -108,6 +108,8 @@ FONTES = {
     "PH": {"grupo": "valinhosvinhedo", "nome": "Prefeitura de Vinhedo", "tipo": "html", "base": "https://www.vinhedo.sp.gov.br",
            "home": "https://www.vinhedo.sp.gov.br/portal/noticias", "padrao": r"/portal/noticias/0/3/\d+/[a-z0-9-]+",
            "ordem": r"/0/3/(\d+)/"},
+    "TV": {"grupo": "valinhosvinhedo", "nome": "Jornal Terceira Visão", "tipo": "wp", "base": "https://jtv.com.br",
+           "home": "https://jtv.com.br/", "padrao": "generico"},
     "EX": {"grupo": "valinhosvinhedo", "nome": "Grupo Expresso News", "tipo": "html", "base": "https://grupoexpressonews.com.br",
            "home": "https://grupoexpressonews.com.br/", "padrao": r"Publicacao\.aspx\?id=\d+$",
            "ordem": r"id=(\d+)"},
