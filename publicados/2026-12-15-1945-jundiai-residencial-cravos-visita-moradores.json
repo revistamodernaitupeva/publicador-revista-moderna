@@ -13,7 +13,7 @@
   "foto_credito": "Fotógrafos PMJ/Prefeitura de Jundiaí",
   "licenca_verificada": true,
   "horario": "2026-12-15T19:45:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar)",
   "site": {
     "titulo": "Futuros moradores visitam as obras do Residencial Cravos, em Jundiaí, com entrega prevista para julho de 2027",
@@ -23,5 +23,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17904670110681818",
+      "link": "https://www.instagram.com/p/Dg_HWsWlzHQ/"
+    },
+    "facebook": {
+      "id": "464166133630381_1718040786354993"
+    },
+    "site": {
+      "id": 12440,
+      "link": "https://arevistamoderna.com.br/futuros-moradores-visitam-as-obras-do-residencial-cravos-em-jundiai-com-entrega-prevista-para-julho-de-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-15T22:36:04.946828+00:00"
 }
