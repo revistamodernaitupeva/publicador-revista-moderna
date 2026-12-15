@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-15T17:42:36.031385+00:00",
+ "gerado_em": "2026-12-15T19:42:28.757622+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-15T16:36:48",
+     "titulo": "Mundo das Crianças celebra seis anos com avanço das obras do maior jardim sensorial da América Latina",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/mundo-das-criancas-celebra-seis-anos-com-avanco-das-obras-do-maior-jardim-sensorial-da-america-latina/"
+    },
     {
      "data": "2026-12-15T12:24:00",
      "titulo": "Mais de 400 histórias de vida transformadas pela Educação de Jovens e Adultos em Jundiaí",
@@ -199,11 +204,6 @@
      "data": "2026-12-09T12:17:00",
      "titulo": "Galpão Criativo fortalece pequenos negócios com preparação para a Festa da Uva 2027",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/galpao-criativo-fortalece-pequenos-negocios-com-preparacao-para-a-festa-da-uva-2027/"
-    },
-    {
-     "data": "2026-12-09T12:00:00",
-     "titulo": "Lembrete por WhatsApp reduz faltas e registra presença em 85% das consultas no NIS",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/lembrete-por-whatsapp-reduz-faltas-e-registra-presenca-em-85-das-consultas-no-nis/"
     }
    ]
   },
@@ -629,16 +629,28 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "FUNDO SOCIAL Meu Bebê inova com bolsa de maternidade e entrega quase 300 kits",
+     "url": "https://sampi.net.br/jundiai/noticias/3025544/regiao/2026/12/meu-bebe-inova-com-bolsa-de-maternidade-e-entrega-quase-300-kits-"
+    },
+    {
+     "titulo": "VEJA OS DADOS SP tem queda de 13,36% nos roubos e furtos de celular",
+     "url": "https://sampi.net.br/jundiai/noticias/3025542/regiao/2026/12/sp-tem-queda-de-1336-nos-roubos-e-furtos-de-celular"
+    },
+    {
+     "titulo": "ENCONTRO DE LÍDERES Lula permanece sentado e ignora chegada de Trump no G20",
+     "url": "https://sampi.net.br/jundiai/noticias/3025541/brasil-e-mundo/2026/12/lula-permanece-sentado-e-ignora-chegada-de-trump-no-g20"
+    },
+    {
+     "titulo": "DIG Adolescente é apreendido por suspeita de roubo de motocicleta",
+     "url": "https://sampi.net.br/jundiai/noticias/3025540/policia/2026/12/adolescente-e-apreendido-por-suspeita-de-roubo-de-motocicleta-"
+    },
+    {
      "titulo": "MUDANÇA NA GESTÃO Governo estadual faz intervenção em linhas concedidas de trem",
      "url": "https://sampi.net.br/jundiai/noticias/3025516/jundiai/2026/12/governo-estadual-faz-intervencao-em-linhas-concedidas-de-trem"
     },
     {
      "titulo": "GOVERNO DE SP Caravanas 3D somam R$47,6 bilhões no estado",
      "url": "https://sampi.net.br/jundiai/noticias/3025512/brasil-e-mundo/2026/12/caravanas-3d-somam-r476-bilhoes-no-estado"
-    },
-    {
-     "titulo": "FLAGRANTE Casal troca agressões durante dois dias e o homem acaba preso",
-     "url": "https://sampi.net.br/jundiai/noticias/3025509/policia/2026/12/casal-troca-agressoes-durante-dois-dias-e-o-homem-acaba-preso"
     },
     {
      "titulo": "FORMATURA EJA transforma mais de 400 histórias de vida em Jundiaí",
@@ -651,10 +663,6 @@
     {
      "titulo": "VOCÊ LEMBRA? Mistério de Natal dos envelopes na Vila Ana completa 48 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3025479/jundiai/2026/12/misterio-de-natal-dos-envelopes-na-vila-ana-completa-48-anos"
-    },
-    {
-     "titulo": "FOI PRESO Segurança de condomínio chama a PM após suspeitar de prestador",
-     "url": "https://sampi.net.br/jundiai/noticias/3025478/policia/2026/12/seguranca-de-condominio-chama-a-pm-apos-suspeitar-de-prestador"
     },
     {
      "titulo": "FISCALIZAÇÃO Cajamar lacra pet shop após denúncias e suspeita de parvovirose",
@@ -677,8 +685,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025449/jundiai/2026/12/chuva-chegou-para-ficar-proximos-dias-terao-mais-agua-na-regiao"
     },
     {
-     "titulo": "ENGASGADO Grão de milho no pulmão leva Arthur a cruzar o BR para se tratar",
-     "url": "https://sampi.net.br/jundiai/noticias/3025446/brasil-e-mundo/2026/12/grao-de-milho-no-pulmao-leva-arthur-a-cruzar-o-br-para-se-tratar"
+     "titulo": "CHINESA NO BRASIL Lista da Vergonha, gritos e mandarim: denúncias abalam empresa",
+     "url": "https://sampi.net.br/jundiai/noticias/3025447/brasil-e-mundo/2026/12/lista-da-vergonha-gritos-e-mandarim-denuncias-abalam-empresa"
     },
     {
      "titulo": "'O PODEROSO CHEFÃO' Cidade italiana multa turistas por selfies em túmulos de mafiosos",
@@ -721,24 +729,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025364/opinioes/2026/12/presente-do-coracao"
     },
     {
-     "titulo": "EM JUNDIAÍ Cursinho pré-vestibular abre 80 vagas gratuitas",
-     "url": "https://sampi.net.br/jundiai/noticias/3025338/jundiai/2026/12/cursinho-prevestibular-abre-80-vagas-gratuitas-"
-    },
-    {
-     "titulo": "SISTEMA PRISIONAL Polícia Penal inaugura padaria instalada em CDP de Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3025329/jundiai/2026/12/policia-penal-inaugura-padaria-instalada-em-cdp-de-jundiai"
-    },
-    {
      "titulo": "INADIMPLÊNCIA Dívidas em Jundiaí chegam a R$ 1,5 bilhão e pressionam orçamento",
      "url": "https://sampi.net.br/jundiai/noticias/3025320/jundiai/2026/12/dividas-em-jundiai-chegam-a-r-15-bilhao-e-pressionam-orcamento"
     },
     {
-     "titulo": "MATOU E FUGIU Homem de 34 anos mata a própria irmã, de 18, em padaria",
-     "url": "https://sampi.net.br/jundiai/noticias/3025314/brasil-e-mundo/2026/12/homem-de-34-anos-mata-a-propria-irma-de-18-em-padaria"
-    },
-    {
      "titulo": "CÚPULA DO G20 Guerra e tarifaço barram crescimento, diz Lula sem citar Trump",
      "url": "https://sampi.net.br/jundiai/noticias/3025312/brasil-e-mundo/2026/12/guerra-e-tarifaco-barram-crescimento-diz-lula-sem-citar-trump"
+    },
+    {
+     "titulo": "MUNDO Explosão em mina mata 2 trabalhadores e prende 58 em subsolo",
+     "url": "https://sampi.net.br/jundiai/noticias/3025307/brasil-e-mundo/2026/12/explosao-em-mina-mata-2--trabalhadores-e-prende-58-em-subsolo"
     },
     {
      "titulo": "RMJ NO MMA Breno Soares brilha no 2º Encontro de MMA de Várzea Paulista",
@@ -1277,7 +1277,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Site da Latam fica instável; empresa diz que voos seguem normais Empresa pede aos passageiros com voos programados para esta terça-feira, que cheguem ao aeroporto com antecedência.",
+     "titulo": "Brasil, México e Canadá anunciam cooperação e aumento do comércio Os três países vão trabalhar juntos em áreas como minerais críticos, segurança alimentar, enfrentamento da mudança do clima, combate ao crime organizado transnacional e defesa da democracia.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio"
+    },
+    {
+     "titulo": "Fachin passa mal após sessão do CNJ e é levado a hospital em Brasília",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/fachin-passa-mal-apos-sessao-do-cnj-e-e-levado-hospital-em-brasilia"
+    },
+    {
+     "titulo": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas"
+    },
+    {
+     "titulo": "Fundo Amazônia destina R$ 96 milhões para projetos sustentáveis",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis"
+    },
+    {
+     "titulo": "Governo quer “industrializar” obras do Minha Casa, Minha Vida",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-quer-industrializar-obras-do-minha-casa-minha-vida"
+    },
+    {
+     "titulo": "Site da Latam fica instável; empresa diz que voos seguem normais",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/latam-pede-que-passageiros-cheguem-mais-cedo-apos-falha-em-site-e-app"
     },
     {
@@ -1305,32 +1325,12 @@
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal"
     },
     {
-     "titulo": "Mudanças do Clima: Casa Civil estuda auxilio para agricultura familiar",
+     "titulo": "Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
     },
     {
      "titulo": "Resultado individual de exame para docentes será publicado nesta terça",
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/resultado-individual-de-exame-para-docentes-sera-publicado-nesta-terca"
-    },
-    {
-     "titulo": "Inep reaplica Enem a partir de hoje para quem perdeu provas regulares",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-reaplica-enem-partir-de-hoje-para-quem-perdeu-provas-regulares"
-    },
-    {
-     "titulo": "Índia e EUA fecham acordo comercial com meta de US$500 bi até 2030",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/india-e-eua-fecham-acordo-comercial-com-meta-de-us500-bi-ate-2030"
-    },
-    {
-     "titulo": "Estudo vê impactos do El Niño em sistemas elétricos da América Latina",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina"
-    },
-    {
-     "titulo": "Ibaneis Rocha é alvo de nova fase da Operação Compliance Zero",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero"
-    },
-    {
-     "titulo": "Aviões colidem no solo em aeroporto de Nova York",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-15T19:25:46",
+     "titulo": "Polícia Federal investiga fraude em passaportes e esquema de tráfico humano em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/pf-investiga-fraude-em-passaportes-e-esquema-de-trafico-humano-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-15T17:11:38",
      "titulo": "Polícia Civil investiga se morte de mulher trans encontrada esquartejada em malas tem relação com exploração sexual",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/policia-civil-investiga-se-morte-de-mulher-trans-encontrada-esquartejada-em-malas-tem-relacao-com-exploracao-sexual.ghtml"
@@ -2451,17 +2456,112 @@
      "data": "2026-12-11T22:19:42",
      "titulo": "Homem armado rouba moto em avenida, foge e é atropelado por micro-ônibus ao tentar 2º crime",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/homem-armado-rouba-moto-em-avenida-foge-e-e-atropelado-por-micro-onibus-ao-tentar-2o-crime.ghtml"
-    },
-    {
-     "data": "2026-12-11T21:28:42",
-     "titulo": "Quadrilha disfarçada de técnicos de telefonia troca tiros com a PM durante furto de cabos em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/quadrilha-disfarcada-de-tecnicos-de-telefonia-troca-tiros-com-a-pm-durante-furto-de-cabos-em-jundiai.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-15T15:48:42",
+     "titulo": "Poupatempo chega à final do Prêmio iBest 2026 pelo voto popular e pela Academia",
+     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/poupatempo-chega-a-final-do-premio-ibest-2026-pelo-voto-popular-e-pela-academia/"
+    },
+    {
+     "data": "2026-12-15T15:23:19",
+     "titulo": "Governo de SP paga R$ 171,5 milhões em bônus para 60,6 mil profissionais na RMSP e Capital",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/governo-de-sp-paga-r-1715-milhoes-em-bonus-para-606-mil-profissionais-na-rmsp-e-capital/"
+    },
+    {
+     "data": "2026-12-15T15:23:18",
+     "titulo": "70 autoridades civis e militares recebem mais alta honraria da PM",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/70-autoridades-civis-e-militares-recebem-mais-alta-honraria-da-pm/"
+    },
+    {
+     "data": "2026-12-15T15:22:14",
+     "titulo": "Do talento à profissão: CULTSP PRO registra mais de 18 mil alunos em dois anos de atuação",
+     "url": "https://www.agenciasp.sp.gov.br/cultura/do-talento-a-profissao-cultsp-pro-registra-mais-de-18-mil-alunos-em-dois-anos-de-atuacao/"
+    },
+    {
+     "data": "2026-12-15T15:19:28",
+     "titulo": "SP dobra volume anual de cirurgias eletivas e soma 4,9 milhões na gestão, com média de 3,8 mil procedimentos por dia",
+     "url": "https://www.agenciasp.sp.gov.br/saude/governo-de-sp-amplia-oferta-de-cirurgias-eletivas-no-sus-e-reduz-espera-media-em-52/"
+    },
+    {
+     "data": "2026-12-15T15:13:17",
+     "titulo": "Educação de SP paga R$ 12,7 milhões em bônus para 3.638 profissionais na região Central",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-127-milhoes-em-bonus-para-3-638-profissionais-na-regiao-central/"
+    },
+    {
+     "data": "2026-12-15T15:12:10",
+     "titulo": "Educação de SP paga R$ 56,7 milhões em bônus para 18,1 mil profissionais na região de Campinas",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/regiao-de-campinas-educacao-de-sp-paga-r-567-milhoes-em-bonus-para-181-mil-profissionais/"
+    },
+    {
+     "data": "2026-12-15T15:09:01",
+     "titulo": "Educação de SP paga R$ 10,5 milhões em bônus para 3.756 profissionais na região de Bauru",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-105-milhoes-em-bonus-para-3-756-profissionais-na-regiao-de-bauru/"
+    },
+    {
+     "data": "2026-12-15T15:06:43",
+     "titulo": "Educação de SP paga R$ 7 milhões em bônus para 2.153 profissionais na região de Franca",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-7-milhoes-em-bonus-para-2-153-profissionais-na-regiao-de-franca/"
+    },
+    {
+     "data": "2026-12-15T15:04:42",
+     "titulo": "Governo de SP paga R$ 7,9 milhões em bônus para 2.875 profissionais da educação da região de Presidente Prudente",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/governo-de-sp-paga-r-79-milhoes-em-bonus-para-2-875-profissionais-da-educacao-da-regiao-de-presidente-prudente/"
+    },
+    {
+     "data": "2026-12-15T15:02:31",
+     "titulo": "Educação de SP paga R$ 7,4 milhões em bônus para 2.577 profissionais na região de Marília",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-74-milhoes-em-bonus-para-2-577-profissionais-na-regiao-de-marilia/"
+    },
+    {
+     "data": "2026-12-15T15:02:24",
+     "titulo": "Educação de SP paga R$ 1,8 milhão em bônus para 717 profissionais na região de Barretos",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-18-milhao-em-bonus-para-717-profissionais-na-regiao-de-barretos/"
+    },
+    {
+     "data": "2026-12-15T15:00:51",
+     "titulo": "Governo de SP paga R$ 12,5 milhões em bônus para 4.171 profissionais da educação da região de Ribeirão Preto",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/governo-de-sp-paga-r-125-milhoes-em-bonus-para-4-171-profissionais-da-educacao-da-regiao-de-ribeirao-preto/"
+    },
+    {
+     "data": "2026-12-15T14:58:31",
+     "titulo": "Governo de SP paga R$ 16,4 milhões em bônus para 5.025 profissionais da educação na região de São José do Rio Preto",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/governo-de-sp-paga-r-164-milhoes-em-bonus-para-5-025-profissionais-da-educacao-na-regiao-de-sao-jose-do-rio-preto/"
+    },
+    {
+     "data": "2026-12-15T14:55:46",
+     "titulo": "Governo de SP paga R$ 21,3 milhões em bônus para 8.563 profissionais da educação na região de Sorocaba",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/governo-de-sp-paga-r-213-milhoes-em-bonus-para-8-563-profissionais-da-educacao-na-regiao-de-sorocaba/"
+    },
+    {
+     "data": "2026-12-15T14:55:34",
+     "titulo": "Educação de SP paga R$ 14,9 milhões em bônus para 5.825 profissionais no Vale do Paraíba",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-149-milhoes-em-bonus-para-5-825-profissionais-no-vale-do-paraiba/"
+    },
+    {
+     "data": "2026-12-15T14:52:52",
+     "titulo": "Educação de SP paga R$ 5,9 milhões em bônus para 2.750 profissionais na Baixada Santista",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/baixada-santista-educacao-de-sp-paga-r-59-milhoes-em-bonus-para-2-750-profissionais/"
+    },
+    {
+     "data": "2026-12-15T14:50:44",
+     "titulo": "Educação de SP paga R$ 5,9 milhões em bônus para 1.897 profissionais na região de Araçatuba",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-59-milhoes-em-bonus-para-1-897-profissionais-na-regiao-de-aracatuba/"
+    },
+    {
+     "data": "2026-12-15T14:46:35",
+     "titulo": "Educação de SP paga R$ 10,6 milhões em bônus para 4.655 profissionais no Alto Tietê",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-106-milhoes-em-bonus-para-4-655-profissionais-no-alto-tiete/"
+    },
+    {
+     "data": "2026-12-15T14:46:23",
+     "titulo": "Governo de SP paga R$ 2,3 milhões em bônus para 1.184 profissionais no Vale do Ribeira",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-23-milhoes-em-bonus-para-1-184-profissionais-no-vale-do-ribeira/"
+    },
     {
      "data": "2026-12-15T14:42:35",
      "titulo": "Educação de SP paga R$ 23,1 milhões em bônus para 7.952 profissionais no ABC",
@@ -2561,106 +2661,6 @@
      "data": "2026-12-14T18:41:25",
      "titulo": "Governo de SP investe R$ 738,3 mil na implantação do CRAS Piratininga, em Itaquaquecetuba",
      "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-investe-r-7383-mil-na-implantacao-do-cras-piratininga-em-itaquaquecetuba/"
-    },
-    {
-     "data": "2026-12-14T18:27:03",
-     "titulo": "Transporte sobre trilhos alcança a marca de R$ 100 bilhões para maior expansão e modernização da história em São Paulo",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/transporte-sobre-trilhos-alcanca-a-marca-de-r-100-bilhoes-para-maior-expansao-e-modernizacao-da-historia-em-sao-paulo/"
-    },
-    {
-     "data": "2026-12-14T16:36:50",
-     "titulo": "Polícia Militar forma 491 profissionais em Curso Superior de Tecnólogo de Polícia",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-militar-forma-491-profissionais-em-curso-superior-de-tecnologo-de-policia/"
-    },
-    {
-     "data": "2026-12-14T15:43:41",
-     "titulo": "Polícia Civil e MP realizam operação contra grupo investigado por ‘sequestro’ de empresas em SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-e-mp-realizam-operacao-contra-grupo-investigado-por-sequestro-de-empresas-em-sp/"
-    },
-    {
-     "data": "2026-12-14T15:26:44",
-     "titulo": "Papai Noel faz o Natal na Baixada Santista e no Vale do Ribeira; veja programação",
-     "url": "https://www.agenciasp.sp.gov.br/turismo/natal-santos-vale-ribeira/"
-    },
-    {
-     "data": "2026-12-14T13:26:18",
-     "titulo": "Drones e helicópteros reforçam a segurança no litoral durante a Operação Verão Integrada",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/drones-e-helicopteros-reforcam-a-seguranca-no-litoral-durante-a-operacao-verao-integrada/"
-    },
-    {
-     "data": "2026-12-14T13:04:15",
-     "titulo": "Grande SP recebe mais de R$ 4 bilhões da Tabela SUS Paulista e ganha quase 3 mil leitos hospitalares desde 2022",
-     "url": "https://www.agenciasp.sp.gov.br/saude/grande-sp-r-4-bi-tabela-sus-paulista/"
-    },
-    {
-     "data": "2026-12-14T13:03:59",
-     "titulo": "Tabela SUS Paulista investe R$ 326,7 milhões em 57 hospitais da Baixada Santista e Registro",
-     "url": "https://www.agenciasp.sp.gov.br/saude/tabela-sus-paulista-investe-r-3267-milhoes-em-57-hospitais-da-baixada-santista-e-registro/"
-    },
-    {
-     "data": "2026-12-14T13:01:08",
-     "titulo": "Região de Presidente Prudente recebe R$ 202,7 milhões da Tabela SUS Paulista e ganha 221 leitos hospitalares",
-     "url": "https://www.agenciasp.sp.gov.br/saude/presidente-prudente-r-202-mi-tabela-sus-paulista/"
-    },
-    {
-     "data": "2026-12-14T13:00:36",
-     "titulo": "Região de Sorocaba ganha 513 leitos e terá novo hospital estadual com 240 leitos em Itapetininga",
-     "url": "https://www.agenciasp.sp.gov.br/saude/regiao-de-sorocaba-ganha-513-leitos-e-tera-novo-hospital-estadual-com-240-leitos-em-itapetininga/"
-    },
-    {
-     "data": "2026-12-14T11:42:17",
-     "titulo": "Novo terminal de ônibus integrado à Estação da Luz entra em fase de preparação no centro de SP",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/novo-terminal-luz/"
-    },
-    {
-     "data": "2026-12-14T11:27:46",
-     "titulo": "Dia Nacional de Combate à Pobreza: SP promove autonomia de famílias em situação de vulnerabilidade",
-     "url": "https://www.agenciasp.sp.gov.br/social/dia-combate-pobreza-sp/"
-    },
-    {
-     "data": "2026-12-14T10:18:33",
-     "titulo": "Rotas do Café de São Paulo: Região Vulcânica ganha cinco novos empreendimentos na segunda edição do guia",
-     "url": "https://www.agenciasp.sp.gov.br/turismo/rotas-do-cafe-de-sao-paulo-regiao-vulcanica-ganha-cinco-novos-empreendimentos-na-segunda-edicao-do-guia/"
-    },
-    {
-     "data": "2026-12-14T10:15:00",
-     "titulo": "Sud Mennucci amplia rede de água e esgoto e leva mais qualidade de vida a centenas de famílias",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sud-mennucci-amplia-rede-de-agua-e-esgoto-e-leva-mais-qualidade-de-vida-a-centenas-de-familias/"
-    },
-    {
-     "data": "2026-12-14T09:45:59",
-     "titulo": "Evaní Soares e Maciel Santos, atletas do Time São Paulo, são campeões brasileiros de bocha paralímpica",
-     "url": "https://www.agenciasp.sp.gov.br/esportes/evani-soares-e-maciel-santos-atletas-do-time-sao-paulo-sao-campeoes-brasileiros-de-bocha-paralimpica/"
-    },
-    {
-     "data": "2026-12-14T09:16:00",
-     "titulo": "Parques estaduais de SP terão programação gratuita sobre mudanças climáticas",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/parques-estaduais-de-sp-terao-programacao-gratuita-sobre-mudancas-climaticas/"
-    },
-    {
-     "data": "2026-12-14T08:32:57",
-     "titulo": "Governo de SP entrega condomínio em Tatuí para pessoas idosas em situação de vulnerabilidade social",
-     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-entrega-condominio-em-tatui-para-pessoas-idosas-em-situacao-de-vulnerabilidade-social/"
-    },
-    {
-     "data": "2026-12-14T08:13:00",
-     "titulo": "Pedregulho recebe Ônibus SP Por Todas e Carreta da Mamografia com serviços de saúde e proteção às mulheres",
-     "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/"
-    },
-    {
-     "data": "2026-12-14T07:39:26",
-     "titulo": "Corpo de Bombeiros de SP combate incêndio na região da 25 de Março; acompanhe as atualizações",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/corpo-de-bombeiros-de-sp-combate-incendio-na-regiao-da-25-de-marco/"
-    },
-    {
-     "data": "2026-12-13T22:54:34",
-     "titulo": "Maior pista de skate do mundo: Ginásio do Ibirapuera lota para finais da SLS Super Crown",
-     "url": "https://www.agenciasp.sp.gov.br/esportes/maior-pista-de-skate-do-mundo-ginasio-do-ibirapuera-lota-para-finais-da-sls-super-crown/"
-    },
-    {
-     "data": "2026-12-13T16:22:00",
-     "titulo": "Reversão de vasectomia pode ser feita por meio de cirurgia de duas horas; entenda",
-     "url": "https://www.agenciasp.sp.gov.br/saude/reversao-de-vasectomia-pode-ser-feita-por-meio-de-cirurgia-de-duas-horas-entenda/"
     }
    ]
   },
@@ -2676,19 +2676,27 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "ESPORTE Unidos do Bananal vence Pedreira por 4 a 1 e conquista o título da Série B de Cabreúva",
+     "titulo": "NOVIDADE Sky Tower chega ao Jacaré com uma proposta que vai além de morar bem",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/sky-tower-chega-ao-jacare-com-uma-proposta-que-vai-alem-de-morar-bem-5313"
+    },
+    {
+     "titulo": "Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom Caso ocorrido no Jacaré mobilizou as autoridades e vinha sendo investigado pela Polícia como mo...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/iml-revela-o-que-provocou-a-morte-de-motorista-de-caminhao-no-cecom-5330"
+    },
+    {
+     "titulo": "ESPORTE Unidos do Bananal vence Pedreira por 4 a 1 e conquista o título da Série B de Cabreúva Com quatro assistências de Flávio, artilheiro da competição, equipe do Bananal levantou a taça...",
      "url": "https://cabreuva.portaldacidade.com/noticias/esportes/unidos-do-bananal-vence-pedreira-por-4-a-1-e-conquista-o-titulo-da-serie-b-de-cabreuva-2522"
     },
     {
-     "titulo": "Luto Cabreúva se despede de João Batista de Lima, aos 85 anos Velório foi realizado na manhã desta terça-feira (15), no Velório Municipal de Cabreúva.",
+     "titulo": "Luto Cabreúva se despede de João Batista de Lima, aos 85 anos",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-joao-batista-de-lima-aos-85-anos-2703"
     },
     {
-     "titulo": "TEMPO Após noite de temporal, Cabreúva tem previsão de mais chuva e ventos de até 60 km/h Alerta segue até quarta-feira (16), com possibilidade de granizo, raios e alagamentos em Cabreú...",
+     "titulo": "TEMPO Após noite de temporal, Cabreúva tem previsão de mais chuva e ventos de até 60 km/h",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-noite-de-temporal-cabreuva-tem-previsao-de-mais-chuva-e-ventos-de-ate-60-kmh-1126"
     },
     {
-     "titulo": "4 Cerveja amarga Da chácara ao xilindró: cervejinha sai cara para mulher em Cabreúva",
+     "titulo": "3 Cerveja amarga Da chácara ao xilindró: cervejinha sai cara para mulher em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-chacara-ao-xilindro-cervejinha-sai-cara-para-mulher-em-cabreuva-3449"
     },
     {
@@ -2700,19 +2708,19 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-comunidade-de-cabreuva-ao-sacerdocio-edson-junior-sera-ordenado-padre-nesta-sexta-4255"
     },
     {
-     "titulo": "LUTO Cabreúva se despede de Levi dos Santos",
+     "titulo": "6 LUTO Cabreúva se despede de Levi dos Santos",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-levi-dos-santos-0353-1"
     },
     {
-     "titulo": "2 Plantão Acidente na Rodovia Dom Gabriel deixa trânsito lento no sentido Jacaré",
+     "titulo": "1 Plantão Acidente na Rodovia Dom Gabriel deixa trânsito lento no sentido Jacaré",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/acidente-na-rodovia-dom-gabriel-deixa-transito-lento-no-sentido-jacare-1947"
     },
     {
-     "titulo": "6 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
+     "titulo": "5 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-fumaca-morador-do-vilarejo-1032"
     },
     {
-     "titulo": "5 CONTAS PÚBLICAS Gestão Noemi recebe quarto alerta do Tribunal de Contas por problemas nas contas públicas",
+     "titulo": "4 CONTAS PÚBLICAS Gestão Noemi recebe quarto alerta do Tribunal de Contas por problemas nas contas públicas",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gestao-noemi-recebe-quarto-alerta-do-tribunal-de-contas-por-problemas-nas-contas-publicas-5005"
     },
     {
@@ -2728,22 +2736,19 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cultura/de-cabreuva-a-berlim-malu-inspira-nova-geracao-de-jovens-com-a-historia-de-anne-frank-3011"
     },
     {
-     "titulo": "NO CÉU Céu de Cabreúva poderá ser palco de uma das maiores chuvas de meteoros do ano",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/ceu-de-cabreuva-podera-ser-palco-de-uma-das-maiores-chuvas-de-meteoros-do-ano-2447"
-    },
-    {
-     "titulo": "3 ATUALIZAÇÃO Identificado motorista encontrado morto dentro de caminhão na região do Cecom, no Jacaré",
+     "titulo": "2 ATUALIZAÇÃO Identificado motorista encontrado morto dentro de caminhão na região do Cecom, no Jacaré",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/identificado-motorista-encontrado-morto-dentro-de-caminhao-na-regiao-do-cecom-no-jacare-1755"
-    },
-    {
-     "titulo": "1 PLANTÃO Motorista morre dentro de caminhão na região do Cecom, no Jacaré",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/motorista-morre-dentro-de-caminhao-na-regiao-do-cecom-no-jacare-2011"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-15T15:44:09",
+     "titulo": "Itupeva registra chuva extrema: em 15 minutos volume de chuva superou a média de um mês",
+     "url": "https://poptvweb.com.br/itupeva-registra-chuva-extrema-em-15-minutos-volume-de-chuva-superou-a-media-de-um-mes/"
+    },
     {
      "data": "2026-12-15T14:32:03",
      "titulo": "DIG de Jundiaí vai a Franco da Rocha e apreende adolescente suspeito de praticar roubos de motocicletas",
@@ -2938,11 +2943,6 @@
      "data": "2026-12-09T08:21:23",
      "titulo": "“Socos, chutes e puxões de cabelo: mulher agride funcionárias de UPA e acaba presa”",
      "url": "https://poptvweb.com.br/socos-chutes-e-puxoes-de-cabelo-mulher-agride-funcionarias-de-upa-e-acaba-presa/"
-    },
-    {
-     "data": "2026-12-08T20:57:08",
-     "titulo": "Motorista é preso após atropelar idosa na faixa de pedestres em Itupeva",
-     "url": "https://poptvweb.com.br/motorista-e-preso-apos-atropelar-idosa-na-faixa-de-pedestres-em-itupeva/"
     }
    ]
   }
