@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-15T11:42:32.880617+00:00",
+ "gerado_em": "2026-12-15T12:27:19.260704+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-15T09:25:00",
+     "titulo": "Cuidado integrado: Centro Girassóis transforma a rotina de famílias atípicas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/cuidado-integrado-centro-girassois-transforma-a-rotina-de-familias-atipicas/"
+    },
     {
      "data": "2026-12-15T08:07:00",
      "titulo": "Contagem regressiva para o sonho da casa própria virar realidade com o Residencial Cravos",
@@ -199,11 +204,6 @@
      "data": "2026-12-09T11:00:56",
      "titulo": "Parceria entre Escola de Gestão Pública, Assistência e Desenvolvimento Social e empresas capacita jovens em programação e robótica aérea",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/parceria-entre-escola-de-gestao-publica-assistencia-e-desenvolvimento-social-e-empresas-capacita-jovens-em-programacao-e-robotica-aerea/"
-    },
-    {
-     "data": "2026-12-09T09:36:00",
-     "titulo": "Serra do Japi ganha destaque em evento da Conferência da ONU sobre água",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/serra-do-japi-ganha-destaque-em-evento-da-conferencia-da-onu-sobre-agua/"
     }
    ]
   },
@@ -645,20 +645,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025396/brasil-e-mundo/2026/12/lula-convida-presidente-do-partido-de-tarcisio-para-ministerio"
     },
     {
-     "titulo": "CRISE DIPLOMÁTICA Argentina declara PCC e CV organizações terroristas",
-     "url": "https://sampi.net.br/jundiai/noticias/3025395/brasil-e-mundo/2026/12/argentina-declara-pcc-e-cv-organizacoes-terroristas"
-    },
-    {
      "titulo": "FUTEBOL CBF resolve dúvida que mexeu com briga contra o Z4",
      "url": "https://sampi.net.br/jundiai/noticias/3025394/esporte/2026/12/cbf-resolve-duvida-que-mexeu-com-briga-contra-o-z4"
     },
     {
-     "titulo": "INVESTIGAÇÃO Pai é morto diante das filhas gêmeas no aniversário delas",
-     "url": "https://sampi.net.br/jundiai/noticias/3025384/brasil-e-mundo/2026/12/pai-e-morto-diante-das-filhas-gemeas-no-aniversario-delas"
+     "titulo": "TEMPO Cidade de São Paulo entra em estado de atenção para alagamentos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025393/brasil-e-mundo/2026/12/cidade-de-sao-paulo-entra-em-estado-de-atencao-para-alagamentos"
     },
     {
-     "titulo": "INTEGRAÇÃO PF passa a exigir formulário do Gov.br para solicitar passaporte",
-     "url": "https://sampi.net.br/jundiai/noticias/3025383/brasil-e-mundo/2026/12/pf-passa-a-exigir-formulario-do-govbr-para-solicitar-passaporte"
+     "titulo": "'SENTI VONTADE' Adolescente mata idosa esfaqueada e escreve '666' com sangue",
+     "url": "https://sampi.net.br/jundiai/noticias/3025385/brasil-e-mundo/2026/12/adolescente-mata-idosa-esfaqueada-e-escreve-666-com-sangue"
     },
     {
      "titulo": "FUTEBOL Copa do Mundo feminina 2027 tem 1 milhão de ingressos vendidos",
@@ -695,6 +691,10 @@
     {
      "titulo": "RMJ NO MMA Breno Soares brilha no 2º Encontro de MMA de Várzea Paulista",
      "url": "https://sampi.net.br/jundiai/noticias/3025306/geral/2026/12/breno-soares-brilha-no-2-encontro-de-mma-de-varzea-paulista-"
+    },
+    {
+     "titulo": "CRIME ORGANIZADO PCC planejava matar policiais dentro de cadeia do DF, diz PCDF",
+     "url": "https://sampi.net.br/jundiai/noticias/3025305/brasil-e-mundo/2026/12/pcc-planejava-matar-policiais-dentro-de-cadeia-do-df-diz-pcdf"
     },
     {
      "titulo": "ANTES DA PRISÃO Vorcaro marcou encontro com Moraes e chamou Alcolumbre e Pacheco",
@@ -1277,7 +1277,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Ex-dirigentes de fundo de pensão de Itaguaí são alvos de ação do MPRJ Ação decorre de aplicações ilícitas em títulos do Banco Master, realizadas com risco excessivo e que causaram grave lesão ao regime previdenciário do município.",
+     "titulo": "Aviões colidem no solo em aeroporto de Nova York Três pessoas ficam levemente feridas mas as operações de pousos e decolagens não foram interrompidas.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york"
+    },
+    {
+     "titulo": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022"
+    },
+    {
+     "titulo": "São Paulo tem primeira morte por Mpox em 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026"
+    },
+    {
+     "titulo": "Agricultores de povoado na Bahia denunciam ameaças de grileiros",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/agricultores-de-povoado-na-bahia-denuncia-ameacas-de-grileiros"
+    },
+    {
+     "titulo": "Ex-dirigentes de fundo de pensão de Itaguaí são alvos de ação do MPRJ",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ex-dirigentes-de-fundo-de-pensao-de-itaguai-sao-alvos-de-acao-do-mprj"
     },
     {
@@ -1315,22 +1331,6 @@
     {
      "titulo": "Calderano encerra 2026 com título inédito para o país no WTT Finals",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals"
-    },
-    {
-     "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"
-    },
-    {
-     "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl"
-    },
-    {
-     "titulo": "Solicitação de passaporte passará a ser feita pelo Gov.br",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/solicitacao-de-passaporte-passa-ser-feita-pelo-govbr"
-    },
-    {
-     "titulo": "Lula decreta luto oficial de três dias pela morte do cacique Raoni",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lula-decreta-luto-oficial-de-tres-dias-pela-morte-do-cacique-raoni"
     }
    ]
   },
@@ -2258,6 +2258,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-15T12:13:13",
+     "titulo": "Após polêmica e acusação de 'golpe', Câmara de Sorocaba elege Mesa Diretora nesta terça-feira",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/votacao-mesa-diretora-camara-sorocaba.ghtml"
+    },
+    {
+     "data": "2026-12-15T11:44:15",
+     "titulo": "Chuva forte causa alagamentos, queda de árvore e bloqueios em rodovias nas regiões de Jundiaí e Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/chuva-forte-causa-alagamentos-queda-de-arvore-e-bloqueios-em-rodovias-nas-regioes-de-jundiai-e-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-15T10:48:54",
      "titulo": "Carreta bate em defensa metálica e interdita trecho da Rodovia Raposo Tavares",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/carreta-bate-em-defensa-metalica-e-interdita-trecho-da-rodovia-raposo-tavares.ghtml"
@@ -2319,7 +2329,7 @@
     },
     {
      "data": "2026-12-14T11:13:12",
-     "titulo": "Operação contra desvio de dinheiro prende ex-assessora e faz buscas na casa do ex-secretário de Saúde de Rio Preto",
+     "titulo": "Ex-assessora é presa e ex-secretário de Saúde de Rio Preto é alvo de mandados em operação contra desvio milionário em convênio cancelado",
      "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/operacao-contra-desvio-de-dinheiro-publico-faz-buscas-na-casa-do-ex-secretario-de-saude-de-rio-preto.ghtml"
     },
     {
@@ -2446,22 +2456,17 @@
      "data": "2026-12-11T15:14:45",
      "titulo": "Com dívidas, projetos sociais de Votorantim fecham as portas por falta de repasses",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/com-dividas-projetos-sociais-de-votorantim-fecham-as-portas-por-falta-de-repasses.ghtml"
-    },
-    {
-     "data": "2026-12-11T14:54:45",
-     "titulo": "TV TEM organiza 'Dia D' da Árvore Solidária neste sábado; confira os locais e como colaborar",
-     "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/tv-tem-organiza-dia-d-da-arvore-solidaria-neste-sabado-confira-os-locais-e-como-colaborar.ghtml"
-    },
-    {
-     "data": "2026-12-11T13:00:29",
-     "titulo": "Pedágio eletrônico começa a ser cobrado dia 1º de janeiro em cinco pontos das regiões de Sorocaba e Itapetininga",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/pedagio-eletronico-cobrado-dia-1o-de-janeiro-em-sorocaba-e-itapetininga.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-15T09:06:00",
+     "titulo": "Centro de Integração da Cidadania realiza feirão para regularizar dívidas de energia nesta quarta (16)",
+     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/cic-ferraz-dividas/"
+    },
     {
      "data": "2026-12-15T08:03:00",
      "titulo": "DER-SP mobiliza 1,4 mil colaboradores e 323 veículos para a Operação Verão nas rodovias estaduais",
@@ -2656,11 +2661,6 @@
      "data": "2026-12-12T18:26:30",
      "titulo": "Polícia de SP resgata bicho-preguiça encontrado em avenida da zona norte da capital paulista",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-de-sp-resgata-bicho-preguica-encontrado-em-avenida-da-zona-norte-da-capital-paulista/"
-    },
-    {
-     "data": "2026-12-12T18:07:09",
-     "titulo": "Entenda como a Operação Verão Integrada vai reforçar a segurança, a saúde e o abastecimento no litoral de SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/entenda-como-a-operacao-verao-integrada-vai-reforcar-a-seguranca-a-saude-e-o-abastecimento-no-litoral-de-sp/"
     }
    ]
   },
@@ -2676,7 +2676,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "REFERÊNCIA De auxiliar veterinária à certificação internacional: a história por trás da Nanda Pet",
+     "titulo": "TEMPO Após noite de temporal, Cabreúva tem previsão de mais chuva e ventos de até 60 km/h",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-noite-de-temporal-cabreuva-tem-previsao-de-mais-chuva-e-ventos-de-ate-60-kmh-1126"
+    },
+    {
+     "titulo": "REFERÊNCIA De auxiliar veterinária à certificação internacional: a história por trás da Nanda Pet Entre desafios, recomeços e títulos em competições de tosa, Fernanda Diniz Ramos transformou a...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/de-auxiliar-veterinaria-a-certificacao-internacional-a-historia-por-tras-da-nanda-pet-0045"
     },
     {
@@ -2684,7 +2688,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-chacara-ao-xilindro-cervejinha-sai-cara-para-mulher-em-cabreuva-3449"
     },
     {
-     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias Mãe de três filhos e avó de nove netos, dona Valéria é lembrada pela família pelo coração acolh...",
+     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despediu-de-valeria-aparecida-do-prado-lossani-dias-4007"
     },
     {
@@ -2704,7 +2708,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-fumaca-morador-do-vilarejo-1032"
     },
     {
-     "titulo": "4 CONTAS PÚBLICAS Gestão Noemi recebe quarto alerta do Tribunal de Contas por problemas nas contas públicas",
+     "titulo": "5 CONTAS PÚBLICAS Gestão Noemi recebe quarto alerta do Tribunal de Contas por problemas nas contas públicas",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gestao-noemi-recebe-quarto-alerta-do-tribunal-de-contas-por-problemas-nas-contas-publicas-5005"
     },
     {
@@ -2730,10 +2734,6 @@
     {
      "titulo": "1 PLANTÃO Motorista morre dentro de caminhão na região do Cecom, no Jacaré",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/motorista-morre-dentro-de-caminhao-na-regiao-do-cecom-no-jacare-2011"
-    },
-    {
-     "titulo": "AGRESSÃO Homem ameaça matar sobrinha e parte para cima de guardas em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/policial/homem-ameaca-matar-sobrinha-e-parte-para-cima-de-guardas-em-cabreuva-2213"
     }
    ]
   },
