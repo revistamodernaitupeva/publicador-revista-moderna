@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-15T12:28:27.784425+00:00",
+ "gerado_em": "2026-12-15T13:42:19.148146+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-15T10:05:00",
+     "titulo": "Coca-Cola FEMSA leva Papai Noel Sustentável ao Natal Encantado de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/coca-cola-femsa-leva-papai-noel-sustentavel-ao-natal-encantado-de-jundiai/"
+    },
     {
      "data": "2026-12-15T09:25:00",
      "titulo": "Cuidado integrado: Centro Girassóis transforma a rotina de famílias atípicas",
@@ -199,11 +204,6 @@
      "data": "2026-12-09T11:46:12",
      "titulo": "Cia. de Teatro de Jundiaí encerra temporada de 2026 com duas apresentações gratuitas no dia 12 de dezembro",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/cia-de-teatro-de-jundiai-encerra-temporada-de-2026-com-duas-apresentacoes-gratuitas-no-dia-12-de-dezembro/"
-    },
-    {
-     "data": "2026-12-09T11:00:56",
-     "titulo": "Parceria entre Escola de Gestão Pública, Assistência e Desenvolvimento Social e empresas capacita jovens em programação e robótica aérea",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/09/parceria-entre-escola-de-gestao-publica-assistencia-e-desenvolvimento-social-e-empresas-capacita-jovens-em-programacao-e-robotica-aerea/"
     }
    ]
   },
@@ -629,6 +629,30 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "AVANÇO DA DOENÇA SP confirma primeira morte do ano por mpox",
+     "url": "https://sampi.net.br/jundiai/noticias/3025453/jundiai/2026/12/sp-confirma-primeira-morte-do-ano-por-mpox"
+    },
+    {
+     "titulo": "FINAL FELIZ Dois dias após salvamento, GMs e família de Antony se reencontram",
+     "url": "https://sampi.net.br/jundiai/noticias/3025452/policia/2026/12/dois-dias-apos-salvamento-gms-e-familia-de-antony-se-reencontram"
+    },
+    {
+     "titulo": "ACUMULADOS ALTOS Chuva chegou para ficar; próximos dias terão mais água na região",
+     "url": "https://sampi.net.br/jundiai/noticias/3025449/jundiai/2026/12/chuva-chegou-para-ficar-proximos-dias-terao-mais-agua-na-regiao"
+    },
+    {
+     "titulo": "TESE DE MAL SÚBITO Corpo do socorrista Bruno Ribeiro é encontrado após 3 dias",
+     "url": "https://sampi.net.br/jundiai/noticias/3025437/brasil-e-mundo/2026/12/corpo-do-socorrista-bruno-ribeiro-e-encontrado-apos-3-dias"
+    },
+    {
+     "titulo": "CHUVAS EM SP Correnteza arrasta e mata 2 mulheres e destrói casas",
+     "url": "https://sampi.net.br/jundiai/noticias/3025434/brasil-e-mundo/2026/12/correnteza-arrasta-e-mata-2-mulheres-e-destroi-casas-"
+    },
+    {
+     "titulo": "HOJE ELA TEM 13 ANOS Prisão do padrasto faz justiça à enteada, estuprada por oito anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025433/policia/2026/12/prisao-do-padrasto-faz-justica-a-enteada-estuprada-por-oito-anos"
+    },
+    {
      "titulo": "FRAUDES BILIONÁRIAS Ibaneis Rocha é alvo de operação da PF sobre Banco Master",
      "url": "https://sampi.net.br/jundiai/noticias/3025431/brasil-e-mundo/2026/12/ibaneis-rocha-e-alvo-de-operacao-da-pf-sobre-banco-master"
     },
@@ -641,16 +665,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025397/brasil-e-mundo/2026/12/presidente-lamenta-morte-de-raoni-e-destaca-defesa-ambiental"
     },
     {
-     "titulo": "POLÍTICA Lula convida presidente do partido de Tarcísio para ministério",
-     "url": "https://sampi.net.br/jundiai/noticias/3025396/brasil-e-mundo/2026/12/lula-convida-presidente-do-partido-de-tarcisio-para-ministerio"
-    },
-    {
      "titulo": "FUTEBOL CBF resolve dúvida que mexeu com briga contra o Z4",
      "url": "https://sampi.net.br/jundiai/noticias/3025394/esporte/2026/12/cbf-resolve-duvida-que-mexeu-com-briga-contra-o-z4"
-    },
-    {
-     "titulo": "TEMPO Cidade de São Paulo entra em estado de atenção para alagamentos",
-     "url": "https://sampi.net.br/jundiai/noticias/3025393/brasil-e-mundo/2026/12/cidade-de-sao-paulo-entra-em-estado-de-atencao-para-alagamentos"
     },
     {
      "titulo": "'SENTI VONTADE' Adolescente mata idosa esfaqueada e escreve '666' com sangue",
@@ -689,6 +705,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025320/jundiai/2026/12/dividas-em-jundiai-chegam-a-r-15-bilhao-e-pressionam-orcamento"
     },
     {
+     "titulo": "MUNDO Explosão em mina mata 2 trabalhadores e prende 58 em subsolo",
+     "url": "https://sampi.net.br/jundiai/noticias/3025307/brasil-e-mundo/2026/12/explosao-em-mina-mata-2--trabalhadores-e-prende-58-em-subsolo"
+    },
+    {
      "titulo": "RMJ NO MMA Breno Soares brilha no 2º Encontro de MMA de Várzea Paulista",
      "url": "https://sampi.net.br/jundiai/noticias/3025306/geral/2026/12/breno-soares-brilha-no-2-encontro-de-mma-de-varzea-paulista-"
     },
@@ -703,14 +723,6 @@
     {
      "titulo": "OPORTUNIDADE TIC Trens anuncia vagas de emprego para diferentes áreas",
      "url": "https://sampi.net.br/jundiai/noticias/3025298/jundiai/2026/12/tic-trens-anuncia-vagas-de-emprego-para-diferentes-areas"
-    },
-    {
-     "titulo": "FRANCO DA ROCHA Visitantes tentam levar drogas para Penitenciária",
-     "url": "https://sampi.net.br/jundiai/noticias/3025295/policia/2026/12/visitantes-tentam-levar-drogas-para-penitenciaria-"
-    },
-    {
-     "titulo": "SALA GLÓRIA ROCHA Mafalda Minnozzi apresenta espetáculo beneficente em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3025289/cultura/2026/12/mafalda-minnozzi-apresenta-espetaculo-beneficente-em-jundiai"
     },
     {
      "titulo": "SALVA VIDAS Parque da Cidade recebe campanha de incentivo à doação de sangue",
@@ -731,10 +743,6 @@
     {
      "titulo": "FERROVIA Aos 370 anos, Jundiaí revisita sua história pelos trilhos",
      "url": "https://sampi.net.br/jundiai/noticias/3025235/jundiai/2026/12/aos-370-anos-jundiai-revisita-sua-historia-pelos-trilhos"
-    },
-    {
-     "titulo": "NESTE ANO INSS de Jundiaí paga 42.215 benefícios de prestação continuada",
-     "url": "https://sampi.net.br/jundiai/noticias/3025223/jundiai/2026/12/inss-de-jundiai-paga-42215-beneficios-de-prestacao-continuada"
     },
     {
      "titulo": "Alexandro Zavarizi Jundiaí, uma cidade que cresce com a força de quem produz",
@@ -779,14 +787,6 @@
     {
      "titulo": "MUNDIALTécnico do Mamelodi já enfrentou Abel em Portugal e venceu mais",
      "url": "https://sampi.net.br/jundiai/noticias/3024908/esporte/2026/12/tecnico-do-mamelodi-ja-enfrentou-abel-em-portugal-e-venceu-mais"
-    },
-    {
-     "titulo": "FUTEBOLAbel Ferreira diz que Raphael Veiga vai retornar ao Palmeiras",
-     "url": "https://sampi.net.br/jundiai/noticias/3024906/esporte/2026/12/abel-ferreira-diz-que-raphael-veiga-vai-retornar-ao-palmeiras"
-    },
-    {
-     "titulo": "FUTEBOL FEMININOBrasil escapa de grandes da Europa; Copa fica sem grupo da morte",
-     "url": "https://sampi.net.br/jundiai/noticias/3024898/esporte/2026/12/brasil-escapa-de-grandes-da-europa-copa-fica-sem-grupo-da-morte"
     }
    ]
   },
@@ -1277,7 +1277,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Aviões colidem no solo em aeroporto de Nova York Três pessoas ficam levemente feridas mas as operações de pousos e decolagens não foram interrompidas.",
+     "titulo": "Estudo vê impactos do El Niño em sistemas elétricos da América Latina Pesquisa da Wärtsilä Energy mostra que é possível enfrentar efeitos do El Niño sem grandes prejuízos e indica caminhos diante de condições climáticas adversas.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina"
+    },
+    {
+     "titulo": "Ibaneis Rocha é alvo de nova fase da Operação Compliance Zero",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero"
+    },
+    {
+     "titulo": "Aviões colidem no solo em aeroporto de Nova York",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york"
     },
     {
@@ -1323,14 +1331,6 @@
     {
      "titulo": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao"
-    },
-    {
-     "titulo": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia"
-    },
-    {
-     "titulo": "Calderano encerra 2026 com título inédito para o país no WTT Finals",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-15T13:26:41",
+     "titulo": "Operação prende 10 suspeitos de integrar quadrilha que roubava 'canetas emagrecedoras' em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/policia-faz-operacao-contra-quadrilha-que-rouba-canetas-emagrecedoras-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-15T12:13:13",
      "titulo": "Após polêmica e acusação de 'golpe', Câmara de Sorocaba elege Mesa Diretora nesta terça-feira",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/votacao-mesa-diretora-camara-sorocaba.ghtml"
@@ -2451,17 +2456,22 @@
      "data": "2026-12-11T17:10:16",
      "titulo": "Polêmica sobre eleição da Mesa Diretora da Câmara de Sorocaba adia votação de redação final do orçamento 2027",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/polemica-sobre-eleicao-da-mesa-diretora-da-camara-de-sorocaba-adia-votacao-de-redacao-final-do-orcamento-2027.ghtml"
-    },
-    {
-     "data": "2026-12-11T15:14:45",
-     "titulo": "Com dívidas, projetos sociais de Votorantim fecham as portas por falta de repasses",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/com-dividas-projetos-sociais-de-votorantim-fecham-as-portas-por-falta-de-repasses.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-15T10:17:42",
+     "titulo": "Governo de SP cria Plano Crescer Seguro para ampliar a proteção de crianças e adolescentes",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/sp-crescer-seguro-protecao/"
+    },
+    {
+     "data": "2026-12-15T09:30:00",
+     "titulo": "Governo de SP inaugura Espaço Juventude em Itirapina nesta terça-feira (15)",
+     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/espaco-juventude-itirapina/"
+    },
     {
      "data": "2026-12-15T09:06:00",
      "titulo": "Centro de Integração da Cidadania realiza feirão para regularizar dívidas de energia nesta quarta (16)",
@@ -2651,16 +2661,6 @@
      "data": "2026-12-13T07:39:29",
      "titulo": "Happy hours de fim de ano exigem cuidado com a alimentação; veja dicas",
      "url": "https://www.agenciasp.sp.gov.br/saude/happy-hours-de-fim-de-ano-exigem-cuidado-com-a-alimentacao-veja-dicas/"
-    },
-    {
-     "data": "2026-12-12T19:33:13",
-     "titulo": "Governo de São Paulo envia quase 17 mil itens de ajuda humanitária a 16 municípios atingidos pelas chuvas",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-envia-quase-17-mil-itens-de-ajuda-humanitaria-a-16-municipios-atingidos-pelas-chuvas/"
-    },
-    {
-     "data": "2026-12-12T18:26:30",
-     "titulo": "Polícia de SP resgata bicho-preguiça encontrado em avenida da zona norte da capital paulista",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-de-sp-resgata-bicho-preguica-encontrado-em-avenida-da-zona-norte-da-capital-paulista/"
     }
    ]
   },
@@ -2741,7 +2741,204 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
-     "erro": "<urlopen error [Errno 101] Network is unreachable>"
+     "data": "2026-12-14T21:46:39",
+     "titulo": "Menino entra na frente do pai para proteger a mãe, mas também acaba agredido",
+     "url": "https://poptvweb.com.br/menino-entra-na-frente-do-pai-para-proteger-a-mae-mas-tambem-acaba-agredido/"
+    },
+    {
+     "data": "2026-12-14T19:57:08",
+     "titulo": "Após marido passar dois dias fora em despedida de solteiro, mulher registra falso B.O. e é conduzida à delegacia em Jundiaí",
+     "url": "https://poptvweb.com.br/apos-marido-passar-dois-dias-fora-em-despedida-de-solteiro-mulher-registra-falso-b-o-e-e-conduzida-a-delegacia-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T11:02:54",
+     "titulo": "Tenente-coronel Marcelo Estevão de Oliveira deixa o comando do 4º BPRv após mais de 30 anos na Polícia Militar",
+     "url": "https://poptvweb.com.br/tenente-coronel-marcelo-estevao-de-oliveira-deixa-o-comando-do-4o-bprv-apos-mais-de-30-anos-na-policia-militar/"
+    },
+    {
+     "data": "2026-12-14T10:50:24",
+     "titulo": "Coronel PM Turolla assume o comando do CPI-2 e Coronel Takahashi segue para nova missão na Polícia Militar",
+     "url": "https://poptvweb.com.br/coronel-pm-turolla-assume-o-comando-do-cpi-2-e-coronel-takahashi-segue-para-nova-missao-na-policia-militar/"
+    },
+    {
+     "data": "2026-12-14T08:08:52",
+     "titulo": "Mulher é presa após abandonar quatro cães em ponto de ônibus em Jundiaí",
+     "url": "https://poptvweb.com.br/mulher-e-presa-apos-abandonar-quatro-caes-em-ponto-de-onibus-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T08:01:06",
+     "titulo": "Dupla em moto atira várias vezes contra homem de 28 anos na Vila Marlene, em Jundiaí",
+     "url": "https://poptvweb.com.br/dupla-em-moto-atira-varias-vezes-contra-homem-de-28-anos-na-vila-marlene-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T22:22:03",
+     "titulo": "Homem agride companheira, quebra móveis e coloca bebê em situação de risco em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-quebra-moveis-e-coloca-bebe-em-situacao-de-risco-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T19:01:05",
+     "titulo": "Homem é preso após ameaçar matar a própria mãe e irmã em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-ameacar-matar-a-propria-mae-e-irma-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T14:03:44",
+     "titulo": "Motorista embriagado bate em motocicleta, deixa passageira com fratura exposta e acaba preso em Jundiaí",
+     "url": "https://poptvweb.com.br/motorista-embriagado-bate-em-motocicleta-deixa-passageira-com-fratura-exposta-e-acaba-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T12:14:44",
+     "titulo": "Pedestre morre após ser atropelado por dois carros na Rodovia Dom Pedro I, em Itatiba",
+     "url": "https://poptvweb.com.br/pedestre-morre-apos-ser-atropelado-por-dois-carros-na-rodovia-dom-pedro-i-em-itatiba/"
+    },
+    {
+     "data": "2026-12-13T12:06:49",
+     "titulo": "Motociclista morre após bater contra defensa metálica na Rodovia Anhanguera",
+     "url": "https://poptvweb.com.br/motociclista-morre-apos-bater-contra-defensa-metalica-na-rodovia-anhanguera/"
+    },
+    {
+     "data": "2026-12-13T10:52:30",
+     "titulo": "Homem agride companheira em adega, queima as roupas dela e acaba preso",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-em-adega-queima-as-roupas-dela-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-13T10:38:25",
+     "titulo": "Briga por chave de carro termina com mulher agredida e homem preso em Jundiaí",
+     "url": "https://poptvweb.com.br/briga-por-chave-de-carro-termina-com-mulher-agredida-e-homem-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T10:15:19",
+     "titulo": "Motorista admite ter bebido cerveja após provocar acidente em Cabreúva",
+     "url": "https://poptvweb.com.br/motorista-admite-ter-bebido-cerveja-apos-provocar-acidente-em-cabreuva/"
+    },
+    {
+     "data": "2026-12-13T10:06:45",
+     "titulo": "Homem é preso suspeito de abusar sexualmente do próprio filho de 4 anos em Jarinu",
+     "url": "https://poptvweb.com.br/homem-e-preso-suspeito-de-abusar-sexualmente-do-proprio-filho-de-4-anos-em-jarinu/"
+    },
+    {
+     "data": "2026-12-12T20:55:13",
+     "titulo": "Juizado da Infância e Juventude realiza fiscalização em bares, adegas e narguilarias com apoio da Guarda Municipal",
+     "url": "https://poptvweb.com.br/juizado-da-infancia-e-juventude-realiza-fiscalizacao-em-bares-adegas-e-narguilarias-com-apoio-da-guarda-municipal/"
+    },
+    {
+     "data": "2026-12-12T10:58:49",
+     "titulo": "Homem é preso após dar tapa no rosto da própria sobrinha em Várzea Paulista",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-dar-tapa-no-rosto-da-propria-sobrinha-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-11T22:02:54",
+     "titulo": "Homem causa confusão em comércio, desacata GCM e acaba preso",
+     "url": "https://poptvweb.com.br/homem-causa-confusao-em-comercio-desacata-gcm-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-11T19:39:00",
+     "titulo": "Guarda Municipal prende casal de idosos após furtos em dois supermercados de Jundiaí",
+     "url": "https://poptvweb.com.br/guarda-municipal-prende-casal-de-idosos-apos-furtos-em-dois-supermercados-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T11:04:56",
+     "titulo": "Homem de 40 anos sofre tentativa de homicídio na Vila Popular, em Várzea Paulista; Polícia Civil investiga o caso",
+     "url": "https://poptvweb.com.br/homem-de-40-anos-sofre-tentativa-de-homicidio-na-vila-popular-em-varzea-paulista-policia-civil-investiga-o-caso/"
+    },
+    {
+     "data": "2026-12-11T10:52:31",
+     "titulo": "Investigação da DIG -DEIC de Campinas leva à prisão de duas mulheres que furtavam lojas e supermercados na região",
+     "url": "https://poptvweb.com.br/investigacao-da-dig-deic-de-campinas-leva-a-prisao-de-duas-mulheres-que-furtavam-lojas-e-supermercados-na-regiao/"
+    },
+    {
+     "data": "2026-12-11T10:23:27",
+     "titulo": "Equipes do 1º DP prendem dupla que comercializava diferentes tipos de drogas na região central de Jundiaí",
+     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-dupla-que-comercializava-diferentes-tipos-de-drogas-na-regiao-central-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T10:08:11",
+     "titulo": "Equipes do 1º DP prendem pedófilo na região central de Jundiaí; tablet do acusado tinha centenas de arquivos envolvendo crianças",
+     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-pedofilo-na-regiao-central-de-jundiai-tablet-do-acusado-tinha-centenas-de-arquivos-envolvendo-criancas/"
+    },
+    {
+     "data": "2026-12-11T09:14:23",
+     "titulo": "Suspeita é que corpo encontrado em malas seja de uma travesti; caso é investigado pela DIG de Jundiaí",
+     "url": "https://poptvweb.com.br/suspeita-e-que-corpo-encontrado-em-malas-seja-de-uma-travesti-caso-e-investigado-pela-dig-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T08:49:05",
+     "titulo": "Mulher é presa em flagrante após ameaças e agressões contra ex-companheira e familiares em Jundia",
+     "url": "https://poptvweb.com.br/mulher-e-presa-em-flagrante-apos-ameacas-e-agressoes-contra-ex-companheira-e-familiares-em-jundia/"
+    },
+    {
+     "data": "2026-12-11T08:19:07",
+     "titulo": "Perseguição na Anhanguera termina com drogas apreendidas, maior preso e menor apreendido",
+     "url": "https://poptvweb.com.br/perseguicao-na-anhanguera-termina-com-drogas-apreendidas-maior-preso-e-menor-apreendido/"
+    },
+    {
+     "data": "2026-12-11T08:07:29",
+     "titulo": "Falsos funcionários da Vivo trocam tiros com a PM na Dom Gabriel; três criminosos são presos",
+     "url": "https://poptvweb.com.br/falsos-funcionarios-da-vivo-trocam-tiros-com-a-pm-na-dom-gabriel-tres-criminosos-sao-presos/"
+    },
+    {
+     "data": "2026-12-10T17:30:56",
+     "titulo": "Corpo esquartejado é encontrado dentro de três malas às margens da Rodovia Edgard Máximo Zambotto, em Campo Limpo Paulista",
+     "url": "https://poptvweb.com.br/corpo-esquartejado-e-encontrado-dentro-de-tres-malas-as-margens-da-rodovia-edgard-maximo-zambotto-em-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-10T12:36:24",
+     "titulo": "Transportador escolar é preso pela DDM de Jundiaí suspeito de estuprar criança de 10 anos; armas ilegais são apreendidas",
+     "url": "https://poptvweb.com.br/transportador-escolar-e-preso-pela-ddm-de-jundiai-suspeito-de-estuprar-crianca-de-10-anos-armas-ilegais-sao-apreendidas/"
+    },
+    {
+     "data": "2026-12-10T08:42:22",
+     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
+     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso-2/"
+    },
+    {
+     "data": "2026-12-10T08:38:17",
+     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
+     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso/"
+    },
+    {
+     "data": "2026-12-09T20:48:38",
+     "titulo": "Atraso da Prefeitura nos repasses deixa equipe médica do hospital sem pagamento",
+     "url": "https://poptvweb.com.br/atraso-da-prefeitura-nos-repasses-deixa-equipe-medica-do-hospital-sem-pagamento/"
+    },
+    {
+     "data": "2026-12-09T20:43:40",
+     "titulo": "Operação Natal da Polícia Civil termina com prisão de traficante no Jardim América, em Várzea Paulista",
+     "url": "https://poptvweb.com.br/operacao-natal-da-policia-civil-termina-com-prisao-de-traficante-no-jardim-america-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-09T19:48:08",
+     "titulo": "Força Tática prende no Jardim Tamoio homem que matou ex-companheira com quase 50 facadas",
+     "url": "https://poptvweb.com.br/forca-tatica-prende-no-jardim-tamoio-homem-que-matou-ex-companheira-com-quase-50-facadas/"
+    },
+    {
+     "data": "2026-12-09T15:12:19",
+     "titulo": "PRF prende motorista sem habilitação com carro furtado e adulterado na Rodovia Fernão Dias, em Vargem (SP)",
+     "url": "https://poptvweb.com.br/prf-prende-motorista-sem-habilitacao-com-carro-furtado-e-adulterado-na-rodovia-fernao-dias-em-vargem-sp/"
+    },
+    {
+     "data": "2026-12-09T11:59:42",
+     "titulo": "Apontado como chefe do tráfico em Alagoas, integrante de facção é preso pela DIG em Jundiaí",
+     "url": "https://poptvweb.com.br/apontado-como-chefe-do-trafico-em-alagoas-integrante-de-faccao-e-preso-pela-dig-em-jundiai/"
+    },
+    {
+     "data": "2026-12-09T08:58:53",
+     "titulo": "Com apoio do 1º BAEP, GAECO deflagra operação contra o jogo do bicho",
+     "url": "https://poptvweb.com.br/com-apoio-do-1o-baep-gaeco-deflagra-operacao-contra-o-jogo-do-bicho/"
+    },
+    {
+     "data": "2026-12-09T08:21:23",
+     "titulo": "“Socos, chutes e puxões de cabelo: mulher agride funcionárias de UPA e acaba presa”",
+     "url": "https://poptvweb.com.br/socos-chutes-e-puxoes-de-cabelo-mulher-agride-funcionarias-de-upa-e-acaba-presa/"
+    },
+    {
+     "data": "2026-12-08T20:57:08",
+     "titulo": "Motorista é preso após atropelar idosa na faixa de pedestres em Itupeva",
+     "url": "https://poptvweb.com.br/motorista-e-preso-apos-atropelar-idosa-na-faixa-de-pedestres-em-itupeva/"
+    },
+    {
+     "data": "2026-12-08T20:34:38",
+     "titulo": "Motorista é preso após acidente envolvendo quatro veículos na Marginal do Rio Jundiaí, em Várzea Paulista",
+     "url": "https://poptvweb.com.br/motorista-e-preso-apos-acidente-envolvendo-quatro-veiculos-na-marginal-do-rio-jundiai-em-varzea-paulista/"
     }
    ]
   }
