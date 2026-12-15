@@ -16,11 +16,13 @@
  "foto_credito": "Nota de falecimento divulgada pela família",
  "licenca_verificada": true,
  "criado_em": "2026-12-15T13:45:00-03:00",
- "status": "rascunho",
+ "status": "aprovado",
  "site": {
   "titulo": "Itupeva se despede de Rogério Campanaro, aos 55 anos",
   "texto": "A Revista Moderna informa, com pesar, o falecimento de Rogério Campanaro, ocorrido nesta segunda-feira (14), aos 55 anos. Ele nasceu em 5 de abril de 1971.\n\nNa nota de falecimento, familiares e amigos lembram uma vida repleta de amor, alegria e bondade, e pedem que Deus conforte todos os que conviveram com ele neste momento difícil.\n\nO velório acontece no Velório Municipal de Itupeva, na Rua Prefeito José Carlos, 903, no Jardim Ana Luiza, das 12h às 14h.\n\nA Revista Moderna se solidariza com a família e os amigos de Rogério.",
   "imagem": "2026-12-15-1400-itupeva2-falecimento-rogerio-campanaro-site.jpg",
   "status": "publish"
- }
+ },
+ "horario": "2026-12-15T13:45:00-03:00",
+ "aprovado_em": "2026-12-15T13:40:06-03:00"
 }
