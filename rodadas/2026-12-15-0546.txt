@@ -1,0 +1,7 @@
+Rodada 15/12/2026 05:46 (rotina diaria Itupeva, @arevistamoderna)
+Robo (listas_itupeva): J ok, TI ok, T ok, JJ ok (so manchetes nacionais, quase nada local), LV ok, G ok, TE ok (ultimo 20/11), TLV/TVP/TCL/TJA ok (sem novidade de hoje), G1 ok, SP ok, PC ok, PT ok (so policial), P e CB erro/vazio (403) -> WebSearch/WebFetch.
+Robo (materias): ok, exceto Prefeitura de Itupeva (403; usei WebFetch).
+Itupeva esta com poucas materias novas: Tribuna, Prefeitura e TCE/chuva/dengue/Feirinha ja saíram ontem ou estao na fila.
+Consideradas e descartadas: Gestao de Itupeva TCE (ja postado 14/12), Feirinha Delas (reel na fila 11:00), Nucleo VIVA/CCI/comercio/recesso/Natal Solidario (ja postados), Fique Sabendo (campanha acabou 7/12), concurso suspenso pelo TCE (30/11, antigo e confuso), Comissao hospital (acusacao/institucional), Nanda Pet Cabreuva (08/12, antigo), Calderano (atleta famoso, Brasil: preferi passaporte), cursinho (ja postado), Pop TV e G1 policiais (tema proibido), Raoni (luto).
+Enfileirado: 07:00 jovens CRAS Norte informatica (Prefeitura de Jundiai, foto da fonte); 12:30 jardinagem e artesanato Itupeva (Prefeitura de Itupeva, foto da fonte 1024px); 19:00 passaporte Gov.br (Agencia Brasil, arte SEM foto: download da foto falhou); 22:00 oficinas culturais Jundiai (Prefeitura de Jundiai, foto da fonte).
+Aviso: so 1 de 4 posts e de Itupeva (falta de material novo).

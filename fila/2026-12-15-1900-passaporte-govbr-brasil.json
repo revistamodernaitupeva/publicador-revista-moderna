@@ -1,0 +1,23 @@
+{
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-15-1900-passaporte-govbr-brasil.jpg"
+  ],
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\n🛂 Passaporte: solicitação agora também pode ser feita pelo Gov.br; sistema antigo continua valendo\n\nDesde segunda-feira (14), o pedido de passaporte brasileiro também pode ser feito pela plataforma Gov.br. Segundo a Polícia Federal, parte dos dados já cadastrados é preenchida automaticamente, o que reduz erros de digitação e inconsistências.\n\nO que muda:\n✅ é preciso ter conta no Gov.br\n✅ a exigência vale também para crianças e adolescentes, que precisam de cadastro próprio\n✅ o acesso exige autenticação prévia, o que aumenta a segurança\n✅ na fase de adaptação, o sistema antigo continua valendo\n\nVocê já tem conta no Gov.br? Já tirou ou vai renovar o passaporte?\n\n#Passaporte #GovBr #PoliciaFederal #Brasil #RevistaModerna\n\nFonte: Agência Brasil | Texto de Revista Moderna",
+  "fonte": "Agência Brasil",
+  "foto_credito": "",
+  "licenca_verificada": false,
+  "horario": "2026-12-15T19:00:00-03:00",
+  "status": "aprovado",
+  "site": {
+    "titulo": "Passaporte: solicitação agora também pode ser feita pelo Gov.br; sistema antigo continua valendo",
+    "texto": "Desde segunda-feira (14), a solicitação do passaporte brasileiro passou a ser feita também pela plataforma Gov.br. De acordo com a Polícia Federal (PF), a ferramenta agiliza o preenchimento, já que parte das informações cadastradas é incluída automaticamente, e reduz a possibilidade de erros de digitação e de inconsistências cadastrais.\n\nA integração do sistema da PF com o Gov.br também aumenta a segurança, porque exige autenticação prévia do usuário para acessar o formulário.\n\nPara usar o novo serviço, é preciso ter uma conta Gov.br. A exigência vale inclusive para crianças e adolescentes, que precisam de um cadastro próprio na plataforma. Na fase de adaptação, o sistema antigo continuará valendo.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
+    "imagem": "2026-12-15-1900-passaporte-govbr-brasil-site.jpg",
+    "status": "publish"
+  }
+}
