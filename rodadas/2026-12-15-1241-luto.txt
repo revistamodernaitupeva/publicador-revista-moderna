@@ -1,0 +1,6 @@
+Rodada luto 2026-12-15 12:41
+Fontes: robô listas_itupeva.json atualizado (TL, J2, J, TI, JJ, T, LV, CB/PC, G1, PT ok); materias_itupeva (PC ok); WebSearch (nota de pesar Itupeva, Velório Municipal, nota de pesar Cabreúva/Louveira) só resultados antigos.
+Notas de falecimento já existentes hoje (fila/publicados/atrasados): 0 (limite 3).
+Achados: última lista do Velório Municipal (Tribuna) continua a de 12/12 (fora da janela); nenhuma nota oficial nova das prefeituras/câmaras. Portal da Cidade Cabreúva: João Batista de Lima, 85 anos (fonte não oficial; velório já realizado hoje 9h-11h, sem informação de sepultamento, foto "Internet" sem origem) -> descartado, não rascunhado. Valéria Lossani Dias segue em rascunhos aguardando o dono.
+Enfileirado/rascunhado: nada. Foto/imagem de luto: n/a.
+Descartes: acidentes e mortes de trânsito sem comunicado oficial, cantora sertaneja (fora da região), outras cidades.
