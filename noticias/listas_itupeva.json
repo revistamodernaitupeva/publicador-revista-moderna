@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T22:28:13.943324+00:00",
+ "gerado_em": "2026-12-15T23:42:22.414491+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -689,6 +689,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025452/policia/2026/12/dois-dias-apos-salvamento-gms-e-familia-de-antony-se-reencontram"
     },
     {
+     "titulo": "ACUMULADOS ALTOS Chuva chegou para ficar; próximos dias terão mais água na região",
+     "url": "https://sampi.net.br/jundiai/noticias/3025449/jundiai/2026/12/chuva-chegou-para-ficar-proximos-dias-terao-mais-agua-na-regiao"
+    },
+    {
      "titulo": "CHINESA NO BRASIL Lista da Vergonha, gritos e mandarim: denúncias abalam empresa",
      "url": "https://sampi.net.br/jundiai/noticias/3025447/brasil-e-mundo/2026/12/lista-da-vergonha-gritos-e-mandarim-denuncias-abalam-empresa"
     },
@@ -727,10 +731,6 @@
     {
      "titulo": "Nelson Manzatto Presente do coração",
      "url": "https://sampi.net.br/jundiai/noticias/3025364/opinioes/2026/12/presente-do-coracao"
-    },
-    {
-     "titulo": "INADIMPLÊNCIA Dívidas em Jundiaí chegam a R$ 1,5 bilhão e pressionam orçamento",
-     "url": "https://sampi.net.br/jundiai/noticias/3025320/jundiai/2026/12/dividas-em-jundiai-chegam-a-r-15-bilhao-e-pressionam-orcamento"
     },
     {
      "titulo": "CÚPULA DO G20 Guerra e tarifaço barram crescimento, diz Lula sem citar Trump",
@@ -1277,7 +1277,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Inter contrata técnico Jair Ventura para campanha na Série B de 2027 Treinador carioca de 47 anos assume com a missão de reconduzir time gaúcho à elite do futebol nacional. Há três anos, ele foi o responsábel por devolver o Atlético-GO à Série A. O vínculo com o Colorado vai até o final de 2027.",
+     "titulo": "Brasil não assina documento final do G20 divulgado pela Casa Branca Brasil não assina documento final do G20 divulgado pela Casa Branca. Itamaraty diz que texto suprimiu temas relevantes como o clima",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
+    },
+    {
+     "titulo": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps"
+    },
+    {
+     "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026"
+    },
+    {
+     "titulo": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro"
+    },
+    {
+     "titulo": "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf"
+    },
+    {
+     "titulo": "Inter contrata técnico Jair Ventura para campanha na Série B de 2027",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-contrata-tecnico-jair-ventura-para-campanha-na-serie-b-de-2027"
     },
     {
@@ -1311,26 +1331,6 @@
     {
      "titulo": "Feito Pipa fica fora da lista de pré-selecionados ao Oscar 2027",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/feito-pipa-fica-fora-da-lista-de-pre-selecionados-ao-oscar-2027"
-    },
-    {
-     "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai"
-    },
-    {
-     "titulo": "Lula critica ausência de debate sobre crise climática no G20",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/lula-critica-ausencia-de-debate-sobre-crise-climatica-no-g20"
-    },
-    {
-     "titulo": "Apenas 4 em cada 10 brasileiros conhecem alguma etnia indígena",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/apenas-4-em-cada-10-brasileiros-conhecem-alguma-etnia-indigena"
-    },
-    {
-     "titulo": "Lei promove acesso de idosos a tecnologias voltadas à saúde mental",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental"
-    },
-    {
-     "titulo": "Maioria do STF mantém para amanhã início da escala 5x2",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-15T23:06:37",
+     "titulo": "Corpo é encontrado no Parque Kasato Maru em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/corpo-e-encontrado-no-parque-kasato-maru-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-15T21:51:10",
      "titulo": "VÍDEO: ônibus pega fogo após árvore cair sobre fiação elétrica em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/video-onibus-pega-fogo-apos-arvore-cair-sobre-fiacao-eletrica-em-jundiai.ghtml"
@@ -2451,17 +2456,22 @@
      "data": "2026-12-12T11:00:01",
      "titulo": "Famosa massa de tomate 'do elefante' foi criada por imigrantes italianos em fábrica de Jundiaí; conheça a história",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/famosa-massa-de-tomate-do-elefante-foi-criada-por-imigrantes-italianos-em-fabrica-de-jundiai-conheca-a-historia.ghtml"
-    },
-    {
-     "data": "2026-12-11T23:42:52",
-     "titulo": "Polícia prende suspeita de participação em morte de mulher trans encontrada esquartejada em malas",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/policia-prende-suspeita-de-participacao-em-morte-de-mulher-trans-encontrada-esquartejada-em-malas.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-15T20:10:21",
+     "titulo": "Defesa Civil do Estado e Fundo Social encaminharão ajuda humanitária a Iperó e Ribeirão Preto",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-do-estado-e-fundo-social-encaminharao-ajuda-humanitaria-a-ipero-e-ribeirao-preto/"
+    },
+    {
+     "data": "2026-12-15T19:33:30",
+     "titulo": "Governo de SP anuncia envio de geladeiras e fogões para famílias afetadas pelas enchentes na região de Campinas",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-anuncia-envio-de-geladeiras-e-fogoes-para-familias-afetadas-pelas-enchentes-na-regiao-de-campinas-cidades-tambem-recebem-r-77-milhoes-para-auxilio-de-r-1-mil/"
+    },
     {
      "data": "2026-12-15T19:07:37",
      "titulo": "Não se Cale Vai à Escola incentiva jovens a romper o silêncio sobre a violência contra a mulher",
@@ -2651,16 +2661,6 @@
      "data": "2026-12-15T08:03:00",
      "titulo": "DER-SP mobiliza 1,4 mil colaboradores e 323 veículos para a Operação Verão nas rodovias estaduais",
      "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/der-sp-mobiliza-14-mil-colaboradores-e-323-veiculos-para-a-operacao-verao-nas-rodovias-estaduais/"
-    },
-    {
-     "data": "2026-12-15T08:01:23",
-     "titulo": "Bombeiros mantêm 34 militares no combate ao incêndio na região da 25 de Março",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/bombeiros-mantem-34-militares-no-combate-ao-incendio-na-regiao-da-25-de-marco/"
-    },
-    {
-     "data": "2026-12-15T07:47:27",
-     "titulo": "Polícia Civil mira quadrilha que roubava canetas emagrecedoras e causou prejuízo de R$ 1 milhão em Sorocaba",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-mira-quadrilha-que-roubava-canetas-emagrecedoras-e-causou-prejuizo-de-r-1-milhao-em-sorocaba/"
     }
    ]
   },
@@ -2668,13 +2668,83 @@
    "fonte": "Portal da Cidade Cabreúva",
    "itens": [
     {
-     "erro": "HTTP Error 403: Forbidden"
+     "titulo": "História de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/historia-de-cabre%C3%BAva-sp"
+    },
+    {
+     "titulo": "Fotos de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
+    },
+    {
+     "titulo": "NOVIDADE Sky Tower chega ao Jacaré com uma proposta que vai além de morar bem",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/sky-tower-chega-ao-jacare-com-uma-proposta-que-vai-alem-de-morar-bem-5313"
+    },
+    {
+     "titulo": "Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom Caso ocorrido no Jacaré mobilizou as autoridades e vinha sendo investigado pela Polícia como mo...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/iml-revela-o-que-provocou-a-morte-de-motorista-de-caminhao-no-cecom-5330"
+    },
+    {
+     "titulo": "ESPORTE Unidos do Bananal vence Pedreira por 4 a 1 e conquista o título da Série B de Cabreúva Com quatro assistências de Flávio, artilheiro da competição, equipe do Bananal levantou a taça...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/unidos-do-bananal-vence-pedreira-por-4-a-1-e-conquista-o-titulo-da-serie-b-de-cabreuva-2522"
+    },
+    {
+     "titulo": "Luto Cabreúva se despede de João Batista de Lima, aos 85 anos",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-joao-batista-de-lima-aos-85-anos-2703"
+    },
+    {
+     "titulo": "TEMPO Após noite de temporal, Cabreúva tem previsão de mais chuva e ventos de até 60 km/h",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-noite-de-temporal-cabreuva-tem-previsao-de-mais-chuva-e-ventos-de-ate-60-kmh-1126"
+    },
+    {
+     "titulo": "2 Cerveja amarga Da chácara ao xilindró: cervejinha sai cara para mulher em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-chacara-ao-xilindro-cervejinha-sai-cara-para-mulher-em-cabreuva-3449"
+    },
+    {
+     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despediu-de-valeria-aparecida-do-prado-lossani-dias-4007"
+    },
+    {
+     "titulo": "FÉ E VOCAÇÃO Da comunidade de Cabreúva ao sacerdócio: Edson Júnior será ordenado padre nesta sexta",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-comunidade-de-cabreuva-ao-sacerdocio-edson-junior-sera-ordenado-padre-nesta-sexta-4255"
+    },
+    {
+     "titulo": "5 LUTO Cabreúva se despede de Levi dos Santos",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-levi-dos-santos-0353-1"
+    },
+    {
+     "titulo": "1 Plantão Acidente na Rodovia Dom Gabriel deixa trânsito lento no sentido Jacaré",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/acidente-na-rodovia-dom-gabriel-deixa-transito-lento-no-sentido-jacare-1947"
+    },
+    {
+     "titulo": "4 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-fumaca-morador-do-vilarejo-1032"
+    },
+    {
+     "titulo": "3 CONTAS PÚBLICAS Gestão Noemi recebe quarto alerta do Tribunal de Contas por problemas nas contas públicas",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gestao-noemi-recebe-quarto-alerta-do-tribunal-de-contas-por-problemas-nas-contas-publicas-5005"
+    },
+    {
+     "titulo": "PREVISÃO DO TEMPO Após transtornos com chuvas, Cabreúva entra em alerta laranja para tempestades",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-transtornos-com-chuvas-cabreuva-entra-em-alerta-laranja-para-tempestades-0049"
+    },
+    {
+     "titulo": "ECONOMIA Complexo industrial que marcou gerações em Cabreúva vai a leilão por R$ 51 milhões",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/complexo-industrial-que-marcou-a-vida-de-muitos-cabreuvanos-ira-a-leilao-imovel-vale-r-5-4028"
+    },
+    {
+     "titulo": "Educação e cidadania De Cabreúva a Berlim: Malu inspira nova geração de jovens com a história de Anne Frank",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cultura/de-cabreuva-a-berlim-malu-inspira-nova-geracao-de-jovens-com-a-historia-de-anne-frank-3011"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-15T19:37:59",
+     "titulo": "Idoso é esfaqueado dentro de pensão e fica em estado grave; uma idosa também é atingida",
+     "url": "https://poptvweb.com.br/idoso-e-esfaqueado-dentro-de-pensao-e-fica-em-estado-grave-uma-idosa-tambem-e-atingida/"
+    },
     {
      "data": "2026-12-15T15:44:09",
      "titulo": "Itupeva registra chuva extrema: em 15 minutos volume de chuva superou a média de um mês",
@@ -2869,11 +2939,6 @@
      "data": "2026-12-09T08:58:53",
      "titulo": "Com apoio do 1º BAEP, GAECO deflagra operação contra o jogo do bicho",
      "url": "https://poptvweb.com.br/com-apoio-do-1o-baep-gaeco-deflagra-operacao-contra-o-jogo-do-bicho/"
-    },
-    {
-     "data": "2026-12-09T08:21:23",
-     "titulo": "“Socos, chutes e puxões de cabelo: mulher agride funcionárias de UPA e acaba presa”",
-     "url": "https://poptvweb.com.br/socos-chutes-e-puxoes-de-cabelo-mulher-agride-funcionarias-de-upa-e-acaba-presa/"
     }
    ]
   }
