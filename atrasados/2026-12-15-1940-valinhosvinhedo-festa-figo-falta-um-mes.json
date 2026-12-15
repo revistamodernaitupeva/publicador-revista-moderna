@@ -14,9 +14,11 @@
   "foto_credito": "Jornal Terceira Visão/Divulgação",
   "licenca_verificada": false,
   "criado_em": "2026-12-15T19:40:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "horario": "2026-12-15T19:40:00-03:00",
   "aprovado_em": "2026-12-15T19:34:00-03:00",
   "resultado": {},
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-15T22:41:54.493148+00:00"
 }
