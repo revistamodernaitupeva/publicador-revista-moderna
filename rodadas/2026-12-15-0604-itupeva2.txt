@@ -1,0 +1,16 @@
+Rodada itupeva2 (@revistamodernaitupeva + site) - 15/12/2026, iniciada 06:04
+Config: instagram_id 17841402372000934 ok; plataformas do config = instagram, facebook, site (usadas como estao no config.json).
+Fila ja tinha 06:30 itupeva2 (Marginal de Varzea, montado na rodada anterior) -> publicado ok (IG, FB, site).
+
+FONTES (robo, listas_itupeva 09:05 UTC): J ok | TI ok (so itens ja usados) | T ok (esporte/geral) | JJ ok (Brasil) | LV ok (sem data) | G ok | TE ok (nada novo desde 20/11) | TV vazio | TLV/TVP/TCL/TJA ok (nada novo) | G1 ok (policial ou ja usado) | SP ok | PC ok | PT ok (quase tudo policial) | P e CB erro 403.
+WebSearch/WebFetch: Prefeitura de Itupeva (lista ate 14/12: Feirinha Delas, Nucleo VIVA, CCI, Natal Solidario, comercio, recesso, jardinagem, basquete - todos ja publicados ou na fila da @arevistamoderna); Jornal da Regiao ok; Tribuna de Itupeva (sem datas); ianoticias (Itupeva Agora) ok; 7cidades e Comando Noticia (so policial). Camara de Itupeva: robo leu so a capa (sem noticias). Fotos da Prefeitura de Louveira: robo recebeu HTML (bloqueio) -> arte sem foto.
+
+ESCOLHIDAS:
+07:30 Louveira - BEA leva filhotes para adocao nas feiras (ter 15 e qua 16) | Prefeitura de Louveira | arte sem foto (verde)
+13:00 Itupeva - Sabesp detalha obras de saneamento por bairro e Barragem Sao Jose | Itupeva Agora/Jornal Expressao/Camara | arte sem foto (azul)
+19:30 Gente e conquistas (regiao) - Corte do Carnaval 2027 de Jundiai eleita no sabado (12) | Jornal da Regiao | arte sem foto (roxo; foto do JR fora dos dominios)
+22:30 Regiao - Incubadora de Startups de Jundiai: 30 vagas em 2027 | Prefeitura de Jundiai | foto PMJ (it2-incubadora)
+
+DESCARTES: jovens CRAS informatica, jardinagem Itupeva, passaporte Gov.br, oficinas culturais Jundiai, Feirinha Delas, Calderano, Nanda Pet (fila/pauta da @arevistamoderna hoje); concurso Prefeitura Itupeva, alerta de chuva, IPTU (publicados ontem); Paralimpiadas Escolares (atletas de Itupeva, etapa de novembro, fora da janela de 3 dias e com menores); padre Edson Junior Cabreuva (ordenacao sexta 11, foto "Internet"); leilao complexo industrial Cabreuva (09/12, foto "Internet"); Comissao do Hospital Municipal (institucional/polemico); vereadores mirins e formatura 5o ano Louveira (menores identificados, foto bloqueada); Mpox SP (fica de reserva); policiais/acidentes/violencia (temas proibidos); RD Saude vagas (09/12, ja publicado).
+OBS: so 1 dos 4 posts e sobre Itupeva (meta 2): nao houve outra materia nova de Itupeva nas fontes acessiveis.
+Fotos it2-* baixadas e removidas: it2-incubadora.jpg, it2-mpox.webp. Erro: it2-bea-filhotes, it2-formatura-louveira (text/html).
