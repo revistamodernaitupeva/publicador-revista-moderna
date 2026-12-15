@@ -11,7 +11,14 @@
   "horario": "2026-12-14T22:00:00-03:00",
   "origem": "2026-12-14-2030-altouruguai-barra-do-rio-azul-idosos-confraternizacao-nova-corte.json",
   "titulo": "Barra do Rio Azul encerra o ano dos grupos de idosos com missa, almoço e matinê e anuncia nova corte da terceira idade",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-14T21:00:40.908542-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18015341561776316",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4052333850956471082"
+    }
+  },
+  "movido_em": "2026-12-15T00:51:08.169672+00:00"
 }
