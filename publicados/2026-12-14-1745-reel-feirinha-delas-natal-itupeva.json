@@ -14,7 +14,24 @@
   "foto_credito": "Arte: Prefeitura de Itupeva",
   "licenca_verificada": false,
   "criado_em": "2026-12-14T17:45:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-15T11:00:00-03:00",
-  "aprovado_em": "2026-12-14T17:36:00-03:00"
+  "aprovado_em": "2026-12-14T17:36:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18453955837182929",
+      "link": "https://www.instagram.com/reel/Dg-LRWzho7s/",
+      "colaboracao": {}
+    },
+    "facebook": {
+      "id": "1648949166266370",
+      "link": "https://www.facebook.com/reel/1648949166266370"
+    },
+    "site": {
+      "id": 12413,
+      "link": "https://arevistamoderna.com.br/feirinha-delas-tem-edicao-de-natal-com-30-empreendedoras-no-paco-de-itupeva/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-15T13:51:25.192948+00:00"
 }
