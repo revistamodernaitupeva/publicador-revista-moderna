@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-14T22:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar agora)",
   "site": {
     "titulo": "Alerta severo da Defesa Civil chega aos celulares na noite desta segunda (14) e avisa sobre chuvas intensas",
@@ -23,5 +23,20 @@
     "tags": [
       "Defesa Civil"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18160193578543095",
+      "link": "https://www.instagram.com/p/Dg81b-ZjTiB/"
+    },
+    "facebook": {
+      "id": "464166133630381_1716980516461020"
+    },
+    "site": {
+      "id": 12386,
+      "link": "https://arevistamoderna.com.br/alerta-severo-da-defesa-civil-chega-aos-celulares-na-noite-desta-segunda-14-e-avisa-sobre-chuvas-intensas/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-15T01:20:58.339210+00:00"
 }
