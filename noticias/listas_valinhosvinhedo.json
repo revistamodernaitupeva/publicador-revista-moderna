@@ -1,10 +1,50 @@
 {
- "gerado_em": "2026-12-15T12:27:31.339239+00:00",
+ "gerado_em": "2026-12-15T22:28:35.913078+00:00",
  "grupo": "valinhosvinhedo",
  "fontes": {
   "TV": {
    "fonte": "Jornal Terceira Visão",
    "itens": [
+    {
+     "data": "2026-12-15T18:00:00",
+     "titulo": "Falta um mês! Festa do Figo 2027 começa no dia 15 de janeiro",
+     "url": "https://jtv.com.br/contagem-regressiva-76-festa-do-figo-31-expogoiaba-valinhos-2027/"
+    },
+    {
+     "data": "2026-12-15T16:32:00",
+     "titulo": "Aos 15 anos, estudante de Valinhos conquista 1º lugar em vestibulinho do COTUCA",
+     "url": "https://jtv.com.br/estudante-valinhos-conquista-primeiro-lugar-cotuca-unicamp/"
+    },
+    {
+     "data": "2026-12-15T15:17:33",
+     "titulo": "A cada divórcio, Vinhedo registrou quase três casamentos em 2025, segundo IBGE",
+     "url": "https://jtv.com.br/casamentos-em-vinhedo-389-registros-em-2025/"
+    },
+    {
+     "data": "2026-12-15T14:00:00",
+     "titulo": "Casal sofre queda de motocicleta na Av. Onze de Agosto, em Valinhos",
+     "url": "https://jtv.com.br/casal-sofre-queda-motocicleta-av-onze-agosto-valinhos/"
+    },
+    {
+     "data": "2026-12-15T13:47:12",
+     "titulo": "Valinhos fica em 2º lugar no Brasil em Segurança Pública no Prêmio Band Cidades Excelentes",
+     "url": "https://jtv.com.br/valinhos-segundo-lugar-nacional-seguranca-publica-premio-band-cidades-excelentes-2026/"
+    },
+    {
+     "data": "2026-12-15T13:32:39",
+     "titulo": "Presidente da Colômbia rompe relações diplomáticas com Cuba e Nicarágua e dá 24 horas para expulsão de diplomatas",
+     "url": "https://jtv.com.br/colombia-rompe-relacoes-diplomaticas-cuba-nicaragua/"
+    },
+    {
+     "data": "2026-12-15T13:25:55",
+     "titulo": "Operários chineses denunciam jornadas de 80h, atraso salarial e assédio em obras da BYD na Bahia; montadora rescinde contrato com terceirizada",
+     "url": "https://jtv.com.br/trabalhadores-chineses-denunciam-irregularidades-trabalhistas-obras-fabrica-byd/"
+    },
+    {
+     "data": "2026-12-15T11:57:50",
+     "titulo": "7 prefeituras da região são vítimas de fraude milionária na saúde",
+     "url": "https://jtv.com.br/operacao-policia-civil-fraude-compra-medicamentos-regiao-campinas/"
+    },
     {
      "data": "2026-12-14T15:45:21",
      "titulo": "Prazo para adesão ao Refis de Vinhedo termina nesta sexta-feira (18)",
@@ -164,46 +204,6 @@
      "data": "2026-12-11T10:54:39",
      "titulo": "Valinhos implanta 10ª microfloresta com 1,7 mil mudas e chega a mais de 7,2 mil árvores plantadas",
      "url": "https://jtv.com.br/valinhos-conclui-10-microfloresta-urbana-proximo-a-fonte-sonia/"
-    },
-    {
-     "data": "2026-12-11T10:46:51",
-     "titulo": "Parque da Cidade ganha casa na árvore para diversão das crianças em Valinhos",
-     "url": "https://jtv.com.br/parque-da-cidade-de-valinhos-ganha-nova-casa-na-arvore-para-criancas/"
-    },
-    {
-     "data": "2026-12-11T10:38:28",
-     "titulo": "Macaquinho Punch, que emocionou o mundo ao abraçar pelúcia após ser rejeitado pela mãe, morre no Japão",
-     "url": "https://jtv.com.br/morre-macaquinho-punch-famoso-por-abraco-em-orangotango-de-pelucia-no-japao/"
-    },
-    {
-     "data": "2026-12-11T10:30:30",
-     "titulo": "Governo de SP alerta para risco de leptospirose após enchentes na região de Campinas",
-     "url": "https://jtv.com.br/governo-de-sp-reforca-alerta-de-leptospirose-apos-chuvas-em-campinas-e-piracicaba/"
-    },
-    {
-     "data": "2026-12-11T10:25:25",
-     "titulo": "Holambra conquista selo da ONU Turismo e entra para lista das melhores vilas turísticas do mundo",
-     "url": "https://jtv.com.br/holambra-conquista-selo-melhor-vila-turistica-da-onu-turismo/"
-    },
-    {
-     "data": "2026-12-11T10:19:02",
-     "titulo": "E se fosse a sua filha?",
-     "url": "https://jtv.com.br/o-que-o-censo-revelou-sobre-unioes-precoces-e-dever-do-poder-publico/"
-    },
-    {
-     "data": "2026-12-11T10:11:35",
-     "titulo": "Carta para Maria",
-     "url": "https://jtv.com.br/reflexao-sobre-literatura-epistolar-livros-e-fim-de-ano/"
-    },
-    {
-     "data": "2026-12-11T09:00:00",
-     "titulo": "Natação máster de Vinhedo conquista sete troféus no Circuito UNAMI 2026",
-     "url": "https://jtv.com.br/natacao-master-vinhedo-sete-trofeus-circuito-unami-2026/"
-    },
-    {
-     "data": "2026-12-10T20:00:00",
-     "titulo": "Vinhedo recebe ação educativa para reforçar segurança de motociclistas no trânsito",
-     "url": "https://jtv.com.br/vinhedo-campanha-seguranca-transito-motociclistas/"
     }
    ]
   },
@@ -211,9 +211,59 @@
    "fonte": "Folha de Valinhos",
    "itens": [
     {
+     "data": "2026-12-15T15:22:19",
+     "titulo": "Fundo Social de Valinhos realiza último bazar do ano nesta quarta",
+     "url": "https://www.folhadevalinhos.com.br/destaque/fundo-social-de-valinhos-realiza-ultimo-bazar-do-ano-nesta-quarta/"
+    },
+    {
+     "data": "2026-12-15T15:02:36",
+     "titulo": "Prefeitura inaugura 3º Parcão de Valinhos no Frutal neste sábado",
+     "url": "https://www.folhadevalinhos.com.br/destaque/prefeitura-inaugura-3o-parcao-de-valinhos-no-frutal-neste-sabado/"
+    },
+    {
+     "data": "2026-12-15T13:48:55",
+     "titulo": "Concerto de Natal gratuito reúne Orquestra Filarmônica no Teatro Darci Rossi",
+     "url": "https://www.folhadevalinhos.com.br/alternativa/concerto-de-natal-gratuito-reune-orquestra-filarmonica-no-teatro-darci-rossi/"
+    },
+    {
+     "data": "2026-12-15T12:53:36",
+     "titulo": "Francisco Zélio Ferreira",
+     "url": "https://www.folhadevalinhos.com.br/obituario/francisco-zelio-ferreira/"
+    },
+    {
+     "data": "2026-12-15T12:38:19",
+     "titulo": "Afonso Rodrigues de Medeiros",
+     "url": "https://www.folhadevalinhos.com.br/obituario/afonso-rodrigues-de-medeiros/"
+    },
+    {
+     "data": "2026-12-15T12:37:17",
+     "titulo": "Vilma Aparecida Albino",
+     "url": "https://www.folhadevalinhos.com.br/obituario/vilma-aparecida-albino/"
+    },
+    {
+     "data": "2026-12-15T12:05:42",
+     "titulo": "Legislativo de Valinhos inicia transição para o biênio 2027-2028",
+     "url": "https://www.folhadevalinhos.com.br/destaque/legislativo-de-valinhos-inicia-transicao-para-o-bienio-2027-2028/"
+    },
+    {
+     "data": "2026-12-15T11:02:42",
+     "titulo": "UBS Vila Santana faz último sábado de multivacinação neste sábado, 19",
+     "url": "https://www.folhadevalinhos.com.br/destaque/ubs-vila-santana-faz-ultimo-sabado-de-multivacinacao-neste-sabado-19/"
+    },
+    {
+     "data": "2026-12-15T10:56:04",
+     "titulo": "Central de Atendimento do DAEV na ETA II ganha novo horário",
+     "url": "https://www.folhadevalinhos.com.br/destaque/central-de-atendimento-do-daev-na-eta-ii-ganha-novo-horario/"
+    },
+    {
      "data": "2026-12-15T08:44:24",
      "titulo": "Antonio Carlos Pedroni",
      "url": "https://www.folhadevalinhos.com.br/obituario/antonio-carlos-pedroni/"
+    },
+    {
+     "data": "2026-12-15T08:38:18",
+     "titulo": "Mostra cultural da ACES reúne 100 crianças e jovens em Valinhos",
+     "url": "https://www.folhadevalinhos.com.br/terceiro-setor/aces-encerra-2026-com-mostra-cultural-de-100-alunos/"
     },
     {
      "data": "2026-12-15T08:23:32",
@@ -359,56 +409,6 @@
      "data": "2026-12-12T13:27:36",
      "titulo": "Câmara aprova Plano Diretor de Turismo de Valinhos",
      "url": "https://www.folhadevalinhos.com.br/destaque/camara-aprova-plano-diretor-de-turismo-de-valinhos/"
-    },
-    {
-     "data": "2026-12-11T14:35:28",
-     "titulo": "Defesa Civil mantém região de Campinas em alerta vermelho até domingo",
-     "url": "https://www.folhadevalinhos.com.br/destaque/defesa-civil-mantem-da-regiao-de-campinas-em-alerta-vermelho-ate-domingo/"
-    },
-    {
-     "data": "2026-12-11T14:11:24",
-     "titulo": "Prefeitura e ACIV realizam Sábado Cultural na Feira do Povo",
-     "url": "https://www.folhadevalinhos.com.br/destaque/prefeitura-e-aciv-realizam-sabado-cultural-na-feira-do-povo/"
-    },
-    {
-     "data": "2026-12-11T10:48:57",
-     "titulo": "Casa na árvore amplia lazer infantil no Parque da Cidade – Ayrton Senna da Silva",
-     "url": "https://www.folhadevalinhos.com.br/alternativa/casa-na-arvore-amplia-lazer-infantil-no-parque-da-cidade-ayrton-senna-da-silva/"
-    },
-    {
-     "data": "2026-12-11T09:35:09",
-     "titulo": "Natal Luz tem show de Marcelo & Moreno no Coreto nesta sexta, 11",
-     "url": "https://www.folhadevalinhos.com.br/alternativa/natal-luz-tem-show-de-marcelo-moreno-no-coreto-nesta-sexta-11/"
-    },
-    {
-     "data": "2026-12-11T08:49:13",
-     "titulo": "Projeção mapeada estreia na Matriz São Sebastião nesta sexta-feira, dia 11",
-     "url": "https://www.folhadevalinhos.com.br/alternativa/projecao-mapeada-estreia-na-matriz-sao-sebastiao-nesta-sexta-feira-dia-11/"
-    },
-    {
-     "data": "2026-12-11T08:42:15",
-     "titulo": "Associação Clube de Mães comemora 56 anos de história em Valinhos",
-     "url": "https://www.folhadevalinhos.com.br/destaque/associacao-clube-de-maes-comemora-56-anos-de-historia-em-valinhos/"
-    },
-    {
-     "data": "2026-12-11T08:30:03",
-     "titulo": "Prefeitura de Valinhos renova 68 contêineres na região central e orienta descarte",
-     "url": "https://www.folhadevalinhos.com.br/destaque/prefeitura-de-valinhos-renova-68-conteineres-na-regiao-central-e-orienta-descarte/"
-    },
-    {
-     "data": "2026-12-11T08:25:16",
-     "titulo": "Holambra vence prêmio da ONU de melhores vilas turísticas",
-     "url": "https://www.folhadevalinhos.com.br/destaque/holambra-vence-premio-da-onu-de-melhores-vilas-turisticas/"
-    },
-    {
-     "data": "2026-12-11T08:19:35",
-     "titulo": "Valinhos implanta sua 10ª microfloresta urbana, a maior já instalada na cidade",
-     "url": "https://www.folhadevalinhos.com.br/destaque/valinhos-implanta-sua-10a-microfloresta-urbana-a-maior-ja-instalada-na-cidade/"
-    },
-    {
-     "data": "2026-12-11T08:00:10",
-     "titulo": "CACC Adoniran Barbosa recebe 12h de cultura gratuita neste sábado",
-     "url": "https://www.folhadevalinhos.com.br/alternativa/re-virada-regional-de-cultura-tem-12-horas-de-programacao-gratuita-no-cacc-neste-sabado-dia-12/"
     }
    ]
   },
@@ -621,13 +621,209 @@
    "fonte": "Prefeitura de Valinhos",
    "itens": [
     {
-     "erro": "HTTP Error 403: Forbidden"
+     "titulo": "Há 1 hora DEZ 15 Cultura Quatro corais se apresentam na Matriz de São Sebastião nesta terça-feira (15), na programação de Natal de Valinhos Encontro gratuito começa às 19h30 e reúne diferentes formações vocais e musicais em um repertório especial de fim de ano",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60349/quatro-corais-se-apresentam-na-matriz-de-sao-sebastiao-nesta-terca-feira-15-na-programacao-de-natal-de-valinhos/"
+    },
+    {
+     "titulo": "Há 1 hora DEZ 15 Cultura NATAL LUZ: Comissão julgadora conclui avaliação do 1º Concurso de Decoração Natalina de Valinhos Classificação preliminar dos 61 participantes será publicada nesta terça-feira (15) nos Atos Oficiais do município",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60348/natal-luz-comissao-julgadora-conclui-avaliacao-do-1-concurso-de-decoracao-natalina-de-valinhos/"
+    },
+    {
+     "titulo": "Há 3 horas DEZ 15 Bem-Estar Animal Verde e Agricultura Com sucesso, 1º Pilates Dog de Valinhos promove manhã de integração e bem-estar animal Evento visa conscientização sobre a causa animal",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60347/com-sucesso-1-pilates-dog-de-valinhos-promove-manha-de-integracao-e-bem-estar-animal/"
+    },
+    {
+     "titulo": "Há 5 horas DEZ 15 Bem-Estar Animal Verde e Agricultura Valinhos entrega 3º Parcão da cidade neste sábado (19) no bairro Frutal Novo espaço público de 1.137 m² oferece estrutura cercada, brinquedos e área de convivência para pets e tutores de quatro bairros",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60346/valinhos-entrega-3-parcao-da-cidade-neste-sabado-19-no-bairro-frutal/"
+    },
+    {
+     "titulo": "Há 6 horas DEZ 15 Cultura Prefeitura de Valinhos promove Concerto de Natal gratuito com a Orquestra Filarmônica no Teatro Darci Rossi Apresentação acontece no próximo dia 21; ingressos gratuitos já estão disponíveis pela plataforma Sympla",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60345/prefeitura-de-valinhos-promove-concerto-de-natal-gratuito-com-a-orquestra-filarmonica-no-teatro-darci-rossi/"
+    },
+    {
+     "titulo": "Há 9 horas DEZ 15 Saúde UBS Vila Santana terá último sábado de multivacinação do ano neste dia 19 São os últimos dias para atualizar a caderneta antes das festas, especialmente para quem vai viajar a destinos com recomendações de vacinação; unidade também realiza coleta para exame de papanicolau",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60344/ubs-vila-santana-tera-ultimo-sabado-de-multivacinacao-do-ano-neste-dia-19/"
+    },
+    {
+     "titulo": "Ontem DEZ 14 Fundo Social Fundo Social abre inscrição gratuita para curso de Programação Público alvo são maiores de 14 anos",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60343/fundo-social-abre-inscricao-gratuita-para-curso-de-programacao/"
+    },
+    {
+     "titulo": "Ontem DEZ 14 Fundo Social Fundo Social realiza último Bazar Itinerante de 2026 na rodoviária nesta quarta-feira (16) Edição encerra o ano com promoção",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60342/fundo-social-realiza-ultimo-bazar-itinerante-de-2026-na-rodoviaria-nesta-quarta-feira-16/"
+    },
+    {
+     "titulo": "Ontem DEZ 14 Gabinete do Prefeito Segurança Pública Valinhos é finalista da etapa nacional do Prêmio Band Cidades Excelentes 2026 Vencedor da etapa estadual no pilar Segurança Pública, município disputa reconhecimento nacional nesta segunda-feira (14), em Brasília",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60341/valinhos-e-finalista-da-etapa-nacional-do-premio-band-cidades-excelentes-2026/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Cultura Turismo Casinha do Papai Noel segue aberta para visitação gratuita em frente à Prefeitura de Valinhos no fim de semana Em parceria com a ACIV, espaço mais amplo e com decoração renovada recebe as famílias de segunda a sexta-feira, à noite, e aos sábados, pela manhã",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60340/casinha-do-papai-noel-segue-aberta-para-visitacao-gratuita-em-frente-a-prefeitura-de-valinhos-no-fim-de-semana/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Festa do Figo e Expogoiaba Corte da 76a Festa do Figo e 31a Expogoiaba visita Câmara Municipal e entrega convite oficial Rainha Maria Luiza Vanoni e princesas Alexandra Aversani e Gabriela Moleta foram recebidas pelo presidente Israel Scupenaro",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60339/corte-da-76a-festa-do-figo-e-31a-expogoiaba-visita-camara-municipal-e-entrega-convite-oficial/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Verde e Agricultura Valinhos inaugura terceiro Parcão da cidade neste sábado (19), no bairro do Frutal Espaço de 1.137 m² amplia as opções de lazer e bem-estar animal na região; programação contará também com evento de adoção de pets",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60338/valinhos-inaugura-terceiro-parcao-da-cidade-neste-sabado-19-no-bairro-do-frutal/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Turismo Aprovado por unanimidade o primeiro Plano Diretor de Turismo de Valinhos Documento estabelece diretrizes para o desenvolvimento do setor e habilita o município a pleitear o título de Município de Interesse Turístico (MIT) junto ao governo estadual",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60337/aprovado-por-unanimidade-o-primeiro-plano-diretor-de-turismo-de-valinhos/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Fundo Social Fundo Social recebe doação de produtos de higiene do Projeto Raquete para Todos Já tem mais uma campanha de arrecadação em vista",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60336/fundo-social-recebe-doacao-de-produtos-de-higiene-do-projeto-raquete-para-todos/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Portal de serviços da Secretaria da Fazenda apresenta instabilidade Contribuintes que encontrarem dificuldades para acessar os serviços podem buscar atendimento pelo WhatsApp (19) 2018-7110, por e-mail, pela plataforma 1Doc ou presencialmente",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60335/portal-de-servicos-da-secretaria-da-fazenda-apresenta-instabilidade/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Cultura Neste sábado (12), Re-Virada Regional de Cultura leva 12 horas de programação gratuita ao CACC ‘Adoniran Barbosa’ em... Evento gratuito integra a programação do Natal Luz e reúne artistas de Valinhos e da região em apresentações para todas as idades",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60334/neste-sabado-12-re-virada-regional-de-cultura-leva-12-horas-de-programacao-gratuita-ao-cacc-adoniran-barbosa-em-valinhos/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Serviços Públicos Prefeitura intensifica serviços de zeladoria em diversos bairros e espaços públicos de Valinhos Cronograma semanal da Secretaria de Serviços Públicos contempla ações de roçada, capina, jardinagem e manutenção com girozero em vias, praças e equipamentos municipais",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60333/prefeitura-intensifica-servicos-de-zeladoria-em-diversos-bairros-e-espacos-publicos-de-valinhos/"
+    },
+    {
+     "titulo": "Há 4 dias DEZ 11 Mobilidade Urbana Terminal Rodoviário de Valinhos recebe iluminação especial de Natal Presépio em argila, de autoria do escultor valinhense Aldemir Cândido de Souza, é o destaque da decoração natalina",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60332/terminal-rodoviario-de-valinhos-recebe-iluminacao-especial-de-natal/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Cultura Dupla sertaneja Marcelo & Moreno é destaque na programação gratuita de Natal no Coreto do Largo São Sebastião Show promovido em parceria com a ACIV acontece nesta sexta-feira (11), às 19h; agenda cultural realizada pela Prefeitura de Valinhos segue até o dia 19 com música e teatro",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60331/dupla-sertaneja-marcelo--moreno-e-destaque-na-programacao-gratuita-de-natal-no-coreto-do-largo-sao-sebastiao/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Serviços Públicos Prefeitura substitui 68 contêineres na região central e reforça orientação sobre descarte correto de resíduos Todos os equipamentos foram renovados e receberam adesivos de identificação para orientar a população sobre a separação entre lixo orgânico e reciclável",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60330/prefeitura-substitui-68-conteineres-na-regiao-central-e-reforca-orientacao-sobre-descarte-correto-de-residuos/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Cultura Projeção mapeada estreia nesta sexta-feira (11) na fachada da Igreja Matriz São Sebastião em programação natalina de... Espetáculo visual gratuito integra a programação natalina de Valinhos e terá sessões até a véspera de Natal, sempre às 19h e às 21h",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60329/projecao-mapeada-estreia-nesta-sexta-feira-11-na-fachada-da-igreja-matriz-sao-sebastiao-em-programacao-natalina-de-valinhos/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Verde e Agricultura Prefeitura de Valinhos e ACIV promovem Sábado Cultural na Feira do Povo neste sábado (12) Ação agrega mais lazer e serviços à população",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60328/prefeitura-de-valinhos-e-aciv-promovem-sabado-cultural-na-feira-do-povo-neste-sabado-12/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Verde e Agricultura Valinhos encerra 2026 com a implantação da 10ª microfloresta urbana, a maior já instalada na cidade Nova unidade recebeu 1,7 mil mudas de espécies nativas e frutíferas; município chega a 7.239 mudas plantadas por meio do projeto",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60327/valinhos-encerra-2026-com-a-implantacao-da-10-microfloresta-urbana-a-maior-ja-instalada-na-cidade/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Obras Casa na árvore é nova atração do Parque da Cidade para as crianças Construída em torno de um pau-ferro de aproximadamente 20 anos, casinha de madeira amplia as opções de lazer e diversão no parquinho infantil, especialmente no período de férias escolares",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60326/casa-na-arvore-e-nova-atracao-do-parque-da-cidade-para-as-criancas/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Cultura Turismo Clima de Natal chega aos bairros de Valinhos e decoração conquista moradores Além dos pontos tradicionais da região central, praças de diferentes regiões receberam enfeites natalinos, que têm atraído famílias e visitantes",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60325/clima-de-natal-chega-aos-bairros-de-valinhos-e-decoracao-conquista-moradores/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Educação Família e Mulher Formatura reúne famílias participantes dos programas ACT e Famílias Fortes em Valinhos Iniciativas da Prefeitura promovem habilidades parentais, prevenção da violência e fortalecimento dos vínculos familiares",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60324/formatura-reune-familias-participantes-dos-programas-act-e-familias-fortes-em-valinhos/"
+    },
+    {
+     "titulo": "Há 5 dias DEZ 10 Saúde UBS Vila Santana estará aberta para multivacinação neste sábado (12) Unidade também vai realizar coleta para exame de papanicolau sem agendamento",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60323/ubs-vila-santana-estara-aberta-para-multivacinacao-neste-sabado-12/"
+    },
+    {
+     "titulo": "Há 6 dias DEZ 09 Família e Mulher Centro de Convivência do Idoso celebra encerramento das atividades de 2026 com apresentações e exposição Evento reuniu frequentadores na última sexta-feira (4); recepção segue aberta até 23 de dezembro e novas inscrições começam em fevereiro de 2027",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60322/centro-de-convivencia-do-idoso-celebra-encerramento-das-atividades-de-2026-com-apresentacoes-e-exposicao/"
+    },
+    {
+     "titulo": "Há 6 dias DEZ 09 Desenvolvimento Social e Habitação CRAS São Marcos encerra 2026 com confraternização e celebra o atendimento de mais de duas mil famílias no ano Encontro reuniu famílias assistidas, beneficiários do programa SuperAção SP e equipe técnica para celebrar conquistas e ampliar o acesso à rede de proteção social em Valinhos",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60321/cras-sao-marcos-encerra-2026-com-confraternizacao-e-celebra-o-atendimento-de-mais-de-duas-mil-familias-no-ano/"
+    },
+    {
+     "titulo": "Há 6 dias DEZ 09 Cultura Natal Luz leva programação cultural aos bairros e reúne música, dança e atrações gratuitas em Valinhos Agenda desta semana inclui contações de histórias, oficinas artísticas, presença do Papai Noel, projeção mapeada na Matriz São Sebastião e apresentações no Coreto e no CACC",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60320/natal-luz-leva-programacao-cultural-aos-bairros-e-reune-musica-danca-e-atracoes-gratuitas-em-valinhos/"
+    },
+    {
+     "titulo": "INFORMAÇÕES CARTÃO SUS",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/51697/cartao-sus-passa-a-ser-emitido-na-secretaria-da-saude-a-partir-do-dia-11-de-abril"
     }
    ]
   },
   "JV": {
    "fonte": "Jornal de Vinhedo",
    "itens": [
+    {
+     "data": "2026-12-15T20:04:33",
+     "titulo": "Câmara elege primeira mulher para a Presidência do Legislativo",
+     "url": "https://jornaldevinhedo.com.br/camara-elege-primeira-mulher-para-a-presidencia-do-legislativo/"
+    },
+    {
+     "data": "2026-12-15T17:13:42",
+     "titulo": "Valinhos recebe Grande Concerto de Natal com orquestra, coral e espetáculo cênico",
+     "url": "https://jornaldevinhedo.com.br/valinhos-recebe-grande-concerto-de-natal-com-orquestra-coral-e-espetaculo-cenico/"
+    },
+    {
+     "data": "2026-12-15T15:17:49",
+     "titulo": "Feira do Produtor de Valinhos terá chegada do Trenó do Noel e música ao vivo",
+     "url": "https://jornaldevinhedo.com.br/feira-do-produtor-de-valinhos-tera-chegada-do-treno-do-noel-e-musica-ao-vivo/"
+    },
+    {
+     "data": "2026-12-15T14:41:49",
+     "titulo": "Venda de livros supera 49,5 milhões de exemplares no Brasil em 2026",
+     "url": "https://jornaldevinhedo.com.br/venda-de-livros-supera-495-milhoes-de-exemplares-no-brasil-em-2026/"
+    },
+    {
+     "data": "2026-12-15T14:32:58",
+     "titulo": "Beber água é essencial para o bom funcionamento do corpo",
+     "url": "https://jornaldevinhedo.com.br/beber-agua-e-essencial-para-o-bom-funcionamento-do-corpo/"
+    },
+    {
+     "data": "2026-12-15T14:27:01",
+     "titulo": "Meu INSS ganha ferramenta de inteligência artificial",
+     "url": "https://jornaldevinhedo.com.br/meu-inss-ganha-ferramenta-de-inteligencia-artificial/"
+    },
+    {
+     "data": "2026-12-15T14:16:35",
+     "titulo": "Polícia Federal lança novo formulário para solicitação de passaporte integrado ao Gov.br",
+     "url": "https://jornaldevinhedo.com.br/policia-federal-lanca-novo-formulario-para-solicitacao-de-passaporte-integrado-ao-gov-br/"
+    },
+    {
+     "data": "2026-12-15T13:56:00",
+     "titulo": "Ingressos promocionais para “O Corcunda de Notre Dame” vão até esta terça",
+     "url": "https://jornaldevinhedo.com.br/ingressos-promocionais-para-o-corcunda-de-notre-dame-vao-ate-esta-terca/"
+    },
+    {
+     "data": "2026-12-15T13:47:13",
+     "titulo": "Boteco do Babu conquista o título do Campeonato de Futebol Sênior de Vinhedo",
+     "url": "https://jornaldevinhedo.com.br/boteco-do-babu-conquista-o-titulo-do-campeonato-de-futebol-senior-de-vinhedo/"
+    },
+    {
+     "data": "2026-12-15T13:43:45",
+     "titulo": "Natação máster de Vinhedo conquista 36 medalhas no Campeonato Paulista de Verão",
+     "url": "https://jornaldevinhedo.com.br/natacao-master-de-vinhedo-conquista-36-medalhas-no-campeonato-paulista-de-verao/"
+    },
+    {
+     "data": "2026-12-15T13:36:35",
+     "titulo": "Craque de Bola A e Belletti Academy B são campeões do Futsal de Base 2026",
+     "url": "https://jornaldevinhedo.com.br/craque-de-bola-a-e-belletti-academy-b-sao-campeoes-do-futsal-de-base-2026/"
+    },
+    {
+     "data": "2026-12-15T13:24:38",
+     "titulo": "Prazo para renegociar dívidas com o município termina nesta sexta-feira",
+     "url": "https://jornaldevinhedo.com.br/prazo-para-renegociar-dividas-com-o-municipio-termina-nesta-sexta-feira/"
+    },
+    {
+     "data": "2026-12-15T13:15:41",
+     "titulo": "Férias escolares: brincadeiras, jogos e filmes para transformar o tempo livre",
+     "url": "https://jornaldevinhedo.com.br/ferias-escolares-brincadeiras-jogos-e-filmes-para-transformaro-tempo-livre/"
+    },
+    {
+     "data": "2026-12-15T12:43:41",
+     "titulo": "Cidade pode registrar 31°C e tem previsão de temporais nesta terça-feira",
+     "url": "https://jornaldevinhedo.com.br/cidade-pode-registrar-33c-e-tem-previsao-de-temporais-nesta-terca-feira/"
+    },
+    {
+     "data": "2026-12-15T12:31:07",
+     "titulo": "Presépio Vivo ocupa jardins de Jundiaí em oito noites gratuitas",
+     "url": "https://jornaldevinhedo.com.br/presepio-vivo-ocupa-jardins-de-jundiai-em-oito-noites-gratuitas/"
+    },
     {
      "data": "2026-12-14T12:52:08",
      "titulo": "Filhote de girafa nasce em Itatiba e ganha repercussão",
@@ -752,81 +948,6 @@
      "data": "2026-12-01T17:13:02",
      "titulo": "Vinhedo está em alerta para chuvas fortes; instabilidade deve continuar até quarta-feira",
      "url": "https://jornaldevinhedo.com.br/vinhedo-esta-em-alerta-para-chuvas-fortes-instabilidade-deve-continuar-ate-quarta-feira/"
-    },
-    {
-     "data": "2026-12-01T17:06:34",
-     "titulo": "Ingressos para a 76ª Festa do Figo e 31ª Expogoiaba de Valinhos já estão à venda",
-     "url": "https://jornaldevinhedo.com.br/ingressos-para-a-76a-festa-do-figo-e-31a-expogoiaba-de-valinhos-ja-estao-a-venda/"
-    },
-    {
-     "data": "2026-12-01T16:55:28",
-     "titulo": "Natal Fantástico 2026 terá atrações gratuitas a partir desta sexta-feira",
-     "url": "https://jornaldevinhedo.com.br/natal-fantastico-2026-tera-atracoes-gratuitas-a-partir-desta-sexta-feira/"
-    },
-    {
-     "data": "2026-11-24T13:27:37",
-     "titulo": "Vinhedo está em alerta para chuva forte, ventos de até 100 km/h e possibilidade de granizo",
-     "url": "https://jornaldevinhedo.com.br/vinhedo-esta-em-alerta-para-chuva-forte-ventos-de-ate-100-km-h-e-possibilidade-de-granizo/"
-    },
-    {
-     "data": "2026-11-24T13:12:55",
-     "titulo": "Criança entrega filhote de passarinho ferido à GCM com cartinha pedindo ajuda",
-     "url": "https://jornaldevinhedo.com.br/crianca-entrega-filhote-de-passarinho-ferido-a-gcm-com-cartinha-pedindo-ajuda/"
-    },
-    {
-     "data": "2026-11-23T19:21:02",
-     "titulo": "Trem iluminado de Natal passará por Vinhedo no dia 19 de dezembro",
-     "url": "https://jornaldevinhedo.com.br/trem-iluminado-de-natal-passara-por-vinhedo-no-dia-19-de-dezembro/"
-    },
-    {
-     "data": "2026-11-23T16:42:21",
-     "titulo": "Vinhedo tem previsão de temporais e queda nas temperaturas a partir de quinta-feira",
-     "url": "https://jornaldevinhedo.com.br/vinhedo-tem-previsao-de-temporais-e-queda-nas-temperaturas-a-partir-de-quinta-feira/"
-    },
-    {
-     "data": "2026-11-23T16:35:20",
-     "titulo": "GCM apreende cinco aves silvestres mantidas irregularmente em cativeiro",
-     "url": "https://jornaldevinhedo.com.br/gcm-apreende-cinco-aves-silvestres-mantidas-irregularmente-em-cativeiro/"
-    },
-    {
-     "data": "2026-11-23T16:21:23",
-     "titulo": "Tês pessoas são presas após furto em farmácia e suspeita de notas falsas",
-     "url": "https://jornaldevinhedo.com.br/gcm-prende-tres-pessoas-apos-furto-em-farmacia-e-suspeita-de-notas-falsas/"
-    },
-    {
-     "data": "2026-11-20T13:29:12",
-     "titulo": "Paróquia São Sebastião terá novo pároco a partir do próximo ano",
-     "url": "https://jornaldevinhedo.com.br/paroquia-sao-sebastiao-tera-novo-paroco-a-partir-do-proximo-ano/"
-    },
-    {
-     "data": "2026-11-19T17:53:57",
-     "titulo": "Dois homens são presos após denúncia de estupro em motel de Valinhos",
-     "url": "https://jornaldevinhedo.com.br/dois-homens-sao-presos-apos-denuncia-de-estupro-em-motel-de-valinhos/"
-    },
-    {
-     "data": "2026-11-19T16:37:40",
-     "titulo": "Quatro chilenos são presos com arma de numeração raspada",
-     "url": "https://jornaldevinhedo.com.br/quatro-chilenos-sao-presos-com-arma-de-numeracao-raspada/"
-    },
-    {
-     "data": "2026-11-18T16:44:20",
-     "titulo": "Novo Fórum de Vinhedo reúne serviços judiciais em prédio de 3 mil m²",
-     "url": "https://jornaldevinhedo.com.br/novo-forum-de-vinhedo-reune-servicos-judiciais-em-predio-de-3-mil-m%c2%b2/"
-    },
-    {
-     "data": "2026-11-16T20:11:23",
-     "titulo": "Servidor público morre em acidente de trabalho aos 67 anos",
-     "url": "https://jornaldevinhedo.com.br/servidor-publico-morre-em-acidente-de-trabalho-aos-67-anos/"
-    },
-    {
-     "data": "2026-11-16T19:13:55",
-     "titulo": "Edital Assembleia 29.11.26 (Eleições Diretoria)",
-     "url": "https://jornaldevinhedo.com.br/edital-assembleia-29-11-26-eleicoes-diretoria/"
-    },
-    {
-     "data": "2026-11-13T18:21:34",
-     "titulo": "EDITAL ASSOCIAÇÃO VERONA",
-     "url": "https://jornaldevinhedo.com.br/edital-associacao-verona/"
     }
    ]
   },
@@ -834,15 +955,23 @@
    "fonte": "Canal Vinhedo (Canal Estado)",
    "itens": [
     {
-     "titulo": "VinhedoPrazo para adesão ao Refis termina nesta sexta em VinhedoPrograma oferece descontos de até 95% sobre juros e multas e parcelamento em até 72 vezes.Por Amanda Mendes · há 17 horas · 2 min de leitura",
+     "titulo": "EntretenimentoCorcunda de Notre Dame tem lote promocional até esta terçaMusical do Centro Artístico Sylvia Prado será apresentado nos dias 17 e 18 de dezembroPor Amanda Mendes · há 5 horas · 2 min de leitura",
+     "url": "https://www.canalestado.com.br/noticia/corcunda-de-notre-dame-tem-lote-promocional-ate-esta-terca-a5345f27"
+    },
+    {
+     "titulo": "ClimaCalor e temporais em Vinhedo nesta terça-feiraPor Amanda Mendes · há 5 horas · 1 min de leitura",
+     "url": "https://www.canalestado.com.br/noticia/calor-e-temporais-em-vinhedo-nesta-terca-feira-8b0af38a"
+    },
+    {
+     "titulo": "VinhedoPrazo para adesão ao Refis termina nesta sexta em VinhedoPor Amanda Mendes · há 1 dia · 2 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/prazo-para-adesao-ao-refis-termina-nesta-sexta-em-vinhedo-250d5179"
     },
     {
-     "titulo": "VinhedoVinhedo destina 120 kits de Natal a mães atípicas e famílias em vulnerabilidadePor Amanda Mendes · há 4 dias · 1 min de leitura",
+     "titulo": "VinhedoVinhedo destina 120 kits de Natal a mães atípicas e famílias em vulnerabilidadeDoação da COIM Brasil reuniu panetones e sucos em campanha pelo Dia Internacional do Voluntário.Por Amanda Mendes · há 4 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-destina-120-kits-de-natal-a-maes-atipicas-e-familias-em-vulnerabilidade-6d0f57f8"
     },
     {
-     "titulo": "VinhedoMusical ‘O Corcunda de Notre Dame’ terá duas sessões em São PedroPor Amanda Mendes · há 4 dias · 1 min de leitura",
+     "titulo": "VinhedoMusical ‘O Corcunda de Notre Dame’ terá duas sessões em São PedroO musical O Corcunda de Notre Dame será apresentado nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em São Pedro. A montagem do Centro Artístico Sylvia Prado reúne alunos e artistas selecionados em audição aberta. Os ingressos do lote promocional estão à venda até 15 de dezembro.Por Amanda Mendes · há 4 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/musical-o-corcunda-de-notre-dame-tera-duas-sessoes-em-sao-pedro-265832ee"
     },
     {
@@ -984,14 +1113,6 @@
     {
      "titulo": "VinhedoEstudantes de Vinhedo conquistam prêmios com projetos sobre preservação da águaOito projetos de estudantes da rede pública de Vinhedo foram reconhecidos na premiação do Projeto Gota d’Água 2026, realizada na quinta-feira (5), em Jaguariúna. Promovida pelo Consórcio PCJ, a iniciativa concedeu à cidade dois troféus “Sua Gota Faz a Diferença” e o título de Município Mais Engajado, pela participação em todas as categorias voltadas à educação ambiental e à preservação dos recursos hídricos.Por Amanda Mendes · há 1 mês · 2 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/estudantes-de-vinhedo-conquistam-premios-com-projetos-sobre-preservacao-da-agua-c7a8a9dc"
-    },
-    {
-     "titulo": "PolíticaVinhedo realiza eleição para Conselho da Pessoa IdosaO Conselho Municipal dos Direitos da Pessoa Idosa inicia processo eleitoral para escolha de novos membros. As inscrições estão abertas até o dia 14 de novembro.Por Amanda Mendes · há 1 mês · 2 min de leitura",
-     "url": "https://www.canalestado.com.br/noticia/vinhedo-realiza-eleicao-para-conselho-da-pessoa-idosa-11e81142"
-    },
-    {
-     "titulo": "VinhedoFesta da Uva e do Vinho de Vinhedo abre oportunidades para artistas e comerciantesA Prefeitura de Vinhedo publicou três editais para credenciar artistas, músicos, prestadores de serviços e comerciantes interessados em participar da 63ª Festa da Uva e da 15ª Festa do Vinho, que acontecem entre fevereiro e março de 2027, no Parque Municipal Jayme Ferragut. As oportunidades incluem apresentações artísticas e musicais, além de espaços para exposição e comercialização de produtos, com inscrições abertas em diferentes períodos de novembro e dezembro.Por Amanda Mendes · há 1 mês · 1 min de leitura",
-     "url": "https://www.canalestado.com.br/noticia/festa-da-uva-e-do-vinho-de-vinhedo-abre-oportunidades-para-artistas-e-comerciantes-c66671f2"
     }
    ]
   },
@@ -999,11 +1120,23 @@
    "fonte": "Prefeitura de Vinhedo",
    "itens": [
     {
-     "titulo": "Há 22 horas DEZ 14 Finanças Prazo para adesão ao PERF termina nesta sexta-feira, 18 Adesão ao PERF/2025 pode ser feita até as 12h do dia 18 de dezembro nas Centrais SIM Centro e Capela.",
+     "titulo": "Há 9 horas DEZ 15 Esporte e Lazer Craque de Bola A e Belletti Academy B são campeões do Futsal de Base 2026 Finais definiram os campeões e os destaques das categorias Sub-8 e Sub-14.",
+     "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21924/craque-de-bola-a-e-belletti-academy-b-sao-campeoes-do-futsal-de-base-2026/"
+    },
+    {
+     "titulo": "Há 9 horas DEZ 15 Esporte e Lazer Natação máster de Vinhedo conquista 36 medalhas no Campeonato Paulista de Verão Equipe municipal terminou na 12ª colocação geral entre 43 participantes, com 13 nadadores em competição realizada em São Paulo.",
+     "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21923/natacao-master-de-vinhedo-conquista-36-medalhas-no-campeonato-paulista-de-verao/"
+    },
+    {
+     "titulo": "Há 9 horas DEZ 15 Esporte e Lazer Boteco do Babu conquista o título do Campeonato de Futebol Sênior 2026 Decisão realizada no Campo da Vila João XXIII encerrou a competição e definiu os destaques individuais e coletivos da temporada.",
+     "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21922/boteco-do-babu-conquista-o-titulo-do-campeonato-de-futebol-senior-2026/"
+    },
+    {
+     "titulo": "Ontem DEZ 14 Finanças Prazo para adesão ao PERF termina nesta sexta-feira, 18 Adesão ao PERF/2025 pode ser feita até as 12h do dia 18 de dezembro nas Centrais SIM Centro e Capela.",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21921/prazo-para-adesao-ao-perf-termina-nesta-sexta-feira-18/"
     },
     {
-     "titulo": "Há 3 dias DEZ 11 Fundo Social COIM Brasil doa 120 kits de Natal destinados ao Fundo Social de Solidariedade Doação foi entregue para mães atípicas e famílias em vulnerabilidade social do município",
+     "titulo": "Há 4 dias DEZ 11 Fundo Social COIM Brasil doa 120 kits de Natal destinados ao Fundo Social de Solidariedade Doação foi entregue para mães atípicas e famílias em vulnerabilidade social do município",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21920/coim-brasil-doa-120-kits-de-natal-destinados-ao-fundo-social-de-solidariedade/"
     },
     {
@@ -1011,27 +1144,27 @@
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21919/musical-o-corcunda-de-notre-dame-tera-duas-apresentacoes-em-vinhedo/"
     },
     {
-     "titulo": "Há 4 dias DEZ 10 Meio Ambiente Parque Linear da Avenida Independência recebe 380 novas mudas ao longo de 2026 Plantios realizados em parceria com instituições de ensino e empresas dão continuidade ao projeto de arborização iniciado em 2025",
+     "titulo": "Há 5 dias DEZ 10 Meio Ambiente Parque Linear da Avenida Independência recebe 380 novas mudas ao longo de 2026 Plantios realizados em parceria com instituições de ensino e empresas dão continuidade ao projeto de arborização iniciado em 2025",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21918/parque-linear-da-avenida-independencia-recebe-380-novas-mudas-ao-longo-de-2026/"
     },
     {
-     "titulo": "Há 5 dias DEZ 09 Transporte e Trânsito Prefeitura de Vinhedo e Detran-SP realizam campanha de conscientização de segurança no trânsito Mobilização na Estrada da Capela integrou campanha estadual de conscientização sobre segurança viária",
+     "titulo": "Há 6 dias DEZ 09 Transporte e Trânsito Prefeitura de Vinhedo e Detran-SP realizam campanha de conscientização de segurança no trânsito Mobilização na Estrada da Capela integrou campanha estadual de conscientização sobre segurança viária",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21917/prefeitura-de-vinhedo-e-detran-sp-realizam-campanha-de-conscientizacao-de-seguranca-no-transito/"
     },
     {
-     "titulo": "Há 5 dias DEZ 09 Esporte e Lazer Natação máster de Vinhedo conquista sete troféus no Circuito UNAMI 2026 Equipe terminou na 12ª colocação geral entre 69 participantes e teve cinco atletas premiados nas categorias individuais.",
+     "titulo": "Há 6 dias DEZ 09 Esporte e Lazer Natação máster de Vinhedo conquista sete troféus no Circuito UNAMI 2026 Equipe terminou na 12ª colocação geral entre 69 participantes e teve cinco atletas premiados nas categorias individuais.",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21916/natacao-master-de-vinhedo-conquista-sete-trofeus-no-circuito-unami-2026/"
     },
     {
-     "titulo": "Há 6 dias DEZ 08 Saneamento Bombas são instaladas no Rio Capivari para restabelecer captação de água em Vinhedo Medida emergencial já está em funcionamento e permite retomar o envio de água para tratamento, ainda que com vazão reduzida",
+     "titulo": "08 DEZ 2026 - 16h32 DEZ 08 Saneamento Bombas são instaladas no Rio Capivari para restabelecer captação de água em Vinhedo Medida emergencial já está em funcionamento e permite retomar o envio de água para tratamento, ainda que com vazão reduzida",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21914/bombas-sao-instaladas-no-rio-capivari-para-restabelecer-captacao-de-agua-em-vinhedo/"
     },
     {
-     "titulo": "Há 6 dias DEZ 08 Desenvolvimento Econômico Vinhedo está entre as cidades contempladas por investimento de R$ 1 bilhão da Unilever no Brasil Recursos serão destinados à ampliação da capacidade produtiva, à modernização industrial e à automação de três unidades da multinacional até o final de 2027",
+     "titulo": "08 DEZ 2026 - 14h45 DEZ 08 Desenvolvimento Econômico Vinhedo está entre as cidades contempladas por investimento de R$ 1 bilhão da Unilever no Brasil Recursos serão destinados à ampliação da capacidade produtiva, à modernização industrial e à automação de três unidades da multinacional até o final de 2027",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21913/vinhedo-esta-entre-as-cidades-contempladas-por-investimento-de-r-1-bilhao-da-unilever-no-brasil/"
     },
     {
-     "titulo": "Há 6 dias DEZ 08 Saúde Prefeitura orienta moradores sobre controle de caramujos-africanos durante período de chuvas Coleta manual e limpeza dos quintais estão entre as principais medidas recomendadas para evitar a proliferação da espécie.",
+     "titulo": "08 DEZ 2026 - 11h13 DEZ 08 Saúde Prefeitura orienta moradores sobre controle de caramujos-africanos durante período de chuvas Coleta manual e limpeza dos quintais estão entre as principais medidas recomendadas para evitar a proliferação da espécie.",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21912/prefeitura-orienta-moradores-sobre-controle-de-caramujos-africanos-durante-periodo-de-chuvas/"
     },
     {
@@ -1105,18 +1238,6 @@
     {
      "titulo": "03 DEZ 2026 - 15h54 DEZ 03 Saneamento Sanebavi realiza interligação de rede no Reservatório Elevado Vista Alegre Serviço será realizado das 8h às 17h e exige a suspensão temporária do abastecimento em diferentes regiões.",
      "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21894/sanebavi-realiza-interligacao-de-rede-no-reservatorio-elevado-vista-alegre/"
-    },
-    {
-     "titulo": "03 DEZ 2026 - 08h37 DEZ 03 Saúde Saiba quem pode receber doses de reforço da vacina contra a Covid-19 em Vinhedo Vacinação contempla crianças, idosos, gestantes e integrantes de diferentes públicos prioritários, conforme as diretrizes do Ministério da Saúde.",
-     "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21893/saiba-quem-pode-receber-doses-de-reforco-da-vacina-contra-a-covid-19-em-vinhedo/"
-    },
-    {
-     "titulo": "03 DEZ 2026 - 07h59 DEZ 03 Cultura Educação Vinhedo amplia acesso à educação musical e terá Guri nas Escolas em 2027 Município passa a contar com duas importantes frentes de formação musical para crianças e adolescentes: o Polo Guri e o programa Guri nas Escolas",
-     "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21892/vinhedo-amplia-acesso-a-educacao-musical-e-tera-guri-nas-escolas-em-2027/"
-    },
-    {
-     "titulo": "02 DEZ 2026 - 10h55 DEZ 02 Saúde Prefeitura promove campanha natalina para incentivar o abandono do uso de chupetas e mamadeiras na infância Ação orienta famílias sobre os impactos do uso prolongado desses objetos no desenvolvimento bucal infantil e incentiva a adoção de hábitos saudáveis.",
-     "url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21891/prefeitura-promove-campanha-natalina-para-incentivar-o-abandono-do-uso-de-chupetas-e-mamadeiras-na-infancia/"
     }
    ]
   },
