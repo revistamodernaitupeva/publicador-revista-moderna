@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-15T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva conclui cursos gratuitos de jardinagem e artesanato com folhas na Villa Turística",
     "texto": "A Prefeitura de Itupeva, em parceria com o Senar e outras instituições, concluiu dois cursos gratuitos realizados de 1º a 4 de dezembro: “Jardinagem” e “Artesanato com Folhas – Decorativos”. As aulas ocorreram na Villa Turística, e o curso de artesanato na Casa do Artesão.\n\nO curso de jardinagem teve conteúdo teórico e prático sobre planejamento de jardins, avaliação de áreas, leitura de croquis e projetos, manutenção de ferramentas, preparo do solo, drenagem, adubação, formação e propagação de mudas, plantio e cultivo em vasos e jardineiras.\n\nNo curso de artesanato, os participantes aprenderam a aproveitar folhas como matéria-prima para peças decorativas, desenvolvendo habilidades manuais e criatividade. A proposta das duas turmas é ampliar o acesso a conhecimentos úteis para uso pessoal, atividades profissionais e geração de renda.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-15-1230-jardinagem-artesanato-folhas-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18105447458421461",
+      "link": "https://www.instagram.com/p/Dg-VkDFjf9W/"
+    },
+    "facebook": {
+      "id": "464166133630381_1717651379727267"
+    },
+    "site": {
+      "id": 12419,
+      "link": "https://arevistamoderna.com.br/itupeva-conclui-cursos-gratuitos-de-jardinagem-e-artesanato-com-folhas-na-villa-turistica/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-15T15:20:56.300869+00:00"
 }
