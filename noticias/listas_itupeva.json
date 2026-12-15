@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T01:10:56.992082+00:00",
+ "gerado_em": "2026-12-15T08:47:02.827856+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,11 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-14T22:22:28",
+     "titulo": "Corinthians: Conselho reprova orçamento para 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-conselho-reprova-orcamento-para-2027/"
+    },
+    {
      "data": "2026-12-14T20:41:10",
      "titulo": "Volante do Corinthians é procurado por time da Série A do Brasileirão",
      "url": "https://tribunadejundiai.com.br/mais/esportes/volante-do-corinthians-e-procurado-por-time-da-serie-a-do-brasileirao/"
@@ -609,11 +614,6 @@
      "data": "2026-12-14T07:00:00",
      "titulo": "Timemania se aproxima de 80 sorteios consecutivos sem ganhador e prêmio chega a R$ 36,2 milhões",
      "url": "https://tribunadejundiai.com.br/loterias/timemania-79-sorteios-sem-ganhador/"
-    },
-    {
-     "data": "2026-12-14T07:00:00",
-     "titulo": "Bolão de Louveira conquista três prêmios na Mega-Sena com uma única aposta",
-     "url": "https://tribunadejundiai.com.br/loterias/mega-sena-3098-bolao-louveira/"
     }
    ]
   },
@@ -628,6 +628,26 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "LUTO Presidente lamenta morte de Raoni e destaca defesa ambiental",
+     "url": "https://sampi.net.br/jundiai/noticias/3025397/brasil-e-mundo/2026/12/presidente-lamenta-morte-de-raoni-e-destaca-defesa-ambiental"
+    },
+    {
+     "titulo": "POLÍTICA Lula convida presidente do partido de Tarcísio para ministério",
+     "url": "https://sampi.net.br/jundiai/noticias/3025396/brasil-e-mundo/2026/12/lula-convida-presidente-do-partido-de-tarcisio-para-ministerio"
+    },
+    {
+     "titulo": "CRISE DIPLOMÁTICA Argentina declara PCC e CV organizações terroristas",
+     "url": "https://sampi.net.br/jundiai/noticias/3025395/brasil-e-mundo/2026/12/argentina-declara-pcc-e-cv-organizacoes-terroristas"
+    },
+    {
+     "titulo": "FUTEBOL CBF resolve dúvida que mexeu com briga contra o Z4",
+     "url": "https://sampi.net.br/jundiai/noticias/3025394/esporte/2026/12/cbf-resolve-duvida-que-mexeu-com-briga-contra-o-z4"
+    },
+    {
+     "titulo": "TEMPO Cidade de São Paulo entra em estado de atenção para alagamentos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025393/brasil-e-mundo/2026/12/cidade-de-sao-paulo-entra-em-estado-de-atencao-para-alagamentos"
+    },
     {
      "titulo": "FUTEBOL Copa do Mundo feminina 2027 tem 1 milhão de ingressos vendidos",
      "url": "https://sampi.net.br/jundiai/noticias/3025379/esporte/2026/12/copa-do-mundo-feminina-2027-tem-1-milhao-de-ingressos-vendidos"
@@ -661,10 +681,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025306/esporte/2026/12/breno-soares-brilha-no-2-encontro-de-mma-de-varzea-paulista-"
     },
     {
-     "titulo": "FOGO Incêndio na região da 25 de Março começou em drogaria; VÍDEO",
-     "url": "https://sampi.net.br/jundiai/noticias/3025300/brasil-e-mundo/2026/12/incendio-na-regiao-da-25-de-marco-comecou-em-drogaria-video"
-    },
-    {
      "titulo": "OPORTUNIDADE TIC Trens anuncia vagas de emprego para diferentes áreas",
      "url": "https://sampi.net.br/jundiai/noticias/3025298/jundiai/2026/12/tic-trens-anuncia-vagas-de-emprego-para-diferentes-areas"
     },
@@ -673,24 +689,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025295/policia/2026/12/visitante-tentam-levar-drogas-para-penitenciaria-"
     },
     {
-     "titulo": "LÍDER BRASILEIRO Cacique Raoni morre aos 94 anos no Mato Grosso",
-     "url": "https://sampi.net.br/jundiai/noticias/3025293/brasil-e-mundo/2026/12/cacique-raoni-morre-aos-94-anos-no-mato-grosso"
-    },
-    {
      "titulo": "COMBATE AO FOGO Corpo de Bombeiros combate incêndio na região da 25 de Março",
      "url": "https://sampi.net.br/jundiai/noticias/3025292/regiao/2026/12/corpo-de-bombeiros-combate-incendio-na-regiao-da-25-de-marco"
     },
     {
      "titulo": "SALA GLÓRIA ROCHA Mafalda Minnozzi apresenta espetáculo beneficente em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3025289/cultura/2026/12/mafalda-minnozzi-apresenta-espetaculo-beneficente-em-jundiai"
-    },
-    {
-     "titulo": "VEJA VÍDEO Chuva alaga estação de trem e prejudica população em Porto Alegre",
-     "url": "https://sampi.net.br/jundiai/noticias/3025284/brasil-e-mundo/2026/12/chuva-alaga-estacao-de-trem-e-prejudica-populacao-em-porto-alegre"
-    },
-    {
-     "titulo": "QUEDA GRAVE Menina de 10 anos tem traumatismo craniano ao cair de patinete",
-     "url": "https://sampi.net.br/jundiai/noticias/3025280/brasil-e-mundo/2026/12/menina-de-10-anos-tem-traumatismo-craniano-ao-cair-de-patinete"
     },
     {
      "titulo": "SALVA VIDAS Parque da Cidade recebe campanha de incentivo à doação de sangue",
@@ -765,7 +769,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024909/esporte/2026/12/palmeiras-se-encanta-com-gramados-de-doha-e-reacende-debate"
     },
     {
-     "titulo": "MUNDIAL Técnico do Mamelodi já enfrentou Abel em Portugal e venceu mais",
+     "titulo": "MUNDIALTécnico do Mamelodi já enfrentou Abel em Portugal e venceu mais",
      "url": "https://sampi.net.br/jundiai/noticias/3024908/esporte/2026/12/tecnico-do-mamelodi-ja-enfrentou-abel-em-portugal-e-venceu-mais"
     },
     {
@@ -783,10 +787,6 @@
     {
      "titulo": "Eduardo Battel A fórmula da felicidade",
      "url": "https://sampi.net.br/jundiai/noticias/3024873/opinioes/2026/12/a-formula-da-felicidade-"
-    },
-    {
-     "titulo": "José Renato Nalini Não pude falar",
-     "url": "https://sampi.net.br/jundiai/noticias/3024871/opinioes/2026/12/nao-pude-falar"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-15T08:28:50",
+     "titulo": "Jovem desaparece após compartilhar última localização com amigo no interior de SP",
+     "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/jovem-desaparece-apos-compartilhar-ultima-localizacao-com-amigo-no-interior-de-sp.ghtml"
+    },
+    {
      "data": "2026-12-14T23:01:58",
      "titulo": "Homem é preso por violência doméstica suspeito de esfaquear mulher em Itatiba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/homem-e-preso-por-violencia-domestica-suspeito-de-esfaquear-mulher-em-itatiba.ghtml"
@@ -2451,11 +2456,6 @@
      "data": "2026-12-11T10:24:05",
      "titulo": "Após 9 anos de estudos e rotina intensa, sorocabano é aprovado em concurso público para diplomata",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/apos-9-anos-de-estudos-e-rotina-intensa-sorocabano-e-aprovado-em-concurso-publico-para-diplomata.ghtml"
-    },
-    {
-     "data": "2026-12-10T23:16:44",
-     "titulo": "Vereador de Sorocaba Rogério Marques tem mandato cassado pelo TRE por infidelidade partidária",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/vereador-de-sorocaba-rogerio-marques-tem-mandato-cassado-pelo-tse.ghtml"
     }
    ]
   },
