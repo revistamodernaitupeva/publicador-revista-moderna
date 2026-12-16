@@ -11,7 +11,14 @@
   "horario": "2026-12-16T09:00:00-03:00",
   "origem": "2026-12-15-2330-altouruguai-erechim-colegio-agricola-dia-de-campo-plantas-medicinais.json",
   "titulo": "Alunos do Colégio Agrícola de Erechim apresentam xaropes, sal temperado e escalda-pés em Dia de Campo",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-16T08:00:48.677566-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18124880762077135",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4053390652833910180"
+    }
+  },
+  "movido_em": "2026-12-16T11:50:48.896484+00:00"
 }
