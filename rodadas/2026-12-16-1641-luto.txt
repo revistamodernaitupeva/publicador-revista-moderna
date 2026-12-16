@@ -1,0 +1,7 @@
+Rodada luto 2026-12-16 16:41
+Fontes: robo listas_itupeva.json (ok; sem lista do Velorio de 16/12 ainda); materias_itupeva.json (lista de 15/12, ok); WebSearch (Velorio Municipal, nota de pesar Itupeva) so resultados antigos.
+Notas de falecimento ja existentes hoje: 2 (13:15 e 15:15; limite 3). Horario novo: 17:15 (15:15 + 2 h).
+Achados: sobras da lista do Velorio de 15/12 (Armando Bento de Camargo, 95, Jardim Pacaembu; Rosalvo Jose Neves, 80, Jardim Taruma; Jundiai; sepultados em 15/12). Cabreuva (Portal da Cidade, nao oficial) so itens antigos.
+Enfileirado: Armando Bento de Camargo (Jundiai), 17:15, imagem de luto 2 (luto2-fita-branco). Sem foto do falecido. Fonte: Velorio Municipal de Jundiai.
+Nao publicado (limite 1 por execucao): Rosalvo Jose Neves (citado).
+Descartes: acidentes/policiais sem comunicado oficial, itens antigos, noticias fora da regiao.
