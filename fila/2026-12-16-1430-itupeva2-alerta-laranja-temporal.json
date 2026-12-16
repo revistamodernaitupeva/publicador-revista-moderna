@@ -17,11 +17,13 @@
  "foto_credito": "Revista Moderna; Divulgação/Governo de SP",
  "licenca_verificada": true,
  "criado_em": "2026-12-16T14:20:00-03:00",
- "status": "rascunho",
+ "status": "aprovado",
  "site": {
   "titulo": "Itupeva e região em alerta laranja para temporal com ventos de até 100 km/h",
   "texto": "Itupeva e as cidades da região de Jundiaí estão sob alerta laranja para tempestades nesta quarta-feira (16). O aviso do Instituto Nacional de Meteorologia (INMET), que indica nível de perigo, vale das 12h às 23h59 e prevê chuva entre 30 e 60 milímetros por hora ou acumulados de 50 a 100 milímetros no dia, com rajadas de vento de 60 a 100 km/h e possibilidade de queda de granizo.\n\nO alerta também aponta risco de interrupção no fornecimento de energia elétrica, queda de galhos e árvores, alagamentos e enxurradas. De acordo com a previsão, as pancadas devem ganhar força no fim da tarde e à noite.\n\nA nova ameaça chega dois dias depois da chuva extrema de segunda-feira (14), quando Itupeva registrou 40,1 milímetros em apenas 15 minutos, volume acima da média de um mês. Na manhã desta quarta-feira, a chuva já provocou estragos na região: em Cajamar, foram 80 milímetros em três horas, com transbordamento de córregos e rios e problemas no trânsito.\n\nSegundo a Defesa Civil do Estado de São Paulo, a passagem de uma frente fria pela costa paulista mantém a instabilidade até quinta-feira (17), com acumulados entre 50 e 100 milímetros previstos para a região de Campinas, onde está Itupeva. Na quinta, o INMET mantém alerta amarelo para tempestades e a temperatura máxima deve cair para cerca de 26°C. A previsão indica chuva também na sexta-feira e no fim de semana.\n\nA orientação é não atravessar ruas ou avenidas alagadas, não se abrigar nem estacionar perto de árvores, postes e placas, desligar aparelhos eletrônicos da tomada durante descargas elétricas e observar sinais de deslizamento, como rachaduras em paredes e no solo, em áreas de encosta. Em emergências, acione a Defesa Civil pelo 199 ou o Corpo de Bombeiros pelo 193.",
   "imagem": "2026-12-16-1430-itupeva2-alerta-laranja-temporal-site.jpg",
   "status": "publish"
- }
+ },
+ "horario": "2026-12-16T14:14:00-03:00",
+ "aprovado_em": "2026-12-16T14:09:25-03:00"
 }
