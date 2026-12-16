@@ -13,7 +13,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-16T21:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar)",
   "site": {
     "titulo": "Itatiba conquista quatro medalhas no Campeonato Paulista Master de Natação, três delas de ouro",
@@ -23,5 +23,20 @@
     "tags": [
       "Itatiba"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18108547883551399",
+      "link": "https://www.instagram.com/p/DhB0vmrjwL-/"
+    },
+    "facebook": {
+      "id": "464166133630381_1719298129562592"
+    },
+    "site": {
+      "id": 12497,
+      "link": "https://arevistamoderna.com.br/itatiba-conquista-quatro-medalhas-no-campeonato-paulista-master-de-natacao-tres-delas-de-ouro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-16T23:51:10.628939+00:00"
 }
