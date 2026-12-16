@@ -16,11 +16,13 @@
  "foto_credito": "Fotógrafo PMJ / Prefeitura de Jundiaí",
  "licenca_verificada": true,
  "criado_em": "2026-12-16T17:20:00-03:00",
- "status": "rascunho",
+ "status": "aprovado",
  "site": {
   "titulo": "Jundiaí é a primeira cidade do Brasil com ambulâncias 100% elétricas no SAMU",
   "texto": "Jundiaí se tornou o primeiro município do Brasil a incorporar ambulâncias 100% elétricas à rede municipal de saúde, segundo a Prefeitura. A novidade faz parte de um pacote de investimentos no Serviço de Atendimento Móvel de Urgência (SAMU), feito em parceria com o Hospital de Caridade São Vicente de Paulo (HSV), para reduzir o tempo de resposta às ocorrências.\n\nSão três novos veículos: duas Unidades de Suporte Básico (USB), que passam a integrar a escala diária de atendimento do SAMU, e uma ambulância destinada ao HSV. Entre os diferenciais estão a ausência de emissão de poluentes pelo escapamento, o funcionamento mais silencioso e a menor vibração durante os deslocamentos, o que aumenta o conforto de pacientes e profissionais. A tecnologia também dispensa procedimentos como a troca de óleo do motor e reparos no sistema de escapamento.\n\nSegundo a Prefeitura, uma ambulância movida a diesel representa hoje uma despesa mensal de aproximadamente R$ 7 mil com combustível, cerca de R$ 180 mil por ano. A expectativa é que a economia permita direcionar mais recursos ao atendimento da população.\n\nAlém da frota, o SAMU recebeu, com recursos municipais, 33 novos funcionários, entre eles nove condutores de ambulâncias, além de farmacêuticos, enfermeiros, técnicos de enfermagem e profissionais administrativos. O serviço dispõe atualmente de seis viaturas habilitadas para atendimentos simultâneos, sendo cinco Unidades de Suporte Básico e uma Unidade de Suporte Avançado, que conta com equipe médica para pacientes em estado grave.\n\nOs novos veículos foram apresentados nesta semana na base do SAMU, na Avenida Quatorze de Dezembro, 1800, em visita do prefeito Gustavo Martinelli e do secretário de Promoção da Saúde, Flávio Amorim.",
   "imagem": "2026-12-17-0930-itupeva2-jundiai-ambulancias-eletricas-samu-site.jpg",
   "status": "publish"
- }
+ },
+ "horario": "2026-12-16T19:00:00-03:00",
+ "aprovado_em": "2026-12-16T17:00:32-03:00"
 }
