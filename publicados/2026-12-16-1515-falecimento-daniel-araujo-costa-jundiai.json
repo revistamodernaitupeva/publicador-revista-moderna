@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-16T15:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Daniel Araújo Costa, de 40 anos",
     "texto": "Daniel Araújo Costa, de 40 anos, solteiro, morador do bairro Jardim do Lago, em Jundiaí, faleceu em 14 de dezembro. O sepultamento foi realizado no cemitério Memorial Parque da Paz, em 15 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-16-1515-falecimento-daniel-araujo-costa-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18134526829897497",
+      "link": "https://www.instagram.com/p/DhBNPKcDq9V/"
+    },
+    "facebook": {
+      "id": "464166133630381_1719041252921613"
+    },
+    "site": {
+      "id": 12485,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-daniel-araujo-costa-de-40-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-16T18:05:52.408817+00:00"
 }
