@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-15T22:35:08.073127+00:00",
+ "gerado_em": "2026-12-16T08:42:16.371714+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-15T20:04:08",
+     "titulo": "Assembleia Legislativa aprova projeto de lei que proíbe a reconstituição de leite em pó importado",
+     "url": "https://jornalboavista.com.br/assembleia-legislativa-aprova-projeto-de-lei-que-proibe-a-reconstituicao-de-leite-em-po-importado/"
+    },
     {
      "data": "2026-12-15T19:32:04",
      "titulo": "Assembleia Legislativa aprova reforma administrativa proposta por Zucco e criação da Secretaria da Defesa Civil",
@@ -199,11 +204,6 @@
      "data": "2026-12-14T11:09:39",
      "titulo": "Acadêmicos de Arquitetura e Urbanismo da URI requalificam espaços da APAE de Campinas do Sul",
      "url": "https://jornalboavista.com.br/academicos-de-arquitetura-e-urbanismo-da-uri-requalificam-espacos-da-apae-de-campinas-do-sul/"
-    },
-    {
-     "data": "2026-12-14T11:01:58",
-     "titulo": "Prevenção e informação ajudam a esclarecer dúvidas sobre AIDS e HIV",
-     "url": "https://jornalboavista.com.br/prevencao-e-informacao-ajudam-a-esclarecer-duvidas-sobre-aids-e-hiv/"
     }
    ]
   },
@@ -416,6 +416,10 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
+     "titulo": "Atlântico é vice-campeão do Campeonato Gaúcho – Série A",
+     "url": "https://www.jornalbomdia.com.br/noticia/94290/atlantico-e-vicecampeao-do-campeonato-gaucho-serie-a"
+    },
+    {
      "titulo": "ACCIE elege primeira mulher presidente em 107 anos de história",
      "url": "https://www.jornalbomdia.com.br/noticia/94289/accie-elege-primeira-mulher-presidente-em-107-anos-de-historia"
     },
@@ -444,6 +448,10 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94280/comunidade-indigena-toldo-guarani-inicia-implantacao-de-meliponario-em-parceria-com-o-capa"
     },
     {
+     "titulo": "Colegiado de Primeiras-Damas da AMAU encerra atividades de 2026 com entrega de R$ 27 mil a instituições beneficentes",
+     "url": "https://www.jornalbomdia.com.br/noticia/94279/colegiado-de-primeirasdamas-da-amau-encerra-atividades-de-2026-com-entrega-de-r-27-mil-a-instituicoes-beneficentes"
+    },
+    {
      "titulo": "AMAU apresenta resultados do projeto AMAU Integra durante assembleia de prestação de contas",
      "url": "https://www.jornalbomdia.com.br/noticia/94278/amau-apresenta-resultados-do-projeto-amau-integra-durante-assembleia-de-prestacao-de-contas"
     },
@@ -462,10 +470,6 @@
     {
      "titulo": "Conselho Municipal de Saúde encerra trabalhos de 2026 reafirmando o compromisso com a transparência e a participação da comunidade",
      "url": "https://www.jornalbomdia.com.br/noticia/94274/conselho-municipal-de-saude-encerra-trabalhos-de-2026-reafirmando-o-compromisso-com-a-transparencia-e-a-participacao-da-comunidade"
-    },
-    {
-     "titulo": "São José do Ouro recebe relatório de atividades de 2026 e plano operativo da Emater/RS-Ascar para 2027",
-     "url": "https://www.jornalbomdia.com.br/noticia/94273/sao-jose-do-ouro-recebe-relatorio-de-atividades-de-2026-e-plano-operativo-da-emater-rsascar-para-2027"
     },
     {
      "titulo": "Sicredi UniEstados credita R$ 43,5 milhões em juros ao capital social dos associados",
@@ -570,10 +574,6 @@
     {
      "titulo": "AEV realiza peneira para selecionar novos atletas para a temporada 2027",
      "url": "https://www.jornalbomdia.com.br/noticia/94170/aev-realiza-peneira-para-selecionar-novos-atletas-para-a-temporada-2027"
-    },
-    {
-     "titulo": "Judoau encerra ano comemorando conquistas na temporada 2026",
-     "url": "https://www.jornalbomdia.com.br/noticia/94160/judoau-encerra-ano-comemorando-conquistas-na-temporada-2026"
     }
    ]
   },
@@ -599,6 +599,10 @@
     {
      "titulo": "geral Rio transborda e atinge supermercado no interior de Caiçara 14/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/rio-transborda-e-atinge-supermercado-no-interior-de-caicara/"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.oaltouruguai.com.br/noticia/o-alto-uruguai-lanca-projeto-agua-limpa-futuro-sustentavel/"
     },
     {
      "titulo": "Geral Policiais militares são padrinhos por um dia no Natal Solidário da Apae de Rodeio Bonito 15/12/2026",
@@ -735,10 +739,6 @@
     {
      "titulo": "Corsan monitora condições da água no Lajeado Lambedor para retomar serviço em Erval Seco 14/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/corsan-monitora-condicoes-da-agua-no-rio-fortaleza-para-retomar-servico-em-erval-seco/"
-    },
-    {
-     "titulo": "geral Chuvas atingem 20 residências e deixam 11 pessoas fora de casa em Erval Seco 14/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/chuvas-atingem-20-residencias-e-deixam-11-pessoas-fora-de-casa-em-erval-seco/"
     }
    ]
   },
