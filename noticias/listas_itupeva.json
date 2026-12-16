@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-16T15:42:31.037704+00:00",
+ "gerado_em": "2026-12-16T17:01:13.283461+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-16T13:18:03",
+     "titulo": "Com reforço de equipes e novos veículos, Jundiaí amplia estrutura do SAMU para reduzir tempo de resposta à população",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/com-reforco-de-equipes-e-novos-veiculos-jundiai-amplia-estrutura-do-samu-para-reduzir-tempo-de-resposta-a-populacao/"
+    },
     {
      "data": "2026-12-16T12:18:00",
      "titulo": "CECE Benedito de Lima, no Retiro, terá estrutura para competições estaduais de futebol de base com investimento de cerca de R$ 1 milhão via parceria público-privada",
@@ -199,11 +204,6 @@
      "data": "2026-12-10T16:41:00",
      "titulo": "FESTEJU 2027 abre inscrições para seleção de espetáculos teatrais",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/festeju-2027-abre-inscricoes-para-selecao-de-espetaculos-teatrais/"
-    },
-    {
-     "data": "2026-12-10T15:37:00",
-     "titulo": "Pinacoteca de Jundiaí inaugura sala permanente em homenagem ao artista Inos Corradin",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/pinacoteca-de-jundiai-inaugura-sala-permanente-em-homenagem-ao-artista-inos-corradin/"
     }
    ]
   },
@@ -629,6 +629,10 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "ESTRUTURA AMPLIADA Nova UBS da Vila Rio Branco atende 10 mil pessoas por mês",
+     "url": "https://sampi.net.br/jundiai/noticias/3025780/jundiai/2026/12/nova-ubs-da-vila-rio-branco-atende-10-mil-pessoas-por-mes"
+    },
+    {
      "titulo": "VEJA VÍDEO Dono de marina tem queimaduras em incêndio que atingiu 10 barcos",
      "url": "https://sampi.net.br/jundiai/noticias/3025761/brasil-e-mundo/2026/12/dono-de-marina-tem-queimaduras-em-incendio-que-atingiu-10-barcos"
     },
@@ -669,10 +673,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025718/jundiai/2026/12/conselho-da-crianca-e-do-adolescente-esta-com-inscricoes-abertas"
     },
     {
-     "titulo": "MÚSICA Coral Municipal de Jundiaí abre inscrições para novas vozes",
-     "url": "https://sampi.net.br/jundiai/noticias/3025716/cultura/2026/12/coral-municipal-de-jundiai-abre-inscricoes-para-novas-vozes"
-    },
-    {
      "titulo": "REDUÇÃO DE PENAS STF mantém Lei da Dosimetria, que beneficia Bolsonaro",
      "url": "https://sampi.net.br/jundiai/noticias/3025710/brasil-e-mundo/2026/12/stf-mantem-lei-da-dosimetria-que-beneficia-bolsonaro"
     },
@@ -691,6 +691,10 @@
     {
      "titulo": "LUCAS BOVE MP pede condenação de deputado por violência contra Cíntia Chagas",
      "url": "https://sampi.net.br/jundiai/noticias/3025661/celebridades/2026/12/mp-pede-condenacao-de-deputado-por-violencia-contra-cintia-chagas"
+    },
+    {
+     "titulo": "TEMPO Chuvas já provocaram 21 mortes em SP desde 15 de outubro",
+     "url": "https://sampi.net.br/jundiai/noticias/3025660/brasil-e-mundo/2026/12/chuvas-ja-provocaram-21-mortes-em-sp-desde-15-de-outubro"
     },
     {
      "titulo": "LUTO Despedida de Raoni tem passagem por dois territórios e cânticos",
@@ -739,10 +743,6 @@
     {
      "titulo": "FORMATURA EJA transforma mais de 400 histórias de vida em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3025508/jundiai/2026/12/eja-transforma-mais-de-400-historias-de-vida-em-jundiai"
-    },
-    {
-     "titulo": "VOCÊ LEMBRA? Mistério de Natal dos envelopes na Vila Ana completa 48 anos",
-     "url": "https://sampi.net.br/jundiai/noticias/3025479/jundiai/2026/12/misterio-de-natal-dos-envelopes-na-vila-ana-completa-48-anos"
     },
     {
      "titulo": "3 FOI PRESO Segurança de condomínio chama a PM após suspeitar de prestador",
@@ -800,7 +800,68 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Famílias do Residencial Tabarana assinam contratos dos apartamentos",
+     "url": "https://louveira.sp.gov.br/conteudo/familias-do-residencial-tabarana-assinam-contratos-dos-apartamentos"
+    },
+    {
+     "titulo": "Capoeira de Louveira realiza graduação de 70 alunos em cerimônia de troca de cordas",
+     "url": "https://louveira.sp.gov.br/conteudo/capoeira-de-louveira-realiza-graduacao-de-70-alunos-em-cerimonia-de-troca-de-cordas"
+    },
+    {
+     "titulo": "Graduação de Jiu-Jitsu reúne 68 atletas e mais de 200 pessoas em Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/graduacao-de-jiu-jitsu-reune-68-atletas-e-mais-de-200-pessoas-em-louveira"
+    },
+    {
+     "titulo": "Atletas de Louveira conquistam pódios na Final Estadual dos Jogos da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/atletas-de-louveira-conquistam-podios-na-final-estadual-dos-jogos-da-melhor-idade"
+    },
+    {
+     "titulo": "Bianca Martinez se torna a primeira mulher faixa preta de Taekwondo de Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/bianca-martinez-se-torna-a-primeira-mulher-faixa-preta-de-taekwondo-de-louveira"
+    },
+    {
+     "titulo": "Temporal provoca chuva intensa e ventos fortes em Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/temporal-provoca-chuva-intensa-e-ventos-fortes-em-louveira"
+    },
+    {
+     "titulo": "BEA promove ação de adoção responsável de filhotes em feiras de Louveira",
+     "url": "https://louveira.sp.gov.br/conteudo/bea-promove-acao-de-adocao-responsavel-de-filhotes-em-feiras-de-louveira"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa interrupção temporária de abastecimento de água",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-interrupcao-temporaria-de-abastecimento-de-agua"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1216,7 +1277,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Líder israelense promete reprimir violência \"racista\" A \"linha vermelha\" foi ultrapassada, disse o primeiro-ministro de Israel, Gadi Eisenkot ao condenar a violência gerada durante manifestações de apoio a Benjamin N",
+     "titulo": "China reforçará alertas para clima extremo em 2027 As autoridades realizarão monitoramento e avaliações contínuas dos eventos de El Niño até 2027.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/china-reforcara-alertas-para-clima-extremo-em-2027"
+    },
+    {
+     "titulo": "Fifa rejeita revisão independente de plano de investimento abandonado",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-rejeita-revisao-independente-de-plano-de-investimento-abandonado"
+    },
+    {
+     "titulo": "IBGE mostra como estão ruas, iluminação e arborização no seu bairro",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ibge-mostra-como-estao-ruas-iluminacao-e-arborizacao-no-seu-bairro"
+    },
+    {
+     "titulo": "Líder israelense promete reprimir violência \"racista\"",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lider-israelense-promete-reprimir-violencia-racista"
     },
     {
@@ -1258,18 +1331,6 @@
     {
      "titulo": "Incêndio em prédios no centro de São Paulo durou cerca de 44 horas",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas"
-    },
-    {
-     "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio"
-    },
-    {
-     "titulo": "Metrô inicia venda de passaportes para o réveillon em Copacabana",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/metro-inicia-venda-de-passaportes-para-o-reveillon-em-copacabana"
-    },
-    {
-     "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira"
     }
    ]
   },
@@ -2293,32 +2354,32 @@
     },
     {
      "data": "2026-12-16T04:59:38",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ipero-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T04:57:38",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T04:57:36",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T04:57:24",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T04:56:31",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T04:56:26",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml"
     },
     {
@@ -2401,6 +2462,21 @@
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-16T14:01:17",
+     "titulo": "Governo de SP amplia oportunidades da escola ao emprego, tira do papel obras históricas e bate recordes em saúde, saneamento e segurança em quatro anos",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/governo-de-sp-amplia-oportunidades-da-escola-ao-emprego-tira-do-papel-obras-historicas-e-bate-recordes-em-saude-saneamento-e-seguranca-em-quatro-anos/"
+    },
+    {
+     "data": "2026-12-16T14:00:30",
+     "titulo": "Atleta do Time São Paulo, Cristian Ribera é campeão na Copa do Mundo de esqui cross-country",
+     "url": "https://www.agenciasp.sp.gov.br/esportes/atleta-do-time-sao-paulo-esqui/"
+    },
+    {
+     "data": "2026-12-16T13:18:51",
+     "titulo": "Governo de SP formaliza intervenção nas Linhas 8-Diamante e 9-Esmeralda de trens metropolitanos",
+     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/governo-de-sp-formaliza-intervencao-nas-linhas-8-diamante-e-9-esmeralda-de-trens-metropolitanos/"
+    },
     {
      "data": "2026-12-16T12:27:04",
      "titulo": "PM apreende fuzil e 22 quilos de drogas em residência no Guarujá",
@@ -2585,21 +2661,6 @@
      "data": "2026-12-15T13:21:07",
      "titulo": "Operação Verão Integrada reforça segurança em 16 municípios do litoral paulista",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-verao-integrada-reforca-seguranca-em-16-municipios-do-litoral-paulista/"
-    },
-    {
-     "data": "2026-12-15T12:51:00",
-     "titulo": "Governo de SP anuncia intervenção em concessão das linhas 8-Diamante e 9-Esmeralda",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/governo-de-sp-anuncia-intervencao-em-concessao-das-linhas-8-diamante-e-9-esmeralda/"
-    },
-    {
-     "data": "2026-12-15T11:59:02",
-     "titulo": "Itanhaém inaugura Espaço Juventude nesta quarta-feira (16)",
-     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/itanhaem-inaugura-espaco-juventude-com-investimento-de-r-200-mil/"
-    },
-    {
-     "data": "2026-12-15T11:41:52",
-     "titulo": "‘Nossa missão está apenas começando’: PM celebra conclusão do curso de formação de sargentos",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-formacao-sargentos/"
     }
    ]
   },
@@ -2607,72 +2668,7 @@
    "fonte": "Portal da Cidade Cabreúva",
    "itens": [
     {
-     "titulo": "História de Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/historia-de-cabre%C3%BAva-sp"
-    },
-    {
-     "titulo": "Fotos de Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
-    },
-    {
-     "titulo": "PREVENÇÃO O que aconteceria em Cabreúva se a barragem do Rasgão se rompesse?",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-que-aconteceria-em-cabreuva-se-a-barragem-de-rasgao-se-rompesse-3758"
-    },
-    {
-     "titulo": "RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês Documento publicado no Diário Oficial do Estado revela solicitação de captação de água subterrâ...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-anunciar-agua-so-para-escritorios-data-centers-do-pinhal-projetam-42-milhoes-lmes-1937"
-    },
-    {
-     "titulo": "NOVIDADE Sky Tower chega ao Jacaré com uma proposta que vai além de morar bem Com 32 apartamentos, empreendimento aposta na exclusividade e na comodidade de viver perto de c...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/sky-tower-chega-ao-jacare-com-uma-proposta-que-vai-alem-de-morar-bem-5313"
-    },
-    {
-     "titulo": "4 Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/iml-revela-o-que-provocou-a-morte-de-motorista-de-caminhao-no-cecom-5330"
-    },
-    {
-     "titulo": "Luto Cabreúva se despede de João Batista de Lima, aos 85 anos",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-joao-batista-de-lima-aos-85-anos-2703"
-    },
-    {
-     "titulo": "TEMPO Após noite de temporal, Cabreúva tem previsão de mais chuva e ventos de até 60 km/h",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-noite-de-temporal-cabreuva-tem-previsao-de-mais-chuva-e-ventos-de-ate-60-kmh-1126"
-    },
-    {
-     "titulo": "2 Cerveja amarga Da chácara ao xilindró: cervejinha sai cara para mulher em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-chacara-ao-xilindro-cervejinha-sai-cara-para-mulher-em-cabreuva-3449"
-    },
-    {
-     "titulo": "ESPORTE Unidos do Bananal vence Pedreira por 4 a 1 e conquista o título da Série B de Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/unidos-do-bananal-vence-pedreira-por-4-a-1-e-conquista-o-titulo-da-serie-b-de-cabreuva-2522"
-    },
-    {
-     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despediu-de-valeria-aparecida-do-prado-lossani-dias-4007"
-    },
-    {
-     "titulo": "FÉ E VOCAÇÃO Da comunidade de Cabreúva ao sacerdócio: Edson Júnior será ordenado padre nesta sexta",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-comunidade-de-cabreuva-ao-sacerdocio-edson-junior-sera-ordenado-padre-nesta-sexta-4255"
-    },
-    {
-     "titulo": "6 LUTO Cabreúva se despede de Levi dos Santos",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-levi-dos-santos-0353-1"
-    },
-    {
-     "titulo": "1 Plantão Acidente na Rodovia Dom Gabriel deixa trânsito lento no sentido Jacaré",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/acidente-na-rodovia-dom-gabriel-deixa-transito-lento-no-sentido-jacare-1947"
-    },
-    {
-     "titulo": "5 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-fumaca-morador-do-vilarejo-1032"
-    },
-    {
-     "titulo": "3 CONTAS PÚBLICAS Gestão Noemi recebe quarto alerta do Tribunal de Contas por problemas nas contas públicas",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gestao-noemi-recebe-quarto-alerta-do-tribunal-de-contas-por-problemas-nas-contas-publicas-5005"
-    },
-    {
-     "titulo": "PREVISÃO DO TEMPO Após transtornos com chuvas, Cabreúva entra em alerta laranja para tempestades",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-transtornos-com-chuvas-cabreuva-entra-em-alerta-laranja-para-tempestades-0049"
+     "erro": "HTTP Error 403: Forbidden"
     }
    ]
   },
