@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-16T13:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Leoni Aparecida Machado Dias, de 77 anos",
     "texto": "Leoni Aparecida Machado Dias, de 77 anos, casada, moradora do bairro Vila Municipal, em Jundiaí, faleceu em 14 de dezembro. O sepultamento foi realizado no cemitério Memorial Parque da Paz, em 15 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-16-1315-falecimento-leoni-aparecida-machado-dias-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17876903556646715",
+      "link": "https://www.instagram.com/p/DhA_gWtgF0y/"
+    },
+    "facebook": {
+      "id": "464166133630381_1718933659599039"
+    },
+    "site": {
+      "id": 12465,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-leoni-aparecida-machado-dias-de-77-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-16T16:05:55.441617+00:00"
 }
