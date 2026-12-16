@@ -1,0 +1,7 @@
+Rodada luto 2026-12-16 14:41
+Fontes: robo listas_itupeva.json (TL, T, TI, J, J2, P, CB, LV, PC, JJ etc. ok; sem lista do Velorio de 16/12 ainda) e materias_itupeva.json (lista de 15/12 e Portal da Cidade Cabreuva, ok); WebSearch (nota de pesar Itupeva, Velorio Municipal) so resultados antigos.
+Notas de falecimento ja existentes hoje: 1 (Leoni, 13:15; limite 3). Horario novo: 15:15 (13:15 + 2 h).
+Achados: lista Velorio Municipal de 15/12: Daniel Araujo Costa (40, Jardim do Lago), Armando Bento de Camargo (95, Jardim Pacaembu), Rosalvo Jose Neves (80, Jardim Taruma), Jundiai, todos sepultados em 15/12. Portal da Cidade Cabreuva: Joao Batista de Lima (85, sepultamento em 15/12; fonte nao oficial).
+Enfileirado: Daniel Araujo Costa (Jundiai), 15:15, imagem de luto 1 (luto1-rosa-fita). Sem foto do falecido. Fonte: Velorio Municipal de Jundiai.
+Nao publicados (limite 1 por execucao): Armando, Rosalvo (citados) e Joao Batista de Lima (fonte nao oficial, evento de ontem; so citado, sem rascunho).
+Descartes: acidentes/policiais sem comunicado oficial, itens antigos.
