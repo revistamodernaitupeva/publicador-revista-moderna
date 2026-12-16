@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-16T17:01:13.283461+00:00",
+ "gerado_em": "2026-12-16T17:42:39.775364+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-16T14:41:59",
+     "titulo": "Com previsão de chuvas intensas até domingo (20), Defesa Civil de Jundiaí reforça orientações de segurança",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/com-previsao-de-chuvas-intensas-ate-domingo-20-defesa-civil-de-jundiai-reforca-orientacoes-de-seguranca/"
+    },
     {
      "data": "2026-12-16T13:18:03",
      "titulo": "Com reforço de equipes e novos veículos, Jundiaí amplia estrutura do SAMU para reduzir tempo de resposta à população",
@@ -199,11 +204,6 @@
      "data": "2026-12-10T17:32:48",
      "titulo": "Após cobrança da Prefeitura, DER realiza vistoria e define encaminhamentos para rodovias estaduais em Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/apos-cobranca-da-prefeitura-der-realiza-vistoria-e-define-encaminhamentos-para-rodovias-estaduais-em-jundiai/"
-    },
-    {
-     "data": "2026-12-10T16:41:00",
-     "titulo": "FESTEJU 2027 abre inscrições para seleção de espetáculos teatrais",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/festeju-2027-abre-inscricoes-para-selecao-de-espetaculos-teatrais/"
     }
    ]
   },
@@ -416,6 +416,41 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-16T14:41:28",
+     "titulo": "Jundiaí define Corte do Carnaval 2027; conheça os eleitos",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/corte-carnaval-jundiai-2027-conheca-os-eleitos/"
+    },
+    {
+     "data": "2026-12-16T14:28:37",
+     "titulo": "Palmeiras inclui destaque da Série B em negociação por Danilo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-inclui-destaque-da-serie-b-em-negociacao-por-danilo/"
+    },
+    {
+     "data": "2026-12-16T14:25:40",
+     "titulo": "Espaço Girassóis: Mundo das Crianças celebra seis anos com expansão de espaços de lazer em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/espaco-girassois-mundo-das-criancas-jundiai/"
+    },
+    {
+     "data": "2026-12-16T14:14:54",
+     "titulo": "Jundiaí recebe dois mutirões de emprego com 60 vagas nesta semana",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-de-emprego-jundiai-foxconn-kisabor/"
+    },
+    {
+     "data": "2026-12-16T13:46:28",
+     "titulo": "Santos conhece adversários possíveis na pré-Libertadores 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-conhece-adversarios-possiveis-na-pre-libertadores-2027/"
+    },
+    {
+     "data": "2026-12-16T13:45:12",
+     "titulo": "Jundiaí ampliará em 163% o apoio escolar para alunos com dificuldades de aprendizagem",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-amplia-apoio-escolar-especializado-2027/"
+    },
+    {
+     "data": "2026-12-16T12:45:21",
+     "titulo": "Jundiaí poderá ter primeiro estádio homologado pela FPF para o futebol de base",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-estadio-homologado-fpf-futebol-de-base/"
+    },
+    {
      "data": "2026-12-16T12:34:31",
      "titulo": "Rafael Guanaes assina com o São Paulo até o fim de 2028",
      "url": "https://tribunadejundiai.com.br/mais/esportes/rafael-guanaes-assina-com-o-sao-paulo-ate-o-fim-de-2028/"
@@ -579,41 +614,6 @@
      "data": "2026-12-15T16:30:48",
      "titulo": "São Paulo pode iniciar 2027 com apenas dois zagueiros",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-pode-iniciar-2027-com-apenas-dois-zagueiros/"
-    },
-    {
-     "data": "2026-12-15T16:11:07",
-     "titulo": "Palmeiras mapeia laterais e sonda Vitinho, do Botafogo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-mapeia-laterais-e-sonda-vitinho-do-botafogo/"
-    },
-    {
-     "data": "2026-12-15T15:55:11",
-     "titulo": "Mais de 400 alunos concluem estudos pela Educação de Jovens e Adultos em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/educacao-jovens-adultos-jundiai-forma-427-alunos/"
-    },
-    {
-     "data": "2026-12-15T15:54:31",
-     "titulo": "Jundiaí conquista terceiro lugar no Campeonato Estadual de Vôlei Adaptado",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/volei-adaptado-de-jundiai-terceiro-lugar-estadual/"
-    },
-    {
-     "data": "2026-12-15T15:34:29",
-     "titulo": "Residencial Cravos terá 132 apartamentos em Jundiaí; entrega está prevista para 2027",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/residencial-cravos-jundiai-entrega-prevista-2027/"
-    },
-    {
-     "data": "2026-12-15T15:19:39",
-     "titulo": "TIC Trens abre vagas de emprego em diferentes áreas; veja como se candidatar",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/tic-trens-vagas-de-emprego/"
-    },
-    {
-     "data": "2026-12-15T15:12:29",
-     "titulo": "Corinthians pode ser punido por reprovação do orçamento?",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-pode-ser-punido-por-reprovacao-do-orcamento/"
-    },
-    {
-     "data": "2026-12-15T14:36:32",
-     "titulo": "Polícia Federal altera regras para emissão de passaporte; saiba como solicitar o documento",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/como-tirar-passaporte-novas-regras-policia-federal/"
     }
    ]
   },
@@ -628,6 +628,14 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "DISPUTA NO STF Dino suspende diplomação de Dallagnol, mas Fux reverte decisão",
+     "url": "https://sampi.net.br/jundiai/noticias/3025798/brasil-e-mundo/2026/12/dino-suspende-diplomacao-de-dallagnol-mas-fux-reverte-decisao"
+    },
+    {
+     "titulo": "VEJA ANTES E DEPOIS Vanessa conta que ficou por 3h em câmara de bronzeamento; VÍDEO",
+     "url": "https://sampi.net.br/jundiai/noticias/3025793/celebridades/2026/12/vanessa-conta-que-ficou-por-3h-em-camara-de-bronzeamento-video"
+    },
     {
      "titulo": "ESTRUTURA AMPLIADA Nova UBS da Vila Rio Branco atende 10 mil pessoas por mês",
      "url": "https://sampi.net.br/jundiai/noticias/3025780/jundiai/2026/12/nova-ubs-da-vila-rio-branco-atende-10-mil-pessoas-por-mes"
@@ -687,14 +695,6 @@
     {
      "titulo": "DESACORDO Brasil não assina declaração do G20 e critica texto dos EUA",
      "url": "https://sampi.net.br/jundiai/noticias/3025668/brasil-e-mundo/2026/12/brasil-nao-assina-declaracao-do-g20-e-critica-texto-dos-eua"
-    },
-    {
-     "titulo": "LUCAS BOVE MP pede condenação de deputado por violência contra Cíntia Chagas",
-     "url": "https://sampi.net.br/jundiai/noticias/3025661/celebridades/2026/12/mp-pede-condenacao-de-deputado-por-violencia-contra-cintia-chagas"
-    },
-    {
-     "titulo": "TEMPO Chuvas já provocaram 21 mortes em SP desde 15 de outubro",
-     "url": "https://sampi.net.br/jundiai/noticias/3025660/brasil-e-mundo/2026/12/chuvas-ja-provocaram-21-mortes-em-sp-desde-15-de-outubro"
     },
     {
      "titulo": "LUTO Despedida de Raoni tem passagem por dois territórios e cânticos",
@@ -1277,7 +1277,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "China reforçará alertas para clima extremo em 2027 As autoridades realizarão monitoramento e avaliações contínuas dos eventos de El Niño até 2027.",
+     "titulo": "UE e Índia assinam acordo de livre comércio Ratificação deve levar de três a quatro meses, com mais um mês necessário para a implementação, o que significa que o acordo entraria em vigor em meados de 2027.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ue-e-india-assinam-acordo-de-livre-comercio"
+    },
+    {
+     "titulo": "Bolsistas do ProUni e cotistas lideram desempenho no Enamed 2026",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/bolsistas-do-prouni-e-cotistas-lideram-desempenho-no-enamed-2026"
+    },
+    {
+     "titulo": "China reforçará alertas para clima extremo em 2027",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/china-reforcara-alertas-para-clima-extremo-em-2027"
     },
     {
@@ -1323,14 +1331,6 @@
     {
      "titulo": "Mulher preta é a que mais faz trabalho doméstico não remunerado",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mulher-preta-e-a-que-mais-faz-trabalho-domestico-nao-remunerado"
-    },
-    {
-     "titulo": "Incêndio em marina atinge dez barcos e deixa ferido em Caraguatatuba",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba"
-    },
-    {
-     "titulo": "Incêndio em prédios no centro de São Paulo durou cerca de 44 horas",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas"
     }
    ]
   },
@@ -2284,7 +2284,7 @@
     },
     {
      "data": "2026-12-16T05:06:51",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
@@ -2299,57 +2299,57 @@
     },
     {
      "data": "2026-12-16T05:05:28",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-roque-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:04:24",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-salto-sp-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml"
     },
     {
      "data": "2026-12-16T05:04:03",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:03:28",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:02:51",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-piedade-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:01:03",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-mairinque-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:00:50",
-     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-jundiai-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:00:41",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-jarinu-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:00:27",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com muitas nuvens a nublado com chuva de manhã; tarde com temporal e noite chuvosa",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-itatiba-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-16T05:00:10",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-itu-sp-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml"
     },
     {
      "data": "2026-12-16T05:00:08",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-itupeva-sp-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml"
     },
     {
@@ -2462,6 +2462,21 @@
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-16T14:25:50",
+     "titulo": "Defesa Civil envia alerta extremo para chuva; cidade de SP registrou em 72h o equivalente ao acumulado de 20 dias do mês de dezembro",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-envia-alerta-extremo-para-chuva-cidade-de-sp-registrou-em-72h-o-equivalente-ao-acumulado-de-20-dias-do-mes-de-dezembro/"
+    },
+    {
+     "data": "2026-12-16T14:06:00",
+     "titulo": "Governo de SP mais que dobra repasses da saúde e destina R$ 1,89 bilhão aos 645 municípios",
+     "url": "https://www.agenciasp.sp.gov.br/saude/sp-dobra-repasses-saude/"
+    },
+    {
+     "data": "2026-12-16T14:05:00",
+     "titulo": "Tradição, cultivo a 900 metros de altitude e prêmios: oito novos estabelecimentos fazem parte das Rotas do Café, na Região Cuesta e Itaqueri",
+     "url": "https://www.agenciasp.sp.gov.br/turismo/rotas-do-cafe-regiao-itaqueri/"
+    },
     {
      "data": "2026-12-16T14:01:17",
      "titulo": "Governo de SP amplia oportunidades da escola ao emprego, tira do papel obras históricas e bate recordes em saúde, saneamento e segurança em quatro anos",
@@ -2646,21 +2661,6 @@
      "data": "2026-12-15T14:46:23",
      "titulo": "Governo de SP paga R$ 2,3 milhões em bônus para 1.184 profissionais no Vale do Ribeira",
      "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-23-milhoes-em-bonus-para-1-184-profissionais-no-vale-do-ribeira/"
-    },
-    {
-     "data": "2026-12-15T14:42:35",
-     "titulo": "Educação de SP paga R$ 23,1 milhões em bônus para 7.952 profissionais no ABC",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/educacao-de-sp-paga-r-231-milhoes-em-bonus-para-7-952-profissionais-no-abc/"
-    },
-    {
-     "data": "2026-12-15T14:26:17",
-     "titulo": "SP valoriza professores com mais de R$ 2 bilhões em bônus, reajustes salariais e 20 mil vagas em concursos públicos",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/sp-valoriza-professores-com-mais-de-r-2-bilhoes-em-bonus-reajustes-salariais-e-20-mil-vagas-em-concursos-publicos/"
-    },
-    {
-     "data": "2026-12-15T13:21:07",
-     "titulo": "Operação Verão Integrada reforça segurança em 16 municípios do litoral paulista",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-verao-integrada-reforca-seguranca-em-16-municipios-do-litoral-paulista/"
     }
    ]
   },
@@ -2668,13 +2668,83 @@
    "fonte": "Portal da Cidade Cabreúva",
    "itens": [
     {
-     "erro": "HTTP Error 403: Forbidden"
+     "titulo": "História de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/historia-de-cabre%C3%BAva-sp"
+    },
+    {
+     "titulo": "Fotos de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
+    },
+    {
+     "titulo": "PREVENÇÃO O que aconteceria em Cabreúva se a barragem do Rasgão se rompesse?",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-que-aconteceria-em-cabreuva-se-a-barragem-de-rasgao-se-rompesse-3758"
+    },
+    {
+     "titulo": "RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês Documento publicado no Diário Oficial do Estado revela solicitação de captação de água subterrâ...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-anunciar-agua-so-para-escritorios-data-centers-do-pinhal-projetam-42-milhoes-lmes-1937"
+    },
+    {
+     "titulo": "NOVIDADE Sky Tower chega ao Jacaré com uma proposta que vai além de morar bem Com 32 apartamentos, empreendimento aposta na exclusividade e na comodidade de viver perto de c...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/sky-tower-chega-ao-jacare-com-uma-proposta-que-vai-alem-de-morar-bem-5313"
+    },
+    {
+     "titulo": "4 Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/iml-revela-o-que-provocou-a-morte-de-motorista-de-caminhao-no-cecom-5330"
+    },
+    {
+     "titulo": "Luto Cabreúva se despede de João Batista de Lima, aos 85 anos",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-joao-batista-de-lima-aos-85-anos-2703"
+    },
+    {
+     "titulo": "TEMPO Após noite de temporal, Cabreúva tem previsão de mais chuva e ventos de até 60 km/h",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-noite-de-temporal-cabreuva-tem-previsao-de-mais-chuva-e-ventos-de-ate-60-kmh-1126"
+    },
+    {
+     "titulo": "2 Cerveja amarga Da chácara ao xilindró: cervejinha sai cara para mulher em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-chacara-ao-xilindro-cervejinha-sai-cara-para-mulher-em-cabreuva-3449"
+    },
+    {
+     "titulo": "ESPORTE Unidos do Bananal vence Pedreira por 4 a 1 e conquista o título da Série B de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/unidos-do-bananal-vence-pedreira-por-4-a-1-e-conquista-o-titulo-da-serie-b-de-cabreuva-2522"
+    },
+    {
+     "titulo": "LUTO Cabreúva se despede de Valéria Aparecida do Prado Lossani Dias",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despediu-de-valeria-aparecida-do-prado-lossani-dias-4007"
+    },
+    {
+     "titulo": "FÉ E VOCAÇÃO Da comunidade de Cabreúva ao sacerdócio: Edson Júnior será ordenado padre nesta sexta",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-comunidade-de-cabreuva-ao-sacerdocio-edson-junior-sera-ordenado-padre-nesta-sexta-4255"
+    },
+    {
+     "titulo": "6 LUTO Cabreúva se despede de Levi dos Santos",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-levi-dos-santos-0353-1"
+    },
+    {
+     "titulo": "1 Plantão Acidente na Rodovia Dom Gabriel deixa trânsito lento no sentido Jacaré",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/acidente-na-rodovia-dom-gabriel-deixa-transito-lento-no-sentido-jacare-1947"
+    },
+    {
+     "titulo": "5 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-fumaca-morador-do-vilarejo-1032"
+    },
+    {
+     "titulo": "3 CONTAS PÚBLICAS Gestão Noemi recebe quarto alerta do Tribunal de Contas por problemas nas contas públicas",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gestao-noemi-recebe-quarto-alerta-do-tribunal-de-contas-por-problemas-nas-contas-publicas-5005"
+    },
+    {
+     "titulo": "PREVISÃO DO TEMPO Após transtornos com chuvas, Cabreúva entra em alerta laranja para tempestades",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-transtornos-com-chuvas-cabreuva-entra-em-alerta-laranja-para-tempestades-0049"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-16T14:40:32",
+     "titulo": "Idosa de 67 anos morre após passar mal e cair na rua em Várzea Paulista",
+     "url": "https://poptvweb.com.br/idosa-de-67-anos-morre-apos-passar-mal-e-cair-na-rua-em-varzea-paulista/"
+    },
     {
      "data": "2026-12-15T19:37:59",
      "titulo": "Idoso é esfaqueado dentro de pensão e fica em estado grave; uma idosa também é atingida",
@@ -2869,11 +2939,6 @@
      "data": "2026-12-09T11:59:42",
      "titulo": "Apontado como chefe do tráfico em Alagoas, integrante de facção é preso pela DIG em Jundiaí",
      "url": "https://poptvweb.com.br/apontado-como-chefe-do-trafico-em-alagoas-integrante-de-faccao-e-preso-pela-dig-em-jundiai/"
-    },
-    {
-     "data": "2026-12-09T08:58:53",
-     "titulo": "Com apoio do 1º BAEP, GAECO deflagra operação contra o jogo do bicho",
-     "url": "https://poptvweb.com.br/com-apoio-do-1o-baep-gaeco-deflagra-operacao-contra-o-jogo-do-bicho/"
     }
    ]
   }
