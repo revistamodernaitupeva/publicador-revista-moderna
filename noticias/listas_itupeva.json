@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T23:56:39.951049+00:00",
+ "gerado_em": "2026-12-16T08:47:16.526966+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,16 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-15T21:19:19",
+     "titulo": "Atacante do Corinthians é alvo do Internacional",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/atacante-do-corinthians-e-alvo-do-internacional/"
+    },
+    {
+     "data": "2026-12-15T21:00:51",
+     "titulo": "Veja a tabela do Palmeiras na Copinha 2027 e onde assistir",
+     "url": "https://tribunadejundiai.com.br/noticias/veja-a-tabela-do-palmeiras-na-copinha-2027-e-onde-assistir/"
+    },
+    {
      "data": "2026-12-15T20:47:24",
      "titulo": "Veja a tabela do Santos na Copinha 2027 e onde assistir",
      "url": "https://tribunadejundiai.com.br/mais/esportes/veja-a-tabela-do-santos-na-copinha-2027-e-onde-assistir/"
@@ -604,16 +614,6 @@
      "data": "2026-12-14T18:12:45",
      "titulo": "São Paulo e Corinthians serão cabeças de chave na Sul-Americana? Veja",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-corinthians-serao-cabecas-de-chave-na-sul-americana-veja/"
-    },
-    {
-     "data": "2026-12-14T18:08:41",
-     "titulo": "Vereadores mirins entregam propostas para Jundiaí e encerram primeiro mandato",
-     "url": "https://tribunadejundiai.com.br/politica/camara-mirim-jundiai-entrega-propostas-para-o-municipio/"
-    },
-    {
-     "data": "2026-12-14T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (14)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-14-dez-26/"
     }
    ]
   },
@@ -628,6 +628,46 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "DESACORDO Brasil não assina declaração do G20 e critica texto dos EUA",
+     "url": "https://sampi.net.br/jundiai/noticias/3025668/brasil-e-mundo/2026/12/brasil-nao-assina-declaracao-do-g20-e-critica-texto-dos-eua"
+    },
+    {
+     "titulo": "LUCAS BOVE MP pede condenação de deputado por violência contra Cíntia Chagas",
+     "url": "https://sampi.net.br/jundiai/noticias/3025661/celebridades/2026/12/mp-pede-condenacao-de-deputado-por-violencia-contra-cintia-chagas"
+    },
+    {
+     "titulo": "TEMPO Chuvas já provocaram 21 mortes em SP desde 15 de outubro",
+     "url": "https://sampi.net.br/jundiai/noticias/3025660/brasil-e-mundo/2026/12/chuvas-ja-provocaram-21-mortes-em-sp-desde-15-de-outubro"
+    },
+    {
+     "titulo": "LUTO Despedida de Raoni tem passagem por dois territórios e cânticos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025659/brasil-e-mundo/2026/12/despedida-de-raoni-tem-passagem-por-dois-territorios-e-canticos"
+    },
+    {
+     "titulo": "SAÚDE Cineasta Caio Vieira morreu de complicação após mpox, diz família",
+     "url": "https://sampi.net.br/jundiai/noticias/3025658/celebridades/2026/12/cineasta-caio-vieira-morreu-de-complicacao-apos-mpox-diz-familia"
+    },
+    {
+     "titulo": "FUTEBOL Corinthians consegue liminar e suspende rescisão de Yuri Alberto",
+     "url": "https://sampi.net.br/jundiai/noticias/3025657/esporte/2026/12/corinthians-consegue-liminar-e-suspende-rescisao-de-yuri-alberto"
+    },
+    {
+     "titulo": "POLÍTICA STF tem 7 a 0 por Dosimetria, que pode reduzir pena de Bolsonaro",
+     "url": "https://sampi.net.br/jundiai/noticias/3025656/brasil-e-mundo/2026/12/stf-tem-7-a-0-por-dosimetria-que-pode-reduzir-pena-de-bolsonaro"
+    },
+    {
+     "titulo": "CASO MASTER Atuação de Viviane dependia de aval de Moraes, indica diálogo",
+     "url": "https://sampi.net.br/jundiai/noticias/3025655/brasil-e-mundo/2026/12/atuacao-de-viviane-dependia-de-aval-de-moraes-indica-dialogo"
+    },
+    {
+     "titulo": "Cotidiano Mulher foi arrastada pela água por metros ao tentar ajudar amigas",
+     "url": "https://sampi.net.br/jundiai/noticias/3025654/brasil-e-mundo/2026/12/mulher-foi-arrastada-pela-agua-por-metros-ao-tentar-ajudar-amigas"
+    },
+    {
+     "titulo": "QUER CHURRASCO Professor espancado após defender mulher acorda de coma",
+     "url": "https://sampi.net.br/jundiai/noticias/3025653/brasil-e-mundo/2026/12/professor-espancado-apos-defender-mulher-acorda-de-coma"
+    },
     {
      "titulo": "VOLUME DE CHUVA Chuva de 15 minutos em Itupeva superou a média de um mês",
      "url": "https://sampi.net.br/jundiai/noticias/3025602/regiao/2026/12/chuva-de-15-minutos-em-itupeva-superou-a-media-de-um-mes"
@@ -661,10 +701,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025516/jundiai/2026/12/governo-estadual-faz-intervencao-em-linhas-concedidas-de-trem"
     },
     {
-     "titulo": "GOVERNO DE SP Caravanas 3D somam R$47,6 bilhões no estado",
-     "url": "https://sampi.net.br/jundiai/noticias/3025512/brasil-e-mundo/2026/12/caravanas-3d-somam-r476-bilhoes-no-estado"
-    },
-    {
      "titulo": "FORMATURA EJA transforma mais de 400 histórias de vida em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3025508/jundiai/2026/12/eja-transforma-mais-de-400-historias-de-vida-em-jundiai"
     },
@@ -693,18 +729,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025449/jundiai/2026/12/chuva-chegou-para-ficar-proximos-dias-terao-mais-agua-na-regiao"
     },
     {
-     "titulo": "CHINESA NO BRASIL Lista da Vergonha, gritos e mandarim: denúncias abalam empresa",
-     "url": "https://sampi.net.br/jundiai/noticias/3025447/brasil-e-mundo/2026/12/lista-da-vergonha-gritos-e-mandarim-denuncias-abalam-empresa"
-    },
-    {
-     "titulo": "ENGASGADO Grão de milho no pulmão leva Arthur a cruzar o BR para se tratar",
-     "url": "https://sampi.net.br/jundiai/noticias/3025446/brasil-e-mundo/2026/12/grao-de-milho-no-pulmao-leva-arthur-a-cruzar-o-br-para-se-tratar"
-    },
-    {
-     "titulo": "TESE DE MAL SÚBITO Corpo do socorrista Bruno Ribeiro é encontrado após 3 dias",
-     "url": "https://sampi.net.br/jundiai/noticias/3025437/brasil-e-mundo/2026/12/corpo-do-socorrista-bruno-ribeiro-e-encontrado-apos-3-dias"
-    },
-    {
      "titulo": "2 INTERDIÇÃO TRÂNSITO Atenção motorista: Anhanguera interditada sentido Capital",
      "url": "https://sampi.net.br/jundiai/noticias/3025416/jundiai/2026/12/atencao-motorista-anhanguera-interditada-sentido-capital"
     },
@@ -717,10 +741,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025379/esporte/2026/12/copa-do-mundo-feminina-2027-tem-1-milhao-de-ingressos-vendidos"
     },
     {
-     "titulo": "FACÇÕES BRASILEIRAS Argentina declara PCC e CV como grupos terroristas",
-     "url": "https://sampi.net.br/jundiai/noticias/3025375/brasil-e-mundo/2026/12/argentina-declara-pcc-e-cv-como-grupos-terroristas"
-    },
-    {
      "titulo": "Vandermir Francesconi Junior Emprego industrial protege o futuro",
      "url": "https://sampi.net.br/jundiai/noticias/3025366/opinioes/2026/12/emprego-industrial-protege-o-futuro-"
     },
@@ -731,14 +751,6 @@
     {
      "titulo": "Nelson Manzatto Presente do coração",
      "url": "https://sampi.net.br/jundiai/noticias/3025364/opinioes/2026/12/presente-do-coracao"
-    },
-    {
-     "titulo": "CÚPULA DO G20 Guerra e tarifaço barram crescimento, diz Lula sem citar Trump",
-     "url": "https://sampi.net.br/jundiai/noticias/3025312/brasil-e-mundo/2026/12/guerra-e-tarifaco-barram-crescimento-diz-lula-sem-citar-trump"
-    },
-    {
-     "titulo": "MUNDO Explosão em mina mata 2 trabalhadores e prende 58 em subsolo",
-     "url": "https://sampi.net.br/jundiai/noticias/3025307/brasil-e-mundo/2026/12/explosao-em-mina-mata-2--trabalhadores-e-prende-58-em-subsolo"
     },
     {
      "titulo": "RMJ NO MMA Breno Soares brilha no 2º Encontro de MMA de Várzea Paulista",
@@ -757,16 +769,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025220/opinioes/2026/12/jundiai-uma-cidade-que-cresce-com-a-forca-de-quem-produz"
     },
     {
-     "titulo": "INVASÃO Em fuga, esposa de músico pula de janela com bebê de 3 meses",
-     "url": "https://sampi.net.br/jundiai/noticias/3025130/celebridades/2026/12/em-fuga-esposa-de-musico-pula-de-janela-com-bebe-de-3-meses"
-    },
-    {
      "titulo": "ANIVERSÁRIO DO NETO Mãe de Marília Mendonça é criticada por festa com sósia da filha",
      "url": "https://sampi.net.br/jundiai/noticias/3025129/celebridades/2026/12/mae-de-marilia-mendonca-e-criticada-por-festa-com-sosia-da-filha"
-    },
-    {
-     "titulo": "MORTE SUSPEITA Cantora sertaneja morre depois de ficar desacordada em casa",
-     "url": "https://sampi.net.br/jundiai/noticias/3025125/celebridades/2026/12/cantora-sertaneja-morre-depois-de-ficar-desacordada-em-casa"
     },
     {
      "titulo": "CULINÁRIA Fatias Húngaras",
@@ -781,12 +785,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3024912/esporte/2026/12/mirassol-anuncia-permanencia-de-reinaldo-para-2027"
     },
     {
-     "titulo": "COPA DO MUNDO Adversários pregam respeito; Arthur Elias alerta sobre mata-mata",
+     "titulo": "COPA DO MUNDOAdversários pregam respeito; Arthur Elias alerta sobre mata-mata",
      "url": "https://sampi.net.br/jundiai/noticias/3024911/esporte/2026/12/adversarios-pregam-respeito-arthur-elias-alerta-sobre-matamata"
-    },
-    {
-     "titulo": "MUNDIALPalmeiras se encanta com gramados de Doha e reacende debate",
-     "url": "https://sampi.net.br/jundiai/noticias/3024909/esporte/2026/12/palmeiras-se-encanta-com-gramados-de-doha-e-reacende-debate"
     }
    ]
   },
@@ -1277,7 +1277,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3 Para este fim de noite, há previsão de pancadas isoladas de chuva moderada, podendo ser pontualmente forte em curto período.",
+     "titulo": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros Presidente defendeu respeito ao Brasil e criticou tarifas dos EUA. Brasil assinou o texto divulgado pela Casa Branca após a Cúpula em Miami.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros"
+    },
+    {
+     "titulo": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros"
+    },
+    {
+     "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados"
+    },
+    {
+     "titulo": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa"
+    },
+    {
+     "titulo": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3"
     },
     {
@@ -1315,22 +1331,6 @@
     {
      "titulo": "Defesa Civil alerta para chuvas intensas em todo o estado de SP",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-chuvas-intensas-em-todo-o-estado-de-sp"
-    },
-    {
-     "titulo": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2"
-    },
-    {
-     "titulo": "Justiça mantém prisão de assaltantes de mosteiro no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-mantem-prisao-de-assaltantes-de-mosteiro-no-rio"
-    },
-    {
-     "titulo": "TRF-3 condena grupo que usou nome de passageiras para despachar drogas",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/trf-3-condena-grupo-que-usou-nome-de-passageiras-para-despachar-drogas"
-    },
-    {
-     "titulo": "Saúde de atingidos por crime da Samarco será monitorada por 15 anos",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos"
     }
    ]
   },
@@ -2258,6 +2258,111 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-16T05:06:51",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:06:29",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:05:33",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:05:28",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-roque-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:04:24",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-salto-sp-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:04:03",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:03:28",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:02:51",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-piedade-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:01:03",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-mairinque-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:00:50",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-jundiai-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:00:41",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-jarinu-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:00:27",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-itatiba-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:00:10",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-itu-sp-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml"
+    },
+    {
+     "data": "2026-12-16T05:00:08",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-itupeva-sp-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml"
+    },
+    {
+     "data": "2026-12-16T04:59:38",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ipero-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T04:57:38",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T04:57:36",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T04:57:24",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T04:56:31",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T04:56:26",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-16T04:56:01",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
+    },
+    {
      "data": "2026-12-15T23:06:37",
      "titulo": "Corpo é encontrado no Parque Kasato Maru em Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/corpo-e-encontrado-no-parque-kasato-maru-em-sorocaba.ghtml"
@@ -2323,139 +2428,34 @@
      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/jovem-desaparece-apos-compartilhar-ultima-localizacao-com-amigo-no-interior-de-sp.ghtml"
     },
     {
-     "data": "2026-12-14T23:01:58",
-     "titulo": "Homem é preso por violência doméstica suspeito de esfaquear mulher em Itatiba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/homem-e-preso-por-violencia-domestica-suspeito-de-esfaquear-mulher-em-itatiba.ghtml"
+     "data": "2026-12-15T07:41:36",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Muitas nuvens o dia todo, com aberturas de sol",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
-     "data": "2026-12-14T21:46:56",
-     "titulo": "Homem é socorrido em estado grave após ser baleado por dupla em moto em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/homem-e-socorrido-em-estado-grave-apos-ser-baleado-por-dupla-em-moto-em-jundiai.ghtml"
+     "data": "2026-12-15T07:41:33",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
-     "data": "2026-12-14T20:24:19",
-     "titulo": "Engavetamento entre caminhões e carreta deixa um morto e três feridos na Castello Branco em Sorocaba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/engavetamento-entre-caminhoes-e-carreta-interdita-castello-branco-em-sorocaba.ghtml"
+     "data": "2026-12-15T07:40:35",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
-     "data": "2026-12-14T19:45:22",
-     "titulo": "Carreta que transportava tratores derruba poste e interdita avenida em Sorocaba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/carreta-que-transportava-tratores-derruba-poste-e-interdita-avenida-em-sorocaba.ghtml"
+     "data": "2026-12-15T07:40:21",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-sao-roque-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
-     "data": "2026-12-14T17:31:48",
-     "titulo": "Adolescente suspeito de matar idosa e desenhar símbolo com sangue na parede riu durante abordagem da PM",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/adolescente-suspeito-de-matar-idosa-e-desenhar-simbolo-com-sangue-na-parede-riu-durante-abordagem-da-pm.ghtml"
+     "data": "2026-12-15T07:39:29",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-salto-sp-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml"
     },
     {
-     "data": "2026-12-14T16:17:05",
-     "titulo": "Crianças das regiões de Sorocaba e Jundiaí recebem brinquedos arrecadados pela campanha Árvore Solidária",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/criancas-das-regioes-de-sorocaba-e-jundiai-recebem-brinquedos-arrecadados-pela-campanha-arvore-solidaria.ghtml"
-    },
-    {
-     "data": "2026-12-14T15:28:19",
-     "titulo": "Explosão em fábrica de produtos químicos em Salto completa 1 mês; relembre",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/explosao-fabrica-de-produtos-quimicos-em-salto-completa-1-mes-relembre.ghtml"
-    },
-    {
-     "data": "2026-12-14T14:08:46",
-     "titulo": "Cursinho pré-vestibular abre 80 vagas gratuitas para alunos de baixa renda em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/cursinho-pre-vestibular-abre-80-vagas-gratuitas-para-alunos-de-baixa-renda-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-14T12:26:17",
-     "titulo": "Estrelas de Jundiaí: veja famosos da TV e do esporte ligados à cidade",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/estrelas-de-jundiai-veja-famosos-da-tv-e-do-esporte-ligados-a-cidade.ghtml"
-    },
-    {
-     "data": "2026-12-14T11:13:12",
-     "titulo": "Ex-assessora é presa e ex-secretário de Saúde de Rio Preto é alvo de mandados em operação contra desvio milionário em convênio cancelado",
-     "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/operacao-contra-desvio-de-dinheiro-publico-faz-buscas-na-casa-do-ex-secretario-de-saude-de-rio-preto.ghtml"
-    },
-    {
-     "data": "2026-12-14T10:28:25",
-     "titulo": "Pesquisador de Sorocaba entra em lista dos cientistas mais influentes do mundo pelo 3º ano seguido",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/pesquisador-de-sorocaba-entra-em-lista-dos-cientistas-mais-influentes-do-mundo-pelo-3o-ano-seguido.ghtml"
-    },
-    {
-     "data": "2026-12-14T10:15:04",
-     "titulo": "Homem suspeito de aplicar 'golpe do amor' em app é reconhecido por mais vítimas após reportagem: 'Mudei minha vida'",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-suspeito-de-aplicar-golpe-do-amor-em-app-e-reconhecido-por-mais-vitimas-apos-reportagem-mudei-minha-vida.ghtml"
-    },
-    {
-     "data": "2026-12-13T21:30:10",
-     "titulo": "Transporte coletivo de Sorocaba passa a aceitar pagamentos por Pix em ônibus e terminais",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/transporte-coletivo-de-sorocaba-passa-a-aceitar-pagamentos-por-pix-em-onibus-e-terminais.ghtml"
-    },
-    {
-     "data": "2026-12-13T19:21:43",
-     "titulo": "Campanha alerta para riscos de fogos com estampido a autistas, idosos e animais em Sorocaba; saiba denunciar",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/campanha-alerta-para-riscos-de-fogos-com-estampido-a-autistas-idosos-e-animais-em-sorocaba-saiba-denunciar.ghtml"
-    },
-    {
-     "data": "2026-12-13T17:20:21",
-     "titulo": "Adolescente é apreendido suspeito de matar idosa a facadas em Sorocaba e usar sangue para escrever em parede",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/adolescente-e-apreendido-suspeito-de-matar-idosa-a-facadas-em-sorocaba-e-usar-sangue-para-escrever-em-parede.ghtml"
-    },
-    {
-     "data": "2026-12-13T15:37:07",
-     "titulo": "Pedestre morre após ser atropelado por três veículos na Raposo Tavares em Sorocaba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/pedestre-morre-apos-ser-atropelado-por-tres-veiculos-na-raposo-tavares-em-sorocaba.ghtml"
-    },
-    {
-     "data": "2026-12-13T14:16:25",
-     "titulo": "Motociclista morre em batida frontal com carro em rodovia de Votorantim",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/motociclista-morre-em-batida-frontal-com-carro-em-rodovia-de-votorantim.ghtml"
-    },
-    {
-     "data": "2026-12-13T11:00:00",
-     "titulo": "Prestes a completar 160 anos, Ferrovia Santos-Jundiaí moldou a urbanização e a indústria local",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/prestes-a-completar-160-anos-ferrovia-santos-jundiai-moldou-a-urbanizacao-e-a-industria-local.ghtml"
-    },
-    {
-     "data": "2026-12-13T10:30:00",
-     "titulo": "Influenciadores transformam a rotina no campo em conteúdo para as redes",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml"
-    },
-    {
-     "data": "2026-12-13T10:30:00",
-     "titulo": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml"
-    },
-    {
-     "data": "2026-12-13T10:30:00",
-     "titulo": "Receita Nosso Campo: aprenda a preparar um bolo de nozes",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/receita-nosso-campo-aprenda-a-preparar-um-bolo-de-nozes.ghtml"
-    },
-    {
-     "data": "2026-12-12T22:21:20",
-     "titulo": "Força-tarefa de fiscalização fecha sete adegas com documentação irregular em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/forca-tarefa-de-fiscalizacao-fecha-sete-adegas-com-documentacao-irregular-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-12T18:23:18",
-     "titulo": "Ciclistas de Jundiaí podem acessar mapa interativo e rastreamento de rotas em app gratuito; entenda",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/ciclistas-de-jundiai-podem-acessar-mapa-interativo-e-rastreamento-de-rotas-em-app-gratuito-entenda.ghtml"
-    },
-    {
-     "data": "2026-12-12T14:13:32",
-     "titulo": "VÍDEO: suspeito de roubar moto morre após ser atropelado por viatura da GCM durante perseguição",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/viatura-gcm-salto.ghtml"
-    },
-    {
-     "data": "2026-12-12T12:56:14",
-     "titulo": "Homem é agredido com coronhadas e baleado após ser acusado de roubo em Várzea Paulista",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/homem-e-agredido-com-coronhadas-e-baleado-apos-ser-acusado-de-roubo-em-varzea-paulista.ghtml"
-    },
-    {
-     "data": "2026-12-12T11:00:01",
-     "titulo": "Fusca com pisca-piscas e bonecos: moradores de São Roque transformam rua em atração natalina",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/fusca-com-pisca-piscas-e-bonecos-moradores-de-sao-roque-transformam-rua-em-atracao-natalina.ghtml"
-    },
-    {
-     "data": "2026-12-12T11:00:01",
-     "titulo": "Famosa massa de tomate 'do elefante' foi criada por imigrantes italianos em fábrica de Jundiaí; conheça a história",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/famosa-massa-de-tomate-do-elefante-foi-criada-por-imigrantes-italianos-em-fabrica-de-jundiai-conheca-a-historia.ghtml"
+     "data": "2026-12-15T07:39:21",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
@@ -2708,7 +2708,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/da-comunidade-de-cabreuva-ao-sacerdocio-edson-junior-sera-ordenado-padre-nesta-sexta-4255"
     },
     {
-     "titulo": "5 LUTO Cabreúva se despede de Levi dos Santos",
+     "titulo": "6 LUTO Cabreúva se despede de Levi dos Santos",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-levi-dos-santos-0353-1"
     },
     {
@@ -2716,7 +2716,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/acidente-na-rodovia-dom-gabriel-deixa-transito-lento-no-sentido-jacare-1947"
     },
     {
-     "titulo": "4 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
+     "titulo": "5 Luto Cabreúva se despede de Fumaça, morador do Vilarejo",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-fumaca-morador-do-vilarejo-1032"
     },
     {
@@ -2741,7 +2741,204 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
-     "erro": "<urlopen error [Errno 101] Network is unreachable>"
+     "data": "2026-12-15T19:37:59",
+     "titulo": "Idoso é esfaqueado dentro de pensão e fica em estado grave; uma idosa também é atingida",
+     "url": "https://poptvweb.com.br/idoso-e-esfaqueado-dentro-de-pensao-e-fica-em-estado-grave-uma-idosa-tambem-e-atingida/"
+    },
+    {
+     "data": "2026-12-15T15:44:09",
+     "titulo": "Itupeva registra chuva extrema: em 15 minutos volume de chuva superou a média de um mês",
+     "url": "https://poptvweb.com.br/itupeva-registra-chuva-extrema-em-15-minutos-volume-de-chuva-superou-a-media-de-um-mes/"
+    },
+    {
+     "data": "2026-12-15T14:32:03",
+     "titulo": "DIG de Jundiaí vai a Franco da Rocha e apreende adolescente suspeito de praticar roubos de motocicletas",
+     "url": "https://poptvweb.com.br/dig-de-jundiai-vai-a-franco-da-rocha-e-apreende-adolescente-suspeito-de-praticar-roubos-de-motocicletas/"
+    },
+    {
+     "data": "2026-12-14T21:46:39",
+     "titulo": "Menino entra na frente do pai para proteger a mãe, mas também acaba agredido",
+     "url": "https://poptvweb.com.br/menino-entra-na-frente-do-pai-para-proteger-a-mae-mas-tambem-acaba-agredido/"
+    },
+    {
+     "data": "2026-12-14T19:57:08",
+     "titulo": "Após marido passar dois dias fora em despedida de solteiro, mulher registra falso B.O. e é conduzida à delegacia em Jundiaí",
+     "url": "https://poptvweb.com.br/apos-marido-passar-dois-dias-fora-em-despedida-de-solteiro-mulher-registra-falso-b-o-e-e-conduzida-a-delegacia-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T11:02:54",
+     "titulo": "Tenente-coronel Marcelo Estevão de Oliveira deixa o comando do 4º BPRv após mais de 30 anos na Polícia Militar",
+     "url": "https://poptvweb.com.br/tenente-coronel-marcelo-estevao-de-oliveira-deixa-o-comando-do-4o-bprv-apos-mais-de-30-anos-na-policia-militar/"
+    },
+    {
+     "data": "2026-12-14T10:50:24",
+     "titulo": "Coronel PM Turolla assume o comando do CPI-2 e Coronel Takahashi segue para nova missão na Polícia Militar",
+     "url": "https://poptvweb.com.br/coronel-pm-turolla-assume-o-comando-do-cpi-2-e-coronel-takahashi-segue-para-nova-missao-na-policia-militar/"
+    },
+    {
+     "data": "2026-12-14T08:08:52",
+     "titulo": "Mulher é presa após abandonar quatro cães em ponto de ônibus em Jundiaí",
+     "url": "https://poptvweb.com.br/mulher-e-presa-apos-abandonar-quatro-caes-em-ponto-de-onibus-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T08:01:06",
+     "titulo": "Dupla em moto atira várias vezes contra homem de 28 anos na Vila Marlene, em Jundiaí",
+     "url": "https://poptvweb.com.br/dupla-em-moto-atira-varias-vezes-contra-homem-de-28-anos-na-vila-marlene-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T22:22:03",
+     "titulo": "Homem agride companheira, quebra móveis e coloca bebê em situação de risco em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-quebra-moveis-e-coloca-bebe-em-situacao-de-risco-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T19:01:05",
+     "titulo": "Homem é preso após ameaçar matar a própria mãe e irmã em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-ameacar-matar-a-propria-mae-e-irma-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T14:03:44",
+     "titulo": "Motorista embriagado bate em motocicleta, deixa passageira com fratura exposta e acaba preso em Jundiaí",
+     "url": "https://poptvweb.com.br/motorista-embriagado-bate-em-motocicleta-deixa-passageira-com-fratura-exposta-e-acaba-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T12:14:44",
+     "titulo": "Pedestre morre após ser atropelado por dois carros na Rodovia Dom Pedro I, em Itatiba",
+     "url": "https://poptvweb.com.br/pedestre-morre-apos-ser-atropelado-por-dois-carros-na-rodovia-dom-pedro-i-em-itatiba/"
+    },
+    {
+     "data": "2026-12-13T12:06:49",
+     "titulo": "Motociclista morre após bater contra defensa metálica na Rodovia Anhanguera",
+     "url": "https://poptvweb.com.br/motociclista-morre-apos-bater-contra-defensa-metalica-na-rodovia-anhanguera/"
+    },
+    {
+     "data": "2026-12-13T10:52:30",
+     "titulo": "Homem agride companheira em adega, queima as roupas dela e acaba preso",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-em-adega-queima-as-roupas-dela-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-13T10:38:25",
+     "titulo": "Briga por chave de carro termina com mulher agredida e homem preso em Jundiaí",
+     "url": "https://poptvweb.com.br/briga-por-chave-de-carro-termina-com-mulher-agredida-e-homem-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T10:15:19",
+     "titulo": "Motorista admite ter bebido cerveja após provocar acidente em Cabreúva",
+     "url": "https://poptvweb.com.br/motorista-admite-ter-bebido-cerveja-apos-provocar-acidente-em-cabreuva/"
+    },
+    {
+     "data": "2026-12-13T10:06:45",
+     "titulo": "Homem é preso suspeito de abusar sexualmente do próprio filho de 4 anos em Jarinu",
+     "url": "https://poptvweb.com.br/homem-e-preso-suspeito-de-abusar-sexualmente-do-proprio-filho-de-4-anos-em-jarinu/"
+    },
+    {
+     "data": "2026-12-12T20:55:13",
+     "titulo": "Juizado da Infância e Juventude realiza fiscalização em bares, adegas e narguilarias com apoio da Guarda Municipal",
+     "url": "https://poptvweb.com.br/juizado-da-infancia-e-juventude-realiza-fiscalizacao-em-bares-adegas-e-narguilarias-com-apoio-da-guarda-municipal/"
+    },
+    {
+     "data": "2026-12-12T10:58:49",
+     "titulo": "Homem é preso após dar tapa no rosto da própria sobrinha em Várzea Paulista",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-dar-tapa-no-rosto-da-propria-sobrinha-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-11T22:02:54",
+     "titulo": "Homem causa confusão em comércio, desacata GCM e acaba preso",
+     "url": "https://poptvweb.com.br/homem-causa-confusao-em-comercio-desacata-gcm-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-11T19:39:00",
+     "titulo": "Guarda Municipal prende casal de idosos após furtos em dois supermercados de Jundiaí",
+     "url": "https://poptvweb.com.br/guarda-municipal-prende-casal-de-idosos-apos-furtos-em-dois-supermercados-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T11:04:56",
+     "titulo": "Homem de 40 anos sofre tentativa de homicídio na Vila Popular, em Várzea Paulista; Polícia Civil investiga o caso",
+     "url": "https://poptvweb.com.br/homem-de-40-anos-sofre-tentativa-de-homicidio-na-vila-popular-em-varzea-paulista-policia-civil-investiga-o-caso/"
+    },
+    {
+     "data": "2026-12-11T10:52:31",
+     "titulo": "Investigação da DIG -DEIC de Campinas leva à prisão de duas mulheres que furtavam lojas e supermercados na região",
+     "url": "https://poptvweb.com.br/investigacao-da-dig-deic-de-campinas-leva-a-prisao-de-duas-mulheres-que-furtavam-lojas-e-supermercados-na-regiao/"
+    },
+    {
+     "data": "2026-12-11T10:23:27",
+     "titulo": "Equipes do 1º DP prendem dupla que comercializava diferentes tipos de drogas na região central de Jundiaí",
+     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-dupla-que-comercializava-diferentes-tipos-de-drogas-na-regiao-central-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T10:08:11",
+     "titulo": "Equipes do 1º DP prendem pedófilo na região central de Jundiaí; tablet do acusado tinha centenas de arquivos envolvendo crianças",
+     "url": "https://poptvweb.com.br/equipes-do-1o-dp-prendem-pedofilo-na-regiao-central-de-jundiai-tablet-do-acusado-tinha-centenas-de-arquivos-envolvendo-criancas/"
+    },
+    {
+     "data": "2026-12-11T09:14:23",
+     "titulo": "Suspeita é que corpo encontrado em malas seja de uma travesti; caso é investigado pela DIG de Jundiaí",
+     "url": "https://poptvweb.com.br/suspeita-e-que-corpo-encontrado-em-malas-seja-de-uma-travesti-caso-e-investigado-pela-dig-de-jundiai/"
+    },
+    {
+     "data": "2026-12-11T08:49:05",
+     "titulo": "Mulher é presa em flagrante após ameaças e agressões contra ex-companheira e familiares em Jundia",
+     "url": "https://poptvweb.com.br/mulher-e-presa-em-flagrante-apos-ameacas-e-agressoes-contra-ex-companheira-e-familiares-em-jundia/"
+    },
+    {
+     "data": "2026-12-11T08:19:07",
+     "titulo": "Perseguição na Anhanguera termina com drogas apreendidas, maior preso e menor apreendido",
+     "url": "https://poptvweb.com.br/perseguicao-na-anhanguera-termina-com-drogas-apreendidas-maior-preso-e-menor-apreendido/"
+    },
+    {
+     "data": "2026-12-11T08:07:29",
+     "titulo": "Falsos funcionários da Vivo trocam tiros com a PM na Dom Gabriel; três criminosos são presos",
+     "url": "https://poptvweb.com.br/falsos-funcionarios-da-vivo-trocam-tiros-com-a-pm-na-dom-gabriel-tres-criminosos-sao-presos/"
+    },
+    {
+     "data": "2026-12-10T17:30:56",
+     "titulo": "Corpo esquartejado é encontrado dentro de três malas às margens da Rodovia Edgard Máximo Zambotto, em Campo Limpo Paulista",
+     "url": "https://poptvweb.com.br/corpo-esquartejado-e-encontrado-dentro-de-tres-malas-as-margens-da-rodovia-edgard-maximo-zambotto-em-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-10T12:36:24",
+     "titulo": "Transportador escolar é preso pela DDM de Jundiaí suspeito de estuprar criança de 10 anos; armas ilegais são apreendidas",
+     "url": "https://poptvweb.com.br/transportador-escolar-e-preso-pela-ddm-de-jundiai-suspeito-de-estuprar-crianca-de-10-anos-armas-ilegais-sao-apreendidas/"
+    },
+    {
+     "data": "2026-12-10T08:42:22",
+     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
+     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso-2/"
+    },
+    {
+     "data": "2026-12-10T08:38:17",
+     "titulo": "TOR frustra ação de quadrilha que pretendia sequestrar caminhoneiro em Itatiba; criminoso é preso",
+     "url": "https://poptvweb.com.br/tor-frustra-acao-de-quadrilha-que-pretendia-sequestrar-caminhoneiro-em-itatiba-criminoso-e-preso/"
+    },
+    {
+     "data": "2026-12-09T20:48:38",
+     "titulo": "Atraso da Prefeitura nos repasses deixa equipe médica do hospital sem pagamento",
+     "url": "https://poptvweb.com.br/atraso-da-prefeitura-nos-repasses-deixa-equipe-medica-do-hospital-sem-pagamento/"
+    },
+    {
+     "data": "2026-12-09T20:43:40",
+     "titulo": "Operação Natal da Polícia Civil termina com prisão de traficante no Jardim América, em Várzea Paulista",
+     "url": "https://poptvweb.com.br/operacao-natal-da-policia-civil-termina-com-prisao-de-traficante-no-jardim-america-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-09T19:48:08",
+     "titulo": "Força Tática prende no Jardim Tamoio homem que matou ex-companheira com quase 50 facadas",
+     "url": "https://poptvweb.com.br/forca-tatica-prende-no-jardim-tamoio-homem-que-matou-ex-companheira-com-quase-50-facadas/"
+    },
+    {
+     "data": "2026-12-09T15:12:19",
+     "titulo": "PRF prende motorista sem habilitação com carro furtado e adulterado na Rodovia Fernão Dias, em Vargem (SP)",
+     "url": "https://poptvweb.com.br/prf-prende-motorista-sem-habilitacao-com-carro-furtado-e-adulterado-na-rodovia-fernao-dias-em-vargem-sp/"
+    },
+    {
+     "data": "2026-12-09T11:59:42",
+     "titulo": "Apontado como chefe do tráfico em Alagoas, integrante de facção é preso pela DIG em Jundiaí",
+     "url": "https://poptvweb.com.br/apontado-como-chefe-do-trafico-em-alagoas-integrante-de-faccao-e-preso-pela-dig-em-jundiai/"
+    },
+    {
+     "data": "2026-12-09T08:58:53",
+     "titulo": "Com apoio do 1º BAEP, GAECO deflagra operação contra o jogo do bicho",
+     "url": "https://poptvweb.com.br/com-apoio-do-1o-baep-gaeco-deflagra-operacao-contra-o-jogo-do-bicho/"
     }
    ]
   }
