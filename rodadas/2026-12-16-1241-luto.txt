@@ -1,0 +1,6 @@
+Rodada luto 2026-12-16 12:41
+Fontes: robo listas_itupeva.json (TL, J, J2, TI, JJ, T, LV, CB/PC etc. ok) e materias_itupeva.json (lista Velorio Municipal de 15/12, ok); WebSearch (nota de pesar Itupeva/Cabreuva/Louveira, Velorio Municipal) so resultados antigos.
+Notas de falecimento ja existentes hoje: 0 (limite 3). Horario novo: 13:15 (agora + 15 min).
+Achados: lista do Velorio Municipal de 15/12 (sepultamentos em 15/12): Leoni Aparecida Machado Dias (77, Vila Municipal), Daniel Araujo Costa (40, Jardim do Lago), Armando Bento de Camargo (95, Jardim Pacaembu), Rosalvo Jose Neves (80, Jardim Taruma), todos Jundiai.
+Enfileirado: Leoni Aparecida Machado Dias (Jundiai), 13:15, imagem de luto 5 (luto5-fita-branca-preto). Sem foto do falecido.
+Demais da lista (so citados, limite 1 por execucao): Daniel, Armando, Rosalvo. Descartes: acidentes sem comunicado oficial, Portal da Cidade (Cabreuva) ja tratados, itens antigos.
