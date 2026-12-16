@@ -1,10 +1,25 @@
 {
- "gerado_em": "2026-12-16T13:42:24.801076+00:00",
+ "gerado_em": "2026-12-16T15:42:31.037704+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-16T12:18:00",
+     "titulo": "CECE Benedito de Lima, no Retiro, terá estrutura para competições estaduais de futebol de base com investimento de cerca de R$ 1 milhão via parceria público-privada",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/cece-benedito-de-lima-no-retiro-sera-preparado-para-receber-competicoes-estaduais-de-futebol-de-base-com-investimento-de-quase-r-1-milhao-por-meio-de-parceria-publico-privada/"
+    },
+    {
+     "data": "2026-12-16T11:37:32",
+     "titulo": "UBS Vila Rio Branco completa um ano em novo espaço com cerca de 10 mil atendimentos mensais e estrutura ampliada",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/ubs-vila-rio-branco-completa-um-ano-em-novo-espaco-com-cerca-de-10-mil-atendimentos-mensais-e-estrutura-ampliada/"
+    },
+    {
+     "data": "2026-12-16T11:00:00",
+     "titulo": "Clínica da Família e PA Hortolândia passam por manutenção preventiva no dia 20 de dezembro",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/clinica-da-familia-e-pa-hortolandia-passam-por-manutencao-preventiva-no-dia-20-de-dezembro/"
+    },
     {
      "data": "2026-12-16T10:30:00",
      "titulo": "Foxconn e KiSabor abrem 60 vagas de emprego em mutirões no Jundiaí Empreendedora",
@@ -189,21 +204,6 @@
      "data": "2026-12-10T15:37:00",
      "titulo": "Pinacoteca de Jundiaí inaugura sala permanente em homenagem ao artista Inos Corradin",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/pinacoteca-de-jundiai-inaugura-sala-permanente-em-homenagem-ao-artista-inos-corradin/"
-    },
-    {
-     "data": "2026-12-10T14:45:00",
-     "titulo": "Mutirão de emprego no Jundiaí Empreendedora terá mais de 300 vagas para o setor ferroviário no dia 16",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/mutirao-de-emprego-no-jundiai-empreendedora-tera-mais-de-300-vagas-para-o-setor-ferroviario-no-dia-16/"
-    },
-    {
-     "data": "2026-12-10T11:44:00",
-     "titulo": "Com 22% das obras executadas, UBS Guanabara recebe agentes comunitários de saúde para ampliar assistência à população",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/com-22-das-obras-executadas-ubs-guanabara-recebe-agentes-comunitarios-de-saude-para-ampliar-assistencia-a-populacao/"
-    },
-    {
-     "data": "2026-12-10T10:14:00",
-     "titulo": "Prazo de inscrições para o Núcleo Profissional do Coral Municipal de Jundiaí é prorrogado até 7 de janeiro",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/10/prazo-de-inscricoes-para-o-nucleo-profissional-do-coral-municipal-de-jundiai-e-prorrogado-ate-7-de-janeiro/"
     }
    ]
   },
@@ -416,6 +416,31 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-16T12:34:31",
+     "titulo": "Rafael Guanaes assina com o São Paulo até o fim de 2028",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/rafael-guanaes-assina-com-o-sao-paulo-ate-o-fim-de-2028/"
+    },
+    {
+     "data": "2026-12-16T12:01:19",
+     "titulo": "Clínica da Família e PA Hortolândia terão mudanças no acesso neste domingo (20)",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/pa-hortolandia-clinica-da-familia-mudanca-acesso-domingo/"
+    },
+    {
+     "data": "2026-12-16T11:41:51",
+     "titulo": "Vitor Roque é suspenso pelo STJD e está fora da Supercopa",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/vitor-roque-e-suspenso-pelo-stjd-e-esta-fora-da-supercopa/"
+    },
+    {
+     "data": "2026-12-16T11:41:39",
+     "titulo": "Conta Capital representa sua participação como sócio da Cooperativa",
+     "url": "https://tribunadejundiai.com.br/economia/conta-capital-sicoob-integrado-como-funciona/"
+    },
+    {
+     "data": "2026-12-16T10:43:47",
+     "titulo": "Cristian Ribera, atleta de Jundiaí, conquista ouro na Copa do Mundo de esqui cross-country",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/cristian-ribera-ouro-copa-do-mundo-esqui/"
+    },
+    {
      "data": "2026-12-16T10:41:09",
      "titulo": "Corinthians quita transfer ban com comissão de Vitor Pereira",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-quita-transfer-ban-com-comissao-de-vitor-pereira/"
@@ -531,6 +556,11 @@
      "url": "https://tribunadejundiai.com.br/mais/esportes/justica-mantem-suspensa-a-posse-de-janikian-presidente-eleito-do-corinthians/"
     },
     {
+     "data": "2026-12-15T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (15)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-15-dez-26/"
+    },
+    {
      "data": "2026-12-15T17:56:28",
      "titulo": "Corinthians consegue liminar e barra rescisão de Yuri Alberto",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-consegue-liminar-e-barra-rescisao-de-yuri-alberto/"
@@ -584,36 +614,6 @@
      "data": "2026-12-15T14:36:32",
      "titulo": "Polícia Federal altera regras para emissão de passaporte; saiba como solicitar o documento",
      "url": "https://tribunadejundiai.com.br/mais/brasil/como-tirar-passaporte-novas-regras-policia-federal/"
-    },
-    {
-     "data": "2026-12-15T14:32:25",
-     "titulo": "Atletas de Várzea Paulista conquistam quatro vitórias em encontro de artes marciais",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/atletas-varzea-paulista-conquistam-vitorias-encontro-mma/"
-    },
-    {
-     "data": "2026-12-15T14:21:11",
-     "titulo": "Libertadores fecha patrocínio com Bet e gera impasse no Brasil",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/libertadores-fecha-patrocinio-com-bet-e-gera-impasse-no-brasil/"
-    },
-    {
-     "data": "2026-12-15T14:01:11",
-     "titulo": "Tarcísio anuncia intervenção na ViaMobilidade após falhas nas linhas 8 e 9 de trens em SP",
-     "url": "https://tribunadejundiai.com.br/politica/intervencao-viamobilidade-linhas-8-9-sp/"
-    },
-    {
-     "data": "2026-12-15T13:31:18",
-     "titulo": "Corinthians avança em renovações e tenta encaminhar acordos antes de 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-avanca-em-renovacoes-e-tenta-encaminhar-acordos-antes-de-2027/"
-    },
-    {
-     "data": "2026-12-15T13:24:36",
-     "titulo": "Maskavo celebra 25 anos com show em Jundiaí; confira a programação do Jumpbarbecue",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jumpbarbecue-jundiai-maskavo-madame-groove-dj-shimura/"
-    },
-    {
-     "data": "2026-12-15T11:49:32",
-     "titulo": "Arboleda e São Paulo discutem rescisão",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/arboleda-e-sao-paulo-discutem-rescisao/"
     }
    ]
   },
@@ -629,6 +629,38 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "VEJA VÍDEO Dono de marina tem queimaduras em incêndio que atingiu 10 barcos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025761/brasil-e-mundo/2026/12/dono-de-marina-tem-queimaduras-em-incendio-que-atingiu-10-barcos"
+    },
+    {
+     "titulo": "DÚVIDAS E RESPOSTAS Escala 5x2 já está valendo; o que muda na jornada?",
+     "url": "https://sampi.net.br/jundiai/noticias/3025756/brasil-e-mundo/2026/12/escala-5x2-ja-esta-valendo-o-que-muda-na-jornada"
+    },
+    {
+     "titulo": "GUARDA MUNICIPAL Pai devedor de pensão é preso durante Operação Natalina",
+     "url": "https://sampi.net.br/jundiai/noticias/3025750/policia/2026/12/pai-devedor-de-pensao-e-preso-durante-operacao-natalina"
+    },
+    {
+     "titulo": "DE MADRUGADA Clínica da Família e PA Hortolândia passam por manutenção",
+     "url": "https://sampi.net.br/jundiai/noticias/3025747/jundiai/2026/12/clinica-da-familia-e-pa-hortolandia-passam-por-manutencao"
+    },
+    {
+     "titulo": "TRADIÇÃO Vila do Vinho reúne produtores de Jundiaí na Festa da Uva",
+     "url": "https://sampi.net.br/jundiai/noticias/3025745/cultura/2026/12/vila-do-vinho-reune-produtores-de-jundiai-na-festa-da-uva"
+    },
+    {
+     "titulo": "EMPREGO Empresas farão mutirão quinta e sexta com 60 vagas para Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3025744/jundiai/2026/12/empresas-farao-mutirao-quinta-e-sexta-com-60-vagas-para-jundiai"
+    },
+    {
+     "titulo": "ATENDIMENTO PÚBLICO Jundiaí firma convênio e conhece práticas do Centro TEA Paulista",
+     "url": "https://sampi.net.br/jundiai/noticias/3025741/jundiai/2026/12/jundiai-firma-convenio-e-conhece-praticas-do-centro-tea-paulista"
+    },
+    {
+     "titulo": "PAUSA NAS ATIVIDADES MP recomenda suspensão dos Bombeiros Voluntários em Várzea",
+     "url": "https://sampi.net.br/jundiai/noticias/3025737/regiao/2026/12/mp-recomenda-suspensao-dos-bombeiros-voluntarios-em-varzea"
+    },
+    {
      "titulo": "INCLUSÃO Jundiaí amplia apoio à aprendizagem para cerca de mil alunos",
      "url": "https://sampi.net.br/jundiai/noticias/3025724/jundiai/2026/12/jundiai-amplia-apoio-a-aprendizagem-para-cerca-de-mil-alunos"
     },
@@ -639,14 +671,6 @@
     {
      "titulo": "MÚSICA Coral Municipal de Jundiaí abre inscrições para novas vozes",
      "url": "https://sampi.net.br/jundiai/noticias/3025716/cultura/2026/12/coral-municipal-de-jundiai-abre-inscricoes-para-novas-vozes"
-    },
-    {
-     "titulo": "FOLIA Jundiaí elege Corte do Carnaval 2027 no Espaço Expressa",
-     "url": "https://sampi.net.br/jundiai/noticias/3025714/cultura/2026/12/jundiai-elege-corte-do-carnaval-2027-no-espaco-expressa"
-    },
-    {
-     "titulo": "NA PRAÇA RUI BARBOSA Natal em Movimento terá pagode, flashback e escolas de samba",
-     "url": "https://sampi.net.br/jundiai/noticias/3025711/cultura/2026/12/natal-em-movimento-tera-pagode-flashback-e-escolas-de-samba"
     },
     {
      "titulo": "REDUÇÃO DE PENAS STF mantém Lei da Dosimetria, que beneficia Bolsonaro",
@@ -661,16 +685,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025706/policia/2026/12/idoso-e-esfaqueado-a-esposa-tenta-defendelo-e-e-golpeada-tambem"
     },
     {
-     "titulo": "Polícia Mulher tem a casa invadida e é agredida pelo ex-namorado",
-     "url": "https://sampi.net.br/jundiai/noticias/3025683/policia/2026/12/mulher-tem-a-casa-invadida-e-e-agredida-pelo-exnamorado"
-    },
-    {
      "titulo": "DESACORDO Brasil não assina declaração do G20 e critica texto dos EUA",
      "url": "https://sampi.net.br/jundiai/noticias/3025668/brasil-e-mundo/2026/12/brasil-nao-assina-declaracao-do-g20-e-critica-texto-dos-eua"
     },
     {
      "titulo": "LUCAS BOVE MP pede condenação de deputado por violência contra Cíntia Chagas",
      "url": "https://sampi.net.br/jundiai/noticias/3025661/celebridades/2026/12/mp-pede-condenacao-de-deputado-por-violencia-contra-cintia-chagas"
+    },
+    {
+     "titulo": "LUTO Despedida de Raoni tem passagem por dois territórios e cânticos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025659/brasil-e-mundo/2026/12/despedida-de-raoni-tem-passagem-por-dois-territorios-e-canticos"
     },
     {
      "titulo": "SAÚDE Cineasta Caio Vieira morreu de complicação após mpox, diz família",
@@ -697,32 +721,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025618/opinioes/2026/12/onde-mora-o-espirito-de-natal"
     },
     {
-     "titulo": "PELA ORDEM Vereadores mirins entregam propostas ao prefeito",
-     "url": "https://sampi.net.br/jundiai/noticias/3025614/politica/2026/12/vereadores-mirins-entregam-propostas-ao-prefeito"
-    },
-    {
      "titulo": "CHILE Aos 44 anos, engenheiro brasileiro morre engasgado durante festa",
      "url": "https://sampi.net.br/jundiai/noticias/3025601/brasil-e-mundo/2026/12/aos-44-anos-engenheiro-brasileiro-morre-engasgado-durante-festa"
-    },
-    {
-     "titulo": "NOVIDADE Nova regra permite renovação automática da CNH; Veja como fazer",
-     "url": "https://sampi.net.br/jundiai/noticias/3025600/cidade/2026/12/nova-regra-permite-renovacao-automatica-da-cnh-veja-como-fazer"
-    },
-    {
-     "titulo": "ESCOLHA Numerólogo recomenda 2 nomes de bebê e alerta para outros",
-     "url": "https://sampi.net.br/jundiai/noticias/3025599/celebridades/2026/12/numerologo-recomenda-2-nomes-de-bebe-e-alerta-para-outros"
-    },
-    {
-     "titulo": "VEJA VÍDEO Homem é levado à força a clínica, e moradores confundem com rapto",
-     "url": "https://sampi.net.br/jundiai/noticias/3025596/brasil-e-mundo/2026/12/homem-e-levado-a-forca-a-clinica-e-moradores-confundem-com-rapto"
-    },
-    {
-     "titulo": "ÓDIO ÀS MULHERES Bancada evangélica tenta barrar projeto que criminaliza misoginia",
-     "url": "https://sampi.net.br/jundiai/noticias/3025586/brasil-e-mundo/2026/12/bancada-evangelica-tenta-barrar-projeto-que-criminaliza-misoginia"
-    },
-    {
-     "titulo": "ATENÇÃO! Grão de pipoca incha no pulmão e pode bloquear a respiração",
-     "url": "https://sampi.net.br/jundiai/noticias/3025582/brasil-e-mundo/2026/12/grao-de-pipoca-incha-no-pulmao-e-pode-bloquear-a-respiracao-"
     },
     {
      "titulo": "SAÚDE RESPIRATÓRIA Casos de covid saltam em novembro e gripe deixa 17 mortos",
@@ -741,16 +741,20 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025508/jundiai/2026/12/eja-transforma-mais-de-400-historias-de-vida-em-jundiai"
     },
     {
-     "titulo": "FIM DE ANO Bebidas de Jundiaí são avaliadas pelo Ipem em operação",
-     "url": "https://sampi.net.br/jundiai/noticias/3025484/jundiai/2026/12/bebidas-de-jundiai-sao-avaliadas-pelo-ipem-em-operacao"
-    },
-    {
      "titulo": "VOCÊ LEMBRA? Mistério de Natal dos envelopes na Vila Ana completa 48 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3025479/jundiai/2026/12/misterio-de-natal-dos-envelopes-na-vila-ana-completa-48-anos"
     },
     {
-     "titulo": "Segurança de condomínio chama a PM após suspeitar de prestador",
+     "titulo": "3 FOI PRESO Segurança de condomínio chama a PM após suspeitar de prestador",
      "url": "https://sampi.net.br/jundiai/noticias/3025478/geral/2026/12/seguranca-de-condominio-chama-a-pm-apos-suspeitar-de-prestador"
+    },
+    {
+     "titulo": "Chuva chegou para ficar; próximos dias terão mais água na região",
+     "url": "https://sampi.net.br/jundiai/noticias/3025449/jundiai/2026/12/chuva-chegou-para-ficar-proximos-dias-terao-mais-agua-na-regiao"
+    },
+    {
+     "titulo": "Prisão do padrasto faz justiça à enteada, estuprada por oito anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3025433/geral/2026/12/prisao-do-padrasto-faz-justica-a-enteada-estuprada-por-oito-anos"
     },
     {
      "titulo": "1 INTERDIÇÃO TRÂNSITO Atenção motorista: Anhanguera interditada sentido Capital",
@@ -781,12 +785,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3025306/geral/2026/12/breno-soares-brilha-no-2-encontro-de-mma-de-varzea-paulista-"
     },
     {
-     "titulo": "3 OPORTUNIDADE TIC Trens anuncia vagas de emprego para diferentes áreas",
+     "titulo": "2 OPORTUNIDADE TIC Trens anuncia vagas de emprego para diferentes áreas",
      "url": "https://sampi.net.br/jundiai/noticias/3025298/jundiai/2026/12/tic-trens-anuncia-vagas-de-emprego-para-diferentes-areas"
-    },
-    {
-     "titulo": "Mulher é agredida após terminar o namoro; populares o detiveram",
-     "url": "https://sampi.net.br/jundiai/noticias/3025260/geral/2026/12/mulher-e-agredida-apos-terminar-o-namoro-populares-o-detiveram"
     }
    ]
   },
@@ -800,72 +800,16 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": [
-    {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Capoeira de Louveira realiza graduação de 70 alunos em cerimônia de troca de cordas",
-     "url": "https://louveira.sp.gov.br/conteudo/capoeira-de-louveira-realiza-graduacao-de-70-alunos-em-cerimonia-de-troca-de-cordas"
-    },
-    {
-     "titulo": "Graduação de Jiu-Jitsu reúne 68 atletas e mais de 200 pessoas em Louveira",
-     "url": "https://louveira.sp.gov.br/conteudo/graduacao-de-jiu-jitsu-reune-68-atletas-e-mais-de-200-pessoas-em-louveira"
-    },
-    {
-     "titulo": "Atletas de Louveira conquistam pódios na Final Estadual dos Jogos da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/atletas-de-louveira-conquistam-podios-na-final-estadual-dos-jogos-da-melhor-idade"
-    },
-    {
-     "titulo": "Bianca Martinez se torna a primeira mulher faixa preta de Taekwondo de Louveira",
-     "url": "https://louveira.sp.gov.br/conteudo/bianca-martinez-se-torna-a-primeira-mulher-faixa-preta-de-taekwondo-de-louveira"
-    },
-    {
-     "titulo": "Temporal provoca chuva intensa e ventos fortes em Louveira",
-     "url": "https://louveira.sp.gov.br/conteudo/temporal-provoca-chuva-intensa-e-ventos-fortes-em-louveira"
-    },
-    {
-     "titulo": "BEA promove ação de adoção responsável de filhotes em feiras de Louveira",
-     "url": "https://louveira.sp.gov.br/conteudo/bea-promove-acao-de-adocao-responsavel-de-filhotes-em-feiras-de-louveira"
-    },
-    {
-     "titulo": "Prefeitura de Louveira informa interrupção temporária de abastecimento de água",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-interrupcao-temporaria-de-abastecimento-de-agua"
-    },
-    {
-     "titulo": "Prefeitura realiza melhorias na Estrada Hugo Picchi",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-melhorias-na-estrada-hugo-picchi"
-    }
-   ]
+   "itens": []
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
    "itens": [
+    {
+     "data": "2026-12-15T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (15)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-15-dez-26/"
+    },
     {
      "data": "2026-12-14T18:00:00",
      "titulo": "Falecimentos em Jundiaí nesta segunda-feira (14)",
@@ -1060,11 +1004,6 @@
      "data": "2026-11-03T18:00:00",
      "titulo": "Falecimentos em Jundiaí nesta terça-feira (3)",
      "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-3-nov-26/"
-    },
-    {
-     "data": "2026-11-02T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta segunda-feira (2)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-2-nov-26/"
     }
    ]
   },
@@ -1277,7 +1216,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Alckmin sanciona lei que institui imposto para big techs Texto foi sancionado pelo presidente em exercício Geraldo Alckmin.",
+     "titulo": "Líder israelense promete reprimir violência \"racista\" A \"linha vermelha\" foi ultrapassada, disse o primeiro-ministro de Israel, Gadi Eisenkot ao condenar a violência gerada durante manifestações de apoio a Benjamin N",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lider-israelense-promete-reprimir-violencia-racista"
+    },
+    {
+     "titulo": "Dino suspende diplomação de Deltan Dallagnol como senador pelo PR",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr"
+    },
+    {
+     "titulo": "Conservação em áreas privadas no Cerrado e Mata Atlântica é ampliada",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conservacao-em-areas-privadas-no-cerrado-e-mata-atlantica-e-ampliada"
+    },
+    {
+     "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria"
+    },
+    {
+     "titulo": "Um em cada 6 cursos de medicina tem conceito insatisfatório",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio"
+    },
+    {
+     "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame"
+    },
+    {
+     "titulo": "STF conclui julgamento sobre escala 5x2 com flexibilização de regra",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra"
+    },
+    {
+     "titulo": "Alckmin sanciona lei que institui imposto para big techs",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs"
     },
     {
@@ -1303,34 +1270,6 @@
     {
      "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira"
-    },
-    {
-     "titulo": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros"
-    },
-    {
-     "titulo": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros"
-    },
-    {
-     "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados"
-    },
-    {
-     "titulo": "PF desarticula quadrilha que agia contra correntistas da Caixa",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa"
-    },
-    {
-     "titulo": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3"
-    },
-    {
-     "titulo": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
-    },
-    {
-     "titulo": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps"
     }
    ]
   },
@@ -2258,6 +2197,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-16T15:27:24",
+     "titulo": "Técnica de enfermagem desaparecida é encontrada morta em Araçoiaba da Serra",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/tecnica-de-enfermagem-e-encontrada-morta-em-aracoiaba-da-serra.ghtml"
+    },
+    {
+     "data": "2026-12-16T14:33:17",
+     "titulo": "Carro capota e interdita trecho de pista marginal da Rodovia Raposo Tavares em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/carro-capota-pista-marginal-da-raposo-tavares-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-16T13:03:10",
      "titulo": "Escala 5x2: como empresas, sindicatos e associações adaptam turnos e folgas na região de Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/escala-5x2-como-empresas-sindicatos-e-associacoes-adaptam-turnos-e-folgas-na-regiao-de-sorocaba.ghtml"
@@ -2446,22 +2395,17 @@
      "data": "2026-12-15T07:41:36",
      "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-15T07:41:33",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-15T07:40:35",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-16T12:27:04",
+     "titulo": "PM apreende fuzil e 22 quilos de drogas em residência no Guarujá",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-apreende-fuzil-e-22-quilos-de-drogas-em-residencia-no-guaruja/"
+    },
     {
      "data": "2026-12-16T09:20:11",
      "titulo": "Polícia Civil de SP investiga rede suspeita de movimentar R$ 261 milhões em fraudes eletrônicas",
@@ -2656,11 +2600,6 @@
      "data": "2026-12-15T11:41:52",
      "titulo": "‘Nossa missão está apenas começando’: PM celebra conclusão do curso de formação de sargentos",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-formacao-sargentos/"
-    },
-    {
-     "data": "2026-12-15T11:22:06",
-     "titulo": "Polícia Civil realiza operação contra desvio de recursos públicos e lavagem de dinheiro no litoral de SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-operacao-contra-desvio-de-recursos-publicos-e-lavagem-de-dinheiro-no-litoral-de-sp/"
     }
    ]
   },
@@ -2676,7 +2615,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês",
+     "titulo": "PREVENÇÃO O que aconteceria em Cabreúva se a barragem do Rasgão se rompesse?",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-que-aconteceria-em-cabreuva-se-a-barragem-de-rasgao-se-rompesse-3758"
+    },
+    {
+     "titulo": "RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês Documento publicado no Diário Oficial do Estado revela solicitação de captação de água subterrâ...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-anunciar-agua-so-para-escritorios-data-centers-do-pinhal-projetam-42-milhoes-lmes-1937"
     },
     {
@@ -2684,7 +2627,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/sky-tower-chega-ao-jacare-com-uma-proposta-que-vai-alem-de-morar-bem-5313"
     },
     {
-     "titulo": "Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom Caso ocorrido no Jacaré mobilizou as autoridades e vinha sendo investigado pela Polícia como mo...",
+     "titulo": "4 Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/iml-revela-o-que-provocou-a-morte-de-motorista-de-caminhao-no-cecom-5330"
     },
     {
@@ -2730,10 +2673,6 @@
     {
      "titulo": "PREVISÃO DO TEMPO Após transtornos com chuvas, Cabreúva entra em alerta laranja para tempestades",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-transtornos-com-chuvas-cabreuva-entra-em-alerta-laranja-para-tempestades-0049"
-    },
-    {
-     "titulo": "ECONOMIA Complexo industrial que marcou gerações em Cabreúva vai a leilão por R$ 51 milhões",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/complexo-industrial-que-marcou-a-vida-de-muitos-cabreuvanos-ira-a-leilao-imovel-vale-r-5-4028"
     }
    ]
   },
