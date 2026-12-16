@@ -13,7 +13,7 @@
   "foto_credito": "Prefeitura de Louveira",
   "licenca_verificada": true,
   "horario": "2026-12-16T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar)",
   "site": {
     "titulo": "Fim de Ano Especial de Louveira segue com Casa do Papai Noel, trenzinho e atrações no Parque Capivari",
@@ -23,5 +23,20 @@
     "tags": [
       "Louveira"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17931628974440384",
+      "link": "https://www.instagram.com/p/DhBt30HjRxP/"
+    },
+    "facebook": {
+      "id": "464166133630381_1719261732899565"
+    },
+    "site": {
+      "id": 12493,
+      "link": "https://arevistamoderna.com.br/fim-de-ano-especial-de-louveira-segue-com-casa-do-papai-noel-trenzinho-e-atracoes-no-parque-capivari/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-16T22:51:05.299815+00:00"
 }
