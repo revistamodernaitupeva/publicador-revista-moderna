@@ -13,7 +13,7 @@
   "foto_credito": "Fotógrafos PMJ/Prefeitura de Jundiaí",
   "licenca_verificada": true,
   "horario": "2026-12-16T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar)",
   "site": {
     "titulo": "Jundiaí é pioneira no Brasil com ambulâncias 100% elétricas no SAMU e reforça equipe com 33 profissionais",
@@ -23,5 +23,20 @@
     "tags": [
       "Jundiaí"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18000882789109847",
+      "link": "https://www.instagram.com/p/DhBnBs3GIvf/"
+    },
+    "facebook": {
+      "id": "464166133630381_1719222072903531"
+    },
+    "site": {
+      "id": 12489,
+      "link": "https://arevistamoderna.com.br/jundiai-e-pioneira-no-brasil-com-ambulancias-100-eletricas-no-samu-e-reforca-equipe-com-33-profissionais/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-16T21:51:26.226187+00:00"
 }

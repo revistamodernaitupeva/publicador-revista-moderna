@@ -1,0 +1,46 @@
+{
+  "tipo": "feed",
+  "conta": "revistamodernaitupeva",
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "imagens": [
+    "2026-12-17-0930-itupeva2-jundiai-ambulancias-eletricas-samu.jpg"
+  ],
+  "legenda": "Siga: @revistamodernaitupeva\n\n🚑⚡ Jundiaí é a primeira cidade do Brasil a colocar ambulâncias 100% elétricas no SAMU\n\nA cidade vizinha saiu na frente: Jundiaí passou a ser o primeiro município do país a ter ambulâncias totalmente elétricas na rede de saúde, segundo a Prefeitura.\n\n🔋 São três veículos novos. Dois já entram na escala diária do SAMU como Unidades de Suporte Básico, e o terceiro vai para o Hospital São Vicente de Paulo.\n\n🤫 O que muda: as ambulâncias elétricas não soltam fumaça pelo escapamento, são mais silenciosas e tremem menos no caminho, o que dá mais conforto para o paciente e para a equipe. Também dispensam troca de óleo e conserto de escapamento.\n\n💰 Hoje, uma ambulância a diesel gasta cerca de R$ 7 mil por mês só com combustível, perto de R$ 180 mil por ano. A expectativa da Prefeitura é economizar e investir mais no atendimento.\n\n👩‍⚕️ O SAMU também ganhou 33 novos profissionais, entre eles nove condutores de ambulância, enfermeiros, técnicos de enfermagem e farmacêuticos. O serviço tem hoje seis viaturas para atendimentos ao mesmo tempo: cinco de suporte básico e uma de suporte avançado.\n\nVocê gostaria de ver ambulâncias elétricas também em Itupeva?\n\n#Jundiai #SAMU #Saude #Itupeva #RevistaModerna\n\nFonte: Prefeitura de Jundiaí e Tribuna de Jundiaí | Texto de Revista Moderna\nImagem: Fotógrafo PMJ / Prefeitura de Jundiaí",
+  "titulo": "Jundiaí é a primeira cidade do Brasil com ambulâncias 100% elétricas no SAMU",
+  "fonte": "Prefeitura de Jundiaí e Tribuna de Jundiaí",
+  "fonte_url": "https://jundiai.sp.gov.br/noticias/2026/12/16/com-reforco-de-equipes-e-novos-veiculos-jundiai-amplia-estrutura-do-samu-para-reduzir-tempo-de-resposta-a-populacao/",
+  "foto_credito": "Fotógrafo PMJ / Prefeitura de Jundiaí",
+  "licenca_verificada": true,
+  "criado_em": "2026-12-16T17:20:00-03:00",
+  "status": "publicado",
+  "site": {
+    "titulo": "Jundiaí é a primeira cidade do Brasil com ambulâncias 100% elétricas no SAMU",
+    "texto": "Jundiaí se tornou o primeiro município do Brasil a incorporar ambulâncias 100% elétricas à rede municipal de saúde, segundo a Prefeitura. A novidade faz parte de um pacote de investimentos no Serviço de Atendimento Móvel de Urgência (SAMU), feito em parceria com o Hospital de Caridade São Vicente de Paulo (HSV), para reduzir o tempo de resposta às ocorrências.\n\nSão três novos veículos: duas Unidades de Suporte Básico (USB), que passam a integrar a escala diária de atendimento do SAMU, e uma ambulância destinada ao HSV. Entre os diferenciais estão a ausência de emissão de poluentes pelo escapamento, o funcionamento mais silencioso e a menor vibração durante os deslocamentos, o que aumenta o conforto de pacientes e profissionais. A tecnologia também dispensa procedimentos como a troca de óleo do motor e reparos no sistema de escapamento.\n\nSegundo a Prefeitura, uma ambulância movida a diesel representa hoje uma despesa mensal de aproximadamente R$ 7 mil com combustível, cerca de R$ 180 mil por ano. A expectativa é que a economia permita direcionar mais recursos ao atendimento da população.\n\nAlém da frota, o SAMU recebeu, com recursos municipais, 33 novos funcionários, entre eles nove condutores de ambulâncias, além de farmacêuticos, enfermeiros, técnicos de enfermagem e profissionais administrativos. O serviço dispõe atualmente de seis viaturas habilitadas para atendimentos simultâneos, sendo cinco Unidades de Suporte Básico e uma Unidade de Suporte Avançado, que conta com equipe médica para pacientes em estado grave.\n\nOs novos veículos foram apresentados nesta semana na base do SAMU, na Avenida Quatorze de Dezembro, 1800, em visita do prefeito Gustavo Martinelli e do secretário de Promoção da Saúde, Flávio Amorim.",
+    "imagem": "2026-12-17-0930-itupeva2-jundiai-ambulancias-eletricas-samu-site.jpg",
+    "status": "publish"
+  },
+  "horario": "2026-12-16T19:00:00-03:00",
+  "aprovado_em": "2026-12-16T17:00:32-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "17925235515496042",
+      "link": "https://www.instagram.com/p/DhBnFUQGJNv/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1821193076677789"
+    },
+    "site": {
+      "id": 12491,
+      "link": "https://arevistamoderna.com.br/jundiai-e-a-primeira-cidade-do-brasil-com-ambulancias-100-eletricas-no-samu/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-16T21:51:52.465073+00:00"
+}
