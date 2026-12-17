@@ -16,7 +16,7 @@
   "foto_credito": "Fotógrafo PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "criado_em": "2026-12-16T22:40:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Foxconn e KiSabor abrem 60 vagas de emprego em mutirões em Jundiaí",
     "texto": "A Prefeitura de Jundiaí informa que o espaço Jundiaí Empreendedora, no Maxi Shopping, recebe nesta quinta-feira (17) e nesta sexta-feira (18) dois mutirões de emprego para a área de logística, com 60 vagas no total, sendo 20 voltadas a pessoas com deficiência (PCD).\n\nNa quinta, das 8h30 às 12h, o processo seletivo é da Foxconn, empresa do setor de alta tecnologia, que oferece 40 vagas para almoxarife. Os candidatos precisam ter experiência na área logística e Ensino Médio completo, e devem levar currículo, já que as entrevistas serão feitas durante o mutirão.\n\nNa sexta, das 10h às 14h, a seleção é da KiSabor, do setor de alimentação, com 20 vagas exclusivas para pessoas com deficiência: 10 de auxiliar de produção no Centro de Distribuição e 10 de auxiliar logístico na fábrica. A única exigência é estar cursando ou ter concluído o Ensino Médio.\n\nSegundo a diretora de Fomento ao Comércio e Serviços da Secretaria de Desenvolvimento Econômico, Cida Gibrail, as empresas estão precisando de mão de obra para as suas operações. O portal Jundiaí Empreendedora mantém ao todo mais de 2 mil vagas abertas, entre jovem aprendiz, estágio e vagas efetivas. De janeiro a outubro deste ano, mais de 98 mil pessoas tiveram a carteira assinada em Jundiaí, segundo dados do Caged.",
@@ -24,5 +24,23 @@
     "status": "publish"
   },
   "horario": "2026-12-17T06:45:00-03:00",
-  "aprovado_em": "2026-12-16T22:36:00-03:00"
+  "aprovado_em": "2026-12-16T22:36:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18666676711000199",
+      "link": "https://www.instagram.com/p/DhC3qP8DRST/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1821703483293415"
+    },
+    "site": {
+      "id": 12503,
+      "link": "https://arevistamoderna.com.br/foxconn-e-kisabor-abrem-60-vagas-de-emprego-em-mutiroes-em-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-17T09:35:57.750693+00:00"
 }
