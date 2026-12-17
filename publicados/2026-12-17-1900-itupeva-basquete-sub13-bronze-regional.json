@@ -13,12 +13,27 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-17T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Basquete feminino Sub-13 de Itupeva conquista o terceiro lugar na Associação Regional",
     "texto": "A equipe de basquete feminino Sub-13 de Itupeva conquistou o terceiro lugar no campeonato da Associação Regional de Basquete (ARB). Na disputa pela medalha de bronze, as atletas venceram o Time Jundiaí por 52 a 19.\n\nComandado pelo professor Mauricio Gobi, o time dominou o jogo desde o início: fez 18 a 5 no primeiro período e 12 a 3 no segundo, abrindo 30 a 8 no intervalo. Nos dois períodos finais, as parciais foram 12 a 8 e 10 a 3.\n\nA cestinha da partida marcou 28 pontos e foi escolhida para a Seleção de Ouro da competição.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-17-1900-itupeva-basquete-sub13-bronze-regional-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18004885173042785",
+      "link": "https://www.instagram.com/p/DhEL4GND7xC/"
+    },
+    "facebook": {
+      "id": "464166133630381_1720349632790775"
+    },
+    "site": {
+      "id": 12552,
+      "link": "https://arevistamoderna.com.br/basquete-feminino-sub-13-de-itupeva-conquista-o-terceiro-lugar-na-associacao-regional/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-17T21:51:50.527609+00:00"
 }

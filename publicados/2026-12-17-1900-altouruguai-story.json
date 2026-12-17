@@ -11,7 +11,14 @@
   "horario": "2026-12-17T19:00:00-03:00",
   "origem": "2026-12-17-1730-altouruguai-aratiba-tres-dos-dez-maiores-angicos-do-rs.json",
   "titulo": "Aratiba é o único município com três árvores entre os dez maiores angicos do RS em concurso da UPF e da Emater",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-17T18:00:49.496901-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18127737055910356",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4054417679129244093"
+    }
+  },
+  "movido_em": "2026-12-17T21:51:25.217863+00:00"
 }
