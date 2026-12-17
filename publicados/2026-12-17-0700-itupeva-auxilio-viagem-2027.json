@@ -13,12 +13,27 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-17T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Auxílio Viagem 2027: estudantes de Itupeva poderão pedir o benefício a partir de 4 de janeiro",
     "texto": "Estudantes de Itupeva que cursam ensino superior, técnico ou profissionalizante em instituições fora do município poderão solicitar o Auxílio Viagem 2027, benefício que ajuda nas despesas de deslocamento até a escola ou faculdade. Quem recebeu o auxílio em 2026 também precisa fazer um novo pedido.\n\nO requerimento fica aberto de 4 de janeiro a 12 de fevereiro de 2027 e vale para o primeiro semestre. A solicitação é gratuita e deve ser feita no Setor de Protocolos do Paço Municipal (Avenida Eduardo Aníbal Lourençon, 15, Parque das Vinhas), pelo aluno ou pelo responsável, com o formulário preenchido. O formulário está disponível em Serviços Online > Requerimentos, no site da Prefeitura de Itupeva.\n\nÉ preciso levar cópias do comprovante de matrícula, do comprovante de residência atualizado, do RG, do CPF e do último holerite, se houver.\n\nDepois do pedido, a triagem socioeconômica deve ser agendada online, de 1º de fevereiro a 12 de março de 2027, com o número do protocolo. A concessão depende da análise socioeconômica e dos critérios do programa. Informações no Agiliza, na Avenida Itália, 661, Jardim São Vicente, de segunda a sexta, das 8h às 17h, ou pelo telefone (11) 4496-5445.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-17-0700-itupeva-auxilio-viagem-2027-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17971116428982062",
+      "link": "https://www.instagram.com/p/DhC5bQwpK0m/"
+    },
+    "facebook": {
+      "id": "464166133630381_1719734032852335"
+    },
+    "site": {
+      "id": 12505,
+      "link": "https://arevistamoderna.com.br/auxilio-viagem-2027-estudantes-de-itupeva-poderao-pedir-o-beneficio-a-partir-de-4-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-17T09:51:17.783456+00:00"
 }
