@@ -13,12 +13,27 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-17T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Piloto de Itupeva é campeão geral da Copa Bandoleros de Kart 2026",
     "texto": "O piloto Romeu Escanhoela, que representa Itupeva, é o campeão geral da Copa Bandoleros de Kart 2026. A competição foi disputada no Kartódromo da Granja Viana, em Cotia, na Grande São Paulo.\n\nAlém do título geral, ele também venceu o primeiro turno do campeonato. O segundo turno ficou com outro competidor.\n\nA conquista tem um significado especial: Romeu voltou às pistas depois de sete anos afastado das competições.\n\nFonte: Diário de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-17-1230-itupeva-piloto-campeao-copa-bandoleros-kart-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18350399527252546",
+      "link": "https://www.instagram.com/p/DhDfKTzFJMQ/"
+    },
+    "facebook": {
+      "id": "464166133630381_1720052576153814"
+    },
+    "site": {
+      "id": 12532,
+      "link": "https://arevistamoderna.com.br/piloto-de-itupeva-e-campeao-geral-da-copa-bandoleros-de-kart-2026/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-17T15:21:04.830250+00:00"
 }
