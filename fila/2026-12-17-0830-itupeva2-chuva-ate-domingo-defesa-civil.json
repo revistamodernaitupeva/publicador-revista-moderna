@@ -16,11 +16,13 @@
   "foto_credito": "Divulgação PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "criado_em": "2026-12-16T22:40:00-03:00",
-  "status": "rascunho",
+  "status": "aprovado",
   "site": {
     "titulo": "Chuva forte até domingo: Defesa Civil reforça orientações para Jundiaí e região",
     "texto": "A Defesa Civil de Jundiaí reforçou as orientações de segurança para a população durante as chuvas fortes e temporais. Segundo boletim da Defesa Civil do Estado de São Paulo, o volume acumulado de chuva até o domingo (20) pode ultrapassar 70 milímetros.\n\nO período de maior instabilidade é entre a quarta-feira (16) e a quinta-feira (17), com a passagem de uma frente fria. São esperadas chuvas de moderada a forte intensidade, com raios e rajadas de vento, e só nesses dois dias o acumulado pode superar 40 milímetros. Na sexta-feira (18), a chuva perde intensidade, mas ainda pode ocorrer de forma fraca e isolada. No sábado (19) e no domingo (20), a elevação das temperaturas e a umidade devem favorecer novas pancadas localizadas, acompanhadas de raios e ventos fortes.\n\nA recomendação é evitar áreas de risco e não tentar atravessar ruas inundadas, mesmo que a água pareça estar baixa. Durante os temporais, a população deve manter distância de árvores, postes e estruturas metálicas e não procurar abrigo debaixo de árvores, pelo risco de queda e de descargas elétricas. Em áreas de encosta, é preciso observar rachaduras em paredes e no solo e a inclinação de árvores e postes; ao perceber qualquer alteração, a orientação é deixar o local e procurar ajuda.\n\nTelefones de emergência: Defesa Civil, 199; Corpo de Bombeiros, 193; Guarda Municipal, 153 ou (11) 4492-9060; Polícia Militar, 190; e SAMU, 192.",
     "imagem": "2026-12-17-0830-itupeva2-chuva-ate-domingo-defesa-civil-site.jpg",
     "status": "publish"
-  }
+  },
+  "horario": "2026-12-17T08:30:00-03:00",
+  "aprovado_em": "2026-12-16T22:36:00-03:00"
 }
