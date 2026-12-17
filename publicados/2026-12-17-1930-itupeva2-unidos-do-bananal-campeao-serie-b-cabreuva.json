@@ -16,7 +16,7 @@
   "foto_credito": "Weverton Matias / Portal da Cidade Cabreúva",
   "licenca_verificada": false,
   "horario": "2026-12-17T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-17T06:22:45-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-17T06:22:45-03:00",
@@ -25,5 +25,23 @@
     "texto": "O Unidos do Bananal é o campeão do Campeonato Amador Série B de Cabreúva de 2026. A equipe venceu o Pedreira por 4 a 1 na final disputada na manhã de domingo (13), no campo do Suvacão, na região central da cidade, com grande presença de torcida.\n\nO Bananal abriu o placar aos cinco minutos, quando Lucas cabeceou após cobrança de escanteio de Flávio. Kaio ampliou, também em jogada de escanteio, e Erick diminuiu para o Pedreira, aproveitando uma falha da defesa. O primeiro tempo terminou em 2 a 1.\n\nNo segundo tempo, Kaio marcou mais uma vez, aos 14 minutos, e Pedrinho fechou o placar nos acréscimos. Houve um princípio de confusão depois do terceiro gol, com a expulsão de um jogador de cada equipe, e o atacante do Bananal pediu desculpas a um representante do Pedreira.\n\nO destaque da decisão foi Flávio, camisa 10 do Bananal, que participou diretamente dos quatro gols com quatro assistências. Ele terminou a competição com 25 gols marcados.\n\nFonte: Portal da Cidade Cabreúva | Texto de Revista Moderna",
     "imagem": "2026-12-17-1930-itupeva2-unidos-do-bananal-campeao-serie-b-cabreuva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17987206728130411",
+      "link": "https://www.instagram.com/p/DhEPOdYERK0/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1822424159888014"
+    },
+    "site": {
+      "id": 12554,
+      "link": "https://arevistamoderna.com.br/unidos-do-bananal-vence-o-pedreira-por-4-a-1-e-e-campeao-da-serie-b-do-amador-de-cabreuva/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-17T22:21:25.234805+00:00"
 }
