@@ -17,7 +17,7 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": true,
   "criado_em": "2026-12-15T22:40:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva conquista dois bronzes na final estadual dos Jogos da Melhor Idade",
     "texto": "Itupeva encerrou com duas medalhas de bronze e dois quartos lugares a sua participação na final estadual da 28ª edição dos Jogos da Melhor Idade (JOMI), realizada em Tupã de 11 a 16 de dezembro. A competição reúne mais de 3 mil atletas de 180 municípios paulistas, classificados em oito etapas regionais.\n\nNo tênis de mesa, Deli Ciriaco Pereira conquistou o bronze. Na primeira fase, disputada no domingo (13), ele venceu por 3 a 0 os representantes de Sorocaba, Paraguaçu Paulista e Assis. Deli já foi campeão estadual em 2022 e medalhista de prata em 2025.\n\nNo tênis individual, Takayuki Matsumoto, o Taka, também ficou com o bronze, depois de disputar a semifinal no domingo. Em 2025, ele havia conquistado o bronze nas duplas, em São João da Boa Vista, ao lado de Luiz Roberto Gonçalves. No atletismo, Altamiro Cerqueira terminou em quarto lugar no arremesso de peso e na corrida; no ano passado, ele foi prata no arremesso.\n\nNa fase regional, Itupeva ficou em quarto lugar geral na 8ª Região Esportiva, com 96 pontos, atrás de Sorocaba, Jundiaí e Itu. Foi a melhor campanha da cidade na competição, que havia terminado em quinto lugar em 2024 e 2025. Cinco atletas se classificaram para a final estadual: Deli, Taka, Altamiro, Flavio Megiato (arremesso de peso) e Sandra Bahia (natação, nado livre e costas). Flavio e Sandra não puderam participar da final por outros compromissos.\n\nA delegação foi acompanhada pelos professores Alessandra Gilioli, Renata Parra e Rafael Amaral. Segundo a Prefeitura, os resultados encerram um ano histórico para o município nos Jogos da Melhor Idade.",
@@ -25,5 +25,23 @@
     "status": "publish"
   },
   "horario": "2026-12-17T15:00:00-03:00",
-  "aprovado_em": "2026-12-16T22:40:00-03:00"
+  "aprovado_em": "2026-12-16T22:40:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18172235440488483",
+      "link": "https://www.instagram.com/p/DhDwYX-jzGd/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1822212329909197"
+    },
+    "site": {
+      "id": 12545,
+      "link": "https://arevistamoderna.com.br/itupeva-conquista-dois-bronzes-na-final-estadual-dos-jogos-da-melhor-idade/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-17T17:51:40.912905+00:00"
 }

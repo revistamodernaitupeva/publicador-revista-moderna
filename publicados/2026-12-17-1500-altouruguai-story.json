@@ -11,7 +11,14 @@
   "horario": "2026-12-17T15:00:00-03:00",
   "origem": "2026-12-17-1300-altouruguai-erechim-13-bpm-entrega-obras-requalificacao-quartel.json",
   "titulo": "Brigada Militar entrega as obras de requalificação do quartel do 13º BPM, em Erechim, iniciadas em junho de 2025",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-17T14:01:09.333846-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18118380062597378",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4054297130655462113"
+    }
+  },
+  "movido_em": "2026-12-17T17:51:53.997745+00:00"
 }
