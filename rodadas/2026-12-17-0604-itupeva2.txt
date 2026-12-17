@@ -1,0 +1,28 @@
+Rodada itupeva2 (@revistamodernaitupeva) - 17/12/2026, iniciada 06:04 (rotina diaria automatica)
+Plataformas usadas: config.json > contas > revistamodernaitupeva > plataformas = instagram, facebook, site.
+Ja havia na fila (postos pelo dono em 16/12): 06:45 vagas Foxconn/KiSabor, 08:30 chuva Defesa Civil, 11:00 Mundo das Criancas, 15:00 Jogos da Melhor Idade. Nenhum nos horarios da grade (07:30, 13:00, 19:30, 22:30).
+
+Busca (robo, listas itupeva, gerado 09:05 UTC): J ok, TI ok (nada novo de Itupeva desde 14/12), T ok, JJ ok (so esporte nacional/policia), LV ok (paginas de materia nao abriram no modo materias), G ok, TE ok (ultimo perfil 20/11), TLV/TVP/TCL/TJA ok (pouco recente), G1 ok, SP ok, PC ok, PT ok (quase tudo policial). P e CB: 403 (como esperado). TV ausente da lista.
+WebSearch/WebFetch: itupeva.sp.gov.br/noticias (ok, pag. 1), jr.jor.br, tribunadeitupeva.com.br (sem datas), ianoticias.
+
+Descartes:
+- Auxilio Viagem 2027 (Itupeva): a @arevistamoderna colocou na fila as 07:00 de hoje (post ja montado e retirado antes do push).
+- Kart, basquete Sub-13, SUS receitas: ja na fila da @arevistamoderna hoje.
+- Feirinha Delas: publicada pela @arevistamoderna em 15/12 (mesmo site).
+- Atletas do PEPT nas Paralimpiadas Escolares: evento de 18-20/11 e menores identificados.
+- Edson Junior ordenado padre (Cabreuva): ordenacao foi em 11/12, passou.
+- Mutirao 306 vagas ferrovia (g1): era so em 16/12, ja passou.
+- Taekwondo Jundiai 7 faixas pretas: de 13/12 (mais de 3 dias).
+- MMA Varzea Paulista: reserva; preferido futebol amador.
+- Bianca Martinez faixa preta (Louveira): pagina nao abriu (robo e WebFetch).
+- Policia/luto/acidentes (PT, G1, JJ, JR): temas proibidos.
+
+Fotos baixadas (workflow Baixar foto) e apagadas depois: it2-espaco-secretarias(-2), it2-saude-mutirao (nao usada: pacientes identificaveis), it2-bananal-campeao, it2-coral-jundiai, it2-mma-varzea (nao usada).
+
+Fila:
+07:30 Novo predio das Secretarias de Infraestrutura e de Turismo/Agricultura/Meio Ambiente no Bairro da Mina (Prefeitura de Itupeva; foto Prefeitura) - Itupeva
+13:00 Mutiroes da Saude somam mais de 8 mil consultas e exames em 2026 (Prefeitura de Itupeva; arte sem foto) - Itupeva
+19:30 Unidos do Bananal campeao da Serie B do Amador de Cabreuva (Portal da Cidade Cabreuva; foto Weverton Matias) - gente e conquistas
+22:30 Coral Municipal de Jundiai abre inscricoes gratuitas ate 22/1 (Prefeitura de Jundiai; foto SMCULT) - regiao
+Simulacao: todos aceitos ("ainda nao e hora").
+Publicados de 16/12 da conta: todos com Instagram, Facebook e site ok. Nada em atrasados/.
