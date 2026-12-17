@@ -1,0 +1,5 @@
+Rodada luto 2026-12-17 08:41
+Fontes: robo listas_itupeva.json (TL, J, J2, TI, T, JJ, LV, TLV, PC, PT, G1 ok; P e CB com HTTP 403); materias (lista Velorio Municipal de 15/12); WebSearch (nota de pesar Itupeva, falecimento Itupeva, Velorio Municipal Jundiai, nota de pesar Cabreuva, nota de pesar Louveira) so resultados antigos.
+Notas de falecimento ja existentes hoje: 0 (limite 3).
+Achados: ultima lista do Velorio Municipal e a de 15/12; Rosalvo Jose Neves (80, Jardim Taruma, Jundiai, sepultado em 15/12) nao havia sido postado, mas e de anteontem (fora da janela hoje/ontem) - descartado. Portal da Cidade Cabreuva (fonte nao oficial): so notas antigas ja tratadas. Gorila Albino (Sampi) e mortes de transito/acidente (Pop TV) fora da regiao ou sem comunicado oficial - descartados.
+Enfileirado/rascunhado: nada. Foto/imagem de luto: n/a.
