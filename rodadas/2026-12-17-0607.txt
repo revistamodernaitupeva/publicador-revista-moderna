@@ -1,0 +1,7 @@
+Rodada diaria Itupeva 17/12/2026 (grade 07:00, 12:30, 19:00, 22:00; fila sem posts da conta principal nesses horarios)
+Robo (listas itupeva): J ok, TI ok (ultima 14/12), T ok, JJ ok, LV ok, TLV/TVP/TCL/TJA ok (antigas), G ok, SP ok, G1 ok, PC ok, PT ok; P (Pref. Itupeva) e CB: HTTP 403 -> usei WebSearch/WebFetch (site da prefeitura e Diario de Itupeva).
+Materias (robo): Agencia Brasil receitas SUS ok. Foto da Agencia Brasil (thumbnails/_dsc8182_2.jpg) nao chegou pelo robo -> arte sem foto.
+Consideradas: Auxilio Viagem 2027 (Pref. Itupeva, 16/12); Basquete Sub-13 bronze (Pref. Itupeva, 14/12); Piloto campeao kart (Diario de Itupeva, 15/12); Receitas com desenhos SUS (Agencia Brasil, 17/12); Itupeva 8 mil consultas e exames (16/12); SuperAcao SP; Coral Municipal Jundiai; MMA Varzea Paulista.
+Descartes: TCE/IEG e chuva extrema (ja publicados); Feirinha Delas (ja publicada 14/12); Foxconn, chuva ate domingo, Mundo das Criancas, SAMU, Louveira Natal, Itatiba natacao (ja na fila/publicados da conta @revistamodernaitupeva hoje); luto, policial, politica; Corrida Encantada (antiga); itens da lista G1 (previsao do tempo, so texto).
+Fotos: Auxilio Viagem e Basquete (Pref. Itupeva); basquete: menores em contexto positivo, sem nomear. Kart: foto era de redes sociais -> arte sem foto. SUS: arte sem foto.
+Enfileirado: 07:00 Auxilio Viagem (Pref. Itupeva) | 12:30 Piloto kart (Diario de Itupeva) | 19:00 Basquete Sub-13 (Pref. Itupeva) | 22:00 SUS receitas (Agencia Brasil). 3 de Itupeva, 2 gente e conquistas, 1 Brasil.
