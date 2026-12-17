@@ -16,7 +16,7 @@
   "foto_credito": "Imagem ilustrativa do projeto / Divulgação DAE Jundiaí",
   "licenca_verificada": false,
   "criado_em": "2026-12-16T22:40:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Mundo das Crianças, em Jundiaí, faz seis anos e terá o maior jardim sensorial da América Latina",
     "texto": "O Mundo das Crianças completou seis anos nesta semana, data que coincidiu com os 370 anos de Jundiaí. Administrado pela DAE Jundiaí, o parque comemora com o avanço das obras do Espaço Girassóis, projeto que vai ampliar as possibilidades de lazer e inclusão e dar origem ao maior jardim sensorial da América Latina.\n\nCom quatro mil metros quadrados de área de uso e entrega prevista para o primeiro semestre de 2027, o espaço foi pensado para crianças neurodivergentes. A estrutura terá gangorras e balanços adaptados, carrosséis, brinquedos de equilíbrio, túneis, escorregadores, estações musicais interativas, painéis lúdicos, recursos sensoriais com bolhas e espelhos, além de atrações aquáticas e uma casa de apoio.\n\nPara o diretor-presidente da DAE, Daniel Bocalão, a proposta é entregar um espaço acolhedor, com estruturas pensadas para diferentes formas de brincar. O prefeito Gustavo Martinelli afirmou que o objetivo é que o parque seja, cada vez mais, o Mundo de Todas as Crianças.\n\nCom 500 mil metros quadrados, o Mundo das Crianças reúne atrações de lazer, esportes e contato com a natureza, e também cumpre função ambiental na proteção da represa de acumulação que abastece Jundiaí.",
@@ -24,5 +24,23 @@
     "status": "publish"
   },
   "horario": "2026-12-17T11:00:00-03:00",
-  "aprovado_em": "2026-12-16T22:36:00-03:00"
+  "aprovado_em": "2026-12-16T22:36:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18015278009776709",
+      "link": "https://www.instagram.com/p/DhDU3dToHLv/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1821955263268237"
+    },
+    "site": {
+      "id": 12524,
+      "link": "https://arevistamoderna.com.br/mundo-das-criancas-em-jundiai-faz-seis-anos-e-tera-o-maior-jardim-sensorial-da-america-latina/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-17T13:51:22.029487+00:00"
 }
