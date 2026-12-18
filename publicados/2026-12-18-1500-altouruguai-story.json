@@ -11,7 +11,14 @@
   "horario": "2026-12-18T15:00:00-03:00",
   "origem": "2026-12-17-1900-altouruguai-natal-erechim-ultima-semana-praca-da-bandeira-ate-23.json",
   "titulo": "Natal Erechim entra na última semana com Vila do Noel, oficinas e roda-gigante gratuita na praça até o dia 23",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-18T14:00:59.128513-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18201785905398291",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4055021423152551663"
+    }
+  },
+  "movido_em": "2026-12-18T17:50:56.302723+00:00"
 }
