@@ -16,7 +16,7 @@
   "foto_credito": "SMCULT / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-17T22:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-17T06:22:45-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-17T06:22:45-03:00",
@@ -25,5 +25,23 @@
     "texto": "A Secretaria Municipal de Cultura de Jundiaí abriu as inscrições para novos integrantes do Coral Municipal de Jundiaí – Adulto, do Coral Infantojuvenil e do Pré-Coral para a temporada de 2027, sob regência de Vastí Atique. As inscrições são gratuitas e vão até 22 de janeiro de 2027, por formulários on-line específicos para cada formação.\n\nO Coral Adulto aceita pessoas a partir de 18 anos, com ou sem experiência musical, em todas as classificações vocais: soprano, mezzo-soprano, contralto, tenor, barítono e baixo. Os encontros são às terças e quintas-feiras, no Espaço Expressa, onde também acontecem oficinas com os monitores de naipe.\n\nO Coral Infantojuvenil é voltado a crianças de 8 a 11 anos e tem dois núcleos: Expressa, com ensaios às terças-feiras no Espaço Expressa, e Retiro, às segundas-feiras, na sede do Grupo Sol da Cidadania. O Pré-Coral atende crianças de 5 a 7 anos, com encontros às quartas-feiras no Espaço Expressa.\n\nOs corais municipais reúnem coralistas amadores e voluntários. O Coral Municipal de Jundiaí surgiu em 2011, e o Coral Infantojuvenil, em 2019, dentro do programa Cidade das Crianças.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-17-2230-itupeva2-coral-municipal-jundiai-inscricoes-2027-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17971374168225143",
+      "link": "https://www.instagram.com/p/DhEj1NjifJk/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1822542033209560"
+    },
+    "site": {
+      "id": 12558,
+      "link": "https://arevistamoderna.com.br/coral-municipal-de-jundiai-abre-inscricoes-gratuitas-para-adultos-e-criancas-ate-22-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-18T01:21:38.354973+00:00"
 }
