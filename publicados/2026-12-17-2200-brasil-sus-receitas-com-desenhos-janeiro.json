@@ -13,12 +13,27 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-17T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Médicos do SUS poderão usar receitas com desenhos e vídeos a partir de janeiro",
     "texto": "A partir de janeiro, profissionais do Sistema Único de Saúde (SUS) poderão usar desenhos e vídeos nas receitas médicas para orientar pacientes com baixo letramento ou deficiência visual. A iniciativa foi anunciada na quarta-feira (16) pelo Ministério da Saúde.\n\nUm acordo do governo federal com a plataforma Cuidado para Todos, de Petrolina (PE), prevê a adoção de um modelo para que as prescrições sejam mais bem compreendidas. A plataforma foi criada pelo médico de família Lucas Cardim e ficará disponível nas unidades de saúde a partir de janeiro, dentro do prontuário eletrônico. Assim, o médico poderá entregar ao paciente orientações sobre medicamentos, horários e cuidados.\n\nO modelo ainda será avaliado e validado no âmbito da atenção primária à saúde, com diagnóstico do perfil das equipes e das populações atendidas e padronização das ilustrações. O ministro Alexandre Padilha afirmou que a implementação deve ser facilitada porque mais de 80% das equipes de Saúde da Família já usam o prontuário eletrônico.\n\nSegundo o governo, a iniciativa considera que cerca de 40 milhões de brasileiros com 15 anos ou mais são analfabetos ou analfabetos funcionais.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
     "imagem": "2026-12-17-2200-brasil-sus-receitas-com-desenhos-janeiro-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17878036221640382",
+      "link": "https://www.instagram.com/p/DhEgcClH_CM/"
+    },
+    "facebook": {
+      "id": "464166133630381_1720472792778459"
+    },
+    "site": {
+      "id": 12556,
+      "link": "https://arevistamoderna.com.br/medicos-do-sus-poderao-usar-receitas-com-desenhos-e-videos-a-partir-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-18T00:51:32.517322+00:00"
 }

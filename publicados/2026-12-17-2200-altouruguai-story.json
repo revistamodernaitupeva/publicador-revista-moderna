@@ -11,7 +11,14 @@
   "horario": "2026-12-17T22:00:00-03:00",
   "origem": "2026-12-17-2030-altouruguai-fw-show-de-premios-compras-fim-de-ano-ate-15-mil.json",
   "titulo": "Compras de fim de ano em Frederico Westphalen concorrem a R$ 80 mil em prêmios, com vales de até R$ 15 mil",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-17T21:01:15.935973-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18115500290257347",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4054508162211811218"
+    }
+  },
+  "movido_em": "2026-12-18T00:51:05.943777+00:00"
 }
