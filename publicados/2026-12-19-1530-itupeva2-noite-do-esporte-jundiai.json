@@ -16,7 +16,7 @@
   "foto_credito": "Fotógrafos PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "criado_em": "2026-12-19T09:50:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Noite do Esporte 2026 homenageia atletas, alunos e profissionais de Jundiaí",
     "texto": "A Noite do Esporte, realizada na quinta-feira (17) no ginásio do Sesc Jundiaí, reuniu atletas, alunos, servidores e profissionais para a entrega do Prêmio Atleta do Ano 2026, promovida pela Secretaria Municipal de Esporte e Lazer (SMEL).\n\nForam homenageados atletas do Time Jundiaí, do Programa de Esportes e Atividades Motoras Adaptadas (PEAMA), representantes do Brasil em competições internacionais e alunos dos 20 complexos esportivos municipais, além de profissionais, servidores e integrantes da imprensa que contribuíram para o esporte na cidade. Os Atletas do Ano foram indicados por técnicos, professores e diretoras da SMEL, que consideraram títulos, resultados em competições estaduais, nacionais e internacionais e o desempenho dos participantes.\n\nEntre os homenageados estava Isabelle Vitória Rodrigues da Silva, de 13 anos, que participa do PEAMA desde os seis. Ela pratica diferentes modalidades e destaca a dança e a ginástica como favoritas. Para Isabelle, o programa mostra que pessoas com deficiência podem tudo. Outra homenageada foi a ciclista Daniela de Oliveira, do Time Jundiaí, que começou no mountain bike, passou a competir também no ciclismo de estrada há cinco anos e conquistou em 2026 o vice-campeonato brasileiro na modalidade contrarrelógio.\n\nSegundo a secretária municipal de Esporte e Lazer, Rita Orsi, a cerimônia é um momento de celebração e de reconhecimento de quem demonstra resiliência, dedicação e paixão no dia a dia.",
@@ -24,5 +24,23 @@
     "status": "publish"
   },
   "horario": "2026-12-19T09:42:00-03:00",
-  "aprovado_em": "2026-12-19T09:37:00-03:00"
+  "aprovado_em": "2026-12-19T09:37:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "17925139137306567",
+      "link": "https://www.instagram.com/p/DhIWcCsJCTL/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1824290233034740"
+    },
+    "site": {
+      "id": 12594,
+      "link": "https://arevistamoderna.com.br/noite-do-esporte-2026-homenageia-atletas-alunos-e-profissionais-de-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-19T12:41:05.003621+00:00"
 }
