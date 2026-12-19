@@ -146,3 +146,8 @@ Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna�
 
 ## Carrossel: tarja em todas as fotos (pedido do dono em 13/12/2026)
 - Em carrosséis, TODAS as telas levam a tarja da Revista Moderna (faixa azul com título, logo e patrocinadores), não só a capa. Monte cada tela com `arte/montar_arte.py` e um título próprio de 80 a 110 caracteres que resuma aquela parte da matéria (ex.: a história de cada pessoa). Nada de telas só com foto ou com faixa improvisada.
+
+## Stories fixos do @arevistamoderna (regra do dono, 19/12/2026)
+- 3 stories por dia, automáticos e fixos, às **10:00, 15:00 e 21:00** (`config.json > stories_auto > arevistamoderna`).
+- A conta "arevistamoderna" é a conta padrão: posts SEM o campo `conta`. O `stories_auto.py` usa a matéria de feed ou carrossel (capa) mais recente já publicada pela conta nas últimas 24 h que ainda não virou story, monta a arte 1080x1920 e enfileira `"tipo": "story"` (só Instagram, sem o campo `conta`).
+- Para pausar: apague a chave "arevistamoderna" de `stories_auto`. Para mudar horários: edite a lista.
