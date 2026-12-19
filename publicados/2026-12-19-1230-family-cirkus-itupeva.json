@@ -13,11 +13,26 @@
   "foto_credito": "Divulgação/Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-19T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Family Cirkus chega a Itupeva com temporada de espetáculos gratuitos até 11 de janeiro",
     "texto": "O Family Cirkus está na Praça de Eventos da Pedreira, em Itupeva, com temporada de espetáculos gratuitos até 11 de janeiro de 2027. A iniciativa tem apoio da Prefeitura e integra o Programa Pró-Circo, do Governo do Estado de São Paulo.\n\nO repertório mistura clássicos do circo com personagens infantis, dinossauros e temas natalinos. Às segundas-feiras, às 19h, a montagem \"A Fé que move o Circo\" conta a história da própria família circense e tem a acessibilidade como eixo. A primeira sessão é em 21 de dezembro.\n\nAs sessões acontecem às sextas, às 20h30; aos sábados, às 18h e às 20h30; e aos domingos, às 16h e às 18h. Neste sábado (19), portanto, há apresentações às 18h e às 20h30.\n\nA entrada é gratuita, por ordem de chegada, com capacidade para até 400 pessoas por sessão. Como contribuição voluntária, pede-se 1 kg de alimento não perecível por pessoa. Em caso de chuva ou alertas que comprometam a segurança, as sessões serão reagendadas, e a programação pode sofrer alterações.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-19-1230-family-cirkus-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17882692029565784",
+      "link": "https://www.instagram.com/p/DhIowlFltSg/"
+    },
+    "facebook": {
+      "id": "464166133630381_1722216659270739"
+    },
+    "site": {
+      "id": 12596,
+      "link": "https://arevistamoderna.com.br/family-cirkus-chega-a-itupeva-com-temporada-de-espetaculos-gratuitos-ate-11-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-19T15:21:08.258387+00:00"
 }
