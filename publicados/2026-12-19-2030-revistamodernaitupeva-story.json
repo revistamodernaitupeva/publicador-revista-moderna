@@ -10,8 +10,15 @@
   "horario": "2026-12-19T20:30:00-03:00",
   "origem": "2026-12-19-1930-itupeva2-fundo-social-balanco-2026.json",
   "titulo": "Fundo Social de Itupeva fecha 2026 com 2.127 alunos em cursos gratuitos e 84 toneladas de alimentos doados",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-19T19:30:49.750022-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18120158432171523",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4055912404848456049"
+    }
+  },
+  "movido_em": "2026-12-19T23:21:11.256868+00:00"
 }
