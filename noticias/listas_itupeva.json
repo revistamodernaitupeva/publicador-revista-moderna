@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-19T17:42:39.818425+00:00",
+ "gerado_em": "2026-12-19T19:42:33.025778+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-19T15:33:21",
+     "titulo": "Praça LAPIS é inaugurada no Fazenda Grande com novos espaços de lazer e convivência",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/praca-lapis-e-inaugurada-no-fazenda-grande-com-novos-espacos-de-lazer-e-convivencia/"
+    },
     {
      "data": "2026-12-19T09:33:00",
      "titulo": "Balanço 2026: Habitação Social está entre as prioridades do Governo para melhorar as condições de vida das famílias de Jundiaí",
@@ -199,11 +204,6 @@
      "data": "2026-12-14T11:59:00",
      "titulo": "Jovens de Jundiaí têm acesso à qualificação profissional por meio de projeto social",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jovens-de-jundiai-tem-acesso-a-qualificacao-profissional-por-meio-de-projeto-social/"
-    },
-    {
-     "data": "2026-12-14T10:23:00",
-     "titulo": "Cultura mais perto da população: oficinas culturais atendem mais de 800 pessoas em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/cultura-mais-perto-da-populacao-oficinas-culturais-atendem-mais-de-800-pessoas-em-jundiai/"
     }
    ]
   },
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "É TETRA Gabriel Medina conquista o tetracampeonato mundial",
+     "url": "https://sampi.net.br/jundiai/noticias/3026493/geral/2026/12/gabriel-medina-conquista-o-tetracampeonato-mundial"
+    },
+    {
+     "titulo": "MUITA ÁGUA Temporal provoca estragos em bairros de Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3026491/jundiai/2026/12/temporal-provoca-estragos-em-bairros-de-jundiai"
+    },
+    {
      "titulo": "SOLIDARIEDADE Raça Tricolor realiza ação social e doa 45 kits para crianças",
      "url": "https://sampi.net.br/jundiai/noticias/3026471/jundiai/2026/12/raca-tricolor-realiza-acao-social-e-doa-45-kits-para-criancas-"
     },
@@ -687,10 +695,6 @@
     {
      "titulo": "COMANDO DO STF Fachin não entregará a Moraes presidência temporária no recesso",
      "url": "https://sampi.net.br/jundiai/noticias/3026362/brasil-e-mundo/2026/12/fachin-nao-entregara-a-moraes-presidencia-temporaria-no-recesso"
-    },
-    {
-     "titulo": "DIPLOMAÇÃO Deputados da região recebem diplomas e destacam prioridades",
-     "url": "https://sampi.net.br/jundiai/noticias/3026357/politica/2026/12/deputados-da-regiao-recebem-diplomas-e-destacam-prioridades-"
     },
     {
      "titulo": "BALANÇO Jundiaí terá R$ 29 mi para recapeamento e novo terminal de ônibus",
@@ -783,10 +787,6 @@
     {
      "titulo": "MANTO NOVO Paulista lança uniformes para a temporada 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3026046/geral/2026/12/paulista-lanca-uniformes-para-a-temporada-2027"
-    },
-    {
-     "titulo": "LUTO Morre aos 28 anos Gorila Albino, destaque do fisiculturismo",
-     "url": "https://sampi.net.br/jundiai/noticias/3025925/celebridades/2026/12/morre-aos-28-anos-gorila-albino-destaque-do-fisiculturismo"
     }
    ]
   },
@@ -1277,7 +1277,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Brasil adere à Carta Internacional de Dados Abertos Iniciativa busca ampliar a transparência e o acesso a dados públicos.",
+     "titulo": "Estados Unidos preparam deportação de 4.400 somalis refugiados Medida atinge cidadãos que ainda não obtiveram residência permanente.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/estados-unidos-preparam-deportacao-de-4400-somalis-refugiados"
+    },
+    {
+     "titulo": "Polícia prende centenas em sábado de manifestações na França",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/policia-prende-centenas-em-sabado-de-manifestacoes-na-franca"
+    },
+    {
+     "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao"
+    },
+    {
+     "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos"
     },
     {
@@ -1319,18 +1331,6 @@
     {
      "titulo": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira"
-    },
-    {
-     "titulo": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem"
-    },
-    {
-     "titulo": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio"
-    },
-    {
-     "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-19T19:00:31",
+     "titulo": "Sesc Verão 2027 anuncia programação esportiva para o interior de SP",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/sesc-verao-2027-anuncia-programacao-esportiva-para-o-interior-de-sp.ghtml"
+    },
+    {
      "data": "2026-12-19T15:34:55",
      "titulo": "Homem é preso por suspeita de importunação sexual contra adolescente em ponto de ônibus em Cabreúva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/homem-e-preso-por-suspeita-de-importunacao-sexual-contra-adolescente-em-ponto-de-onibus-em-cabreuva.ghtml"
@@ -2451,17 +2456,22 @@
      "data": "2026-12-18T05:05:17",
      "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-18T05:04:35",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-19T16:18:00",
+     "titulo": "Mais de 40 adolescentes da Fundação CASA se formam em cursos profissionalizantes",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/40-fundacao-casa-se-formam/"
+    },
+    {
+     "data": "2026-12-19T15:16:13",
+     "titulo": "Biópsia líquida prevê avanço do câncer meses antes dos exames de imagem",
+     "url": "https://www.agenciasp.sp.gov.br/saude/biopsia-liquida-preve-cancer/"
+    },
     {
      "data": "2026-12-19T14:02:43",
      "titulo": "Governo de SP anuncia pacote de R$ 230 milhões para recuperar cidades do Alto Tietê atingidas pelas chuvas",
@@ -2651,16 +2661,6 @@
      "data": "2026-12-18T10:23:39",
      "titulo": "Governo de SP investe R$ 1,43 milhão e São Luiz do Paraitinga ganha Casa da Cultura",
      "url": "https://www.agenciasp.sp.gov.br/cultura/governo-de-sp-investe-r-143-milhao-e-sao-luiz-do-paraitinga-ganha-casa-da-cultura/"
-    },
-    {
-     "data": "2026-12-18T10:17:13",
-     "titulo": "Estratégia de resiliência climática de SP reúne R$ 29 bilhões em investimentos até 2029",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/estrategia-de-resiliencia-climatica-de-sp-reune-r-29-bilhoes-em-investimentos-ate-2029/"
-    },
-    {
-     "data": "2026-12-18T10:10:35",
-     "titulo": "Projeto de musicalização amplia participação nas aulas e fortalece vínculos entre estudantes da rede estadual de SP",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/projeto-de-musicalizacao-amplia-participacao-nas-aulas-e-fortalece-vinculos-entre-estudantes-da-rede-estadual-de-sp/"
     }
    ]
   },
