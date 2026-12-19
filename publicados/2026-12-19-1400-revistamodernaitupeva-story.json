@@ -11,7 +11,14 @@
   "horario": "2026-12-19T14:00:00-03:00",
   "origem": "2026-12-19-1300-itupeva2-primeira-engenheira-agricola.json",
   "titulo": "Primeira engenheira agrícola do Brasil construiu em Jundiaí a carreira que ajudou a proteger trabalhadores do campo",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-19T13:10:38.974449-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18021713024969989",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4055716022878864217"
+    }
+  },
+  "movido_em": "2026-12-19T16:50:59.990369+00:00"
 }
