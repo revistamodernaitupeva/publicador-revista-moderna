@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-19T12:29:40.523837+00:00",
+ "gerado_em": "2026-12-19T13:42:45.183700+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-19T09:33:00",
+     "titulo": "Balanço 2026: Habitação Social está entre as prioridades do Governo para melhorar as condições de vida das famílias de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/balanco-2026-habitacao-social-esta-entre-as-prioridades-do-governo-para-melhorar-as-condicoes-de-vida-das-familias-de-jundiai/"
+    },
     {
      "data": "2026-12-19T08:48:00",
      "titulo": "Famílias atendidas pelos CRAS de Jundiaí têm manhã de experiências e diversão no Mundo das Crianças",
@@ -199,11 +204,6 @@
      "data": "2026-12-14T10:23:00",
      "titulo": "Cultura mais perto da população: oficinas culturais atendem mais de 800 pessoas em Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/cultura-mais-perto-da-populacao-oficinas-culturais-atendem-mais-de-800-pessoas-em-jundiai/"
-    },
-    {
-     "data": "2026-12-14T09:00:00",
-     "titulo": "Jundiaí, 370 anos: tradição que orgulha, trabalho que transforma",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-370-anos-tradicao-que-orgulha-trabalho-que-transforma/"
     }
    ]
   },
@@ -416,6 +416,31 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-19T10:33:35",
+     "titulo": "Corinthians e Alan Patrick se animam com possibilidade, mas negociação tem travas",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-e-alan-patrick-se-animam-com-possibilidade-mas-negociacao-tem-travas/"
+    },
+    {
+     "data": "2026-12-19T10:12:21",
+     "titulo": "Com 40 anos de história, coral de Jundiaí abre inscrições para novos cantores; saiba como participar",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/coral-de-jundiai-abre-vagas-para-novos-integrantes/"
+    },
+    {
+     "data": "2026-12-19T09:52:32",
+     "titulo": "Natal Iluminado de Várzea Paulista tem último fim de semana com atrações gratuitas",
+     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/natal-iluminado-varzea-paulista-ultimo-fim-de-semana/"
+    },
+    {
+     "data": "2026-12-19T09:52:17",
+     "titulo": "Corinthians vai lucrar apenas R$ 30 milhões em negociação de André",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-vai-lucrar-apenas-r-30-milhoes-em-negociacao-de-andre/"
+    },
+    {
+     "data": "2026-12-19T09:17:30",
+     "titulo": "Corinthians intensifica negociação para acordo amigável com Yuri",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-intensifica-negociacao-para-acordo-amigavel-com-yuri/"
+    },
+    {
      "data": "2026-12-19T08:36:50",
      "titulo": "Entenda o que é a furosemida, substância que causou punição de dois anos a Jefté, do Palmeiras",
      "url": "https://tribunadejundiai.com.br/mais/esportes/entenda-o-que-e-a-furosemida-substancia-que-causou-punicao-de-dois-anos-a-jefte-do-palmeiras/"
@@ -589,31 +614,6 @@
      "data": "2026-12-18T10:43:45",
      "titulo": "Homem é preso suspeito de esfaquear duas pessoas em Campo Limpo Paulista",
      "url": "https://tribunadejundiai.com.br/policia/esfaqueamento-campo-limpo-paulista-homem-preso/"
-    },
-    {
-     "data": "2026-12-18T10:21:24",
-     "titulo": "Neymar provoca Palmeiras após título mundial da FURIA no CS2",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/neymar-provoca-palmeiras-apos-titulo-mundial-da-furia-no-cs2/"
-    },
-    {
-     "data": "2026-12-18T10:19:45",
-     "titulo": "Festa da Uva de Jundiaí: hotéis, comércio e vinícolas se preparam para receber turistas para a nova edição",
-     "url": "https://tribunadejundiai.com.br/festa-da-uva-2027/festa-da-uva-jundiai-2027-turismo-economia-local/"
-    },
-    {
-     "data": "2026-12-18T09:50:29",
-     "titulo": "Salário mínimo de 2027 será de R$ 1.743; veja quando começa a valer",
-     "url": "https://tribunadejundiai.com.br/economia/salario-minimo-2027-novo-valor/"
-    },
-    {
-     "data": "2026-12-18T09:44:07",
-     "titulo": "Fala de Endrick gera climão no Real Madrid",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/fala-de-endrick-gera-climao-no-real-madrid/"
-    },
-    {
-     "data": "2026-12-18T09:28:20",
-     "titulo": "CIEE oferece vagas de estágio e jovem aprendiz em Jundiaí e região com bolsas de até R$ 2 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-ciee-jundiai-estagio-jovem-aprendiz-dezembro-2026/"
     }
    ]
   },
@@ -671,6 +671,10 @@
     {
      "titulo": "Liciana Rossi A fisiologia do afeto",
      "url": "https://sampi.net.br/jundiai/noticias/3026388/opinioes/2026/12/a-fisiologia-do-afeto"
+    },
+    {
+     "titulo": "ESPORTE Estádio Jayme Cintra se tornou oficialmente patrimônio histórico",
+     "url": "https://sampi.net.br/jundiai/noticias/3026374/geral/2026/12/estadio-jayme-cintra-se-tornou-oficialmente-patrimonio-historico"
     },
     {
      "titulo": "COMANDO DO STF Fachin não entregará a Moraes presidência temporária no recesso",
@@ -783,10 +787,6 @@
     {
      "titulo": "Pai fratura o fêmur e a filha, a tíbia, em acidente em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3025993/jundiai/2026/12/pai-fratura-o-femur-e-a-filha-a-tibia-em-acidente-em-jundiai"
-    },
-    {
-     "titulo": "LUTO Morre aos 28 anos Gorila Albino, destaque do fisiculturismo",
-     "url": "https://sampi.net.br/jundiai/noticias/3025925/celebridades/2026/12/morre-aos-28-anos-gorila-albino-destaque-do-fisiculturismo"
     }
    ]
   },
@@ -1277,7 +1277,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music Performance combina emoção, alegria, saudade e histórias que mantêm viva a memória de uma das grandes vozes da música brasileira.",
+     "titulo": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio Carga de 63,4 toneladas vinda da China foi interceptada nos portos do Rio e de Itaguaí.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio"
+    },
+    {
+     "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-alerta-para-mudanca-na-circulacao-do-virus-da-influenza-a"
+    },
+    {
+     "titulo": "Receita recupera R$ 30 bilhões em negociações tributárias",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias"
+    },
+    {
+     "titulo": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music"
     },
     {
@@ -1289,12 +1301,12 @@
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51"
     },
     {
-     "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais"
-    },
-    {
      "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo"
+    },
+    {
+     "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais"
     },
     {
      "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
@@ -1319,18 +1331,6 @@
     {
      "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
-    },
-    {
-     "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565"
-    },
-    {
-     "titulo": "Homicídio e feminicídio registram queda em 2026, aponta ministério",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio"
-    },
-    {
-     "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz"
     }
    ]
   },
@@ -1643,6 +1643,11 @@
    "fonte": "Tribuna de Jundiaí – Várzea Paulista",
    "itens": [
     {
+     "data": "2026-12-19T09:52:32",
+     "titulo": "Natal Iluminado de Várzea Paulista tem último fim de semana com atrações gratuitas",
+     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/natal-iluminado-varzea-paulista-ultimo-fim-de-semana/"
+    },
+    {
      "data": "2026-12-18T15:53:25",
      "titulo": "Várzea Paulista investe em qualificação profissional para incentivar a autonomia financeira de moradores",
      "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/varzea-inclui-certificacao-cursos-profissionalizantes/"
@@ -1836,11 +1841,6 @@
      "data": "2026-10-15T15:30:07",
      "titulo": "Artesanato, culinária e projetos culturais: Várzea Paulista abre inscrições para cinco editais de incentivo à cultura",
      "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/varzea-paulista-editais-culturais-pnab-2026/"
-    },
-    {
-     "data": "2026-10-14T16:44:46",
-     "titulo": "Professores de Várzea Paulista participam de formação sobre novas estratégias de ensino para Educação Infantil",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/formacao-professores-varzea-paulista-educacao-infantil/"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-19T13:11:29",
+     "titulo": "Homem é baleado e preso após agredir esposa e tentar atropelar agentes da GCM em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/homem-e-baleado-e-preso-apos-agredir-esposa-e-tentar-atropelar-agentes-da-gcm-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-19T11:00:00",
      "titulo": "Cidade dos Exageros: humorista que queria atrair turismo e investimentos é responsável por fama de Itu",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/cidade-dos-exageros-humorista-que-queria-atrair-turismo-e-investimentos-e-responsavel-por-fama-de-itu.ghtml"
@@ -2451,17 +2456,37 @@
      "data": "2026-12-18T05:03:32",
      "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-18T05:03:16",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-19T10:41:57",
+     "titulo": "Governo de SP já retirou quase 500 mil m³ de sedimentos do Rio Tietê na região do Jardim Pantanal",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-ja-retirou-quase-500-mil-m%c2%b3-de-sedimentos-do-rio-tiete-na-regiao-do-jardim-pantanal/"
+    },
+    {
+     "data": "2026-12-19T10:37:07",
+     "titulo": "Santa Gertrudes recebe unidade do Pet Contêiner com atendimento gratuito",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/santa-gertrudes-recebe-unidade-do-pet-conteiner-com-atendimento-gratuito/"
+    },
+    {
+     "data": "2026-12-19T10:28:00",
+     "titulo": "Centro TEA Paulista promove programação especial de férias para crianças e famílias",
+     "url": "https://www.agenciasp.sp.gov.br/social/centro-tea-paulista-promove-programacao-especial-de-ferias-para-criancas-e-familias/"
+    },
+    {
+     "data": "2026-12-19T10:16:58",
+     "titulo": "Mais de 5 mil pessoas por dia buscam documentos, emprego e orientação jurídica gratuitos em SP",
+     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/orientacao-gratis-sp/"
+    },
+    {
+     "data": "2026-12-19T09:31:19",
+     "titulo": "Governo de SP fornece 1.250 refeições para famílias atingidas por alagamentos no Jardim Pantanal",
+     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-fornece-1-250-refeicoes-para-familias-atingidas-por-alagamentos-no-jardim-pantanal/"
+    },
     {
      "data": "2026-12-19T09:11:39",
      "titulo": "Governador de SP visita abrigos e áreas atingidas pelas chuvas no Alto Tietê",
@@ -2636,31 +2661,6 @@
      "data": "2026-12-18T08:31:05",
      "titulo": "Sorocaba conquista o tetracampeonato estadual dos Jogos Regionais do Idoso",
      "url": "https://www.agenciasp.sp.gov.br/esportes/sorocaba-conquista-o-tetracampeonato-estadual-dos-jogos-regionais-do-idoso/"
-    },
-    {
-     "data": "2026-12-18T08:25:58",
-     "titulo": "Compras de fim de ano: veja 9 dicas ao utilizar as linhas dos transportes metropolitanos em SP",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/9-dica-seguranca-transportes/"
-    },
-    {
-     "data": "2026-12-18T08:03:35",
-     "titulo": "Atleta do Time São Paulo, Cristian Ribera conquista segundo título na Copa do Mundo de esqui cross-country",
-     "url": "https://www.agenciasp.sp.gov.br/esportes/atleta-do-time-sao-paulo-cristian-ribera-conquista-segundo-titulo-na-copa-do-mundo-de-esqui-cross-country/"
-    },
-    {
-     "data": "2026-12-18T08:03:17",
-     "titulo": "Governo de SP avança na construção de novas escolas do Lote Oeste, que superam 50% de execução",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/sp-construcao-novas-escolas/"
-    },
-    {
-     "data": "2026-12-18T07:46:00",
-     "titulo": "Governo de SP chega a 200 mil carteiras gratuitas emitidas para pessoas autistas",
-     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-chega-a-200-mil-carteiras-gratuitas-emitidas-para-pessoas-autistas/"
-    },
-    {
-     "data": "2026-12-18T07:08:00",
-     "titulo": "SP convoca população a atualizar caderneta de vacinação antes de viajar nas férias",
-     "url": "https://www.agenciasp.sp.gov.br/saude/sp-atualizar-vacinacao/"
     }
    ]
   },
@@ -2740,6 +2740,16 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-19T10:34:14",
+     "titulo": "Motorista embriagado causa acidente na Rodovia dos Bandeirantes, foge na contramão e acaba preso",
+     "url": "https://poptvweb.com.br/motorista-embriagado-causa-acidente-na-rodovia-dos-bandeirantes-foge-na-contramao-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-19T10:22:36",
+     "titulo": "Pai não se conforma com assédio contra filha e consegue localizar e ajudar a prender suspeito",
+     "url": "https://poptvweb.com.br/pai-nao-se-conforma-com-assedio-contra-filha-e-consegue-localizar-e-ajudar-a-prender-suspeito/"
+    },
     {
      "data": "2026-12-18T23:24:45",
      "titulo": "Após confusão em adega, motorista retorna de carro e atropela cinco pessoas em Várzea Paulista",
@@ -2929,16 +2939,6 @@
      "data": "2026-12-11T19:39:00",
      "titulo": "Guarda Municipal prende casal de idosos após furtos em dois supermercados de Jundiaí",
      "url": "https://poptvweb.com.br/guarda-municipal-prende-casal-de-idosos-apos-furtos-em-dois-supermercados-de-jundiai/"
-    },
-    {
-     "data": "2026-12-11T11:04:56",
-     "titulo": "Homem de 40 anos sofre tentativa de homicídio na Vila Popular, em Várzea Paulista; Polícia Civil investiga o caso",
-     "url": "https://poptvweb.com.br/homem-de-40-anos-sofre-tentativa-de-homicidio-na-vila-popular-em-varzea-paulista-policia-civil-investiga-o-caso/"
-    },
-    {
-     "data": "2026-12-11T10:52:31",
-     "titulo": "Investigação da DIG -DEIC de Campinas leva à prisão de duas mulheres que furtavam lojas e supermercados na região",
-     "url": "https://poptvweb.com.br/investigacao-da-dig-deic-de-campinas-leva-a-prisao-de-duas-mulheres-que-furtavam-lojas-e-supermercados-na-regiao/"
     }
    ]
   }
