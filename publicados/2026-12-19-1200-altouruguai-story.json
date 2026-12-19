@@ -11,7 +11,14 @@
   "horario": "2026-12-19T12:00:00-03:00",
   "origem": "2026-12-19-1000-altouruguai-mariano-moro-51-matriculas-terrenos-bom-retiro.json",
   "titulo": "Mariano Moro entrega as primeiras 51 matrículas de terrenos a moradores do Bairro Bom Retiro pelo Moradia Legal",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-19T11:00:58.811719-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18155228254524956",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4055655668379361200"
+    }
+  },
+  "movido_em": "2026-12-19T14:51:04.794498+00:00"
 }
