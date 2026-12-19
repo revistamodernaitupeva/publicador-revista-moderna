@@ -10,7 +10,14 @@
   "horario": "2026-12-19T15:00:00-03:00",
   "origem": "2026-12-19-1230-family-cirkus-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-19T14:01:16.563477-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17925401217539690",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4055746289597362858"
+    }
+  },
+  "movido_em": "2026-12-19T17:51:04.508404+00:00"
 }
