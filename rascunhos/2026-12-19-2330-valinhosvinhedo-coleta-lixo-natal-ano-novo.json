@@ -14,8 +14,7 @@
   "foto_credito": "Jornal de Vinhedo/Arquivo",
   "licenca_verificada": false,
   "criado_em": "2026-12-19T06:31:34-03:00",
-  "horario": "2026-12-19T23:30:00-03:00",
-  "status": "aprovado",
-  "aprovado_em": "2026-12-19T06:31:34-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "status": "rascunho",
+  "horario_sugerido": "2026-12-19T23:30:00-03:00",
+  "observacao": "Retirado da fila pela rotina diaria: Instagram da conta com acao bloqueada pela Meta (erro 2207051) desde 13/12. Aguarda o dono."
 }
