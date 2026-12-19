@@ -10,8 +10,15 @@
   "horario": "2026-12-19T19:00:00-03:00",
   "origem": "2026-12-19-1730-altouruguai-barra-do-rio-azul-enzo-campeao-estadual-150-metros-jergs.json",
   "titulo": "Aluno de Barra do Rio Azul é campeão estadual dos 150 metros nos Jogos Escolares do RS, depois de vencer a regional",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-19T18:00:52.528667-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18502138576128298",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4055867145707297343"
+    }
+  },
+  "movido_em": "2026-12-19T21:51:14.549456+00:00"
 }
