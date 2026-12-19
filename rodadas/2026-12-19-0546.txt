@@ -1,0 +1,7 @@
+Rodada 19/12/2026 05:46 (rotina diaria, fila direta)
+Robo (listas itupeva): J ok, TI ok, T ok, JJ ok, G ok, TE ok, TLV/TVP/TCL/TJA ok, G1 ok, SP ok, PT ok, PC ok; P (Pref. Itupeva) e CB sem dados (403) -> WebSearch/WebFetch no site da Prefeitura de Itupeva (ok). LV vazio.
+Materias (robo): vacinacao Jundiai (17/12), panetone Varzea Paulista (17/12). Via WebFetch: Family Cirkus (18/12), Circuito das Frutas vinhos (18/12).
+Enfileirado: 07:00 vacinacao sabado Jundiai (Pref. Jundiai); 12:30 Family Cirkus Itupeva (Pref. Itupeva); 19:00 maior panetone Varzea Paulista (Tribuna); 22:00 Circuito das Frutas vinhos (Pref. Itupeva, arte sem foto).
+Fotos: vacinacao (Pref. Jundiai, arquivo de fev/2026), Family Cirkus (ecrie/Pref. Itupeva, recorte so do topo da lona), panetone (Tribuna). Vinhos: sem foto (foto do grupo era pequena e com autoridades).
+Descartes: Brasil/mundo (Sisu, Lula/emendas, STF: politica ou sem ganho local); Itupeva chuva 72h (tema ja coberto por alertas 16-17/12); Jayme Cintra/Noite do Esporte (Jundiai, sem tempo/sem foto); acidentes, policial e luto (temas proibidos); gestao Itupeva/TCE (institucional).
+Pendencias: nenhum post de Brasil/mundo hoje; gente e conquistas = panetone recorde (19:00).
