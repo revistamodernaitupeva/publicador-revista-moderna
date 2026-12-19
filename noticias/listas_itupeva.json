@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-19T09:42:27.553771+00:00",
+ "gerado_em": "2026-12-19T11:42:32.557795+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-19T07:28:00",
+     "titulo": "Com serviços em andamento nos bairros, Jundiaí amplia modernização da iluminação pública com mais de 4,2 mil luminárias de LED",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/com-servicos-em-andamento-nos-bairros-jundiai-amplia-modernizacao-da-iluminacao-publica-com-mais-de-42-mil-luminarias-de-led/"
+    },
     {
      "data": "2026-12-18T18:28:09",
      "titulo": "Balanço 2026: Jundiaí reduz criminalidade e amplia investimentos em tecnologia e segurança pública em 2026",
@@ -199,11 +204,6 @@
      "data": "2026-12-14T08:26:00",
      "titulo": "Jundiaí tem startups faturando mais de R$ 4,8 milhões no ano e Incubadora é porta de entrada para o setor",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-tem-startups-faturando-mais-de-r-48-milhoes-no-ano-e-incubadora-e-porta-de-entrada-para-o-setor/"
-    },
-    {
-     "data": "2026-12-14T07:50:00",
-     "titulo": "Jundiaí 370 anos: memórias de quem acompanhou a transformação da cidade",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-370-anos-memorias-de-quem-acompanhou-a-transformacao-da-cidade/"
     }
    ]
   },
@@ -416,6 +416,66 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-19T08:36:50",
+     "titulo": "Entenda o que é a furosemida, substância que causou punição de dois anos a Jefté, do Palmeiras",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/entenda-o-que-e-a-furosemida-substancia-que-causou-punicao-de-dois-anos-a-jefte-do-palmeiras/"
+    },
+    {
+     "data": "2026-12-19T08:32:00",
+     "titulo": "Histórias de superação em Jundiaí mostram que é possível vencer o alcoolismo e reconstruir a vida",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/historias-de-superacao-em-jundiai-mostram-que-e-possivel-vencer-o-alcoolismo-e-reconstruir-a-vida/"
+    },
+    {
+     "data": "2026-12-19T08:29:59",
+     "titulo": "Resultados das loterias de sexta-feira (18/12/2026): Lotofácil tem dois ganhadores e +Milionária chega a R$ 129 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-18-12-2026/"
+    },
+    {
+     "data": "2026-12-19T08:23:12",
+     "titulo": "Resultado do Super Sete 936: prêmio acumula e vai a R$ 1,75 milhão",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-super-sete-concurso-936/"
+    },
+    {
+     "data": "2026-12-19T08:20:53",
+     "titulo": "Resultado do Dia de Sorte 1376: prêmio acumula e chega a R$ 650 mil",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1376/"
+    },
+    {
+     "data": "2026-12-19T08:18:51",
+     "titulo": "Resultado da Dupla Sena 3046: prêmio acumula e quatro apostas ganham R$ 8,9 mil cada",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dupla-sena-concurso-3046/"
+    },
+    {
+     "data": "2026-12-19T08:16:48",
+     "titulo": "Resultado da +Milionária 417: prêmio acumula e chega a R$ 129 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-mais-milionaria-concurso-417/"
+    },
+    {
+     "data": "2026-12-19T08:15:01",
+     "titulo": "Resultado da Lotomania 3013: aposta ganha R$ 269 mil com 19 acertos e prêmio principal acumula",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotomania-concurso-3013/"
+    },
+    {
+     "data": "2026-12-19T08:12:46",
+     "titulo": "Resultado da Quina 7190: prêmio volta a acumular e vai a R$ 1,2 milhão",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7190/"
+    },
+    {
+     "data": "2026-12-19T08:09:23",
+     "titulo": "Resultado da Lotofácil 3858: duas apostas da mesma cidade dividem prêmio de R$ 1,65 milhão",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3858/"
+    },
+    {
+     "data": "2026-12-19T07:35:41",
+     "titulo": "Palmeiras anuncia pacote de renovações",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-anuncia-pacote-de-renovacoes/"
+    },
+    {
+     "data": "2026-12-19T06:46:51",
+     "titulo": "Jogador do Palmeiras é suspenso por doping",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/jogador-do-palmeiras-e-suspenso-por-doping/"
+    },
+    {
      "data": "2026-12-18T19:26:41",
      "titulo": "Como a tecnologia está mudando o trabalho da Guarda Municipal nas ruas de Jundiaí",
      "url": "https://tribunadejundiai.com.br/post/como-a-tecnologia-esta-mudando-o-trabalho-da-guarda-municipal-nas-ruas-de-jundiai/"
@@ -554,66 +614,6 @@
      "data": "2026-12-18T09:28:20",
      "titulo": "CIEE oferece vagas de estágio e jovem aprendiz em Jundiaí e região com bolsas de até R$ 2 mil",
      "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-ciee-jundiai-estagio-jovem-aprendiz-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-18T09:16:37",
-     "titulo": "Palmeiras prepara oferta para contratar destaque do Bragantino",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-prepara-oferta-para-contratar-destaque-do-bragantino/"
-    },
-    {
-     "data": "2026-12-18T08:47:31",
-     "titulo": "Vai dar praia ou guarda-chuva? Veja como fica o tempo em Jundiaí no fim de semana",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-do-tempo-jundiai-18-de-dezembro/"
-    },
-    {
-     "data": "2026-12-18T08:26:58",
-     "titulo": "Negociação por Danilo esfria com o Palmeiras",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/negociacao-por-danilo-esfria-com-o-palmeiras/"
-    },
-    {
-     "data": "2026-12-18T07:15:10",
-     "titulo": "Corinthians começa 2027 com crise no setor ofensivo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-comeca-2027-com-crise-no-setor-ofensivo/"
-    },
-    {
-     "data": "2026-12-18T06:45:42",
-     "titulo": "Futebol de São Paulo: Veja quando começa a pré-temporada dos grandes",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/futebol-de-sao-paulo-veja-quando-comeca-a-pre-temporada-dos-grandes/"
-    },
-    {
-     "data": "2026-12-17T22:51:06",
-     "titulo": "Santos confirma renovação com Cebolinha até 2029",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-confirma-renovacao-com-cebolinha-ate-2029/"
-    },
-    {
-     "data": "2026-12-17T22:28:33",
-     "titulo": "Corinthians se interessa por Alan Patrick, mas salário e transfer ban são entraves",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-se-interessa-por-alan-patrick-mas-salario-e-transfer-ban-sao-entraves/"
-    },
-    {
-     "data": "2026-12-17T22:08:50",
-     "titulo": "Libertadores muda regra das oitavas de final a partir de 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/libertadores-muda-regra-das-oitavas-de-final-a-partir-de-2027/"
-    },
-    {
-     "data": "2026-12-17T21:43:52",
-     "titulo": "Seleção: Palmeiras, São Paulo e Santos têm representantes convocados para o Sul-Americano Sub-20",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/selecao-palmeiras-sao-paulo-e-santos-tem-representantes-convocados-para-o-sul-americano-sub-20/"
-    },
-    {
-     "data": "2026-12-17T21:39:35",
-     "titulo": "Como evitar golpes do Pix e links falsos nas compras de Natal",
-     "url": "https://tribunadejundiai.com.br/post/como-evitar-golpes-do-pix-e-links-falsos-nas-compras-de-natal/"
-    },
-    {
-     "data": "2026-12-17T21:23:48",
-     "titulo": "Endrick declara que quer sair do Real Madrid",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/endrick-declara-que-quer-sair-do-real-madrid/"
-    },
-    {
-     "data": "2026-12-17T21:23:47",
-     "titulo": "Jornalismo hiperlocal na era da IA: redes comunitárias, monetização e verificação municipal",
-     "url": "https://tribunadejundiai.com.br/post/jornalismo-hiperlocal-na-era-da-ia-redes-comunitarias-monetizacao-e-verificacao-municipal/"
     }
    ]
   },
@@ -653,12 +653,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026402/brasil-e-mundo/2026/12/de-saida-para-o-pt-boulos-diz-que-nao-atacara-psol"
     },
     {
+     "titulo": "Eduardo Pereira 2026: El Niño mudou as regras",
+     "url": "https://sampi.net.br/jundiai/noticias/3026392/opinioes/2026/12/2026-el-nino-mudou-as-regras"
+    },
+    {
      "titulo": "POLÍTICA Sarney é transferido para hospital em SP, e quadro é estável",
      "url": "https://sampi.net.br/jundiai/noticias/3026390/brasil-e-mundo/2026/12/sarney-e-transferido-para-hospital-em-sp-e-quadro-e-estavel"
     },
     {
-     "titulo": "EM JUNDIAÍ Foragido da Justiça é preso após voltar a agredir mulher",
-     "url": "https://sampi.net.br/jundiai/noticias/3026378/policia/2026/12/foragido-da-justica-e-preso-apos-voltar-a-agredir-mulher"
+     "titulo": "Liciana Rossi A fisiologia do afeto",
+     "url": "https://sampi.net.br/jundiai/noticias/3026388/opinioes/2026/12/a-fisiologia-do-afeto"
     },
     {
      "titulo": "ESPORTE Estádio Jayme Cintra se tornou oficialmente patrimônio histórico",
@@ -669,8 +673,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026362/brasil-e-mundo/2026/12/fachin-nao-entregara-a-moraes-presidencia-temporaria-no-recesso"
     },
     {
-     "titulo": "2027-2028 HSV encerra ciclo de construção do Planejamento Estratégico",
-     "url": "https://sampi.net.br/jundiai/noticias/3026347/regiao/2026/12/hsv-encerra-ciclo-de-construcao-do-planejamento-estrategico"
+     "titulo": "DIPLOMAÇÃO Deputados da região recebem diplomas e destacam prioridades",
+     "url": "https://sampi.net.br/jundiai/noticias/3026357/politica/2026/12/deputados-da-regiao-recebem-diplomas-e-destacam-prioridades-"
     },
     {
      "titulo": "FLAGRANTE Romu e Romo prendem homem por tráfico na Vila Marlene",
@@ -685,16 +689,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026336/colunistas-sampi/2026/12/heranca-digital-um-patrimonio-que-vai-alem-dos-bens-materiais"
     },
     {
-     "titulo": "FÉRIAS ESCOLARES Acidentes com crianças exigem atenção dentro e fora de casa",
-     "url": "https://sampi.net.br/jundiai/noticias/3026322/regiao/2026/12/acidentes-com-criancas-exigem-atencao-dentro-e-fora-de-casa"
+     "titulo": "SEM DISCURSO Tarcísio é diplomado governador eleito de SP por mais 4 anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3026311/brasil-e-mundo/2026/12/tarcisio-e-diplomado-governador-eleito-de-sp-por-mais-4-anos"
     },
     {
-     "titulo": "INCLUSÃO Virada Inclusiva dá espaço para as ações de acessibilidade",
-     "url": "https://sampi.net.br/jundiai/noticias/3026317/cultura/2026/12/-virada-inclusiva-da-espaco-para-as-acoes-de-acessibilidade"
-    },
-    {
-     "titulo": "FESTA DE FIM DO ANO Natal Iluminado 2026 entra na reta final com muitas atrações",
-     "url": "https://sampi.net.br/jundiai/noticias/3026313/cultura/2026/12/natal-iluminado-2026-entra-na-reta-final-com-muitas-atracoes"
+     "titulo": "ESTATÍSTICAS 6,7 milhões de mulheres sofrem violência sexual antes dos 14 anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3026302/brasil-e-mundo/2026/12/67-milhoes-de-mulheres-sofrem-violencia-sexual-antes-dos-14-anos"
     },
     {
      "titulo": "MISTÉRIO Agências bancárias aumentam em Jundiaí, mesmo sumindo dos bairros",
@@ -707,6 +707,10 @@
     {
      "titulo": "AUMENTO FIM DE ANO Dezembro Verde reforça conscientização sobre abandono de animais",
      "url": "https://sampi.net.br/jundiai/noticias/3026285/jundiai/2026/12/dezembro-verde-reforca-conscientizacao-sobre-abandono-de-animais"
+    },
+    {
+     "titulo": "SÃO PAULO PM e 2 filhos morrem em desabamento de sobrado de 3 andares",
+     "url": "https://sampi.net.br/jundiai/noticias/3026281/brasil-e-mundo/2026/12/pm-e-2-filhos-morrem-em-desabamento-de-sobrado-de-3-andares"
     },
     {
      "titulo": "AOS 27 ANOS Matheus Tempestade é encontrado morto em hotel à beira de estrada",
@@ -725,12 +729,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026252/jundiai/2026/12/parada-natalina-de-jundiai-reune-mais-de-10-mil-pessoas-no-centro"
     },
     {
-     "titulo": "TRANS ESQUARTEJADA Cafetina mandante e outras duas mulheres são identificadas",
-     "url": "https://sampi.net.br/jundiai/noticias/3026243/policia/2026/12/cafetina-mandante-e-outras-duas-mulheres-sao-identificadas"
-    },
-    {
      "titulo": "Cafetina mandante e outras duas mulheres são identificadas",
      "url": "https://sampi.net.br/jundiai/noticias/3026243/geral/2026/12/cafetina-mandante-e-outras-duas-mulheres-sao-identificadas"
+    },
+    {
+     "titulo": "TECNOLOGIAS Emeb Flórida Mestag vai disputar torneio nacional de robótica",
+     "url": "https://sampi.net.br/jundiai/noticias/3026239/jundiai/2026/12/emeb-florida-mestag-vai-disputar-torneio-nacional-de-robotica"
     },
     {
      "titulo": "TRIBUTOS SP divulga tabela de valores para cálculo do IPVA 2027",
@@ -765,10 +769,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026151/esporte/2026/12/camara-de-sao-paulo-aprova-volta-da-venda-de-cerveja-nos-estadios"
     },
     {
-     "titulo": "PM prende suspeito de esfaquear idosos",
-     "url": "https://sampi.net.br/jundiai/noticias/3026129/geral/2026/12/pm-prende-suspeito-de-esfaquear-idosos-"
-    },
-    {
      "titulo": "2 CHUVAS DER mobiliza máquinas e caminhões para liberar Estrada Velha",
      "url": "https://sampi.net.br/jundiai/noticias/3026091/jundiai/2026/12/der-mobiliza-maquinas-e-caminhoes-para-liberar-estrada-velha"
     },
@@ -800,68 +800,7 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": [
-    {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
-    },
-    {
-     "titulo": "Prefeitura realiza interdição preventiva na segunda entrada do bairro Nossa Senhora da Abadia",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-interdicao-preventiva-na-segunda-entrada-do-bairro-nossa-senhora-da-abadia"
-    },
-    {
-     "titulo": "Período de chuvas mantém Defesa Civil em alerta e intensifica serviços de zeladoria",
-     "url": "https://louveira.sp.gov.br/conteudo/periodo-de-chuvas-mantem-defesa-civil-em-alerta-e-intensifica-servicos-de-zeladoria"
-    },
-    {
-     "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
-     "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
-    },
-    {
-     "titulo": "Famílias do Residencial Tabarana assinam contratos dos apartamentos",
-     "url": "https://louveira.sp.gov.br/conteudo/familias-do-residencial-tabarana-assinam-contratos-dos-apartamentos"
-    }
-   ]
+   "itens": []
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1277,7 +1216,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares Presidente participou de evento de filiação de novos membros do Partido dos Trabalhadores, em São Bernardo do Campo (SP).",
+     "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais A nova versão da plataforma apresenta, pela primeira vez, indicadores sobre gênero, cor ou raça, presença de pessoas com deficiência (PCD) e participação em cargos de liderança.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais"
+    },
+    {
+     "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo"
+    },
+    {
+     "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
     },
     {
@@ -1323,14 +1270,6 @@
     {
      "titulo": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos"
-    },
-    {
-     "titulo": "Fux homologa acordo para salvar o BRB e manter banco público",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico"
-    },
-    {
-     "titulo": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime"
     }
    ]
   },
@@ -2258,6 +2197,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-19T11:00:00",
+     "titulo": "Cidade dos Exageros: humorista que queria atrair turismo e investimentos é responsável por fama de Itu",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/cidade-dos-exageros-humorista-que-queria-atrair-turismo-e-investimentos-e-responsavel-por-fama-de-itu.ghtml"
+    },
+    {
      "data": "2026-12-19T05:06:52",
      "titulo": "Previsão do tempo hoje para Votorantim (SP): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-votorantim-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
@@ -2451,17 +2395,17 @@
      "data": "2026-12-18T05:03:16",
      "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-18T05:02:41",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-19T07:36:00",
+     "titulo": "Vai viajar? Veja dicas para evitar acidentes e imprevistos durante a temporada de verão",
+     "url": "https://www.agenciasp.sp.gov.br/turismo/veja-dicas-temporada-verao/"
+    },
     {
      "data": "2026-12-18T20:44:08",
      "titulo": "Previsão do tempo para sábado (19), em SP: tempo segue instável",
@@ -2656,11 +2600,6 @@
      "data": "2026-12-17T19:00:51",
      "titulo": "Previsão do tempo para sexta-feira (18), em SP: tempo instável",
      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sexta-feira-18-em-sp-tempo-instavel/"
-    },
-    {
-     "data": "2026-12-17T17:22:21",
-     "titulo": "Operação Verão Integrada: Baixada Santista recebe reforço no abastecimento de água para período com expectativa de 10 milhões de turistas",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sabesp-reforca-operacao-na-baixada-santista-para-a-temporada-e-avanca-em-solucoes-para-desafios-historicos-do-saneamento/"
     }
    ]
   },
