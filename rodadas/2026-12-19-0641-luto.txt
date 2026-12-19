@@ -1,0 +1,5 @@
+Rodada luto 19/12/2026 06:41
+Fontes: robo listas Itupeva (TL, J, TI, JJ, T, LV, CB, J2, PC etc.) ok; WebSearch (Prefeitura Itupeva, Itupeva, Cabreuva, Louveira, Velorio Municipal) ok, so resultados antigos; WebFetch de Portal da Cidade Cabreuva negado (sem permissao).
+Notas de falecimento ja existentes hoje: 0 (limite 3).
+Achados: ultima lista "Falecimentos em Jundiai" da Tribuna e de 15/12 (ja tratada nas rodadas de 15 e 16/12); nenhuma lista de 16 a 19/12. Sem nota de pesar de prefeitura/camara nova. Portal da Cidade Cabreuva: Joao Batista de Lima (evento de 15/12, nao oficial) e Nenzinho (explosao, sem fonte oficial) descartados por antigos/circunstancia. Gorila Albino (JJ) fora das cidades cobertas.
+Enfileirado/rascunhado: nada. Imagem de luto: n/a.
