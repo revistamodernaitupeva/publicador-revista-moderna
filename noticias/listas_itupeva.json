@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T13:42:45.183700+00:00",
+ "gerado_em": "2026-12-19T15:42:28.696247+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "SOLIDARIEDADE Raça Tricolor realiza ação social e doa 45 kits para crianças",
+     "url": "https://sampi.net.br/jundiai/noticias/3026471/jundiai/2026/12/raca-tricolor-realiza-acao-social-e-doa-45-kits-para-criancas-"
+    },
+    {
+     "titulo": "EM CABREÚVA Jovem sofre crime sexual na Dom Gabriel",
+     "url": "https://sampi.net.br/jundiai/noticias/3026470/policia/2026/12/jovem-sofre-crime-sexual-na-dom-gabriel"
+    },
+    {
      "titulo": "EM JUNDIAÍ Feira feminina reúne música, arte e ação solidária neste domingo",
      "url": "https://sampi.net.br/jundiai/noticias/3026448/cultura/2026/12/feira-feminina-reune-musica-arte-e-acao-solidaria-neste-domingo"
     },
@@ -693,10 +701,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026336/colunistas-sampi/2026/12/heranca-digital-um-patrimonio-que-vai-alem-dos-bens-materiais"
     },
     {
-     "titulo": "SEM DISCURSO Tarcísio é diplomado governador eleito de SP por mais 4 anos",
-     "url": "https://sampi.net.br/jundiai/noticias/3026311/brasil-e-mundo/2026/12/tarcisio-e-diplomado-governador-eleito-de-sp-por-mais-4-anos"
-    },
-    {
      "titulo": "ESTATÍSTICAS 6,7 milhões de mulheres sofrem violência sexual antes dos 14 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3026302/brasil-e-mundo/2026/12/67-milhoes-de-mulheres-sofrem-violencia-sexual-antes-dos-14-anos"
     },
@@ -711,10 +715,6 @@
     {
      "titulo": "AUMENTO FIM DE ANO Dezembro Verde reforça conscientização sobre abandono de animais",
      "url": "https://sampi.net.br/jundiai/noticias/3026285/jundiai/2026/12/dezembro-verde-reforca-conscientizacao-sobre-abandono-de-animais"
-    },
-    {
-     "titulo": "SÃO PAULO PM e 2 filhos morrem em desabamento de sobrado de 3 andares",
-     "url": "https://sampi.net.br/jundiai/noticias/3026281/brasil-e-mundo/2026/12/pm-e-2-filhos-morrem-em-desabamento-de-sobrado-de-3-andares"
     },
     {
      "titulo": "AOS 27 ANOS Matheus Tempestade é encontrado morto em hotel à beira de estrada",
@@ -785,8 +785,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026046/geral/2026/12/paulista-lanca-uniformes-para-a-temporada-2027"
     },
     {
-     "titulo": "Pai fratura o fêmur e a filha, a tíbia, em acidente em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3025993/jundiai/2026/12/pai-fratura-o-femur-e-a-filha-a-tibia-em-acidente-em-jundiai"
+     "titulo": "Natal de Jundiaí tem título: 6º melhor panetone do Brasil",
+     "url": "https://sampi.net.br/jundiai/noticias/3026008/jundiai/2026/12/natal-de-jundiai-tem-titulo-6-melhor-panetone-do-brasil"
     }
    ]
   },
@@ -1277,7 +1277,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio Carga de 63,4 toneladas vinda da China foi interceptada nos portos do Rio e de Itaguaí.",
+     "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026 Com o resultado, o Brasil ultrapassou, com um ano de antecedência, as metas estipuladas pelo Plano Nacional de Turismo (PNT) para 2024 a 2027.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026"
+    },
+    {
+     "titulo": "MPF processa influenciador e redes sociais por ataques a Ana Elisa",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa"
+    },
+    {
+     "titulo": "Inmet emite alerta laranja para tempestades em quatro estados",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados"
+    },
+    {
+     "titulo": "Caminhos da Reportagem mostra educação bilíngue na fronteira",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/caminhos-da-reportagem-mostra-educacao-bilingue-na-fronteira"
+    },
+    {
+     "titulo": "Finep lança edital de R$ 50 milhões para cooperativas de reciclagem",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-lanca-edital-de-r-50-milhoes-para-cooperativas-de-reciclagem"
+    },
+    {
+     "titulo": "Receita Federal apreende R$ 6 milhões em mochilas falsificadas no Rio",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/receita-federal-apreende-r-6-milhoes-em-mochilas-falsificadas-no-rio"
     },
     {
@@ -1301,8 +1321,8 @@
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51"
     },
     {
-     "titulo": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo"
+     "titulo": "Transposição do Velho Chico protegeu cidades durante seca, diz estudo",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-protegeu-cidades-durante-seca-diz-estudo"
     },
     {
      "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
@@ -1311,26 +1331,6 @@
     {
      "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
-    },
-    {
-     "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox"
-    },
-    {
-     "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas"
-    },
-    {
-     "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"
-    },
-    {
-     "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro"
-    },
-    {
-     "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
     }
    ]
   },
@@ -2258,6 +2258,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-19T15:34:55",
+     "titulo": "Homem é preso por suspeita de importunação sexual contra adolescente em ponto de ônibus em Cabreúva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/homem-e-preso-por-suspeita-de-importunacao-sexual-contra-adolescente-em-ponto-de-onibus-em-cabreuva.ghtml"
+    },
+    {
+     "data": "2026-12-19T14:15:54",
+     "titulo": "Cinco pessoas ficam feridas após serem atropeladas durante briga em adega no interior de SP",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/cinco-pessoas-ficam-feridas-apos-serem-atropeladas-durante-briga-em-adega-no-interior-de-sp.ghtml"
+    },
+    {
      "data": "2026-12-19T13:11:29",
      "titulo": "Homem é baleado e preso após agredir esposa e tentar atropelar agentes da GCM em Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/homem-e-baleado-e-preso-apos-agredir-esposa-e-tentar-atropelar-agentes-da-gcm-em-sorocaba.ghtml"
@@ -2446,22 +2456,32 @@
      "data": "2026-12-18T05:04:35",
      "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-18T05:04:18",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-18T05:03:32",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-19T12:34:05",
+     "titulo": "Polícia Civil de SP liberta reféns e prende suspeitos de roubo a transportadora em Guarulhos",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-de-sp-liberta-refens-e-prende-suspeitos-de-roubo-a-transportadora-em-guarulhos/"
+    },
+    {
+     "data": "2026-12-19T12:33:26",
+     "titulo": "Polícia de SP prende casal suspeito de integrar grupo especializado em roubos de carga na Fernão Dias",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-prende-casal-suspeito-de-integrar-grupo-especializado-em-roubos-de-carga-na-fernao-dias/"
+    },
+    {
+     "data": "2026-12-19T12:23:00",
+     "titulo": "Pressão 12 por 8 já é hipertensão? Conheça as novas diretrizes",
+     "url": "https://www.agenciasp.sp.gov.br/saude/pressao-conheca-novas-diretrizes/"
+    },
+    {
+     "data": "2026-12-19T11:16:00",
+     "titulo": "Com investimento de R$ 294 milhões, nova ETE de Hortolândia vai solucionar problema histórico do município",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/com-investimento-de-r-294-milhoes-nova-ete-de-hortolandia-vai-solucionar-problema-historico-do-municipio/"
+    },
     {
      "data": "2026-12-19T10:41:57",
      "titulo": "Governo de SP já retirou quase 500 mil m³ de sedimentos do Rio Tietê na região do Jardim Pantanal",
@@ -2641,26 +2661,6 @@
      "data": "2026-12-18T09:01:06",
      "titulo": "Bombeiros encerram operação após 94 horas de combate a incêndio na região da 25 de Março",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/bombeiros-encerram-operacao-apos-94-horas-de-combate-a-incendio-na-regiao-da-25-de-marco/"
-    },
-    {
-     "data": "2026-12-18T08:48:00",
-     "titulo": "Produtores de citros têm até 15 de janeiro para entregar o relatório cancro/greening à Defesa Agropecuária de SP",
-     "url": "https://www.agenciasp.sp.gov.br/agro/produtores-citros-15-janeiro/"
-    },
-    {
-     "data": "2026-12-18T08:44:49",
-     "titulo": "Biblioteca Parque Villa-Lobos é eleita a 32ª melhor do planeta em ranking internacional",
-     "url": "https://www.agenciasp.sp.gov.br/cultura/biblioteca-parque-villa-lobos-e-eleita-a-32a-melhor-do-planeta-em-ranking-internacional/"
-    },
-    {
-     "data": "2026-12-18T08:37:40",
-     "titulo": "IPVA 2027: SP divulga tabela de valores dos veículos para cálculo do imposto",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/ipva-2027-sp-divulga-tabela-de-valores-dos-veiculos-para-calculo-do-imposto/"
-    },
-    {
-     "data": "2026-12-18T08:31:05",
-     "titulo": "Sorocaba conquista o tetracampeonato estadual dos Jogos Regionais do Idoso",
-     "url": "https://www.agenciasp.sp.gov.br/esportes/sorocaba-conquista-o-tetracampeonato-estadual-dos-jogos-regionais-do-idoso/"
     }
    ]
   },
