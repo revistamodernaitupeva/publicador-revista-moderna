@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-19T11:42:32.557795+00:00",
+ "gerado_em": "2026-12-19T12:29:40.523837+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-19T08:48:00",
+     "titulo": "Famílias atendidas pelos CRAS de Jundiaí têm manhã de experiências e diversão no Mundo das Crianças",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/familias-atendidas-pelos-cras-de-jundiai-tem-manha-de-experiencias-e-diversao-no-mundo-das-criancas/"
+    },
     {
      "data": "2026-12-19T07:28:00",
      "titulo": "Com serviços em andamento nos bairros, Jundiaí amplia modernização da iluminação pública com mais de 4,2 mil luminárias de LED",
@@ -199,11 +204,6 @@
      "data": "2026-12-14T09:00:00",
      "titulo": "Jundiaí, 370 anos: tradição que orgulha, trabalho que transforma",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-370-anos-tradicao-que-orgulha-trabalho-que-transforma/"
-    },
-    {
-     "data": "2026-12-14T08:26:00",
-     "titulo": "Jundiaí tem startups faturando mais de R$ 4,8 milhões no ano e Incubadora é porta de entrada para o setor",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/14/jundiai-tem-startups-faturando-mais-de-r-48-milhoes-no-ano-e-incubadora-e-porta-de-entrada-para-o-setor/"
     }
    ]
   },
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "EM JUNDIAÍ Feira feminina reúne música, arte e ação solidária neste domingo",
+     "url": "https://sampi.net.br/jundiai/noticias/3026448/cultura/2026/12/feira-feminina-reune-musica-arte-e-acao-solidaria-neste-domingo"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Romu prende dois suspeitos após roubo de carga no bairro Medeiros",
+     "url": "https://sampi.net.br/jundiai/noticias/3026439/policia/2026/12/romu-prende-dois-suspeitos-apos-roubo-de-carga-no-bairro-medeiros"
+    },
+    {
      "titulo": "POLÍTICA Lula associa emendas a 'assalto' e promete briga",
      "url": "https://sampi.net.br/jundiai/noticias/3026421/brasil-e-mundo/2026/12/lula-associa-emendas-a-assalto-e-promete-briga"
     },
@@ -665,20 +673,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026388/opinioes/2026/12/a-fisiologia-do-afeto"
     },
     {
-     "titulo": "ESPORTE Estádio Jayme Cintra se tornou oficialmente patrimônio histórico",
-     "url": "https://sampi.net.br/jundiai/noticias/3026374/esporte/2026/12/estadio-jayme-cintra-se-tornou-oficialmente-patrimonio-historico"
-    },
-    {
      "titulo": "COMANDO DO STF Fachin não entregará a Moraes presidência temporária no recesso",
      "url": "https://sampi.net.br/jundiai/noticias/3026362/brasil-e-mundo/2026/12/fachin-nao-entregara-a-moraes-presidencia-temporaria-no-recesso"
     },
     {
      "titulo": "DIPLOMAÇÃO Deputados da região recebem diplomas e destacam prioridades",
      "url": "https://sampi.net.br/jundiai/noticias/3026357/politica/2026/12/deputados-da-regiao-recebem-diplomas-e-destacam-prioridades-"
-    },
-    {
-     "titulo": "FLAGRANTE Romu e Romo prendem homem por tráfico na Vila Marlene",
-     "url": "https://sampi.net.br/jundiai/noticias/3026345/policia/2026/12/romu-e-romo-prendem-homem-por-trafico-na-vila-marlene"
     },
     {
      "titulo": "BALANÇO Jundiaí terá R$ 29 mi para recapeamento e novo terminal de ônibus",
@@ -729,7 +729,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026252/jundiai/2026/12/parada-natalina-de-jundiai-reune-mais-de-10-mil-pessoas-no-centro"
     },
     {
-     "titulo": "Cafetina mandante e outras duas mulheres são identificadas",
+     "titulo": "2 TRANS ESQUARTEJADA Cafetina mandante e outras duas mulheres são identificadas",
      "url": "https://sampi.net.br/jundiai/noticias/3026243/geral/2026/12/cafetina-mandante-e-outras-duas-mulheres-sao-identificadas"
     },
     {
@@ -769,7 +769,11 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026151/esporte/2026/12/camara-de-sao-paulo-aprova-volta-da-venda-de-cerveja-nos-estadios"
     },
     {
-     "titulo": "2 CHUVAS DER mobiliza máquinas e caminhões para liberar Estrada Velha",
+     "titulo": "PM prende suspeito de esfaquear idosos",
+     "url": "https://sampi.net.br/jundiai/noticias/3026129/geral/2026/12/pm-prende-suspeito-de-esfaquear-idosos-"
+    },
+    {
+     "titulo": "1 CHUVAS DER mobiliza máquinas e caminhões para liberar Estrada Velha",
      "url": "https://sampi.net.br/jundiai/noticias/3026091/jundiai/2026/12/der-mobiliza-maquinas-e-caminhoes-para-liberar-estrada-velha"
     },
     {
@@ -777,12 +781,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026046/geral/2026/12/paulista-lanca-uniformes-para-a-temporada-2027"
     },
     {
-     "titulo": "3 NO SUPERMERCADO Seguranças são ameaçados de morte por dupla de ladras",
-     "url": "https://sampi.net.br/jundiai/noticias/3025961/geral/2026/12/segurancas-sao-ameacados-de-morte-por-dupla-de-ladras"
-    },
-    {
-     "titulo": "1 FATALIDADE Engavetamento na Anhanguera causa uma morte e interdita faixas",
-     "url": "https://sampi.net.br/jundiai/noticias/3025958/jundiai/2026/12/engavetamento-na-anhanguera-causa-uma-morte-e-interdita-faixas"
+     "titulo": "Pai fratura o fêmur e a filha, a tíbia, em acidente em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3025993/jundiai/2026/12/pai-fratura-o-femur-e-a-filha-a-tibia-em-acidente-em-jundiai"
     },
     {
      "titulo": "LUTO Morre aos 28 anos Gorila Albino, destaque do fisiculturismo",
@@ -800,7 +800,68 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    },
+    {
+     "titulo": "Prefeitura realiza interdição preventiva na segunda entrada do bairro Nossa Senhora da Abadia",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-interdicao-preventiva-na-segunda-entrada-do-bairro-nossa-senhora-da-abadia"
+    },
+    {
+     "titulo": "Período de chuvas mantém Defesa Civil em alerta e intensifica serviços de zeladoria",
+     "url": "https://louveira.sp.gov.br/conteudo/periodo-de-chuvas-mantem-defesa-civil-em-alerta-e-intensifica-servicos-de-zeladoria"
+    },
+    {
+     "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
+     "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
+    },
+    {
+     "titulo": "Famílias do Residencial Tabarana assinam contratos dos apartamentos",
+     "url": "https://louveira.sp.gov.br/conteudo/familias-do-residencial-tabarana-assinam-contratos-dos-apartamentos"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1216,7 +1277,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais A nova versão da plataforma apresenta, pela primeira vez, indicadores sobre gênero, cor ou raça, presença de pessoas com deficiência (PCD) e participação em cargos de liderança.",
+     "titulo": "Especial da TV Brasil celebra Leny Andrade no programa Cena Music Performance combina emoção, alegria, saudade e histórias que mantêm viva a memória de uma das grandes vozes da música brasileira.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music"
+    },
+    {
+     "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude"
+    },
+    {
+     "titulo": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51"
+    },
+    {
+     "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais"
     },
     {
@@ -1258,18 +1331,6 @@
     {
      "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz"
-    },
-    {
-     "titulo": "Novas manchas de óleo devem chegar ao litoral da Paraíba",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba"
-    },
-    {
-     "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
-    },
-    {
-     "titulo": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos"
     }
    ]
   },
@@ -2402,6 +2463,16 @@
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
     {
+     "data": "2026-12-19T09:11:39",
+     "titulo": "Governador de SP visita abrigos e áreas atingidas pelas chuvas no Alto Tietê",
+     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-visita-abrigos-e-areas-atingidas-pelas-chuvas-no-alto-tiete/"
+    },
+    {
+     "data": "2026-12-19T08:54:00",
+     "titulo": "Casa Paulista entrega 97 mil moradias em quatro anos, o equivalente a 67 unidades por dia ou 3 por hora",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/casa-paulista-entrega-97-mil-moradias-em-quatro-anos-o-equivalente-a-67-unidades-por-dia-ou-3-por-hora/"
+    },
+    {
      "data": "2026-12-19T07:36:00",
      "titulo": "Vai viajar? Veja dicas para evitar acidentes e imprevistos durante a temporada de verão",
      "url": "https://www.agenciasp.sp.gov.br/turismo/veja-dicas-temporada-verao/"
@@ -2414,7 +2485,7 @@
     {
      "data": "2026-12-18T20:17:53",
      "titulo": "Governo de SP amplia ajuda humanitária com geladeiras e fogões para mais famílias afetadas pelas enchentes",
-     "url": "https://www.agenciasp.sp.gov.br/sem-categoria/governo-de-sp-amplia-ajuda-humanitaria-com-geladeiras-e-fogoes-para-mais-familias-afetadas-pelas-enchentes/"
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-amplia-ajuda-humanitaria-com-geladeiras-e-fogoes-para-mais-familias-afetadas-pelas-enchentes/"
     },
     {
      "data": "2026-12-18T19:01:48",
@@ -2590,16 +2661,6 @@
      "data": "2026-12-18T07:08:00",
      "titulo": "SP convoca população a atualizar caderneta de vacinação antes de viajar nas férias",
      "url": "https://www.agenciasp.sp.gov.br/saude/sp-atualizar-vacinacao/"
-    },
-    {
-     "data": "2026-12-17T19:19:40",
-     "titulo": "Fundo Social de SP e Defesa Civil reforçam ajuda humanitária a cinco municípios atingidos pelas chuvas",
-     "url": "https://www.agenciasp.sp.gov.br/social/fundo-social-de-sp-e-defesa-civil-reforcam-ajuda-humanitaria-a-cinco-municipios-atingidos-pelas-chuvas/"
-    },
-    {
-     "data": "2026-12-17T19:00:51",
-     "titulo": "Previsão do tempo para sexta-feira (18), em SP: tempo instável",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sexta-feira-18-em-sp-tempo-instavel/"
     }
    ]
   },
