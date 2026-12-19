@@ -1,0 +1,16 @@
+Rodada itupeva2 19/12/2026 06:04 (rotina diaria @revistamodernaitupeva, fila direta, plataformas do config: instagram, facebook, site)
+
+Robo (listas itupeva, gerado 09:05 UTC): J ok, TI ok (so 17/12), T ok, JJ ok (sem data, muito politica/policial), G ok, TE ok (nada recente, ultimo 20/11), TLV/TVP/TCL/TJA ok, G1 ok (so previsao do tempo), SP ok, PC ok; P e CB 403; LV vazio; PT vazio.
+Materias (robo): Team Don fisiculturismo Cabreuva (PC), primeira engenheira agricola (T), concurso Receita Federal (T), robotica EMEB Florida Mestag (J), Varzea Inclui (T), Noite do Esporte (J).
+WebSearch/WebFetch: itupeva.sp.gov.br/noticias (ok, 10 materias de 16-18/12), jr.jor.br Itupeva (ok, nada novo util), tribunadeitupeva.com.br (sem datas recentes).
+
+Fila:
+07:30 Acolhimento Provisorio Noturno para pessoas em situacao de rua (Pref. Itupeva, 18/12) - Itupeva. Foto: dormitorio, sem pessoas identificaveis (Pref. Itupeva).
+13:00 Ila Maria Correa, primeira engenheira agricola do Brasil, carreira no IAC Jundiai (Tribuna, 18/12) - gente e conquistas. Foto: arquivo pessoal publicada pela Tribuna.
+19:30 Fundo Social de Itupeva: balanco 2026 (2.127 alunos em cursos, 84 t de alimentos) (Pref. Itupeva, 17/12) - Itupeva. Foto: Pref. Itupeva (pessoas de costas).
+22:30 Concurso Receita Federal 146 vagas, inscricoes a partir de 21/12 (Tribuna, 18/12) - Brasil (vagas). Foto: arquivo da Tribuna (placa da Receita), licenca nao verificada.
+
+Descartes: Family Cirkus, vinhos Circuito das Frutas, panetone Varzea, vacinacao Jundiai (na fila da @arevistamoderna hoje); mutiroes saude e chuva 72h (ja publicados 17/12); Team Don (foto creditada a perfil de rede social); robotica EMEB (foto identifica criancas); Noite do Esporte (descartado pela outra rotina; foto com autoridade); Varzea Inclui (bom, reserva); Biblioteca, merenda, saude bucal, USF gestantes (institucionais, reserva); Tonico proteses (paciente identificado); luto, policial, acidentes (proibidos); Lula/emendas, STF (politica).
+Fotos baixadas e apagadas: it2-acolhimento-a/b/c, it2-fundo-social, it2-engenheira-agricola, it2-receita-federal.
+Simulacao: 4 posts aceitos (instagram, facebook e site) no horario.
+Obs.: nenhum post da @arevistamoderna nem do @revistamodernaitupeva foi criado em 18/12 (so Alto Uruguai publicou).
