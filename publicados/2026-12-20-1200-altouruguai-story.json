@@ -10,8 +10,15 @@
   "horario": "2026-12-20T12:00:00-03:00",
   "origem": "2026-12-20-1000-altouruguai-fw-sergio-mazzonetto-16-natais-como-papai-noel.json",
   "titulo": "Professor Sergio Mazzonetto dedicou 16 natais a levar a magia do Papai Noel às crianças de Frederico Westphalen",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T11:00:52.899335-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "17954431563359846",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4056380440201513700"
+    }
+  },
+  "movido_em": "2026-12-20T14:51:03.769147+00:00"
 }
