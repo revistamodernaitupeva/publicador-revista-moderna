@@ -10,7 +10,14 @@
   "horario": "2026-12-20T10:00:00-03:00",
   "origem": "2026-12-20-0700-team-don-top-coach-cabreuva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T09:00:54.053007-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18176318443504250",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4056320165536409591"
+    }
+  },
+  "movido_em": "2026-12-20T12:51:19.554287+00:00"
 }
