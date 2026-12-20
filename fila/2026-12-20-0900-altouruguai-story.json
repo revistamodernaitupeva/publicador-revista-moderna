@@ -1,0 +1,17 @@
+{
+  "tipo": "story",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-20-0900-altouruguai-story.jpg"
+  ],
+  "legenda": "",
+  "horario": "2026-12-20T09:00:00-03:00",
+  "origem": "2026-12-20-0700-altouruguai-banco-central-limite-7-mil-recebidos-noite-fim-de-semana.json",
+  "titulo": "Banco Central limita a R$ 7 mil a movimentação de dinheiro recebido à noite e nos fins de semana a partir de março",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-20T08:00:57.054815-03:00",
+  "criado_por": "stories_auto",
+  "conta": "altouruguai"
+}
