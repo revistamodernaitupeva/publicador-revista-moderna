@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T13:42:36.143945+00:00",
+ "gerado_em": "2026-12-20T15:42:39.636480+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -211,6 +211,11 @@
    "fonte": "Tribuna de Jundiaí – Itupeva",
    "itens": [
     {
+     "data": "2026-12-20T12:08:34",
+     "titulo": "Merenda escolar em Itupeva deve superar 4 milhões de refeições em 2026",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/merenda-escolar-itupeva-4-milhoes-refeicoes-2026/"
+    },
+    {
      "data": "2026-12-19T15:58:25",
      "titulo": "Itupeva oferece acolhimento noturno a pessoas em situação de rua durante período de chuvas",
      "url": "https://tribunadejundiai.com.br/cidades/itupeva/acolhimento-noturno-itupeva/"
@@ -404,17 +409,82 @@
      "data": "2026-10-16T14:22:57",
      "titulo": "Quer trabalhar na Raia e Drogasil? RD Saúde oferece 45 vagas em Itupeva com salário de R$ 2.265",
      "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-itupeva-rd-saude-copiar/"
-    },
-    {
-     "data": "2026-10-16T11:24:27",
-     "titulo": "Apiário de Itupeva com mais de 40 anos conquista Selo Agro SP Artesanal",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/apiario-de-itupeva-com-mais-de-40-anos-conquista-selo-agro-sp-artesanal/"
     }
    ]
   },
   "T": {
    "fonte": "Tribuna de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-20T12:15:37",
+     "titulo": "Palmeiras pode não atuar em casa por shows em 7 jogos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-pode-nao-atuar-em-casa-por-shows-em-7-jogos/"
+    },
+    {
+     "data": "2026-12-20T12:08:34",
+     "titulo": "Merenda escolar em Itupeva deve superar 4 milhões de refeições em 2026",
+     "url": "https://tribunadejundiai.com.br/cidades/itupeva/merenda-escolar-itupeva-4-milhoes-refeicoes-2026/"
+    },
+    {
+     "data": "2026-12-20T11:44:45",
+     "titulo": "Pai ajuda a prender suspeito de importunação sexual contra filha de 17 anos em Cabreúva",
+     "url": "https://tribunadejundiai.com.br/policia/pai-suspeito-importunacao-sexual-cabreuva/"
+    },
+    {
+     "data": "2026-12-20T11:33:54",
+     "titulo": "Corinthians: Negociação por Gui Negão esfria",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-negociacao-por-gui-negao-esfria/"
+    },
+    {
+     "data": "2026-12-20T11:27:10",
+     "titulo": "Saúde em Jundiaí: veja o que avançou em 2026 e quais são os planos para 2027",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/saude-em-jundiai-balanco-2026-planos-2027/"
+    },
+    {
+     "data": "2026-12-20T11:04:44",
+     "titulo": "Ambulatório de Especialidades da FMJ encerra o ano com mais de 37 mil atendimentos",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ambulatorio-fmj-atendimentos-jundiai-2026/"
+    },
+    {
+     "data": "2026-12-20T10:51:42",
+     "titulo": "Corinthians sonda Gregore para 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-sonda-gregore-para-2027/"
+    },
+    {
+     "data": "2026-12-20T10:48:55",
+     "titulo": "Jovem morre e dois homens ficam feridos após capotamento na Rodovia Dom Gabriel, em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/capotamento-rodovia-dom-gabriel-jovem-morta-jundiai/"
+    },
+    {
+     "data": "2026-12-20T10:15:28",
+     "titulo": "Brasileirão 2027: Veja a tabela de clássicos paulistas",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/brasileirao-2027-veja-a-tabela-de-classicos-paulistas/"
+    },
+    {
+     "data": "2026-12-20T10:13:00",
+     "titulo": "Festas de fim de ano e o álcool: médicos alertam para os riscos do excesso e os desafios de quem busca a sobriedade",
+     "url": "https://tribunadejundiai.com.br/saude/festas-de-fim-de-ano-riscos-alcool-prevencao-saude/"
+    },
+    {
+     "data": "2026-12-20T09:54:30",
+     "titulo": "Guia da Festa da Uva 2027: o que você precisa saber antes de ir",
+     "url": "https://tribunadejundiai.com.br/festa-da-uva-2027/guia-completo-festa-da-uva-2027/"
+    },
+    {
+     "data": "2026-12-20T09:47:42",
+     "titulo": "Como chegar à Festa da Uva 2027: ônibus, trem, carro e estacionamento",
+     "url": "https://tribunadejundiai.com.br/festa-da-uva-2027/como-chegar-festa-da-uva-2027-onibus-estacionamento/"
+    },
+    {
+     "data": "2026-12-20T09:35:14",
+     "titulo": "Jundiaí tem alerta de tempestade neste domingo (20); veja a previsão do tempo",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-do-tempo-jundiai-20-de-dezembro/"
+    },
+    {
+     "data": "2026-12-20T09:21:36",
+     "titulo": "Festa da Uva 2027: veja a programação, os horários e as atrações fixas",
+     "url": "https://tribunadejundiai.com.br/festa-da-uva-2027/programacao-completa-festa-da-uva-2027/"
+    },
     {
      "data": "2026-12-20T08:36:32",
      "titulo": "São Paulo mira volante do Vitória para 2027",
@@ -544,76 +614,6 @@
      "data": "2026-12-19T13:44:38",
      "titulo": "Corinthians tenta ampliar empréstimo de Kaio César",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-tenta-ampliar-emprestimo-de-kaio-cesar/"
-    },
-    {
-     "data": "2026-12-19T13:36:19",
-     "titulo": "Jundiaí terá mais de 4,2 mil luminárias de LED; veja os bairros contemplados",
-     "url": "https://tribunadejundiai.com.br/noticias/luminarias-led-jundiai-bairros/"
-    },
-    {
-     "data": "2026-12-19T13:09:07",
-     "titulo": "Roubos de veículos em Jundiaí caem de 80 para 10 por mês, aponta balanço de 2026",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/roubos-de-veiculos-em-jundiai-balanco-2026/"
-    },
-    {
-     "data": "2026-12-19T13:03:19",
-     "titulo": "Palmeiras e Santos ganham concorrentes internacionais por Danilo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-e-santos-ganham-concorrentes-internacionais-por-danilo/"
-    },
-    {
-     "data": "2026-12-19T12:33:02",
-     "titulo": "Atacante do Corinthians avança em negociação com time da Série B",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/atacante-do-corinthians-avanca-em-negociacao-com-time-da-serie-b/"
-    },
-    {
-     "data": "2026-12-19T11:59:58",
-     "titulo": "Feira feminina em Jundiaí reúne seis DJs, arte e ação solidária neste domingo (20)",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/feira-feminina-jundiai-musica-arte-solidariedade/"
-    },
-    {
-     "data": "2026-12-19T11:57:16",
-     "titulo": "Palmeiras avança para liberar promessa envolvida em polêmica",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-avanca-para-liberar-promessa-envolvida-em-polemica/"
-    },
-    {
-     "data": "2026-12-19T11:08:21",
-     "titulo": "Cinco pessoas são atropeladas após confusão em adega em Várzea Paulista",
-     "url": "https://tribunadejundiai.com.br/policia/atropelamento-deixa-cinco-feridos-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-19T10:33:35",
-     "titulo": "Corinthians e Alan Patrick se animam com possibilidade, mas negociação tem travas",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-e-alan-patrick-se-animam-com-possibilidade-mas-negociacao-tem-travas/"
-    },
-    {
-     "data": "2026-12-19T10:12:21",
-     "titulo": "Com 40 anos de história, coral de Jundiaí abre inscrições para novos cantores; saiba como participar",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/coral-de-jundiai-abre-vagas-para-novos-integrantes/"
-    },
-    {
-     "data": "2026-12-19T09:52:32",
-     "titulo": "Natal Iluminado de Várzea Paulista tem último fim de semana com atrações gratuitas",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/natal-iluminado-varzea-paulista-ultimo-fim-de-semana/"
-    },
-    {
-     "data": "2026-12-19T09:52:17",
-     "titulo": "Corinthians vai lucrar apenas R$ 30 milhões em negociação de André",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-vai-lucrar-apenas-r-30-milhoes-em-negociacao-de-andre/"
-    },
-    {
-     "data": "2026-12-19T09:17:30",
-     "titulo": "Corinthians intensifica negociação para acordo amigável com Yuri",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-intensifica-negociacao-para-acordo-amigavel-com-yuri/"
-    },
-    {
-     "data": "2026-12-19T08:36:50",
-     "titulo": "Entenda o que é a furosemida, substância que causou punição de dois anos a Jefté, do Palmeiras",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/entenda-o-que-e-a-furosemida-substancia-que-causou-punicao-de-dois-anos-a-jefte-do-palmeiras/"
-    },
-    {
-     "data": "2026-12-19T08:32:00",
-     "titulo": "Histórias de superação em Jundiaí mostram que é possível vencer o alcoolismo e reconstruir a vida",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/historias-de-superacao-em-jundiai-mostram-que-e-possivel-vencer-o-alcoolismo-e-reconstruir-a-vida/"
     }
    ]
   },
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "TEMPO Sob El Niño, verão terá chuva e temperatura acima da média em SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3026578/brasil-e-mundo/2026/12/sob-el-nino-verao-tera-chuva-e-temperatura-acima-da-media-em-sp"
+    },
+    {
+     "titulo": "DE NATAL Lula deve repetir regras de indulto com restrição a Bolsonaro",
+     "url": "https://sampi.net.br/jundiai/noticias/3026577/brasil-e-mundo/2026/12/lula-deve-repetir-regras-de-indulto-com-restricao-a-bolsonaro"
+    },
+    {
      "titulo": "CULINÁRIA Doce de manga verde",
      "url": "https://sampi.net.br/jundiai/noticias/3026557/receitas-da-sonia/2026/12/doce-de-manga-verde"
     },
@@ -637,7 +645,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026549/jundiai/2026/12/capotamento-deixa-mulher-morta-e-duas-pessoas-feridas-na-rodovia"
     },
     {
-     "titulo": "3 DOM GABRIEL Capotamento deixa mulher morta e duas pessoas feridas em Rodovia",
+     "titulo": "2 DOM GABRIEL Capotamento deixa mulher morta e duas pessoas feridas em Rodovia",
      "url": "https://sampi.net.br/jundiai/noticias/3026549/jundiai/2026/12/capotamento-deixa-mulher-morta-e-duas-pessoas-feridas-em-rodovia"
     },
     {
@@ -681,7 +689,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026493/geral/2026/12/gabriel-medina-conquista-o-tetracampeonato-mundial"
     },
     {
-     "titulo": "2 MUITA ÁGUA Temporal provoca estragos em bairros de Jundiaí",
+     "titulo": "3 MUITA ÁGUA Temporal provoca estragos em bairros de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3026491/jundiai/2026/12/temporal-provoca-estragos-em-bairros-de-jundiai"
     },
     {
@@ -705,16 +713,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026408/brasil-e-mundo/2026/12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf"
     },
     {
-     "titulo": "POLÍCIA PC é preso em delegacia sob acusação de vazar dados à milícia",
-     "url": "https://sampi.net.br/jundiai/noticias/3026405/brasil-e-mundo/2026/12/pc-e-preso-em-delegacia-sob-acusacao-de-vazar-dados-a-milicia"
-    },
-    {
      "titulo": "BRASILEIRÃO Clubes que entrarem em recuperação judicial vão perder pontos",
      "url": "https://sampi.net.br/jundiai/noticias/3026404/esporte/2026/12/clubes-que-entrarem-em-recuperacao-judicial-vao-perder-pontos"
-    },
-    {
-     "titulo": "POLÍTICA De saída para o PT, Boulos diz que não atacará PSOL",
-     "url": "https://sampi.net.br/jundiai/noticias/3026402/brasil-e-mundo/2026/12/de-saida-para-o-pt-boulos-diz-que-nao-atacara-psol"
     },
     {
      "titulo": "Ariadne Gattolini Desejo a todos um Natal budista",
@@ -773,20 +773,20 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026278/regiao/2026/12/regiao-de-jundiai-tem-desafio-na-prevencao-de-enchentes"
     },
     {
-     "titulo": "AOS 27 ANOS Matheus Tempestade é encontrado morto em hotel à beira de estrada",
-     "url": "https://sampi.net.br/jundiai/noticias/3026270/celebridades/2026/12/matheus-tempestade-e-encontrado-morto-em-hotel-a-beira-de-estrada"
-    },
-    {
-     "titulo": "Cafetina mandante e outras duas mulheres são identificadas",
-     "url": "https://sampi.net.br/jundiai/noticias/3026243/geral/2026/12/cafetina-mandante-e-outras-duas-mulheres-sao-identificadas"
-    },
-    {
      "titulo": "SURFE Brasil terá duas etapas do Mundial de surfe em 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3026169/esporte/2026/12/brasil-tera-duas-etapas-do-mundial-de-surfe-em-2027"
     },
     {
      "titulo": "FUTEBOLSantos estreia na fase preliminar da Libertadores contra chilenos",
      "url": "https://sampi.net.br/jundiai/noticias/3026168/esporte/2026/12/santos-estreia-na-fase-preliminar-da-libertadores-contra-chilenos"
+    },
+    {
+     "titulo": "COPA DO REIVini Jr. marca, Endrick dá assistência, e Real Madrid avança",
+     "url": "https://sampi.net.br/jundiai/noticias/3026167/esporte/2026/12/vini-jr-marca-endrick-da-assistencia-e-real-madrid-avanca"
+    },
+    {
+     "titulo": "FUTEBOLConmebol define datas de Palmeiras x Boca Juniors pela Recopa",
+     "url": "https://sampi.net.br/jundiai/noticias/3026166/esporte/2026/12/conmebol-define-datas-de-palmeiras-x-boca-juniors-pela-recopa"
     }
    ]
   },
@@ -800,7 +800,68 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    },
+    {
+     "titulo": "Prefeitura realiza interdição preventiva na segunda entrada do bairro Nossa Senhora da Abadia",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-interdicao-preventiva-na-segunda-entrada-do-bairro-nossa-senhora-da-abadia"
+    },
+    {
+     "titulo": "Período de chuvas mantém Defesa Civil em alerta e intensifica serviços de zeladoria",
+     "url": "https://louveira.sp.gov.br/conteudo/periodo-de-chuvas-mantem-defesa-civil-em-alerta-e-intensifica-servicos-de-zeladoria"
+    },
+    {
+     "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
+     "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
+    },
+    {
+     "titulo": "Famílias do Residencial Tabarana assinam contratos dos apartamentos",
+     "url": "https://louveira.sp.gov.br/conteudo/familias-do-residencial-tabarana-assinam-contratos-dos-apartamentos"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1216,7 +1277,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina Encenação leva ao palco as tradições populares, como maracatus, frevos, ciranda, reisado, caboclinhos e outras manifestações habituais da ópera popular, além de novos recortes dedicados ao forró.",
+     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas Corpo de Bombeiros atendeu 206 ocorrências no estado em 24h. Capital fluminense opera em estágio 2 de vigilância, em uma escala que vai até 5.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas"
+    },
+    {
+     "titulo": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv"
+    },
+    {
+     "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais"
+    },
+    {
+     "titulo": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores"
+    },
+    {
+     "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil"
+    },
+    {
+     "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina"
     },
     {
@@ -1250,26 +1331,6 @@
     {
      "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos"
-    },
-    {
-     "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai"
-    },
-    {
-     "titulo": "Estados Unidos preparam deportação de 4.400 somalis refugiados",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/estados-unidos-preparam-deportacao-de-4400-somalis-refugiados"
-    },
-    {
-     "titulo": "Polícia prende centenas em sábado de manifestações na França",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/policia-prende-centenas-em-sabado-de-manifestacoes-na-franca"
-    },
-    {
-     "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao"
-    },
-    {
-     "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos"
     }
    ]
   },
@@ -2197,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-20T15:01:21",
+     "titulo": "Motorista perde o controle de carro e capota na SP-300 em Jundiaí; uma pessoa morreu",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/motorista-perde-o-controle-de-carro-e-capota-na-sp-300-em-jundiai.ghtml"
+    },
+    {
      "data": "2026-12-20T13:31:53",
      "titulo": "Morre aos 80 anos Lázaro José Piunti, prefeito de Itu por quatro mandatos",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/morre-lazaro-jose-piunti-prefeito-de-itu-por-quatro-mandatos.ghtml"
@@ -2390,17 +2456,32 @@
      "data": "2026-12-19T05:04:58",
      "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml"
-    },
-    {
-     "data": "2026-12-19T05:03:56",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-20T12:37:55",
+     "titulo": "Uso de anabolizante pode ter dobrado na última década, aponta estudo",
+     "url": "https://www.agenciasp.sp.gov.br/saude/uso-de-anabolizante-dobrado/"
+    },
+    {
+     "data": "2026-12-20T12:11:00",
+     "titulo": "Centro apoiado pela Fapesp vai usar IA na busca por novos medicamentos",
+     "url": "https://www.agenciasp.sp.gov.br/ciencia-e-tecnologia/centro-apoiado-pela-fapesp-vai-usar-ia-na-busca-por-novos-medicamentos/"
+    },
+    {
+     "data": "2026-12-20T12:00:45",
+     "titulo": "R$ 230 milhões, moradias e ajuda humanitária: veja o apoio do Governo de SP às cidades do Alto Tietê atingidas pelas chuvas",
+     "url": "https://www.agenciasp.sp.gov.br/social/r-230-milhoes-moradias-e-ajuda-humanitaria-veja-o-apoio-do-governo-de-sp-as-cidades-atingidas-pelas-chuvas/"
+    },
+    {
+     "data": "2026-12-20T11:08:00",
+     "titulo": "Polícias de SP prendem e apreendem 568 infratores e tiram mais de meia tonelada de drogas das ruas por dia desde 2023",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policias-de-sp-prendem-e-apreendem-568-infratores-e-tiram-mais-de-meia-tonelada-de-drogas-das-ruas-por-dia-desde-2023/"
+    },
     {
      "data": "2026-12-20T10:36:37",
      "titulo": "Idosos representam 40% dos atendimentos por dengue no Hospital do Servidor Público Estadual",
@@ -2580,26 +2661,6 @@
      "data": "2026-12-18T14:47:00",
      "titulo": "Ônibus SP Por Todas leva serviços de proteção e orientação sobre direitos das mulheres a Socorro",
      "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/onibus-sp-por-todas-leva-servicos-de-protecao-e-orientacao-sobre-direitos-das-mulheres-a-socorro/"
-    },
-    {
-     "data": "2026-12-18T14:43:00",
-     "titulo": "Governo de SP vai renovar incentivos fiscais de ICMS para o agro paulista em 2027",
-     "url": "https://www.agenciasp.sp.gov.br/agro/governo-de-sp-vai-renovar-incentivos-fiscais-de-icms-para-o-agro-paulista-em-2027/"
-    },
-    {
-     "data": "2026-12-18T13:53:48",
-     "titulo": "Governo de SP vacina pela primeira vez mico-leão-caiçara contra febre amarela no estado",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sp-vacina-primeira-vez-mico/"
-    },
-    {
-     "data": "2026-12-18T12:38:40",
-     "titulo": "Governo de SP fornece 3 mil refeições para famílias atingidas por alagamentos em Itaquaquecetuba",
-     "url": "https://www.agenciasp.sp.gov.br/social/sp-3-mil-refeicoes-itaquaquecetuba/"
-    },
-    {
-     "data": "2026-12-18T12:37:00",
-     "titulo": "Cursos online e gratuitos do Qualifica SP têm formação em estética, beleza e gestão de negócios; confira",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/curso-qualifica-estetica/"
     }
    ]
   },
@@ -2680,7 +2741,204 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
-     "erro": "<urlopen error [Errno 101] Network is unreachable>"
+     "data": "2026-12-20T10:23:21",
+     "titulo": "Tragédia na Dom Gabriel: jovem morre e motorista fica gravemente ferido em capotamento em Jundiaí",
+     "url": "https://poptvweb.com.br/tragedia-na-dom-gabriel-jovem-morre-e-motorista-fica-gravemente-ferido-em-capotamento-em-jundiai/"
+    },
+    {
+     "data": "2026-12-20T08:28:01",
+     "titulo": "Capotamento deixa uma pessoa morta na Rodovia Dom Gabriel, em Jundiaí",
+     "url": "https://poptvweb.com.br/capotamento-deixa-uma-pessoa-morta-na-rodovia-dom-gabriel-em-jundiai/"
+    },
+    {
+     "data": "2026-12-19T19:25:15",
+     "titulo": "Segurança que deixou a cadeia recentemente é preso após ameaçar clientes de bar com arma de fogo em Itupeva",
+     "url": "https://poptvweb.com.br/seguranca-que-deixou-a-cadeia-recentemente-e-preso-apos-ameacar-clientes-de-bar-com-arma-de-fogo-em-itupeva/"
+    },
+    {
+     "data": "2026-12-19T19:01:43",
+     "titulo": "Criminosos roubam R$ 19,8 mil de vítima na porta de casa; um é preso pela PM na Vila Nambi",
+     "url": "https://poptvweb.com.br/criminosos-roubam-r-198-mil-de-vitima-na-porta-de-casa-um-e-preso-pela-pm-na-vila-nambi/"
+    },
+    {
+     "data": "2026-12-19T12:53:00",
+     "titulo": "Falta de pagamento da Prefeitura paralisa coleta de lixo em Campo Limpo Paulista",
+     "url": "https://poptvweb.com.br/falta-de-pagamento-da-prefeitura-paralisa-coleta-de-lixo-em-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-19T10:34:14",
+     "titulo": "Motorista embriagado causa acidente na Rodovia dos Bandeirantes, foge na contramão e acaba preso",
+     "url": "https://poptvweb.com.br/motorista-embriagado-causa-acidente-na-rodovia-dos-bandeirantes-foge-na-contramao-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-19T10:22:36",
+     "titulo": "Pai não se conforma com assédio contra filha e consegue localizar e ajudar a prender suspeito",
+     "url": "https://poptvweb.com.br/pai-nao-se-conforma-com-assedio-contra-filha-e-consegue-localizar-e-ajudar-a-prender-suspeito/"
+    },
+    {
+     "data": "2026-12-18T23:24:45",
+     "titulo": "Após confusão em adega, motorista retorna de carro e atropela cinco pessoas em Várzea Paulista",
+     "url": "https://poptvweb.com.br/apos-confusao-em-adega-motorista-retorna-de-carro-e-atropela-cinco-pessoas-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-18T21:51:27",
+     "titulo": "Criminosos rendem motorista e levam carga de eletrônicos avaliada em mais de R$ 130 mil em Jundiaí",
+     "url": "https://poptvweb.com.br/criminosos-rendem-motorista-e-levam-carga-de-eletronicos-avaliada-em-mais-de-r-130-mil-em-jundiai/"
+    },
+    {
+     "data": "2026-12-18T17:36:21",
+     "titulo": "Intoxicação alimentar e desidratação exigem atenção durante as festas de fim de ano",
+     "url": "https://poptvweb.com.br/intoxicacao-alimentar-e-desidratacao-exigem-atencao-durante-as-festas-de-fim-de-ano/"
+    },
+    {
+     "data": "2026-12-18T07:52:35",
+     "titulo": "Homem é preso após agredir companheira com lata de cerveja e soco no rosto em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-agredir-companheira-com-lata-de-cerveja-e-soco-no-rosto-em-jundiai/"
+    },
+    {
+     "data": "2026-12-18T07:12:28",
+     "titulo": "Motorista embriagado é preso após ser flagrado dirigindo na contramão da Rodovia dos Bandeirantes",
+     "url": "https://poptvweb.com.br/motorista-embriagado-e-preso-apos-ser-flagrado-dirigindo-na-contramao-da-rodovia-dos-bandeirantes/"
+    },
+    {
+     "data": "2026-12-17T20:19:46",
+     "titulo": "Chuvas preocupam: Ministério Público recomenda ações emergenciais para proteger moradores de Jundiaí",
+     "url": "https://poptvweb.com.br/chuvas-preocupam-ministerio-publico-recomenda-acoes-emergenciais-para-proteger-moradores-de-jundiai/"
+    },
+    {
+     "data": "2026-12-17T19:58:45",
+     "titulo": "Seis pessoas vão parar na cadeia em um único dia em ações do 49º BPM/I",
+     "url": "https://poptvweb.com.br/seis-pessoas-vao-parar-na-cadeia-em-um-unico-dia-em-acoes-do-49o-bpm-i/"
+    },
+    {
+     "data": "2026-12-17T19:47:49",
+     "titulo": "Homem sente ciúmes de conversa da namorada com amiga, parte para agressão e acaba preso",
+     "url": "https://poptvweb.com.br/homem-sente-ciumes-de-conversa-da-namorada-com-amiga-parte-para-agressao-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-17T19:14:47",
+     "titulo": "Polícia Militar prende homem após importunação sexual contra passageira no transporte público de Jundiaí",
+     "url": "https://poptvweb.com.br/policia-militar-prende-homem-apos-importunacao-sexual-contra-passageira-no-transporte-publico-de-jundiai/"
+    },
+    {
+     "data": "2026-12-17T18:54:43",
+     "titulo": "Quadrilha armada rouba carga de medicamentos avaliada em mais de R$ 1,6 milhão em Jundiaí",
+     "url": "https://poptvweb.com.br/quadrilha-armada-rouba-carga-de-medicamentos-avaliada-em-mais-de-r-16-milhao-em-jundiai/"
+    },
+    {
+     "data": "2026-12-17T10:46:52",
+     "titulo": "Casal briga após mulher encontrar vídeos pornôs no celular do marido; ele acaba preso por agressão",
+     "url": "https://poptvweb.com.br/casal-briga-apos-mulher-encontrar-videos-pornos-no-celular-do-marido-ele-acaba-preso-por-agressao/"
+    },
+    {
+     "data": "2026-12-17T09:21:55",
+     "titulo": "Motorista morre após trocar tiros com a Polícia Militar Rodoviária na Anhanguera",
+     "url": "https://poptvweb.com.br/motorista-morre-apos-trocar-tiros-com-a-policia-militar-rodoviaria-na-anhanguera/"
+    },
+    {
+     "data": "2026-12-17T09:07:22",
+     "titulo": "Motorista relata momentos de desespero após ter carro soterrado por deslizamento na Estrada Velha, em Jundiaí",
+     "url": "https://poptvweb.com.br/motorista-relata-momentos-de-desespero-apos-ter-carro-soterrado-por-deslizamento-na-estrada-velha-em-jundiai/"
+    },
+    {
+     "data": "2026-12-17T08:26:06",
+     "titulo": "Uma pessoa morre e outras cinco ficam feridas após grave acidente na Rodovia Anhanguera",
+     "url": "https://poptvweb.com.br/uma-pessoa-morre-e-outras-cinco-ficam-feridas-apos-grave-acidente-na-rodovia-anhanguera/"
+    },
+    {
+     "data": "2026-12-17T07:14:10",
+     "titulo": "Homem morre após explosão de fogo em tacho durante almoço de família; outras 8 pessoas ficam feridas",
+     "url": "https://poptvweb.com.br/homem-morre-apos-explosao-de-fogo-em-tacho-durante-almoco-de-familia-outras-8-pessoas-ficam-feridas/"
+    },
+    {
+     "data": "2026-12-16T14:40:32",
+     "titulo": "Idosa de 67 anos morre após passar mal e cair na rua em Várzea Paulista",
+     "url": "https://poptvweb.com.br/idosa-de-67-anos-morre-apos-passar-mal-e-cair-na-rua-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-15T19:37:59",
+     "titulo": "Idoso é esfaqueado dentro de pensão e fica em estado grave; uma idosa também é atingida",
+     "url": "https://poptvweb.com.br/idoso-e-esfaqueado-dentro-de-pensao-e-fica-em-estado-grave-uma-idosa-tambem-e-atingida/"
+    },
+    {
+     "data": "2026-12-15T15:44:09",
+     "titulo": "Itupeva registra chuva extrema: em 15 minutos volume de chuva superou a média de um mês",
+     "url": "https://poptvweb.com.br/itupeva-registra-chuva-extrema-em-15-minutos-volume-de-chuva-superou-a-media-de-um-mes/"
+    },
+    {
+     "data": "2026-12-15T14:32:03",
+     "titulo": "DIG de Jundiaí vai a Franco da Rocha e apreende adolescente suspeito de praticar roubos de motocicletas",
+     "url": "https://poptvweb.com.br/dig-de-jundiai-vai-a-franco-da-rocha-e-apreende-adolescente-suspeito-de-praticar-roubos-de-motocicletas/"
+    },
+    {
+     "data": "2026-12-14T21:46:39",
+     "titulo": "Menino entra na frente do pai para proteger a mãe, mas também acaba agredido",
+     "url": "https://poptvweb.com.br/menino-entra-na-frente-do-pai-para-proteger-a-mae-mas-tambem-acaba-agredido/"
+    },
+    {
+     "data": "2026-12-14T19:57:08",
+     "titulo": "Após marido passar dois dias fora em despedida de solteiro, mulher registra falso B.O. e é conduzida à delegacia em Jundiaí",
+     "url": "https://poptvweb.com.br/apos-marido-passar-dois-dias-fora-em-despedida-de-solteiro-mulher-registra-falso-b-o-e-e-conduzida-a-delegacia-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T11:02:54",
+     "titulo": "Tenente-coronel Marcelo Estevão de Oliveira deixa o comando do 4º BPRv após mais de 30 anos na Polícia Militar",
+     "url": "https://poptvweb.com.br/tenente-coronel-marcelo-estevao-de-oliveira-deixa-o-comando-do-4o-bprv-apos-mais-de-30-anos-na-policia-militar/"
+    },
+    {
+     "data": "2026-12-14T10:50:24",
+     "titulo": "Coronel PM Turolla assume o comando do CPI-2 e Coronel Takahashi segue para nova missão na Polícia Militar",
+     "url": "https://poptvweb.com.br/coronel-pm-turolla-assume-o-comando-do-cpi-2-e-coronel-takahashi-segue-para-nova-missao-na-policia-militar/"
+    },
+    {
+     "data": "2026-12-14T08:08:52",
+     "titulo": "Mulher é presa após abandonar quatro cães em ponto de ônibus em Jundiaí",
+     "url": "https://poptvweb.com.br/mulher-e-presa-apos-abandonar-quatro-caes-em-ponto-de-onibus-em-jundiai/"
+    },
+    {
+     "data": "2026-12-14T08:01:06",
+     "titulo": "Dupla em moto atira várias vezes contra homem de 28 anos na Vila Marlene, em Jundiaí",
+     "url": "https://poptvweb.com.br/dupla-em-moto-atira-varias-vezes-contra-homem-de-28-anos-na-vila-marlene-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T22:22:03",
+     "titulo": "Homem agride companheira, quebra móveis e coloca bebê em situação de risco em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-quebra-moveis-e-coloca-bebe-em-situacao-de-risco-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T19:01:05",
+     "titulo": "Homem é preso após ameaçar matar a própria mãe e irmã em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-ameacar-matar-a-propria-mae-e-irma-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T14:03:44",
+     "titulo": "Motorista embriagado bate em motocicleta, deixa passageira com fratura exposta e acaba preso em Jundiaí",
+     "url": "https://poptvweb.com.br/motorista-embriagado-bate-em-motocicleta-deixa-passageira-com-fratura-exposta-e-acaba-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T12:14:44",
+     "titulo": "Pedestre morre após ser atropelado por dois carros na Rodovia Dom Pedro I, em Itatiba",
+     "url": "https://poptvweb.com.br/pedestre-morre-apos-ser-atropelado-por-dois-carros-na-rodovia-dom-pedro-i-em-itatiba/"
+    },
+    {
+     "data": "2026-12-13T12:06:49",
+     "titulo": "Motociclista morre após bater contra defensa metálica na Rodovia Anhanguera",
+     "url": "https://poptvweb.com.br/motociclista-morre-apos-bater-contra-defensa-metalica-na-rodovia-anhanguera/"
+    },
+    {
+     "data": "2026-12-13T10:52:30",
+     "titulo": "Homem agride companheira em adega, queima as roupas dela e acaba preso",
+     "url": "https://poptvweb.com.br/homem-agride-companheira-em-adega-queima-as-roupas-dela-e-acaba-preso/"
+    },
+    {
+     "data": "2026-12-13T10:38:25",
+     "titulo": "Briga por chave de carro termina com mulher agredida e homem preso em Jundiaí",
+     "url": "https://poptvweb.com.br/briga-por-chave-de-carro-termina-com-mulher-agredida-e-homem-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-13T10:15:19",
+     "titulo": "Motorista admite ter bebido cerveja após provocar acidente em Cabreúva",
+     "url": "https://poptvweb.com.br/motorista-admite-ter-bebido-cerveja-apos-provocar-acidente-em-cabreuva/"
     }
    ]
   }
