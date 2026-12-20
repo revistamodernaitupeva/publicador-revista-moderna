@@ -16,7 +16,7 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-20T07:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T06:13:50-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-20T06:13:50-03:00",
@@ -25,5 +25,23 @@
     "texto": "A Prefeitura de Itupeva chegou a 1.017 cães e gatos castrados em 2026. O número foi atingido com o terceiro mutirão de castração do ano, realizado em outubro, e um novo ciclo de atendimentos já está previsto para 2027.\n\nNos anos anteriores, os mutirões do município castraram 1.116 animais em 2024 e 1.488 em 2025, segundo o balanço divulgado pela administração municipal.\n\nA castração é tratada pela Prefeitura como medida de saúde pública e de bem-estar animal, porque ajuda a prevenir doenças e a controlar a reprodução, evitando ninhadas sem planejamento. \"A reprodução sem controle pode aumentar o número de filhotes que não encontram lares responsáveis\", afirma Cássia Ozelo Polli, diretora do Departamento de Fauna e Bem-Estar Animal.\n\nA Prefeitura também pede a participação da população com guarda responsável, identificação dos animais, prevenção de crias não planejadas e adoção consciente.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-20-0730-itupeva2-castracao-1017-caes-gatos-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17925009930461094",
+      "link": "https://www.instagram.com/p/DhKrOP-De3L/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1825336439596786"
+    },
+    "site": {
+      "id": 12612,
+      "link": "https://arevistamoderna.com.br/itupeva-castra-1-017-caes-e-gatos-em-2026-e-preve-novo-ciclo-de-mutiroes-em-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-20T10:21:12.065401+00:00"
 }
