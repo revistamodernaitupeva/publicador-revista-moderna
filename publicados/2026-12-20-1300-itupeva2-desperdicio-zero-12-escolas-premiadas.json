@@ -16,7 +16,7 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": false,
   "horario": "2026-12-20T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T06:14:41-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-20T06:14:41-03:00",
@@ -25,5 +25,23 @@
     "texto": "A Prefeitura de Itupeva, por meio da Secretaria de Educação, realizou na quinta-feira (17) a cerimônia de encerramento e premiação do Projeto Desperdício Zero, que mobilizou a rede municipal ao longo de 2026 com foco na redução do desperdício de alimentos. Ao todo, 12 unidades escolares foram reconhecidas.\n\nNo critério quantitativo, foram premiadas as creches CEMEB Iracema Pessini Raymundo e CEMEB Renato Foga e as escolas CEMEB Catarina Reinholz Sabó e CEMEB Professora Thereza Angelina Lourençón.\n\nNo critério qualitativo, as dez primeiras colocadas foram, pela ordem: CEMEB Cleusa Marchi Barbi, CEMEB Aparecida Pickles Oliveira, CEMEB José Egídio, CEMEB Jacob Victor Levis, CEMEB Cássio Bussab, CEMEB Vereador Edicarlos Candiani Luna, CEMEB Professora Thereza Angelina Lourençón, CEMEB Professora Maria Stella Sales Izzo, CEMEB Iracema Pessini Raymundo e CEMEB Maria José de Melo.\n\nA cerimônia contou com a presença do prefeito Rogério Cavalin, do vice-prefeito Isaque Messias e da secretária de Educação, Mônica Oliveira, e teve ainda homenagens aos gestores escolares e às merendeiras e ao merendeiro da rede municipal.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-20-1300-itupeva2-desperdicio-zero-12-escolas-premiadas-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18120757265026348",
+      "link": "https://www.instagram.com/p/DhLRA4qoIOp/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1825640446233052"
+    },
+    "site": {
+      "id": 12616,
+      "link": "https://arevistamoderna.com.br/projeto-desperdicio-zero-premia-12-escolas-e-creches-de-itupeva-por-acoes-contra-o-desperdicio-de-alimentos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-20T15:51:48.022551+00:00"
 }
