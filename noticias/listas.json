@@ -1,10 +1,30 @@
 {
- "gerado_em": "2026-12-19T08:42:55.233236+00:00",
+ "gerado_em": "2026-12-20T08:42:50.568251+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-19T08:16:14",
+     "titulo": "Banco Central estabelece limite de R$ 7 mil para movimentações noturnas a partir de março",
+     "url": "https://jornalboavista.com.br/banco-central-estabelece-limite-de-r-7-mil-para-movimentacoes-noturnas-a-partir-de-marco/"
+    },
+    {
+     "data": "2026-12-19T07:32:42",
+     "titulo": "Deputada Nadine é diplomada para o seu segundo mandato na ALRS",
+     "url": "https://jornalboavista.com.br/deputada-nadine-e-diplomada-para-o-seu-segundo-mandato-na-alrs/"
+    },
+    {
+     "data": "2026-12-19T07:21:30",
+     "titulo": "Sanderson é diplomado Senador da República pelo RS",
+     "url": "https://jornalboavista.com.br/sanderson-e-diplomado-senador-da-republica-pelo-rs/"
+    },
+    {
+     "data": "2026-12-19T06:59:15",
+     "titulo": "Diante de grave cenário fiscal, futuro governo reitera pedido para que atual gestão pare de criar novas despesas sem recursos previstos",
+     "url": "https://jornalboavista.com.br/diante-de-grave-cenario-fiscal-futuro-governo-reitera-pedido-para-que-atual-gestao-pare-de-criar-novas-despesas-sem-recursos-previstos/"
+    },
     {
      "data": "2026-12-18T22:51:58",
      "titulo": "Zucco e Silvana Covatti são diplomados; futuro governador faz chamado à união pelo Rio Grande do Sul",
@@ -184,32 +204,32 @@
      "data": "2026-12-16T15:03:29",
      "titulo": "ACCIE Jovem encerra 2026 com renovação de diretoria e diálogo sobre o futuro da região",
      "url": "https://jornalboavista.com.br/accie-jovem-encerra-2026-com-renovacao-de-diretoria-e-dialogo-sobre-o-futuro-da-regiao/"
-    },
-    {
-     "data": "2026-12-16T11:43:00",
-     "titulo": "Diretoria de Gestão e Aperfeiçoamento de Pessoas passa a atender no prédio da Prefeitura de Erechim",
-     "url": "https://jornalboavista.com.br/diretoria-de-gestao-e-aperfeicoamento-de-pessoas-passa-a-atender-no-predio-da-prefeitura-de-erechim/"
-    },
-    {
-     "data": "2026-12-16T11:40:07",
-     "titulo": "Sessão solene marca a transição na presidência do Legislativo erechinense",
-     "url": "https://jornalboavista.com.br/sessao-solene-marca-a-transicao-na-presidencia-do-legislativo-erechinense/"
-    },
-    {
-     "data": "2026-12-16T11:38:22",
-     "titulo": "Balen da Feira requer levantamento detalhado dos atendimentos às propriedades rurais em 2026",
-     "url": "https://jornalboavista.com.br/balen-da-feira-requer-levantamento-detalhado-dos-atendimentos-as-propriedades-rurais-em-2026/"
-    },
-    {
-     "data": "2026-12-16T11:36:54",
-     "titulo": "Flávinho Barcellos demanda providências para ruas dos bairros Redenção e Bela Vista",
-     "url": "https://jornalboavista.com.br/flavinho-barcellos-demanda-providencias-para-ruas-dos-bairros-redencao-e-bela-vista/"
     }
    ]
   },
   "A": {
    "fonte": "Rádio Aratiba",
    "itens": [
+    {
+     "data": "2026-12-19T11:01:47",
+     "titulo": "ACHA completa 41 anos de história e compromisso com a saúde de Aratiba e região",
+     "url": "https://www.radioaratiba.com.br/acha-completa-41-anos-de-historia-e-compromisso-com-a-saude-de-aratiba-e-regiao/"
+    },
+    {
+     "data": "2026-12-19T11:00:37",
+     "titulo": "CTG Galpão Crioulo promove cavalgada neste sábado em Aratiba",
+     "url": "https://www.radioaratiba.com.br/ctg-galpao-crioulo-promove-cavalgada-neste-sabado-em-aratiba/"
+    },
+    {
+     "data": "2026-12-19T09:56:25",
+     "titulo": "Chegada do Papai Noel será uma das grandes atrações deste domingo em Aratiba",
+     "url": "https://www.radioaratiba.com.br/chegada-do-papai-noel-sera-uma-das-grandes-atracoes-deste-domingo-em-aratiba/"
+    },
+    {
+     "data": "2026-12-19T09:53:30",
+     "titulo": "Diocese de Erexim ordena novo diácono permanente e prepara formação de novos candidatos",
+     "url": "https://www.radioaratiba.com.br/diocese-de-erexim-ordena-novo-diacono-permanente-e-prepara-formacao-de-novos-candidatos/"
+    },
     {
      "data": "2026-12-18T15:07:53",
      "titulo": "Aratibense Dr. Odir Dellagostin recebe uma das maiores honrarias da ciência brasileira",
@@ -389,32 +409,173 @@
      "data": "2026-12-09T08:22:05",
      "titulo": "Importância do fonoaudiólogo",
      "url": "https://www.radioaratiba.com.br/importancia-do-fonoaudiologo/"
-    },
-    {
-     "data": "2026-12-08T16:48:34",
-     "titulo": "Estado confirma reforço de médicos legistas e técnico em perícias para o IGP de Erechim",
-     "url": "https://www.radioaratiba.com.br/estado-confirma-reforco-de-medicos-legistas-e-tecnico-em-pericias-para-o-igp-de-erechim/"
-    },
-    {
-     "data": "2026-12-08T16:42:14",
-     "titulo": "Motorista morre em colisão frontal envolvendo dois caminhões e um carro na ERS-135",
-     "url": "https://www.radioaratiba.com.br/motorista-morre-em-colisao-frontal-envolvendo-dois-caminhoes-e-um-carro-na-ers-135/"
-    },
-    {
-     "data": "2026-12-08T14:02:45",
-     "titulo": "Inmet publica aviso meteorológico de temporal para o Sul do país",
-     "url": "https://www.radioaratiba.com.br/inmet-publica-aviso-meteorologico-de-temporal-para-o-sul-do-pais/"
-    },
-    {
-     "data": "2026-12-08T13:58:49",
-     "titulo": "Diocese de Erexim arrecada R$ 26,4 mil para as Obras Missionárias",
-     "url": "https://www.radioaratiba.com.br/diocese-de-erexim-arrecada-r-264-mil-para-as-obras-missionarias/"
     }
    ]
   },
   "B": {
    "fonte": "Jornal Bom Dia",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "57,43% da população de Getúlio Vargas segue o Jornal Bom Dia nas redes",
+     "url": "https://www.jornalbomdia.com.br/noticia/94418/57-43-da-populacao-de-getulio-vargas-segue-o-jornal-bom-dia-nas-redes"
+    },
+    {
+     "titulo": "O passado, o presente e o futuro do Grupo Bom Dia",
+     "url": "https://www.jornalbomdia.com.br/noticia/94417/o-passado-o-presente-e-o-futuro-do-grupo-bom-dia"
+    },
+    {
+     "titulo": "63 debates eleitorais promovido pelo Grupo Bom Dia e quatro milhões de visualizações",
+     "url": "https://www.jornalbomdia.com.br/noticia/94416/63-debates-eleitorais-promovido-pelo-grupo-bom-dia-e-quatro-milhoes-de-visualizacoes"
+    },
+    {
+     "titulo": "Pautas de infraestrutura regional sempre no radar do Jornal Bom Dia",
+     "url": "https://www.jornalbomdia.com.br/noticia/94415/pautas-de-infraestrutura-regional-sempre-no-radar-do-jornal-bom-dia"
+    },
+    {
+     "titulo": "Jornal Bom Dia transforma resultados eleitorais em documentos históricos para seus leitores",
+     "url": "https://www.jornalbomdia.com.br/noticia/94414/jornal-bom-dia-transforma-resultados-eleitorais-em-documentos-historicos-para-seus-leitores"
+    },
+    {
+     "titulo": "Exportações da indústria de transformação aumentam 10,6% no Rio Grande do Sul",
+     "url": "https://www.jornalbomdia.com.br/noticia/94413/exportacoes-da-industria-de-transformacao-aumentam-10-6-no-rio-grande-do-sul"
+    },
+    {
+     "titulo": "21 anos em defesa da infraestrutura regional",
+     "url": "https://www.jornalbomdia.com.br/noticia/94412/21-anos-em-defesa-da-infraestrutura-regional"
+    },
+    {
+     "titulo": "Jornal Bom Dia acumula nove premiações estaduais",
+     "url": "https://www.jornalbomdia.com.br/noticia/94411/jornal-bom-dia-acumula-nove-premiacoes-estaduais"
+    },
+    {
+     "titulo": "Grupo Bom Dia e a defesa histórica da pavimentação da Transbrasiliana",
+     "url": "https://www.jornalbomdia.com.br/noticia/94410/grupo-bom-dia-e-a-defesa-historica-da-pavimentacao-da-transbrasiliana"
+    },
+    {
+     "titulo": "O cheiro do papel, o prazer da leitura e uma história de fidelidade",
+     "url": "https://www.jornalbomdia.com.br/noticia/94409/o-cheiro-do-papel-o-prazer-da-leitura-e-uma-historia-de-fidelidade"
+    },
+    {
+     "titulo": "Sindilojas Alto Uruguai esclarece dúvidas sobre a escala 5x2 e o funcionamento do comércio",
+     "url": "https://www.jornalbomdia.com.br/noticia/94408/sindilojas-alto-uruguai-esclarece-duvidas-sobre-a-escala-5x2-e-o-funcionamento-do-comercio"
+    },
+    {
+     "titulo": "A notícia que vira história passa pelo Jornal Bom Dia",
+     "url": "https://www.jornalbomdia.com.br/noticia/94407/a-noticia-que-vira-historia-passa-pelo-jornal-bom-dia"
+    },
+    {
+     "titulo": "Dos Tempos de Erechim e região e a história contada através de imagens",
+     "url": "https://www.jornalbomdia.com.br/noticia/94406/dos-tempos-de-erechim-e-regiao-e-a-historia-contada-atraves-de-imagens"
+    },
+    {
+     "titulo": "Sem jornalismo local, a cidade perde voz, fiscalização e memória",
+     "url": "https://www.jornalbomdia.com.br/noticia/94404/sem-jornalismo-local-a-cidade-perde-voz-fiscalizacao-e-memoria"
+    },
+    {
+     "titulo": "Jornal Bom Dia 21 anos: credibilidade continua sendo um diferencial",
+     "url": "https://www.jornalbomdia.com.br/noticia/94403/jornal-bom-dia-21-anos-credibilidade-continua-sendo-um-diferencial"
+    },
+    {
+     "titulo": "Erechim Rally Brasil 2027 está confirmado para os dias 20 a 23 de maio",
+     "url": "https://www.jornalbomdia.com.br/noticia/94399/erechim-rally-brasil-2027-esta-confirmado-para-os-dias-20-a-23-de-maio"
+    },
+    {
+     "titulo": "CBS de 10,5%: o que muda para empresas e consumidores em 2027",
+     "url": "https://www.jornalbomdia.com.br/noticia/94398/cbs-de-10-5-o-que-muda-para-empresas-e-consumidores-em-2027"
+    },
+    {
+     "titulo": "Vero conquista 4º lugar no Prêmio Reclame AQUI 2026 e registra crescimento de 54% na votação",
+     "url": "https://www.jornalbomdia.com.br/noticia/94397/vero-conquista-4-lugar-no-premio-reclame-aqui-2026-e-registra-crescimento-de-54-na-votacao"
+    },
+    {
+     "titulo": "Sicredi Caminho das Águas se une a iniciativa que busca transformar o Litoral Norte gaúcho em polo de inovação e tecnologia",
+     "url": "https://www.jornalbomdia.com.br/noticia/94392/sicredi-caminho-das-aguas-se-une-a-iniciativa-que-busca-transformar-o-litoral-norte-gaucho-em-polo-de-inovacao-e-tecnologia"
+    },
+    {
+     "titulo": "11ª Conferência Municipal de Saúde de Machadinho debate propostas para o fortalecimento do SUS",
+     "url": "https://www.jornalbomdia.com.br/noticia/94391/11-conferencia-municipal-de-saude-de-machadinho-debate-propostas-para-o-fortalecimento-do-sus"
+    },
+    {
+     "titulo": "Prefeitura de Erechim divulga resultado final do edital de seleção do FAACE 2026",
+     "url": "https://www.jornalbomdia.com.br/noticia/94390/prefeitura-de-erechim-divulga-resultado-final-do-edital-de-selecao-do-faace-2026"
+    },
+    {
+     "titulo": "Centenário promove confraternização de encerramento dos grupos de saúde e assistência social",
+     "url": "https://www.jornalbomdia.com.br/noticia/94389/centenario-promove-confraternizacao-de-encerramento-dos-grupos-de-saude-e-assistencia-social"
+    },
+    {
+     "titulo": "Marcelino Ramos realiza 10ª Conferência Municipal de Saúde e elege delegados",
+     "url": "https://www.jornalbomdia.com.br/noticia/94387/marcelino-ramos-realiza-10-conferencia-municipal-de-saude-e-elege-delegados"
+    },
+    {
+     "titulo": "Diplomação dos eleitos em outubro será realizada hoje em Porto Alegre",
+     "url": "https://www.jornalbomdia.com.br/noticia/94386/diplomacao-dos-eleitos-em-outubro-sera-realizada-hoje-em-porto-alegre"
+    },
+    {
+     "titulo": "Mariano Moro entrega 51 matrículas de terrenos a moradores do bairro Bom Retiro",
+     "url": "https://www.jornalbomdia.com.br/noticia/94385/mariano-moro-entrega-51-matriculas-de-terrenos-a-moradores-do-bairro-bom-retiro"
+    },
+    {
+     "titulo": "Mariano Moro promove Noite Cultural com apresentações artísticas e show da Família Picadeiro",
+     "url": "https://www.jornalbomdia.com.br/noticia/94384/mariano-moro-promove-noite-cultural-com-apresentacoes-artisticas-e-show-da-familia-picadeiro"
+    },
+    {
+     "titulo": "Mariano Moro recebe visita do promotor de Justiça em espaços públicos modernizados",
+     "url": "https://www.jornalbomdia.com.br/noticia/94383/mariano-moro-recebe-visita-do-promotor-de-justica-em-espacos-publicos-modernizados"
+    },
+    {
+     "titulo": "OCAU – Uma década de música, história e encontros",
+     "url": "https://www.jornalbomdia.com.br/noticia/94365/ocau-uma-decada-de-musica-historia-e-encontros"
+    },
+    {
+     "titulo": "Projeto Reciclando Poesia leva arte, literatura e rap a trabalhadores da reciclagem",
+     "url": "https://www.jornalbomdia.com.br/noticia/94363/projeto-reciclando-poesia-leva-arte-literatura-e-rap-a-trabalhadores-da-reciclagem"
+    },
+    {
+     "titulo": "Novos dirigentes do campus da URI mantém compromisso com a educação e o desenvolvimento regional",
+     "url": "https://www.jornalbomdia.com.br/noticia/94362/novos-dirigentes-do-campus-da-uri-mantem-compromisso-com-a-educacao-e-o-desenvolvimento-regional"
+    },
+    {
+     "titulo": "Deputado Sossella homenageia Paulinho Sananduva, referência no futsal brasileiro, com Medalha da 56ª Legislatura",
+     "url": "https://www.jornalbomdia.com.br/noticia/94361/deputado-sossella-homenageia-paulinho-sananduva-referencia-no-futsal-brasileiro-com-medalha-da-56-legislatura"
+    },
+    {
+     "titulo": "Ação policial visa grupo que lesou prefeitura de Entre Rios do Sul",
+     "url": "https://www.jornalbomdia.com.br/noticia/94350/acao-policial-visa-grupo-que-lesou-prefeitura-de-entre-rios-do-sul"
+    },
+    {
+     "titulo": "Estudantes do IFRS Campus Erechim conquistam prêmio nacional de empreendedorismo",
+     "url": "https://www.jornalbomdia.com.br/noticia/94348/estudantes-do-ifrs-campus-erechim-conquistam-premio-nacional-de-empreendedorismo"
+    },
+    {
+     "titulo": "Famurs e AGMURS reúnem gestores para debater os impactos da PEC 18 na segurança pública municipal",
+     "url": "https://www.jornalbomdia.com.br/noticia/94342/famurs-e-agmurs-reunem-gestores-para-debater-os-impactos-da-pec-18-na-seguranca-publica-municipal"
+    },
+    {
+     "titulo": "Eduardo Leite defende legado dos oito anos de governo e projeta pausa na vida pública",
+     "url": "https://www.jornalbomdia.com.br/noticia/94339/eduardo-leite-defende-legado-dos-oito-anos-de-governo-e-projeta-pausa-na-vida-publica"
+    },
+    {
+     "titulo": "UBS Paiol Grande promove atividade com grupo de saúde com foco no bem-estar e na valorização das mulheres",
+     "url": "https://www.jornalbomdia.com.br/noticia/94338/ubs-paiol-grande-promove-atividade-com-grupo-de-saude-com-foco-no-bemestar-e-na-valorizacao-das-mulheres"
+    },
+    {
+     "titulo": "Deputado Paparico Bacchi prestigia entrega das obras de requalificação e recebe a Comenda do 13º BPM",
+     "url": "https://www.jornalbomdia.com.br/noticia/94330/deputado-paparico-bacchi-prestigia-entrega-das-obras-de-requalificacao-e-recebe-a-comenda-do-13-bpm"
+    },
+    {
+     "titulo": "Centro de Belas Artes Osvaldo Engel forma 21 alunos de 7 cursos em Erechim",
+     "url": "https://www.jornalbomdia.com.br/noticia/94328/centro-de-belas-artes-osvaldo-engel-forma-21-alunos-de-7-cursos-em-erechim"
+    },
+    {
+     "titulo": "ACCIE Jovem encerra 2026 com renovação de diretoria e diálogo sobre o futuro da região",
+     "url": "https://www.jornalbomdia.com.br/noticia/94326/accie-jovem-encerra-2026-com-renovacao-de-diretoria-e-dialogo-sobre-o-futuro-da-regiao"
+    },
+    {
+     "titulo": "“Combinado não se negocia. Combinado se cumpre”",
+     "url": "https://www.jornalbomdia.com.br/noticia/94323/-combinado-nao-se-negocia-combinado-se-cumpre-"
+    }
+   ]
   },
   "O": {
    "fonte": "O Alto Uruguai",
@@ -436,12 +597,8 @@
      "url": "https://www.oaltouruguai.com.br/noticia/morre-motorista-envolvido-em-colisao-na-br-386-em-seberi/"
     },
     {
-     "titulo": "Banrisul oferece antecipação do 13º salário de 2027",
-     "url": "https://www.oaltouruguai.com.br/noticia/banrisul-oferece-antecipacao-do-13o-salario-de-2027/"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.oaltouruguai.com.br/noticia/o-alto-uruguai-lanca-projeto-agua-limpa-futuro-sustentavel/"
+     "titulo": "Colisão entre carro e moto deixa um ferido na BR-386 em Frederico … 18/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/colisao-entre-carro-e-moto-deixa-um-ferido-na-br-386-em-frederico-westphalen/"
     },
     {
      "titulo": "Brigada Militar prende foragido da Justiça em Cerro Grande 18/12/2026",
@@ -460,32 +617,24 @@
      "url": "https://www.oaltouruguai.com.br/noticia/dezembro-pode-terminar-com-o-dobro-da-media-de-chuva/"
     },
     {
-     "titulo": "Geral Taquaruçu do Sul promove programação natalina nesta sexta-feira 18/12/2026",
+     "titulo": "Festividades Taquaruçu do Sul promove programação natalina nesta sexta-feira 18/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/taquarucu-do-sul-promove-programacao-natalina-nesta-sexta-feira/"
-    },
-    {
-     "titulo": "DEZ 19 Hoje Iraí - Quintal da Imitação Iraí",
-     "url": "https://www.oaltouruguai.com.br/noticia/quintal-da-imitacao-retorna-em-irai-e-coloca-talentos-locais-em-cena/"
     },
     {
      "titulo": "NOV 11 — NOV 15 Expofred 2027 Frederico Westphalen",
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
     },
     {
-     "titulo": "Colisão entre carro e moto deixa um ferido na BR-386 em Frederico Westphalen 18/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/colisao-entre-carro-e-moto-deixa-um-ferido-na-br-386-em-frederico-westphalen/"
+     "titulo": "19/12/2026 Sergio Mazzonetto: 16 natais dedicados a espalhar a magia e o carinho do Papai Noel …",
+     "url": "https://www.oaltouruguai.com.br/noticia/sergio-mazzonetto-16-natais-dedicados-a-espalhar-a-magia-e-o-carinho-do-papai-noel-em-frederico-westphalen/"
     },
     {
      "titulo": "EDUCAÇÃO SUPERIOR Cursos da URI/FW conquistam conceito 4 no Enade 2025 18/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/cursos-da-urifw-conquistam-conceito-4-no-enade-2025/"
     },
     {
-     "titulo": "Educação ambiental Escola Duque de Caxias conquista título de Embaixadora Lixo Zero 2026 18/12/2026",
+     "titulo": "Escola Duque de Caxias conquista título de Embaixadora Lixo Zero 2026 18/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/escola-duque-de-caxias-conquista-titulo-de-embaixadora-lixo-zero-2026/"
-    },
-    {
-     "titulo": "Natal Frederico em Luz reúne grupos locais no Encontro de Bandas Marciais 18/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-em-luz-reune-grupos-locais-no-encontro-de-bandas-marciais/"
     },
     {
      "titulo": "37º BPM homenageia comandante do Pelotão de Seberi 18/12/2026",
@@ -572,12 +721,24 @@
      "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-recebe-premiacao-estadual/"
     },
     {
-     "titulo": "região CPI de Erval Seco conclui investigação e defesa do prefeito contesta responsabilização 16/12/2026",
+     "titulo": "CPI de Erval Seco conclui investigação e defesa do prefeito contesta responsabilização 16/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/cpi-de-erval-seco-conclui-investigacao-e-defesa-do-prefeito-contesta-responsabilizacao/"
     },
     {
      "titulo": "Corsan monitora condições da água no Lajeado Lambedor para retomar serviço em … 14/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/corsan-monitora-condicoes-da-agua-no-rio-fortaleza-para-retomar-servico-em-erval-seco/"
+    },
+    {
+     "titulo": "Chuvas atingem 20 residências e deixam 11 pessoas fora de casa em … 14/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/chuvas-atingem-20-residencias-e-deixam-11-pessoas-fora-de-casa-em-erval-seco/"
+    },
+    {
+     "titulo": "Proerd forma 56 estudantes em Erval Seco 10/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/proerd-forma-56-estudantes-em-erval-seco/"
+    },
+    {
+     "titulo": "18/12/2026 Filmes para assistir no Natal: 8 indicações para entrar no clima da data",
+     "url": "https://www.oaltouruguai.com.br/noticia/filmes-para-assistir-no-natal-8-indicacoes-para-entrar-no-clima-da-data/"
     }
    ]
   },
