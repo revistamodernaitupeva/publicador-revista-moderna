@@ -1,0 +1,20 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-20-0700-altouruguai-banco-central-limite-7-mil-recebidos-noite-fim-de-semana.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🏦 O Banco Central definiu novas regras para o dinheiro recebido entre 20h e 6h, nos fins de semana e nos feriados. A partir de 1º de março de 2027, pessoas físicas e empresários individuais só poderão movimentar até R$ 7 mil desses valores no mesmo período; para empresas não autorizadas pelo BC, o teto será de R$ 30 mil.\n\nO que passar do limite fica liberado a partir das 6h do próximo dia útil. A medida não limita todas as transferências, só os valores recebidos nesses horários, e quem precisar de mais pode pedir ampliação ao banco, que fará uma análise de risco. Entre 1º de janeiro e 28 de fevereiro, os bancos devem avisar os clientes e podem adotar as regras antes.\n\nFonte: Jornal Boa Vista, com informações do Banco Central. Foto: Ilustrativa.",
+  "titulo": "Banco Central limita a R$ 7 mil a movimentação de dinheiro recebido à noite e nos fins de semana a partir de março",
+  "fonte": "Jornal Boa Vista",
+  "foto_credito": "Ilustrativa",
+  "licenca_verificada": false,
+  "criado_em": "2026-12-20T05:57:56-03:00",
+  "horario": "2026-12-20T07:00:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-20T05:57:56-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+}
