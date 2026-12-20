@@ -1,0 +1,27 @@
+Rodada itupeva2 (@revistamodernaitupeva) - 20/12/2026, inicio 06:04 (America/Sao_Paulo)
+
+Robo "Buscar noticias" (listas, grupo itupeva): ok, gerado_em 2026-12-20T09:05Z.
+- ok com itens: J, TI, T, JJ, LV, G, TE (sem perfis novos desde 20/11), TL, J2, TLV, TVP, TCL, TJA, G1 (so previsoes do tempo de hoje), SP, PC, PT (quase tudo policial)
+- TV: vazia. P (Prefeitura de Itupeva) e CB: 403 como de costume -> Prefeitura de Itupeva lida via WebSearch/WebFetch (itupeva.sp.gov.br/noticias).
+Robo "materias": ok para Tribuna, Portal da Cidade e Prefeitura de Jundiai; 403 para itupeva.sp.gov.br (texto lido por WebFetch).
+Robo "Baixar foto": ok (ecrie.com.br e jundiai.sp.gov.br).
+
+Consideradas e descartadas:
+- Defesa Civil de Itupeva vistorias apos chuva: @arevistamoderna ja tem chuva de 162 mm em Itupeva hoje 22:00.
+- Merenda escolar 4 milhoes de refeicoes (Itupeva): parecida com Desperdicio Zero no mesmo dia.
+- USF Vila Sao Joao grupo de gestantes: sem dia/horario/como participar; fotos de gestantes.
+- Tonico voltou a andar (Cabreuva): materia de 16/12 (mais de 3 dias) e sem foto utilizavel ("Foto: Internet").
+- Motos Natal Petronas (Cabreuva): sorteio de empresa (propaganda) e 16/12.
+- Festa infantil gratuita em Cabreuva hoje 9h-14h e Natal Iluminado de Varzea (ultimo dia hoje): horarios ja passados/no fim nos slots livres.
+- Team Don, Natal Encantado, Medina, chuva em Itupeva: ja na fila da @arevistamoderna hoje.
+- Policiais (PT, T, JJ), crime sexual Cabreuva, luto: temas proibidos.
+- Praca LAPIS (Jundiai), Varzea Inclui certificados: reserva.
+
+Fotos usadas: Prefeitura de Itupeva (castracao, trofeus do Desperdicio Zero), Fotografos PMJ (robotica). Creches: arte sem foto (fundo_texto, verde).
+
+Fila (plataformas do config: instagram, facebook, site):
+07:30 castracao 1.017 caes e gatos (Itupeva) - Prefeitura de Itupeva
+13:00 Desperdicio Zero premia 12 escolas (Itupeva, conquistas) - Prefeitura de Itupeva
+19:30 EMEB Florida Mestag robotica etapa nacional (regiao, conquistas) - Prefeitura de Jundiai
+22:30 Campo Limpo Paulista creches 2027 agendamento (regiao, servico) - Tribuna de Jundiai
+Simulacao: todos "publicaria no instagram/facebook/site".
