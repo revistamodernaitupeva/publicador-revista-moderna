@@ -10,8 +10,15 @@
   "horario": "2026-12-20T15:00:00-03:00",
   "origem": "2026-12-20-1300-altouruguai-erechim-centro-belas-artes-forma-21-alunos-7-cursos.json",
   "titulo": "Centro de Belas Artes Osvaldo Engel forma 21 alunos em sete cursos de música, teatro e artes visuais em Erechim",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T14:00:57.279669-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "17947560252390529",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4056470976359994561"
+    }
+  },
+  "movido_em": "2026-12-20T17:50:51.762600+00:00"
 }

@@ -10,7 +10,14 @@
   "horario": "2026-12-20T15:00:00-03:00",
   "origem": "2026-12-20-1230-natal-encantado-ultimo-dia-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T14:00:57.279669-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17963662668016694",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4056471042310131307"
+    }
+  },
+  "movido_em": "2026-12-20T17:50:59.235831+00:00"
 }
