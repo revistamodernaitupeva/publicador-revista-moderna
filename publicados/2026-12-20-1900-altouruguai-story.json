@@ -10,8 +10,15 @@
   "horario": "2026-12-20T19:00:00-03:00",
   "origem": "2026-12-20-1730-altouruguai-entre-rios-do-sul-operacao-camadas-ataque-hacker-prefeitura.json",
   "titulo": "Operação Camadas mira grupo suspeito de invadir sistemas e desviar R$ 754 mil da Prefeitura de Entre Rios do Sul",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T18:05:42.099119-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18010666148793511",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4056591893109759985"
+    }
+  },
+  "movido_em": "2026-12-20T21:51:09.907264+00:00"
 }
