@@ -10,7 +10,14 @@
   "horario": "2026-12-20T21:00:00-03:00",
   "origem": "2026-12-20-1900-medina-tetracampeao-mundial-surfe.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T20:00:57.464390-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18121611835824904",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4056654675432087281"
+    }
+  },
+  "movido_em": "2026-12-20T23:55:52.168425+00:00"
 }
