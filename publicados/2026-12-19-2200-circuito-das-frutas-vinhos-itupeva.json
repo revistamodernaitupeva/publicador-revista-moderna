@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-19T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Circuito das Frutas avalia 54 vinhos de 14 vinícolas e 91% das amostras são corretas ou excepcionais",
     "texto": "O Circuito das Frutas divulgou os resultados da avaliação de vinhos da região e certificou os produtores participantes. Foram analisados 54 rótulos de 14 vinícolas, e 91% das amostras foram classificadas como corretas ou excepcionais.\n\nSegundo a Prefeitura de Itupeva, o resultado mostra evolução em relação a 2025.\n\nItupeva foi representada pelo prefeito Rogério Cavalin, presidente do Circuito das Frutas; pelo secretário de Turismo, Agricultura e Meio Ambiente, Carlos Eduardo Negrão; pela presidente do COMTUR, Paula Freitas; e por Neusa Foga, diretora de Turismo e representante do Grupo de Apoio Técnico ao Enoturismo (GAT).\n\nA participação fortalece a integração de Itupeva às iniciativas regionais de valorização vitivinícola e de enoturismo.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-19-2200-circuito-das-frutas-vinhos-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17941352517410102",
+      "link": "https://www.instagram.com/p/DhJqA75DiEC/"
+    },
+    "facebook": {
+      "id": "464166133630381_1722651159227289"
+    },
+    "site": {
+      "id": 12606,
+      "link": "https://arevistamoderna.com.br/circuito-das-frutas-avalia-54-vinhos-de-14-vinicolas-e-91-das-amostras-sao-corretas-ou-excepcionais/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-20T00:51:17.673210+00:00"
 }
