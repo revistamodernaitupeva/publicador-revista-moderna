@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T19:42:49.346387+00:00",
+ "gerado_em": "2026-12-20T21:42:35.974638+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,18 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "COTIDIANO Nunes instala grades para isolar enfeites de Natal na Paulista",
+     "url": "https://sampi.net.br/jundiai/noticias/3026610/brasil-e-mundo/2026/12/nunes-instala-grades-para-isolar-enfeites-de-natal-na-paulista"
+    },
+    {
+     "titulo": "ECONOMIA Compras de Natal se concentram na última semana",
+     "url": "https://sampi.net.br/jundiai/noticias/3026608/jundiai/2026/12/compras-de-natal-se-concentram-na-ultima-semana"
+    },
+    {
+     "titulo": "VATICANO Papa pede paz definitiva entre Rússia e Ucrânia",
+     "url": "https://sampi.net.br/jundiai/noticias/3026606/jundiai/2026/12/papa-pede-paz-definitiva-entre-russia-e-ucrania"
+    },
+    {
      "titulo": "ELEIÇÕES 2026 TSE abre ação para apurar frota de ônibus em Salvador no 2º turno",
      "url": "https://sampi.net.br/jundiai/noticias/3026604/brasil-e-mundo/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2-turno"
     },
@@ -667,10 +679,6 @@
     {
      "titulo": "Roller Freestyle Jovens de Jundiaí se destacam no patins estadual",
      "url": "https://sampi.net.br/jundiai/noticias/3026529/esporte/2026/12/jovens-de-jundiai-se-destacam-no-patins-estadual"
-    },
-    {
-     "titulo": "JUNDIAÍ E ITATIBA Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
-     "url": "https://sampi.net.br/jundiai/noticias/3026525/policia/2026/12/quadrilha-e-presa-apos-perseguicao-e-cerco-policial-monstruoso"
     },
     {
      "titulo": "Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
@@ -715,10 +723,6 @@
     {
      "titulo": "2 EM CABREÚVA Jovem sofre crime sexual na Dom Gabriel",
      "url": "https://sampi.net.br/jundiai/noticias/3026470/geral/2026/12/jovem-sofre-crime-sexual-na-dom-gabriel"
-    },
-    {
-     "titulo": "POLÍTICA Lula associa emendas a 'assalto' e promete briga",
-     "url": "https://sampi.net.br/jundiai/noticias/3026421/brasil-e-mundo/2026/12/lula-associa-emendas-a-assalto-e-promete-briga"
     },
     {
      "titulo": "BRASILEIRÃO Clubes que entrarem em recuperação judicial vão perder pontos",
@@ -775,10 +779,6 @@
     {
      "titulo": "AUMENTO FIM DE ANO Dezembro Verde reforça conscientização sobre abandono de animais",
      "url": "https://sampi.net.br/jundiai/noticias/3026285/jundiai/2026/12/dezembro-verde-reforca-conscientizacao-sobre-abandono-de-animais"
-    },
-    {
-     "titulo": "SANEAMENTO Região de Jundiaí tem desafio na prevenção de enchentes",
-     "url": "https://sampi.net.br/jundiai/noticias/3026278/regiao/2026/12/regiao-de-jundiai-tem-desafio-na-prevencao-de-enchentes"
     },
     {
      "titulo": "AOS 27 ANOS Matheus Tempestade é encontrado morto em hotel à beira de estrada",
@@ -1277,7 +1277,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Papa saúda cessar-fogos de Natal na Ucrânia e clama por paz justa Leão também saudou a libertação, antes do Natal, de mais de 700 prisioneiros em Cuba e expressou pesar pela morte no mar de pelo menos 19 migrantes.",
+     "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula"
+    },
+    {
+     "titulo": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento"
+    },
+    {
+     "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"
+    },
+    {
+     "titulo": "Papa saúda cessar-fogos de Natal na Ucrânia e clama por paz justa",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-sauda-cessar-fogos-de-natal-na-ucrania-e-clama-por-paz-justa"
     },
     {
@@ -1319,18 +1331,6 @@
     {
      "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas"
-    },
-    {
-     "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais"
-    },
-    {
-     "titulo": "Uso do termo “tia” cresce apesar de lei que reconhece professores",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores"
-    },
-    {
-     "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-20T21:10:23",
+     "titulo": "Motorista morre após capotar carro na Rodovia Raposo Tavares em Araçoiaba da Serra",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/motorista-morre-apos-capotar-carro-na-rodovia-raposo-tavares-em-aracoiaba-da-serra.ghtml"
+    },
+    {
      "data": "2026-12-20T19:10:10",
      "titulo": "Pastel de panetone e sorvete de espumante com uvas verdes: sabores natalinos inspiram cardápios em Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/pastel-de-panetone-e-sorvete-de-espumante-com-uvas-verdes-sabores-natalinos-inspiram-cardapios-em-sorocaba.ghtml"
@@ -2451,17 +2456,17 @@
      "data": "2026-12-19T05:05:52",
      "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml"
-    },
-    {
-     "data": "2026-12-19T05:05:24",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-20T17:12:13",
+     "titulo": "Barragem da Penha inicia abertura gradual das comportas após redução do nível do Rio Tietê",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/barragem-da-penha-inicia-abertura-gradual-das-comportas-apos-reducao-do-nivel-do-rio-tiete/"
+    },
     {
      "data": "2026-12-20T16:30:00",
      "titulo": "Banco de sangue do Hospital do Servidor Público Estadual funciona com menos da metade do estoque ideal",
@@ -2656,11 +2661,6 @@
      "data": "2026-12-18T15:25:52",
      "titulo": "Linha 10-Turquesa da CPTM terá alteração na circulação neste domingo (20)",
      "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/linha-10-turquesa-da-cptm-tera-alteracao-na-circulacao-neste-domingo-20/"
-    },
-    {
-     "data": "2026-12-18T15:24:09",
-     "titulo": "Metrô de SP altera operação das linhas 3-Vermelha e 17-Ouro e mantém funcionamento 24 horas nas demais linhas",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/metro-altera-operacao-das-linhas-3-vermelha-e-17-ouro-e-mantem-funcionamento-24-horas-nas-demais-linhas/"
     }
    ]
   },
