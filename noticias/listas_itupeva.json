@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T11:42:46.278973+00:00",
+ "gerado_em": "2026-12-20T13:42:36.143945+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,8 +629,28 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "CULINÁRIA Doce de manga verde",
+     "url": "https://sampi.net.br/jundiai/noticias/3026557/receitas-da-sonia/2026/12/doce-de-manga-verde"
+    },
+    {
+     "titulo": "DOM GABRIEL Capotamento deixa mulher morta e duas pessoas feridas na Rodovia",
+     "url": "https://sampi.net.br/jundiai/noticias/3026549/jundiai/2026/12/capotamento-deixa-mulher-morta-e-duas-pessoas-feridas-na-rodovia"
+    },
+    {
+     "titulo": "3 DOM GABRIEL Capotamento deixa mulher morta e duas pessoas feridas em Rodovia",
+     "url": "https://sampi.net.br/jundiai/noticias/3026549/jundiai/2026/12/capotamento-deixa-mulher-morta-e-duas-pessoas-feridas-em-rodovia"
+    },
+    {
+     "titulo": "MANDADO Polícia Militar captura procurado pela justiça por roubo",
+     "url": "https://sampi.net.br/jundiai/noticias/3026545/policia/2026/12/policia-militar-captura-procurado-pela-justica-por-roubo"
+    },
+    {
      "titulo": "Roller Freestyle Jovens de Jundiaí se destacam no patins estadual",
      "url": "https://sampi.net.br/jundiai/noticias/3026529/esporte/2026/12/jovens-de-jundiai-se-destacam-no-patins-estadual"
+    },
+    {
+     "titulo": "JUNDIAÍ E ITATIBA Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
+     "url": "https://sampi.net.br/jundiai/noticias/3026525/policia/2026/12/quadrilha-e-presa-apos-perseguicao-e-cerco-policial-monstruoso"
     },
     {
      "titulo": "VIOLAÇÃO DE SIGILO STF condena ex-assessor de Moraes no TSE a 11 anos de prisão",
@@ -653,10 +673,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026520/esporte/2026/12/cbf-divulga-tabela-do-brasileiro-2027-veja-os-jogos-da-1-rodada"
     },
     {
-     "titulo": "Polícia Homem é preso após furto em fábrica no Caxambu",
-     "url": "https://sampi.net.br/jundiai/noticias/3026511/policia/2026/12/homem-e-preso-apos-furto-em-fabrica-no-caxambu"
-    },
-    {
      "titulo": "MARLENE Telha de escola atinge ônibus na Vila Marlene",
      "url": "https://sampi.net.br/jundiai/noticias/3026509/jundiai/2026/12/telha-de-escola-atinge-onibus-na-vila-marlene"
     },
@@ -671,10 +687,6 @@
     {
      "titulo": "SOLIDARIEDADE Raça Tricolor realiza ação social e doa 45 kits para crianças",
      "url": "https://sampi.net.br/jundiai/noticias/3026471/jundiai/2026/12/raca-tricolor-realiza-acao-social-e-doa-45-kits-para-criancas-"
-    },
-    {
-     "titulo": "EM CABREÚVA Jovem sofre crime sexual na Dom Gabriel",
-     "url": "https://sampi.net.br/jundiai/noticias/3026470/policia/2026/12/jovem-sofre-crime-sexual-na-dom-gabriel"
     },
     {
      "titulo": "1 EM CABREÚVA Jovem sofre crime sexual na Dom Gabriel",
@@ -699,6 +711,10 @@
     {
      "titulo": "BRASILEIRÃO Clubes que entrarem em recuperação judicial vão perder pontos",
      "url": "https://sampi.net.br/jundiai/noticias/3026404/esporte/2026/12/clubes-que-entrarem-em-recuperacao-judicial-vao-perder-pontos"
+    },
+    {
+     "titulo": "POLÍTICA De saída para o PT, Boulos diz que não atacará PSOL",
+     "url": "https://sampi.net.br/jundiai/noticias/3026402/brasil-e-mundo/2026/12/de-saida-para-o-pt-boulos-diz-que-nao-atacara-psol"
     },
     {
      "titulo": "Ariadne Gattolini Desejo a todos um Natal budista",
@@ -761,15 +777,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026270/celebridades/2026/12/matheus-tempestade-e-encontrado-morto-em-hotel-a-beira-de-estrada"
     },
     {
-     "titulo": "DAS 9H ÀS 18H Centro de Jundiaí receberá Ação de Natal neste sábado (19)",
-     "url": "https://sampi.net.br/jundiai/noticias/3026259/jundiai/2026/12/centro-de-jundiai-recebera-acao-de-natal-neste-sabado-19"
-    },
-    {
-     "titulo": "ENTRETENIMENTO Parada Natalina de Jundiaí reúne mais de 10 mil pessoas no Centro",
-     "url": "https://sampi.net.br/jundiai/noticias/3026252/jundiai/2026/12/parada-natalina-de-jundiai-reune-mais-de-10-mil-pessoas-no-centro"
-    },
-    {
-     "titulo": "3 TRANS ESQUARTEJADA Cafetina mandante e outras duas mulheres são identificadas",
+     "titulo": "Cafetina mandante e outras duas mulheres são identificadas",
      "url": "https://sampi.net.br/jundiai/noticias/3026243/geral/2026/12/cafetina-mandante-e-outras-duas-mulheres-sao-identificadas"
     },
     {
@@ -779,14 +787,6 @@
     {
      "titulo": "FUTEBOLSantos estreia na fase preliminar da Libertadores contra chilenos",
      "url": "https://sampi.net.br/jundiai/noticias/3026168/esporte/2026/12/santos-estreia-na-fase-preliminar-da-libertadores-contra-chilenos"
-    },
-    {
-     "titulo": "COPA DO REIVini Jr. marca, Endrick dá assistência, e Real Madrid avança",
-     "url": "https://sampi.net.br/jundiai/noticias/3026167/esporte/2026/12/vini-jr-marca-endrick-da-assistencia-e-real-madrid-avanca"
-    },
-    {
-     "titulo": "FUTEBOLConmebol define datas de Palmeiras x Boca Juniors pela Recopa",
-     "url": "https://sampi.net.br/jundiai/noticias/3026166/esporte/2026/12/conmebol-define-datas-de-palmeiras-x-boca-juniors-pela-recopa"
     }
    ]
   },
@@ -800,68 +800,7 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": [
-    {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://louveira.sp.gov.br/conteudo/programacao-fim-de-ano-especial-2026"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
-    },
-    {
-     "titulo": "Prefeitura realiza interdição preventiva na segunda entrada do bairro Nossa Senhora da Abadia",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-interdicao-preventiva-na-segunda-entrada-do-bairro-nossa-senhora-da-abadia"
-    },
-    {
-     "titulo": "Período de chuvas mantém Defesa Civil em alerta e intensifica serviços de zeladoria",
-     "url": "https://louveira.sp.gov.br/conteudo/periodo-de-chuvas-mantem-defesa-civil-em-alerta-e-intensifica-servicos-de-zeladoria"
-    },
-    {
-     "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
-     "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
-    },
-    {
-     "titulo": "Famílias do Residencial Tabarana assinam contratos dos apartamentos",
-     "url": "https://louveira.sp.gov.br/conteudo/familias-do-residencial-tabarana-assinam-contratos-dos-apartamentos"
-    }
-   ]
+   "itens": []
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1277,7 +1216,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC A homenagem ganha forma por meio de versos de grandes nomes da literatura nacional, como Mário Quintana, Cora Coralina, Graça Graúna, Márcia Kambeba, Conceição Evaristo, Solano Trindade, Manoel de Barros, Alice Ruiz e Ruth Rocha.",
+     "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina Encenação leva ao palco as tradições populares, como maracatus, frevos, ciranda, reisado, caboclinhos e outras manifestações habituais da ópera popular, além de novos recortes dedicados ao forró.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina"
+    },
+    {
+     "titulo": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros"
+    },
+    {
+     "titulo": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec"
     },
     {
@@ -1323,14 +1270,6 @@
     {
      "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos"
-    },
-    {
-     "titulo": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio"
-    },
-    {
-     "titulo": "França mobiliza policiais contra protestos em fim de semana de compras",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/franca-mobiliza-policiais-contra-protestos-em-fim-de-semana-de-compras"
     }
    ]
   },
@@ -2258,6 +2197,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-20T13:31:53",
+     "titulo": "Morre aos 80 anos Lázaro José Piunti, prefeito de Itu por quatro mandatos",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/morre-lazaro-jose-piunti-prefeito-de-itu-por-quatro-mandatos.ghtml"
+    },
+    {
      "data": "2026-12-20T10:30:00",
      "titulo": "Receita Nosso Campo: aprenda a preparar um manjar de coco com vinho",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/receita-nosso-campo-aprenda-a-preparar-um-manjar-de-coco-com-vinho.ghtml"
@@ -2451,17 +2395,22 @@
      "data": "2026-12-19T05:03:56",
      "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml"
-    },
-    {
-     "data": "2026-12-19T05:03:22",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-piedade-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-20T10:36:37",
+     "titulo": "Idosos representam 40% dos atendimentos por dengue no Hospital do Servidor Público Estadual",
+     "url": "https://www.agenciasp.sp.gov.br/saude/idosos-representam-40-dos-atendimentos-por-dengue-no-hospital-do-servidor-publico-estadual/"
+    },
+    {
+     "data": "2026-12-20T08:59:00",
+     "titulo": "Procon-SP dá dicas de planejamento de gastos durante as férias",
+     "url": "https://www.agenciasp.sp.gov.br/turismo/procon-sp-da-dicas-de-planejamento-de-gastos-durante-as-ferias/"
+    },
     {
      "data": "2026-12-20T07:43:00",
      "titulo": "Ipem/SP orienta sobre a compra de produtos típicos do fim do ano",
@@ -2651,16 +2600,6 @@
      "data": "2026-12-18T12:37:00",
      "titulo": "Cursos online e gratuitos do Qualifica SP têm formação em estética, beleza e gestão de negócios; confira",
      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/curso-qualifica-estetica/"
-    },
-    {
-     "data": "2026-12-18T12:25:05",
-     "titulo": "Polícia prende mais quatro suspeitos de sequestro de homem colocado em porta-malas em Mogi das Cruzes",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-prende-mais-quatro-suspeitos-de-sequestro-de-homem-colocado-em-porta-malas-em-mogi-das-cruzes/"
-    },
-    {
-     "data": "2026-12-18T12:01:06",
-     "titulo": "Bom Prato oferece almoço especial de Natal por R$ 1 em todas as unidades fixas",
-     "url": "https://www.agenciasp.sp.gov.br/social/bom-prato-oferece-almoco-especial-de-natal-por-r-1-em-todas-as-unidades-fixas/"
     }
    ]
   },
