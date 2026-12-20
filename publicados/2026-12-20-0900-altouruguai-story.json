@@ -10,8 +10,15 @@
   "horario": "2026-12-20T09:00:00-03:00",
   "origem": "2026-12-20-0700-altouruguai-banco-central-limite-7-mil-recebidos-noite-fim-de-semana.json",
   "titulo": "Banco Central limita a R$ 7 mil a movimentação de dinheiro recebido à noite e nos fins de semana a partir de março",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T08:00:57.054815-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18134368336883045",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4056289813992421224"
+    }
+  },
+  "movido_em": "2026-12-20T11:50:54.968575+00:00"
 }
