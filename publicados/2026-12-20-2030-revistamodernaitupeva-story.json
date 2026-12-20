@@ -10,8 +10,15 @@
   "horario": "2026-12-20T20:30:00-03:00",
   "origem": "2026-12-20-1930-itupeva2-robotica-florida-mestag-etapa-nacional.json",
   "titulo": "Escola rural de Jundiaí conquista três pódios na robótica e vai à etapa nacional",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T19:30:51.587876-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18120459956583087",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4056637294093773895"
+    }
+  },
+  "movido_em": "2026-12-20T23:21:23.845131+00:00"
 }
