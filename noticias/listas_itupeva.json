@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-20T15:42:39.636480+00:00",
+ "gerado_em": "2026-12-20T17:42:37.550444+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-20T14:16:38",
+     "titulo": "Jundiaí recebe investimentos e tecnologia para modernizar a coleta seletiva",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/20/jundiai-recebe-investimentos-e-tecnologia-para-modernizar-a-coleta-seletiva/"
+    },
     {
      "data": "2026-12-20T08:15:00",
      "titulo": "Doado pela Cereser, tonel vai abrigar exposição permanente sobre a história e a tradição da Uva Niagara Rosada de Jundiahy",
@@ -199,11 +204,6 @@
      "data": "2026-12-15T09:25:00",
      "titulo": "Cuidado integrado: Centro Girassóis transforma a rotina de famílias atípicas",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/cuidado-integrado-centro-girassois-transforma-a-rotina-de-familias-atipicas/"
-    },
-    {
-     "data": "2026-12-15T08:07:00",
-     "titulo": "Contagem regressiva para o sonho da casa própria virar realidade com o Residencial Cravos",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/contagem-regressiva-para-o-sonho-da-casa-propria-virar-realidade-com-o-residencial-cravos/"
     }
    ]
   },
@@ -629,8 +629,16 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
-     "titulo": "TEMPO Sob El Niño, verão terá chuva e temperatura acima da média em SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3026578/brasil-e-mundo/2026/12/sob-el-nino-verao-tera-chuva-e-temperatura-acima-da-media-em-sp"
+     "titulo": "POLÍTICA Nunes manda R$ 588 mil a exposição com sete manequins fantasiados",
+     "url": "https://sampi.net.br/jundiai/noticias/3026599/brasil-e-mundo/2026/12/nunes-manda-r-588-mil-a-exposicao-com-sete-manequins-fantasiados"
+    },
+    {
+     "titulo": "POLÍTICA Posse de Lula terá Ney, Vittar, Alceu Valença e Baiana System",
+     "url": "https://sampi.net.br/jundiai/noticias/3026597/celebridades/2026/12/posse-de-lula-tera-ney-vittar-alceu-valenca-e-baiana-system"
+    },
+    {
+     "titulo": "MINISTÉRIOS Lula confirma troca no Itamaraty e permanência de mais três",
+     "url": "https://sampi.net.br/jundiai/noticias/3026596/brasil-e-mundo/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-tres"
     },
     {
      "titulo": "DE NATAL Lula deve repetir regras de indulto com restrição a Bolsonaro",
@@ -645,7 +653,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026549/jundiai/2026/12/capotamento-deixa-mulher-morta-e-duas-pessoas-feridas-na-rodovia"
     },
     {
-     "titulo": "2 DOM GABRIEL Capotamento deixa mulher morta e duas pessoas feridas em Rodovia",
+     "titulo": "1 DOM GABRIEL Capotamento deixa mulher morta e duas pessoas feridas em Rodovia",
      "url": "https://sampi.net.br/jundiai/noticias/3026549/jundiai/2026/12/capotamento-deixa-mulher-morta-e-duas-pessoas-feridas-em-rodovia"
     },
     {
@@ -659,6 +667,10 @@
     {
      "titulo": "JUNDIAÍ E ITATIBA Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
      "url": "https://sampi.net.br/jundiai/noticias/3026525/policia/2026/12/quadrilha-e-presa-apos-perseguicao-e-cerco-policial-monstruoso"
+    },
+    {
+     "titulo": "Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
+     "url": "https://sampi.net.br/jundiai/noticias/3026525/geral/2026/12/quadrilha-e-presa-apos-perseguicao-e-cerco-policial-monstruoso"
     },
     {
      "titulo": "VIOLAÇÃO DE SIGILO STF condena ex-assessor de Moraes no TSE a 11 anos de prisão",
@@ -697,7 +709,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026471/jundiai/2026/12/raca-tricolor-realiza-acao-social-e-doa-45-kits-para-criancas-"
     },
     {
-     "titulo": "1 EM CABREÚVA Jovem sofre crime sexual na Dom Gabriel",
+     "titulo": "2 EM CABREÚVA Jovem sofre crime sexual na Dom Gabriel",
      "url": "https://sampi.net.br/jundiai/noticias/3026470/geral/2026/12/jovem-sofre-crime-sexual-na-dom-gabriel"
     },
     {
@@ -707,10 +719,6 @@
     {
      "titulo": "ACIDENTE Acidente entre carreta e caminhão deixa um morto na Dutra",
      "url": "https://sampi.net.br/jundiai/noticias/3026420/brasil-e-mundo/2026/12/acidente-entre-carreta-e-caminhao-deixa-um-morto-na-dutra"
-    },
-    {
-     "titulo": "FALTA DE PROVAS Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
-     "url": "https://sampi.net.br/jundiai/noticias/3026408/brasil-e-mundo/2026/12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf"
     },
     {
      "titulo": "BRASILEIRÃO Clubes que entrarem em recuperação judicial vão perder pontos",
@@ -773,20 +781,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026278/regiao/2026/12/regiao-de-jundiai-tem-desafio-na-prevencao-de-enchentes"
     },
     {
+     "titulo": "AOS 27 ANOS Matheus Tempestade é encontrado morto em hotel à beira de estrada",
+     "url": "https://sampi.net.br/jundiai/noticias/3026270/celebridades/2026/12/matheus-tempestade-e-encontrado-morto-em-hotel-a-beira-de-estrada"
+    },
+    {
      "titulo": "SURFE Brasil terá duas etapas do Mundial de surfe em 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3026169/esporte/2026/12/brasil-tera-duas-etapas-do-mundial-de-surfe-em-2027"
-    },
-    {
-     "titulo": "FUTEBOLSantos estreia na fase preliminar da Libertadores contra chilenos",
-     "url": "https://sampi.net.br/jundiai/noticias/3026168/esporte/2026/12/santos-estreia-na-fase-preliminar-da-libertadores-contra-chilenos"
-    },
-    {
-     "titulo": "COPA DO REIVini Jr. marca, Endrick dá assistência, e Real Madrid avança",
-     "url": "https://sampi.net.br/jundiai/noticias/3026167/esporte/2026/12/vini-jr-marca-endrick-da-assistencia-e-real-madrid-avanca"
-    },
-    {
-     "titulo": "FUTEBOLConmebol define datas de Palmeiras x Boca Juniors pela Recopa",
-     "url": "https://sampi.net.br/jundiai/noticias/3026166/esporte/2026/12/conmebol-define-datas-de-palmeiras-x-boca-juniors-pela-recopa"
     }
    ]
   },
@@ -1277,12 +1277,36 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas Corpo de Bombeiros atendeu 206 ocorrências no estado em 24h. Capital fluminense opera em estágio 2 de vigilância, em uma escala que vai até 5.",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas"
+     "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana Pesquisa mostra que 76,7% das pessoas que pretendem presentear ainda não fecharam a lista de compras.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana"
+    },
+    {
+     "titulo": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia"
+    },
+    {
+     "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros"
+    },
+    {
+     "titulo": "Exposição fotográfica em São Luís faz homenagem aos impérios africanos",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos"
+    },
+    {
+     "titulo": "Resgate em mina de carvão na Índia entra na fase final",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/resgate-em-mina-de-carvao-na-india-entra-na-fase-final"
+    },
+    {
+     "titulo": "Marco Rubio diz que mudança política em Cuba vai demorar",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/marco-rubio-diz-que-mudanca-politica-em-cuba-vai-demorar"
     },
     {
      "titulo": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv"
+    },
+    {
+     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas"
     },
     {
      "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
@@ -1307,30 +1331,6 @@
     {
      "titulo": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec"
-    },
-    {
-     "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
-    },
-    {
-     "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio"
-    },
-    {
-     "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios"
-    },
-    {
-     "titulo": "Governo aceita aumentar período de testes da reforma tributária",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria"
-    },
-    {
-     "titulo": "Defesa Civil do Rio alerta para possível chuva forte na capital",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital"
-    },
-    {
-     "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos"
     }
    ]
   },
@@ -2258,6 +2258,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-20T16:26:55",
+     "titulo": "Jovem morre afogado em córrego que ficou inundado após temporal em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/jovem-morre-afogado-em-corrego-que-ficou-inundado-apos-temporal-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-20T15:01:21",
      "titulo": "Motorista perde o controle de carro e capota na SP-300 em Jundiaí; uma pessoa morreu",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/motorista-perde-o-controle-de-carro-e-capota-na-sp-300-em-jundiai.ghtml"
@@ -2314,12 +2319,12 @@
     },
     {
      "data": "2026-12-20T05:04:15",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-salto-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml"
     },
     {
      "data": "2026-12-20T05:03:23",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml"
     },
     {
@@ -2329,67 +2334,67 @@
     },
     {
      "data": "2026-12-20T05:01:12",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T05:00:59",
-     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-jundiai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T05:00:43",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itu-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T05:00:42",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T05:00:33",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T05:00:16",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itupeva-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T05:00:14",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-ipero-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T04:58:12",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T04:57:56",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T04:57:54",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T04:56:42",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T04:56:39",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-20T04:56:11",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
@@ -2451,17 +2456,22 @@
      "data": "2026-12-19T05:05:01",
      "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml"
-    },
-    {
-     "data": "2026-12-19T05:04:58",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-20T13:51:04",
+     "titulo": "Defesa Civil e Fundo Social do Estado de SP enviam novos materiais de ajuda humanitária às famílias do Jardim Pantanal",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-e-fundo-social-do-estado-de-sp-enviam-novos-materiais-de-ajuda-humanitaria-as-familias-do-jardim-pantanal/"
+    },
+    {
+     "data": "2026-12-20T13:43:00",
+     "titulo": "Fapesp credencia 23 incubadoras para impulsionar a geração de startups de base científica e tecnológica",
+     "url": "https://www.agenciasp.sp.gov.br/ciencia-e-tecnologia/fapesp-23-incubadoras/"
+    },
     {
      "data": "2026-12-20T12:37:55",
      "titulo": "Uso de anabolizante pode ter dobrado na última década, aponta estudo",
@@ -2499,7 +2509,7 @@
     },
     {
      "data": "2026-12-19T19:03:45",
-     "titulo": "PM de SP emprega drones para reforçar segurança na Baixada Santista neste fim de semana",
+     "titulo": "PM de SP emprega drones e motocicletas para reforçar segurança na Baixada Santista neste fim de semana",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-emprega-drones-para-reforcar-seguranca-na-baixada-santista-neste-fim-de-semana/"
     },
     {
@@ -2651,16 +2661,6 @@
      "data": "2026-12-18T14:54:30",
      "titulo": "Governo de SP vai ampliar vacinação contra a mpox, após receber 3 mil frascos do imunizante",
      "url": "https://www.agenciasp.sp.gov.br/saude/governo-de-sp-vai-ampliar-vacinacao-contra-a-mpox-apos-receber-3-mil-frascos-do-imunizante/"
-    },
-    {
-     "data": "2026-12-18T14:50:00",
-     "titulo": "Governador e vice são diplomados para novo mandato à frente do Estado de SP",
-     "url": "https://www.agenciasp.sp.gov.br/governo/governador-e-vice-sao-diplomados-para-novo-mandato-a-frente-do-estado-de-sp/"
-    },
-    {
-     "data": "2026-12-18T14:47:00",
-     "titulo": "Ônibus SP Por Todas leva serviços de proteção e orientação sobre direitos das mulheres a Socorro",
-     "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/onibus-sp-por-todas-leva-servicos-de-protecao-e-orientacao-sobre-direitos-das-mulheres-a-socorro/"
     }
    ]
   },
@@ -2740,6 +2740,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-20T13:21:48",
+     "titulo": "Jovem denuncia estupro durante corrida por aplicativo em Jundiaí",
+     "url": "https://poptvweb.com.br/jovem-denuncia-estupro-durante-corrida-por-aplicativo-em-jundiai/"
+    },
     {
      "data": "2026-12-20T10:23:21",
      "titulo": "Tragédia na Dom Gabriel: jovem morre e motorista fica gravemente ferido em capotamento em Jundiaí",
@@ -2934,11 +2939,6 @@
      "data": "2026-12-13T10:38:25",
      "titulo": "Briga por chave de carro termina com mulher agredida e homem preso em Jundiaí",
      "url": "https://poptvweb.com.br/briga-por-chave-de-carro-termina-com-mulher-agredida-e-homem-preso-em-jundiai/"
-    },
-    {
-     "data": "2026-12-13T10:15:19",
-     "titulo": "Motorista admite ter bebido cerveja após provocar acidente em Cabreúva",
-     "url": "https://poptvweb.com.br/motorista-admite-ter-bebido-cerveja-apos-provocar-acidente-em-cabreuva/"
     }
    ]
   }
