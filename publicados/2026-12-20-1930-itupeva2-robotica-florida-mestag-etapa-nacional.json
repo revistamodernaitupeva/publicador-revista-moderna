@@ -16,7 +16,7 @@
   "foto_credito": "Fotógrafos PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-20T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T06:15:42-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-20T06:15:42-03:00",
@@ -25,5 +25,23 @@
     "texto": "Os alunos da EMEB Flórida Mestag, escola localizada no bairro Mato Dentro, na zona rural de Jundiaí, conquistaram três pódios no torneio First LEGO League (FLL), realizado na sexta-feira (11), e garantiram vaga na etapa nacional da competição, prevista para março, na Bahia.\n\nRepresentada pelas equipes BioForce e Super Lego Girls, a escola ficou com o segundo e o terceiro lugares na classificação geral, além do segundo lugar no Desafio do Robô. Em 2025, a unidade também havia sido reconhecida no torneio de robótica promovido pelo SESI.\n\nCerca de 15 estudantes participam das aulas, no contraturno escolar, com atividades de programação, montagem de robôs, engrenagens e estratégias para cumprir missões em um tapete temático. A temporada deste ano tem como tema a sustentabilidade. No projeto de inovação, as alunas pesquisaram o impacto de plantas não nativas na região, especialmente a leucena, e idealizaram um site e um jogo para ajudar a identificar a espécie e encaminhar as informações às equipes responsáveis pelo manejo.\n\nA professora Ellen Cristina Souza, técnica das equipes, explica que cada estudante contribui de acordo com suas habilidades, seja na montagem ou na programação, e que os alunos se empolgam ao ver os robôs funcionando. A participação na First LEGO League é feita em parceria com o SESI, que fornece a estrutura, como mesa, robôs e desafios, além de capacitações sobre sustentabilidade e inovação.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-20-1930-itupeva2-robotica-florida-mestag-etapa-nacional-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18153446941591009",
+      "link": "https://www.instagram.com/p/DhL9nbjm3uy/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1825935829536847"
+    },
+    "site": {
+      "id": 12620,
+      "link": "https://arevistamoderna.com.br/emeb-florida-mestag-da-zona-rural-de-jundiai-conquista-tres-podios-em-torneio-de-robotica-e-vai-a-etapa-nacional/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-20T22:21:15.668579+00:00"
 }
