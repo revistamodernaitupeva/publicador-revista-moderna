@@ -10,8 +10,15 @@
   "horario": "2026-12-20T14:00:00-03:00",
   "origem": "2026-12-20-1300-itupeva2-desperdicio-zero-12-escolas-premiadas.json",
   "titulo": "Projeto Desperdício Zero premia 12 escolas e creches de Itupeva",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T13:01:00.046942-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18365444014220398",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4056440925689177060"
+    }
+  },
+  "movido_em": "2026-12-20T16:51:15.400569+00:00"
 }
