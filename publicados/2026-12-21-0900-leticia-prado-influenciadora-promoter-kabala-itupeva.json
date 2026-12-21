@@ -20,7 +20,7 @@
     "letyprad0"
   ],
   "horario": "2026-12-21T09:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar)",
   "site": {
     "titulo": "Letícia Prado: influência, autenticidade e conexão com o público",
@@ -30,5 +30,23 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18174042397413450",
+      "link": "https://www.instagram.com/p/DhNabzXjzGZ/",
+      "colaboracao": {
+        "letyprad0": "convite enviado (aceitar no app)"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1724147482410990"
+    },
+    "site": {
+      "id": 12637,
+      "link": "https://arevistamoderna.com.br/leticia-prado-influencia-autenticidade-e-conexao-com-o-publico/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T11:52:22.527651+00:00"
 }
