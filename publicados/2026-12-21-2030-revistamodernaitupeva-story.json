@@ -10,8 +10,15 @@
   "horario": "2026-12-21T20:30:00-03:00",
   "origem": "2026-12-21-1930-itupeva2-grupo-gestantes-usf-vila-sao-joao.json",
   "titulo": "Grupo de gestantes da USF Vila São João completa 19 anos acolhendo futuras mães em Itupeva",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-21T19:30:55.116250-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18200825740400263",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4057362038838147118"
+    }
+  },
+  "movido_em": "2026-12-21T23:21:20.278397+00:00"
 }
