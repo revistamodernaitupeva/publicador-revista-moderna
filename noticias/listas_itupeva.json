@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T17:42:49.034349+00:00",
+ "gerado_em": "2026-12-21T18:06:38.257814+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -1273,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia Recorde anterior havia sido registrado no início de dezembro.",
+     "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses Entidades empresariais alegaram que parte dos contribuintes ainda não estava preparada para cumprir exigências do novo modelo tributário.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+    },
+    {
+     "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro"
+    },
+    {
+     "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
     },
     {
@@ -1319,14 +1327,6 @@
     {
      "titulo": "Sobe para 19 número de mortos em inundações e deslizamentos no Equador",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/sobe-para-19-numero-de-mortos-em-inundacoes-e-deslizamentos-no-equador"
-    },
-    {
-     "titulo": "Entenda o solstício de verão, fenômeno que marca o início da estação",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao"
-    },
-    {
-     "titulo": "São Paulo suspende rodízio de veículos leves a partir desta segunda",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-21T17:50:37",
+     "titulo": "Corpo em estado avançado de decomposição é encontrado preso a árvore em Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/corpo-em-estado-avancado-de-decomposicao-e-encontrado-preso-a-arvore-em-jundiai.ghtml"
+    },
+    {
      "data": "2026-12-21T16:16:55",
      "titulo": "Motorista que capotou carro e matou adolescente na SP-300 em Jundiaí é preso",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/motorista-que-capotou-carro-e-matou-adolescente-na-sp-300-em-jundiai-e-preso.ghtml"
@@ -2447,11 +2452,6 @@
      "data": "2026-12-20T05:05:40",
      "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:05:28",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
