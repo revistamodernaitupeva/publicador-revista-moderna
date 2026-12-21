@@ -10,8 +10,15 @@
   "horario": "2026-12-20T22:00:00-03:00",
   "origem": "2026-12-20-2030-altouruguai-seberi-acao-poste-limpo-retira-fios-avenida-flores-da-cunha.json",
   "titulo": "Ação Poste Limpo retira fios e cabos abandonados da Avenida Flores da Cunha, em Seberi, e deve chegar a outras ruas",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T21:00:53.329317-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "17869077375692188",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4056682665239269542"
+    }
+  },
+  "movido_em": "2026-12-21T00:51:32.166113+00:00"
 }
