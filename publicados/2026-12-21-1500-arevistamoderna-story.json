@@ -10,7 +10,14 @@
   "horario": "2026-12-21T15:00:00-03:00",
   "origem": "2026-12-21-1300-preta-lyne-influenciadora-realizando-sonhos-bbb-da-favela.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-21T14:01:10.215569-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17890091853512190",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4057195912968289261"
+    }
+  },
+  "movido_em": "2026-12-21T17:51:18.292941+00:00"
 }

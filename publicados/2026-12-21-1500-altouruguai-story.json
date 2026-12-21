@@ -10,8 +10,15 @@
   "horario": "2026-12-21T15:00:00-03:00",
   "origem": "2026-12-21-1300-altouruguai-erechim-ceja-medalha-paulo-freire-200-mil.json",
   "titulo": "Centro de Educação de Jovens e Adultos de Erechim conquista pela segunda vez a Medalha Paulo Freire e R$ 200 mil",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-21T14:01:10.215569-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18121914218021090",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4057195801953453716"
+    }
+  },
+  "movido_em": "2026-12-21T17:51:02.702889+00:00"
 }
