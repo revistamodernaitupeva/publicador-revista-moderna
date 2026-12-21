@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-21T15:42:51.647262+00:00",
+ "gerado_em": "2026-12-21T17:42:49.034349+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-21T13:05:50",
+     "titulo": "Fundo Social de Jundiaí entrega mais de 900 brinquedos novos à ONG Paraíso, no Morada das Vinhas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/fundo-social-de-jundiai-entrega-mais-de-900-brinquedos-novos-a-ong-paraiso-no-morada-das-vinhas/"
+    },
     {
      "data": "2026-12-21T09:35:20",
      "titulo": "Prefeitura propõe prorrogar até junho de 2027 o programa de descontos para regularização de débitos municipais",
@@ -199,11 +204,6 @@
      "data": "2026-12-15T16:36:48",
      "titulo": "Mundo das Crianças celebra seis anos com avanço das obras do maior jardim sensorial da América Latina",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/mundo-das-criancas-celebra-seis-anos-com-avanco-das-obras-do-maior-jardim-sensorial-da-america-latina/"
-    },
-    {
-     "data": "2026-12-15T12:24:00",
-     "titulo": "Mais de 400 histórias de vida transformadas pela Educação de Jovens e Adultos em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/mais-de-400-historias-de-vida-transformadas-pela-educacao-de-jovens-e-adultos-em-jundiai/"
     }
    ]
   },
@@ -416,6 +416,66 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-21T14:27:57",
+     "titulo": "Corinthians avança para emprestar Gui Negão em novo modelo de negociação",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-avanca-para-emprestar-gui-negao-em-novo-modelo-de-negociacao/"
+    },
+    {
+     "data": "2026-12-21T14:21:02",
+     "titulo": "Com alta na arrecadação da Dívida Ativa, Jundiaí planeja modelo permanente de negociação de débitos",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-negociacao-dividas-municipais-2027/"
+    },
+    {
+     "data": "2026-12-21T13:59:49",
+     "titulo": "São Paulo: Interesse em Baralhas não avança",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-interesse-em-baralhas-nao-avanca/"
+    },
+    {
+     "data": "2026-12-21T13:48:03",
+     "titulo": "Ceia de Natal: preços de um mesmo produto variam até 192% nos supermercados de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ceia-de-natal-em-jundiai-precos-variam-192-por-cento/"
+    },
+    {
+     "data": "2026-12-21T13:39:38",
+     "titulo": "Comércio de Jundiaí tem horário estendido para compras de última hora neste Natal",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/horario-comercio-jundiai-natal-compras-ultima-hora/"
+    },
+    {
+     "data": "2026-12-21T13:25:56",
+     "titulo": "Vai viajar no fim de ano? Veja os horários de pico na Anhanguera e Bandeirantes",
+     "url": "https://tribunadejundiai.com.br/noticias/horarios-de-pico-anhanguera-bandeirantes-natal-ano-novo-2027/"
+    },
+    {
+     "data": "2026-12-21T13:23:52",
+     "titulo": "Corpo de homem é encontrado preso a galhos de árvore em rio de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/corpo-encontrado-rio-jundiai-distrito-industrial/"
+    },
+    {
+     "data": "2026-12-21T13:13:34",
+     "titulo": "Flaco López encerra 2026 com melhor temporada pelo Palmeiras e vira peça inegociável",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/flaco-lopez-encerra-2026-com-melhor-temporada-pelo-palmeiras-e-vira-peca-inegociavel/"
+    },
+    {
+     "data": "2026-12-21T12:14:06",
+     "titulo": "Desmoronamento interrompe circulação da Linha 7-Rubi entre Francisco Morato e Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/noticias/desmoronamento-interrompe-linha-7-rubi-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-21T11:53:55",
+     "titulo": "Piscina adaptada, novo terminal: conheça as obras que devem transformar Jundiaí nos próximos anos",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/obras-em-jundiai-investimentos-saude-mobilidade-esporte/"
+    },
+    {
+     "data": "2026-12-21T11:35:22",
+     "titulo": "Santos apresenta dívida de R$ 1,3 bilhão e déficit de R$ 185 milhões no terceiro trimestre",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-apresenta-divida-de-r-13-bilhao-e-deficit-de-r-185-milhoes-no-terceiro-trimestre/"
+    },
+    {
+     "data": "2026-12-21T10:50:13",
+     "titulo": "Yuri Alberto deixa o Corinthians como maior artilheiro da história da Arena",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/yuri-alberto-deixa-o-corinthians-como-maior-artilheiro-da-historia-da-arena/"
+    },
+    {
      "data": "2026-12-21T10:33:06",
      "titulo": "Gatinha laranja invade sessão de fotos e ajuda a esgotar estoque de brincos às vésperas do Natal",
      "url": "https://tribunadejundiai.com.br/mais/mundo-pet/gata-laranja-ensaio-natal-vendedora-joias/"
@@ -554,66 +614,6 @@
      "data": "2026-12-20T14:26:19",
      "titulo": "Lula critica empresários que recorreram ao STF para adiar início da escala 5×2",
      "url": "https://tribunadejundiai.com.br/politica/lula-critica-empresarios-escala-5x2/"
-    },
-    {
-     "data": "2026-12-20T14:24:28",
-     "titulo": "Lula reclama do formato do Mundial perdido pelo Palmeiras: “Desrespeito”",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/lula-reclama-do-formato-do-mundial-perdido-pelo-palmeiras-desrespeito/"
-    },
-    {
-     "data": "2026-12-20T14:05:17",
-     "titulo": "Jovem de 20 anos denuncia estupro durante corrida de aplicativo em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/policia/estupro-corrida-aplicativo-jundiai/"
-    },
-    {
-     "data": "2026-12-20T13:39:27",
-     "titulo": "Corinthians: Novo presidente tenta reajustar valor dos naming rights da Arena",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-novo-presidente-tenta-reajustar-valor-dos-naming-rights-da-arena/"
-    },
-    {
-     "data": "2026-12-20T13:11:17",
-     "titulo": "Ex-Palmeiras é anunciado no Grêmio",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/ex-palmeiras-e-anunciado-no-gremio/"
-    },
-    {
-     "data": "2026-12-20T12:15:37",
-     "titulo": "Palmeiras pode não atuar em casa por shows em 7 jogos",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-pode-nao-atuar-em-casa-por-shows-em-7-jogos/"
-    },
-    {
-     "data": "2026-12-20T12:08:34",
-     "titulo": "Merenda escolar em Itupeva deve superar 4 milhões de refeições em 2026",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/merenda-escolar-itupeva-4-milhoes-refeicoes-2026/"
-    },
-    {
-     "data": "2026-12-20T11:44:45",
-     "titulo": "Pai ajuda a prender suspeito de importunação sexual contra filha de 17 anos em Cabreúva",
-     "url": "https://tribunadejundiai.com.br/policia/pai-suspeito-importunacao-sexual-cabreuva/"
-    },
-    {
-     "data": "2026-12-20T11:33:54",
-     "titulo": "Corinthians: Negociação por Gui Negão esfria",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-negociacao-por-gui-negao-esfria/"
-    },
-    {
-     "data": "2026-12-20T11:27:10",
-     "titulo": "Saúde em Jundiaí: veja o que avançou em 2026 e quais são os planos para 2027",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/saude-em-jundiai-balanco-2026-planos-2027/"
-    },
-    {
-     "data": "2026-12-20T11:04:44",
-     "titulo": "Ambulatório de Especialidades da FMJ encerra o ano com mais de 37 mil atendimentos",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ambulatorio-fmj-atendimentos-jundiai-2026/"
-    },
-    {
-     "data": "2026-12-20T10:51:42",
-     "titulo": "Corinthians sonda Gregore para 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-sonda-gregore-para-2027/"
-    },
-    {
-     "data": "2026-12-20T10:48:55",
-     "titulo": "Jovem morre e dois homens ficam feridos após capotamento na Rodovia Dom Gabriel, em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/policia/capotamento-rodovia-dom-gabriel-jovem-morta-jundiai/"
     }
    ]
   },
@@ -629,6 +629,26 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "GUERRA DE LIMINARES Gilmar vota para barrar suspensão de decisões de colegas no STF",
+     "url": "https://sampi.net.br/jundiai/noticias/3026778/brasil-e-mundo/2026/12/gilmar-vota-para-barrar-suspensao-de-decisoes-de-colegas-no-stf"
+    },
+    {
+     "titulo": "CONFLITO DE FACÇÕES Tiroteio durante festa 'paredão' mata 8 e fere 3 pessoas",
+     "url": "https://sampi.net.br/jundiai/noticias/3026771/brasil-e-mundo/2026/12/tiroteio-durante-festa-paredao-mata-8-e-fere-3-pessoas"
+    },
+    {
+     "titulo": "VEJA VÍDEO Preso toma arma de policial, atira contra agente e os 2 morrem",
+     "url": "https://sampi.net.br/jundiai/noticias/3026767/brasil-e-mundo/2026/12/preso-toma-arma-de-policial-atira-contra-agente-e-os-2-morrem"
+    },
+    {
+     "titulo": "CLIMA Defesa Civil prevê verão mais quente e chuvoso em SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3026762/jundiai/2026/12/defesa-civil-preve-verao-mais-quente-e-chuvoso-em-sp"
+    },
+    {
+     "titulo": "VIOLEIRA JUNDIAIENSE Marina Ebbecke transforma experiências em canções no álbum Morada",
+     "url": "https://sampi.net.br/jundiai/noticias/3026758/cultura/2026/12/marina-ebbecke-transforma-experiencias-em-cancoes-no-album-morada"
+    },
+    {
      "titulo": "PONTE SÃO JOÃO Acidente com motorista embriagado deixa criança em coma",
      "url": "https://sampi.net.br/jundiai/noticias/3026752/policia/2026/12/acidente-com-motorista-embriagado-deixa-crianca-em-coma"
     },
@@ -643,6 +663,10 @@
     {
      "titulo": "EM JUNDIAÍ Braille comemora 85 anos de atendimento à pessoa com deficiência",
      "url": "https://sampi.net.br/jundiai/noticias/3026721/jundiai/2026/12/braille-comemora-85-anos-de-atendimento-a-pessoa-com-deficiencia"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Homem tem mal-estar após beber com o irmão, sofre queda e morre",
+     "url": "https://sampi.net.br/jundiai/noticias/3026710/policia/2026/12/homem-tem-malestar-apos-beber-com-o-irmao-sofre-queda-e-morre"
     },
     {
      "titulo": "INCLUSÃO Centro de Convivência da Apae encerra 2026 com apresentação",
@@ -671,10 +695,6 @@
     {
      "titulo": "SERVIÇO Saiba como pedir a carteira gratuita para pessoas com autismo",
      "url": "https://sampi.net.br/jundiai/noticias/3026691/jundiai/2026/12/saiba-como-pedir-a-carteira-gratuita-para-pessoas-com-autismo"
-    },
-    {
-     "titulo": "A PATRULHA RENDEU GMs recuperam carro e apreendem drogas em ocorrências distintas",
-     "url": "https://sampi.net.br/jundiai/noticias/3026685/policia/2026/12/gms-recuperam-carro-e-apreendem-drogas-em-ocorrencias-distintas"
     },
     {
      "titulo": "EM 2027 CNPJ de pessoa física será obrigatório para autônomos",
@@ -729,20 +749,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026603/geral/2026/12/familia-de-vitima-e-localizada-apos-uma-semana"
     },
     {
-     "titulo": "POLÍTICA Nunes manda R$ 588 mil a exposição com sete manequins fantasiados",
-     "url": "https://sampi.net.br/jundiai/noticias/3026599/brasil-e-mundo/2026/12/nunes-manda-r-588-mil-a-exposicao-com-sete-manequins-fantasiados"
-    },
-    {
      "titulo": "POLÍTICA Posse de Lula terá Ney, Vittar, Alceu Valença e Baiana System",
      "url": "https://sampi.net.br/jundiai/noticias/3026597/celebridades/2026/12/posse-de-lula-tera-ney-vittar-alceu-valenca-e-baiana-system"
-    },
-    {
-     "titulo": "MINISTÉRIOS Lula confirma troca no Itamaraty e permanência de mais três",
-     "url": "https://sampi.net.br/jundiai/noticias/3026596/brasil-e-mundo/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-tres"
-    },
-    {
-     "titulo": "FARRA DO ORÇAMENTO Congressistas enviam R$ 8,1 milhões em emendas Pix para festas",
-     "url": "https://sampi.net.br/jundiai/noticias/3026579/brasil-e-mundo/2026/12/congressistas-enviam-r-81-milhoes-em-emendas-pix-para-festas"
     },
     {
      "titulo": "CULINÁRIA Doce de manga verde",
@@ -769,10 +777,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026520/esporte/2026/12/cbf-divulga-tabela-do-brasileiro-2027-veja-os-jogos-da-1-rodada"
     },
     {
-     "titulo": "MARLENE Telha de escola atinge ônibus na Vila Marlene",
-     "url": "https://sampi.net.br/jundiai/noticias/3026509/jundiai/2026/12/telha-de-escola-atinge-onibus-na-vila-marlene"
-    },
-    {
      "titulo": "É TETRA Gabriel Medina conquista o tetracampeonato mundial",
      "url": "https://sampi.net.br/jundiai/noticias/3026493/geral/2026/12/gabriel-medina-conquista-o-tetracampeonato-mundial"
     },
@@ -783,10 +787,6 @@
     {
      "titulo": "BRASILEIRÃOClubes que entrarem em recuperação judicial vão perder pontos",
      "url": "https://sampi.net.br/jundiai/noticias/3026404/esporte/2026/12/clubes-que-entrarem-em-recuperacao-judicial-vao-perder-pontos"
-    },
-    {
-     "titulo": "Ariadne Gattolini Desejo a todos um Natal budista",
-     "url": "https://sampi.net.br/jundiai/noticias/3026396/opinioes/2026/12/desejo-a-todos-um-natal-budista"
     }
    ]
   },
@@ -826,6 +826,10 @@
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
     },
     {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
      "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
      "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
     },
@@ -852,10 +856,6 @@
     {
      "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
      "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
-    },
-    {
-     "titulo": "Famílias do Residencial Tabarana assinam contratos dos apartamentos",
-     "url": "https://louveira.sp.gov.br/conteudo/familias-do-residencial-tabarana-assinam-contratos-dos-apartamentos"
     }
    ]
   },
@@ -1273,8 +1273,24 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Governadores do Nordeste discutem investimentos e clima com União Participantes pretendem debater e pactuar medidas conjuntas entre os estados diante dos impactos do El Niño e das mudanças climáticas na região.",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao"
+     "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia Recorde anterior havia sido registrado no início de dezembro.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
+    },
+    {
+     "titulo": "Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora"
+    },
+    {
+     "titulo": "Mortes violentas intencionais caem 9,4% nos 11 primeiros meses do ano",
+     "url": "https://agenciabrasil.ebc.com.br/direitoshumanos/noticia/2026-12/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano"
+    },
+    {
+     "titulo": "Moraes reduz penas de mais 27 condenados por atos golpistas",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas"
+    },
+    {
+     "titulo": "Governadores do Nordeste discutem recursos e crise climática com União",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao"
     },
     {
      "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
@@ -1311,22 +1327,6 @@
     {
      "titulo": "São Paulo suspende rodízio de veículos leves a partir desta segunda",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-suspende-rodizio-de-veiculos-partir-desta-segunda"
-    },
-    {
-     "titulo": "Carro de prefeita de Aracaju é alvo de tiros",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros"
-    },
-    {
-     "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas"
-    },
-    {
-     "titulo": "SP terá verão mais quente e chuvoso que a média histórica",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica"
-    },
-    {
-     "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-21T16:16:55",
+     "titulo": "Motorista que capotou carro e matou adolescente na SP-300 em Jundiaí é preso",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/motorista-que-capotou-carro-e-matou-adolescente-na-sp-300-em-jundiai-e-preso.ghtml"
+    },
+    {
      "data": "2026-12-21T14:26:28",
      "titulo": "Pilotos da Mila Moto encerram 2026 com títulos e pódios no Brasil e exterior",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/especial-publicitario/mila-moto/noticia/2026/12/21/pilotos-da-mila-moto-encerram-2026-com-titulos-e-podios-no-brasil-e-exterior.ghtml"
@@ -2447,11 +2452,6 @@
      "data": "2026-12-20T05:05:28",
      "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:04:28",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
@@ -2672,16 +2672,16 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
+     "titulo": "Autoestima Cabelo afinando e entradas aumentando? Hudson apresenta novidade em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabelo-afinando-e-entradas-aumentando-hudson-apresenta-novidade-em-cabreuva-5317"
+    },
+    {
+     "titulo": "DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região Gabriel e Pietro saíram de casa na noite de domingo, 20, no bairro Fazenda Grande, e não foram...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
     },
     {
      "titulo": "LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues Falecimentos anunciados neste fim de semana marcam dias de despedida para familiares e amigos;...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
-    },
-    {
-     "titulo": "Fisiculturismo Casal Don e Natássia domina categorias e coroa Team Don como Top Coach de 2026 Equipe se destacou no último campeonato do ano da FBBF, em Osasco. Coach Don e a esposa, Natáss...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/casal-don-e-natassia-domina-categorias-e-coroa-team-don-como-top-coach-de-2026-3445"
     },
     {
      "titulo": "Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
@@ -2712,7 +2712,11 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/criancada-vai-ganhar-festa-de-fim-de-ano-gratuita-neste-domingo-em-cabreuva-0738"
     },
     {
-     "titulo": "6 RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês",
+     "titulo": "Fisiculturismo Casal Don e Natássia domina categorias e coroa Team Don como Top Coach de 2026",
+     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/casal-don-e-natassia-domina-categorias-e-coroa-team-don-como-top-coach-de-2026-3445"
+    },
+    {
+     "titulo": "RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-anunciar-agua-so-para-escritorios-data-centers-do-pinhal-projetam-42-milhoes-lmes-1937"
     },
     {
@@ -2726,10 +2730,6 @@
     {
      "titulo": "TEMPO Após noite de temporal, Cabreúva tem previsão de mais chuva e ventos de até 60 km/h",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-noite-de-temporal-cabreuva-tem-previsao-de-mais-chuva-e-ventos-de-ate-60-kmh-1126"
-    },
-    {
-     "titulo": "NOVIDADE Sky Tower chega ao Jacaré com uma proposta que vai além de morar bem",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/sky-tower-chega-ao-jacare-com-uma-proposta-que-vai-alem-de-morar-bem-5313"
     }
    ]
   },
