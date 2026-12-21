@@ -10,8 +10,15 @@
   "horario": "2026-12-21T12:00:00-03:00",
   "origem": "2026-12-21-1000-altouruguai-palmitinho-inaugura-sede-propria-cras-700-mil.json",
   "titulo": "Palmitinho inaugura sede própria do CRAS, com investimento de mais de R$ 700 mil; mudança deve ocorrer até janeiro",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-21T11:00:59.881624-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "17931205731443189",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4057105253815643847"
+    }
+  },
+  "movido_em": "2026-12-21T14:51:04.016789+00:00"
 }
