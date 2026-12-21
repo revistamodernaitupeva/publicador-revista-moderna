@@ -13,12 +13,27 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-21T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Jovens patinadores de Jundiaí se destacam no Paulista de Roller Freestyle",
     "texto": "Três jovens atletas de Jundiaí representaram o município no Campeonato Paulista de Roller Freestyle Vertical, realizado no Vert Tietê, em São Paulo. Uma menina de 10 anos conquistou o primeiro lugar na categoria Mirim Feminino. No masculino, um menino de 9 anos ficou com a segunda colocação, e outro, também de 9 anos, terminou em quinto.\n\nNo ranking estadual de 2026, os três encerraram a temporada entre os destaques, nas segunda, terceira e quarta posições. A campeã pratica patins há dez meses e tem como meta chegar ao Mundial.\n\nAs famílias contam que o interesse nasceu ao acompanhar as pistas do Mundo das Crianças e do Parque Sororoca, onde um dos atletas tem aulas aos sábados. Um deles venceu o medo de descer pelo half pipe durante o campeonato.\n\nOs familiares apontam, porém, a falta de espaços cobertos e de pistas adequadas em Jundiaí. Em dias de chuva ou para certas manobras, é preciso treinar em outras cidades, como São Paulo e Indaiatuba, o que aumenta os custos. Mesmo assim, os jovens seguem dedicados e projetam novos desafios para as próximas temporadas.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-21-1900-patins-paulista-roller-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17953321134069533",
+      "link": "https://www.instagram.com/p/DhOfFHpmEPh/"
+    },
+    "facebook": {
+      "id": "464166133630381_1724603665698705"
+    },
+    "site": {
+      "id": 12680,
+      "link": "https://arevistamoderna.com.br/jovens-patinadores-de-jundiai-se-destacam-no-paulista-de-roller-freestyle/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T21:52:05.043364+00:00"
 }
