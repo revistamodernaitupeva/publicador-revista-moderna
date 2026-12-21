@@ -1,0 +1,6 @@
+Rodada luto 21/12/2026 08:41 (America/Sao_Paulo)
+Fontes: robo listas Itupeva (gerado 08:42 BRT; J, TI, T, JJ, CB, LV, TL, J2, G, TE, G1, PC, PT etc.) ok; WebSearch standard (pesar Itupeva, falecimento Itupeva, Velorio Municipal, pesar Cabreuva/Louveira) ok, so resultados antigos. WebFetch da nota da Prefeitura de Louveira falhou (client_error), mas a materia e de 2021.
+Notas de falecimento ja existentes hoje: 0 (limite 3).
+Achados: lista "Falecimentos em Jundiai" da Tribuna sem edicao nova desde 15/12 (ja tratada); nenhuma nota de pesar/decreto/velorio novo das 4 cidades.
+Descartados: Nenzinho e Joao Batista de Lima (Cabreuva; ja descartados antes); Lazaro Jose Piunti (Itu, fora da area); acidentes/capotamentos (Dom Gabriel, SP-300 etc.; sem comunicado oficial, circunstancia ou fora da area); Edicarlos Candiani Luna (2021, antigo); Frankie Valli (fora da area).
+Enfileirado/rascunhado: nada. Imagem de luto: n/a.
