@@ -13,12 +13,27 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-21T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Verão começa hoje com previsão de chuva à noite em Itupeva",
     "texto": "O verão começa nesta segunda-feira (21), e Itupeva amanhece com sol entre nuvens. As temperaturas devem ficar entre 20°C e 29°C, segundo a previsão do g1 com dados da Climatempo.\n\nPela manhã e à tarde, o tempo segue com sol e muitas nuvens. À noite, a previsão é de pancadas de chuva e trovoadas. Na terça-feira (22), o cenário se repete, com sol e períodos de nuvens durante o dia e chuva à noite.\n\nPara o trimestre de janeiro a março de 2027, a Defesa Civil do Estado de São Paulo prevê um verão mais quente e chuvoso que a média histórica, com influência do El Niño. Entre as condições esperadas estão pancadas de chuva de moderada a forte intensidade, tempestades localizadas, rajadas de vento e eventual queda de granizo.\n\nA sucessão de chuvas pode reduzir a capacidade de infiltração do solo e elevar o nível de rios e córregos, o que aumenta o risco de alagamentos, enxurradas e deslizamentos. A orientação é acompanhar a previsão e redobrar a atenção no fim do dia.\n\nFonte: g1 e Agência SP | Texto de Revista Moderna",
     "imagem": "2026-12-21-0700-verao-chuva-noite-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18147770377719909",
+      "link": "https://www.instagram.com/p/DhNMmWRlLJQ/"
+    },
+    "facebook": {
+      "id": "464166133630381_1724006802425058"
+    },
+    "site": {
+      "id": 12626,
+      "link": "https://arevistamoderna.com.br/verao-comeca-hoje-com-previsao-de-chuva-a-noite-em-itupeva/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T09:51:13.048865+00:00"
 }
