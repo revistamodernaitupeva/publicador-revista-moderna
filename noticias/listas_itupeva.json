@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T22:17:38.310180+00:00",
+ "gerado_em": "2026-12-21T23:43:03.277640+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -701,7 +701,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026721/jundiai/2026/12/braille-comemora-85-anos-de-atendimento-a-pessoa-com-deficiencia"
     },
     {
-     "titulo": "Homem tem mal-estar após beber com o irmão, sofre queda e morre",
+     "titulo": "3 EM JUNDIAÍ Homem tem mal-estar após beber com o irmão, sofre queda e morre",
      "url": "https://sampi.net.br/jundiai/noticias/3026710/geral/2026/12/homem-tem-malestar-apos-beber-com-o-irmao-sofre-queda-e-morre"
     },
     {
@@ -773,7 +773,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026529/geral/2026/12/jovens-de-jundiai-se-destacam-no-patins-estadual"
     },
     {
-     "titulo": "3 JUNDIAÍ E ITATIBA Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
+     "titulo": "Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
      "url": "https://sampi.net.br/jundiai/noticias/3026525/geral/2026/12/quadrilha-e-presa-apos-perseguicao-e-cerco-policial-monstruoso"
     },
     {
@@ -1273,7 +1273,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP Atualmente, o equipamento é acionado por centro de operações ou pelos próprios agentes.",
+     "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty A diplomata integrará a equipe do futuro chanceler, Audo Faleiro, escolhido pelo presidente Luiz Inácio Lula da Silva para comandar a pasta a partir de 2027.",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty"
+    },
+    {
+     "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria"
+    },
+    {
+     "titulo": "Policiais são denunciados por tortura na Operação Contenção, no RJ",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj"
+    },
+    {
+     "titulo": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas"
+    },
+    {
+     "titulo": "Número de identidades digitais de crianças chega a 2 milhões no país",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais"
+    },
+    {
+     "titulo": "Em nova posição, Raphina lidera Barça na campanha pelo título espanhol",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-nova-posicao-raphina-lidera-barca-na-campanha-pelo-titulo-espanhol"
+    },
+    {
+     "titulo": "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos"
+    },
+    {
+     "titulo": "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP",
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp"
     },
     {
@@ -1299,34 +1327,6 @@
     {
      "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva"
-    },
-    {
-     "titulo": "Anvisa proíbe venda de produto antimofo, sem registro sanitário",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario"
-    },
-    {
-     "titulo": "Governador de Sergipe presidirá o Consórcio Nordeste em 2027",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027"
-    },
-    {
-     "titulo": "Plenário do STF vai avaliar adiamento da reforma tributária para março",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/plenario-do-stf-vai-avaliar-adiamento-da-reforma-tributaria-para-marco"
-    },
-    {
-     "titulo": "Sindicato alerta para excesso de carga de trabalho sobre jogadoras",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sindicato-alerta-para-excesso-de-carga-de-trabalho-sobre-jogadoras"
-    },
-    {
-     "titulo": "Câmara aprova exigência de educador físico em academias; veja regras",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras"
-    },
-    {
-     "titulo": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia"
-    },
-    {
-     "titulo": "Inep divulga resultados individuais do Encceja 2026",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-21T22:41:04",
+     "titulo": "Calor acima da média e chuvas: veja como começa o verão nas regiões de Sorocaba, Jundiaí e Itapetininga",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/calor-acima-da-media-e-chuvas-veja-como-comeca-o-verao-nas-regioes-de-sorocaba-jundiai-e-itapetininga.ghtml"
+    },
+    {
      "data": "2026-12-21T21:57:40",
      "titulo": "Caminhão com sucata tomba e provoca vazamento de combustível e congestionamento na Castelinho",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/caminhao-com-sucata-tomba-e-provoca-vazamento-de-combustivel-e-congestionamento-na-castelinho.ghtml"
@@ -2447,11 +2452,6 @@
      "data": "2026-12-20T10:30:00",
      "titulo": "Receita Nosso Campo: aprenda a preparar um manjar de coco com vinho",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/receita-nosso-campo-aprenda-a-preparar-um-manjar-de-coco-com-vinho.ghtml"
-    },
-    {
-     "data": "2026-12-20T10:30:00",
-     "titulo": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/projetos-com-cavalos-ajudam-criancas-e-jovens-na-regiao-de-presidente-prudente.ghtml"
     }
    ]
   },
@@ -2737,6 +2737,11 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
+     "data": "2026-12-21T19:54:40",
+     "titulo": "Menina de 12 anos fica presa debaixo de carro após motorista embriagado provocar acidente em Jundiaí",
+     "url": "https://poptvweb.com.br/menina-de-12-anos-fica-presa-debaixo-de-carro-apos-motorista-embriagado-provocar-acidente-em-jundiai/"
+    },
+    {
      "data": "2026-12-21T16:54:29",
      "titulo": "Justiça mantém presos os três envolvidos em atropelamento em adega de Várzea Paulista",
      "url": "https://poptvweb.com.br/justica-mantem-presos-os-tres-envolvidos-em-atropelamento-em-adega-de-varzea-paulista/"
@@ -2930,11 +2935,6 @@
      "data": "2026-12-14T08:08:52",
      "titulo": "Mulher é presa após abandonar quatro cães em ponto de ônibus em Jundiaí",
      "url": "https://poptvweb.com.br/mulher-e-presa-apos-abandonar-quatro-caes-em-ponto-de-onibus-em-jundiai/"
-    },
-    {
-     "data": "2026-12-14T08:01:06",
-     "titulo": "Dupla em moto atira várias vezes contra homem de 28 anos na Vila Marlene, em Jundiaí",
-     "url": "https://poptvweb.com.br/dupla-em-moto-atira-varias-vezes-contra-homem-de-28-anos-na-vila-marlene-em-jundiai/"
     }
    ]
   }
