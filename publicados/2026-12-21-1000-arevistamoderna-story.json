@@ -10,7 +10,14 @@
   "horario": "2026-12-21T10:00:00-03:00",
   "origem": "2026-12-21-0900-leticia-prado-influenciadora-promoter-kabala-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-21T09:00:59.020463-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17884363614632649",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4057044949648097259"
+    }
+  },
+  "movido_em": "2026-12-21T12:51:16.424062+00:00"
 }
