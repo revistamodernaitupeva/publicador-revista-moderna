@@ -1,60 +1,13 @@
 {
- "gerado_em": "2026-12-21T08:57:52.183211+00:00",
+ "gerado_em": "2026-12-21T08:59:27.021148+00:00",
  "grupo": "altouruguai",
  "materias": [
   {
-   "url": "https://commons.wikimedia.org/wiki/File:Congresso_Nacional",
-   "erro": "HTTP Error 404: Not Found"
-  },
-  {
-   "url": "_Bras%C3%ADlia-DF",
-   "erro": "domínio não autorizado: _Bras%C3%ADlia-DF"
-  },
-  {
-   "url": "_Brasil.jpg",
-   "erro": "domínio não autorizado: _Brasil.jpg"
-  },
-  {
-   "titulo": "File:Brasilia - Congresso Nacional.jpg - Wikimedia Commons",
+   "titulo": null,
    "data": null,
-   "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Brasilia_-_Congresso_Nacional.jpg/1280px-Brasilia_-_Congresso_Nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-   "texto": "Afrikaans ∙ Alemannisch ∙ አማርኛ ∙ aragonés ∙ العربية ∙ جازايرية ∙ asturianu ∙ azərbaycanca ∙ Bikol Central ∙ беларуская ∙ беларуская (тарашкевіца) ∙ български ∙ বাংলা ∙ brezhoneg ∙ bosanski ∙ català ∙ čeština ∙ Cymraeg ∙ dansk ∙ Deutsch ∙ Zazaki ∙ Ελληνικά ∙ English ∙ Esperanto ∙ español ∙ eesti ∙ euskara ∙ فارسی ∙ suomi ∙ français ∙ Frysk ∙ Gaeilge ∙ galego ∙ עברית ∙ हिन्दी ∙ hrvatski ∙ magyar ∙ հայերեն ∙ Bahasa Indonesia ∙ Ido ∙ italiano ∙ 日本語 ∙ ქართული ∙ қазақша ∙ 한국어 ∙ кыргызча ∙ Lëtzebuergesch ∙ lietuvių ∙ latviešu ∙ Malagasy ∙ македонски ∙ മലയാളം ∙ Bahasa Melayu ∙ Malti ∙ မြန်မာဘာသာ ∙ norsk bokmål ∙ नेपाली ∙ Nederlands ∙ norsk nynorsk ∙ norsk ∙ polski ∙ português ∙ português do Brasil ∙ română ∙ русский ∙ sicilianu ∙ davvisámegiella ∙ slovenčina ∙ slovenščina ∙ shqip ∙ српски / srpski ∙ svenska ∙ тоҷикӣ ∙ ไทย ∙ Tagalog ∙ Türkçe ∙ українська ∙ اردو ∙ oʻzbekcha / ўзбекча ∙ Yorùbá ∙ 中文 ∙ 中文（中国大陆） ∙ 中文（简体） ∙ 中文（繁體） ∙ 中文（香港） ∙ 中文（臺灣） ∙ +/−\nClick on a date/time to view the file as it appeared at that time.\nThis file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.",
-   "url": "https://commons.wikimedia.org/wiki/File:Brasilia_-_Congresso_Nacional.jpg"
-  },
-  {
-   "titulo": "File:Direito UFPEL.JPG - Wikimedia Commons",
-   "data": null,
-   "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Direito_UFPEL.JPG/1280px-Direito_UFPEL.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-   "texto": "Click on a date/time to view the file as it appeared at that time.",
-   "url": "https://commons.wikimedia.org/wiki/File:Direito_UFPEL.JPG"
-  },
-  {
-   "titulo": "File:Saladeaula itapevi.jpg - Wikimedia Commons",
-   "data": null,
-   "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Saladeaula_itapevi.jpg/1280px-Saladeaula_itapevi.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-   "texto": "Click on a date/time to view the file as it appeared at that time.\nThis file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.",
-   "url": "https://commons.wikimedia.org/wiki/File:Saladeaula_itapevi.jpg"
-  },
-  {
-   "titulo": "File:Nota.jpg - Wikimedia Commons",
-   "data": null,
-   "foto": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Nota.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-   "texto": "Click on a date/time to view the file as it appeared at that time.\nThis file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.",
-   "url": "https://commons.wikimedia.org/wiki/File:Nota.jpg"
-  },
-  {
-   "titulo": "File:Classroom with students.JPG - Wikimedia Commons",
-   "data": null,
-   "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Classroom_with_students.JPG/1280px-Classroom_with_students.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-   "texto": "Click on a date/time to view the file as it appeared at that time.\nThis file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.",
-   "url": "https://commons.wikimedia.org/wiki/File:Classroom_with_students.JPG"
-  },
-  {
-   "titulo": "File:Congresso do Brasil.jpg - Wikimedia Commons",
-   "data": null,
-   "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Congresso_do_Brasil.jpg/1280px-Congresso_do_Brasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
-   "texto": "Click on a date/time to view the file as it appeared at that time.\nThis file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.",
-   "url": "https://commons.wikimedia.org/wiki/File:Congresso_do_Brasil.jpg"
+   "foto": null,
+   "texto": "{\"batchcomplete\":\"\",\"query\":{\"normalized\":[{\"from\":\"File:Brasilia_-_Congresso_Nacional.jpg\",\"to\":\"File:Brasilia - Congresso Nacional.jpg\"},{\"from\":\"File:Direito_UFPEL.JPG\",\"to\":\"File:Direito UFPEL.JPG\"},{\"from\":\"File:Saladeaula_itapevi.jpg\",\"to\":\"File:Saladeaula itapevi.jpg\"},{\"from\":\"File:Classroom_with_students.JPG\",\"to\":\"File:Classroom with students.JPG\"},{\"from\":\"File:Congresso_do_Brasil.jpg\",\"to\":\"File:Congresso do Brasil.jpg\"}],\"pages\":{\"62994098\":{\"pageid\":62994098,\"ns\":6,\"title\":\"File:Brasilia - Congresso Nacional.jpg\",\"imagerepository\":\"local\",\"imageinfo\":[{\"size\":1410892,\"width\":4178,\"height\":2775,\"url\":\"https://upload.wikimedia.org/wikipedia/commons/3/39/Brasilia_-_Congresso_Nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"descriptionurl\":\"https://commons.wikimedia.org/wiki/File:Brasilia_-_Congresso_Nacional.jpg\",\"descriptionshorturl\":\"https://commons.wikimedia.org/wiki/Special:Redirect/page/62994098\",\"extmetadata\":{\"ImageDescription\":{\"value\":\"Brasilia - Congresso Nacional\",\"source\":\"commons-desc-page\"},\"Artist\":{\"value\":\" DlauriniJr \",\"source\":\"commons-desc-page\"},\"LicenseShortName\":{\"value\":\"CC BY-SA 4.0\",\"source\":\"commons-desc-page\",\"hidden\":\"\"}}}]},\"28523205\":{\"pageid\":28523205,\"ns\":6,\"title\":\"File:Classroom with students.JPG\",\"imagerepository\":\"local\",\"imageinfo\":[{\"size\":4733892,\"width\":4288,\"height\":2848,\"url\":\"https://upload.wikimedia.org/wikipedia/commons/5/50/Classroom_with_students.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"descriptionurl\":\"https://commons.wikimedia.org/wiki/File:Classroom_with_students.JPG\",\"descriptionshorturl\":\"https://commons.wikimedia.org/wiki/Special:Redirect/page/28523205\",\"extmetadata\":{\"ImageDescription\":{\"value\":\"DSC0126\",\"source\":\"commons-desc-page\"},\"Artist\":{\"value\":\" Jeff chenqinyi \",\"source\":\"commons-desc-page\"},\"LicenseShortName\":{\"value\":\"CC BY-SA 3.0\",\"source\":\"commons-desc-page\",\"hidden\":\"\"}}}]},\"12449874\":{\"pageid\":12449874,\"ns\":6,\"title\":\"File:Congresso do Brasil.jpg\",\"imagerepository\":\"local\",\"imageinfo\":[{\"size\":1102445,\"width\":2272,\"height\":1455,\"url\":\"https://upload.wikimedia.org/wikipedia/commons/e/e4/Congresso_do_Brasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"descriptionurl\":\"https://commons.wikimedia.org/wiki/File:Congresso_do_Brasil.jpg\",\"descriptionshorturl\":\"https://commons.wikimedia.org/wiki/Special:Redirect/page/12449874\",\"extmetadata\":{\"ImageDescription\":{\"value\":\"Congresso Nacional do Brasil, Bras\\u00edlia.\",\"source\":\"commons-desc-page\"},\"Artist\":{\"value\":\" P - A - S \",\"source\":\"commons-desc-page\"},\"LicenseShortName\":{\"value\":\"CC BY-SA 2.0\",\"source\":\"commons-desc-page\",\"hidden\":\"\"}}}]},\"19277358\":{\"pageid\":19277358,\"ns\":6,\"title\":\"File:Direito UFPEL.JPG\",\"imagerepository\":\"local\",\"imageinfo\":[{\"size\":1510467,\"width\":4246,\"height\":3216,\"url\":\"https://upload.wikimedia.org/wikipedia/commons/2/28/Direito_UFPEL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"descriptionurl\":\"https://commons.wikimedia.org/wiki/File:Direito_UFPEL.JPG\",\"descriptionshorturl\":\"https://commons.wikimedia.org/wiki/Special:Redirect/page/19277358\",\"extmetadata\":{\"ImageDescription\":{\"value\":\"Direito UFPEL\",\"source\":\"commons-desc-page\"},\"Artist\":{\"value\":\" Eugenio Hansen, OFS \",\"source\":\"commons-desc-page\"},\"LicenseShortName\":{\"value\":\"CC BY-SA 3.0\",\"source\":\"commons-desc-page\",\"hidden\":\"\"}}}]},\"32049784\":{\"pageid\":32049784,\"ns\":6,\"title\":\"File:Nota.jpg\",\"imagerepository\":\"local\",\"imageinfo\":[{\"size\":36484,\"width\":339,\"height\":480,\"url\":\"https://upload.wikimedia.org/wikipedia/commons/6/6f/Nota.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"descriptionurl\":\"https://commons.wikimedia.org/wiki/File:Nota.jpg\",\"descriptionshorturl\":\"https://commons.wikimedia.org/wiki/Special:Redirect/page/32049784\",\"extmetadata\":{\"ImageDescription\":{\"value\":\"Damcpdl\",\"source\":\"commons-desc-page\"},\"Artist\":{\"value\":\" Carl Castillo 0897 \",\"source\":\"commons-desc-page\"},\"LicenseShortName\":{\"value\":\"CC BY-SA 3.0\",\"source\":\"commons-desc-page\",\"hidden\":\"\"}}}]},\"3352475\":{\"pageid\":3352475,\"ns\":6,\"title\":\"File:Saladeaula itapevi.jpg\",\"imagerepository\":\"local\",\"imageinfo\":[{\"size\":499543,\"width\":1890,\"height\":1299,\"url\":\"https://upload.wikimedia.org/wikipedia/commons/1/1e/Saladeaula_itapevi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original\",\"descriptionurl\":\"https://commons.wikimedia.org/wiki/File:Saladeaula_itapevi.jpg\",\"descriptionshorturl\":\"https://commons.wikimedia.org/wiki/Special:Redirect/page/3352475\",\"extmetadata\":{\"ImageDescription\":{\"value\":\"sala de aula\",\"source\":\"commons-desc-page\"},\"Artist\":{\"value\":\" Hidrafil \",\"source\":\"commons-desc-page\"},\"LicenseShortName\":{\"value\":\"Public domain\",\"source\":\"commons-desc-page\",\"hidden\":\"\"}}}]}}}}",
+   "url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File:Brasilia_-_Congresso_Nacional.jpg|File:Direito_UFPEL.JPG|File:Saladeaula_itapevi.jpg|File:Nota.jpg|File:Classroom_with_students.JPG|File:Congresso_do_Brasil.jpg&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=Artist|LicenseShortName|ImageDescription&format=json"
   }
  ]
 }
