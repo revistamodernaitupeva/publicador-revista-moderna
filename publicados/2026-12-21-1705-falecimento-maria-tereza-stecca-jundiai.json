@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-21T17:05:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Maria Tereza Stecca, de 84 anos",
     "texto": "Maria Tereza Stecca, de 84 anos, solteira, moradora do bairro Vianelo, em Jundiaí, faleceu em 19 de dezembro. O sepultamento foi realizado no cemitério Parque dos Ipês, em 20 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-21-1705-falecimento-maria-tereza-stecca-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18123213304949827",
+      "link": "https://www.instagram.com/p/DhOR1I9mQdQ/"
+    },
+    "facebook": {
+      "id": "464166133630381_1724537672371971"
+    },
+    "site": {
+      "id": 12678,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-maria-tereza-stecca-de-84-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T19:56:32.072861+00:00"
 }
