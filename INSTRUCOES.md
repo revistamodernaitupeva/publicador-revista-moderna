@@ -151,3 +151,5 @@ Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna�
 - 3 stories por dia, automáticos e fixos, às **10:00, 15:00 e 21:00** (`config.json > stories_auto > arevistamoderna`).
 - A conta "arevistamoderna" é a conta padrão: posts SEM o campo `conta`. O `stories_auto.py` usa a matéria de feed ou carrossel (capa) mais recente já publicada pela conta nas últimas 24 h que ainda não virou story, monta a arte 1080x1920 e enfileira `"tipo": "story"` (só Instagram, sem o campo `conta`).
 - Para pausar: apague a chave "arevistamoderna" de `stories_auto`. Para mudar horários: edite a lista.
+
+- REGRA DO DONO (21/12/2026): todo post com tag Conheça leva, além do colaborador da pessoa, "revistamodernaitupeva" em colaboradores.
