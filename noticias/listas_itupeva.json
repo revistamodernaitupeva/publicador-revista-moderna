@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T21:42:53.614709+00:00",
+ "gerado_em": "2026-12-21T22:17:38.310180+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,41 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-21T18:45:57",
+     "titulo": "São Paulo e Lucas agendam reunião por renovação",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-lucas-agendam-reuniao-por-renovacao/"
+    },
+    {
+     "data": "2026-12-21T18:26:12",
+     "titulo": "São Paulo fecha contratação de Patrick",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-patrick/"
+    },
+    {
+     "data": "2026-12-21T17:47:51",
+     "titulo": "Ingressos da Copa Feminina para jogos na Neo Química Arena se esgotam",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/ingressos-da-copa-feminina-para-jogos-na-neo-quimica-arena-se-esgotam/"
+    },
+    {
+     "data": "2026-12-21T17:12:23",
+     "titulo": "Advogado de Yuri Alberto explica detalhes do acordo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/advogado-de-yuri-alberto-explica-detalhes-do-acordo/"
+    },
+    {
+     "data": "2026-12-21T16:50:08",
+     "titulo": "Quer emagrecer para o verão? Estes 7 hábitos podem fazer a diferença sem recorrer a dietas radicais",
+     "url": "https://tribunadejundiai.com.br/saude/bem-estar/emagrecer-com-saude-habitos-verao/"
+    },
+    {
+     "data": "2026-12-21T16:49:34",
+     "titulo": "Câmara de Jundiaí convoca sessão extraordinária para votar parcelamento de impostos",
+     "url": "https://tribunadejundiai.com.br/politica/camara-jundiai-sessao-extraordinaria-natal-parcelamento-impostos-ppipa/"
+    },
+    {
+     "data": "2026-12-21T16:43:47",
+     "titulo": "Santos oficializa 2ª renovação contratual",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-oficializa-2a-renovacao-contratual/"
+    },
+    {
      "data": "2026-12-21T15:59:39",
      "titulo": "Coutinho revela sonho de jogar a Libertadores pelo Santos",
      "url": "https://tribunadejundiai.com.br/noticias/coutinho-revela-sonho-de-jogar-a-libertadores-pelo-santos/"
@@ -579,41 +614,6 @@
      "data": "2026-12-20T19:02:57",
      "titulo": "Yuri Alberto diz que encerra “ciclo especial” e que não sai pela porta dos fundos",
      "url": "https://tribunadejundiai.com.br/mais/esportes/yuri-alberto-diz-que-encerra-ciclo-especial-e-que-nao-sai-pela-porta-dos-fundos/"
-    },
-    {
-     "data": "2026-12-20T18:31:20",
-     "titulo": "Corinthians e Yuri fecham acordo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-e-yuri-avancam-para-acordo/"
-    },
-    {
-     "data": "2026-12-20T18:04:02",
-     "titulo": "Palmeiras se torna o maior vencedor da história do Paulistão Feminino",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-se-torna-o-maior-vencedor-da-historia-do-paulistao-feminino/"
-    },
-    {
-     "data": "2026-12-20T18:00:00",
-     "titulo": "Falecimentos em Jundiaí neste domingo (20)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-20-dez-26/"
-    },
-    {
-     "data": "2026-12-20T17:46:32",
-     "titulo": "Palmeiras vence a Ferroviária fora e leva o tricampeonato do Paulistão Feminino",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-vence-a-ferroviaria-fora-e-leva-o-tricampeonato-do-paulistao-feminino/"
-    },
-    {
-     "data": "2026-12-20T17:24:24",
-     "titulo": "Itupeva premia 12 escolas por iniciativas de combate ao desperdício de alimentos",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/itupeva-escolas-combate-desperdicio-alimentos/"
-    },
-    {
-     "data": "2026-12-20T17:12:11",
-     "titulo": "Coutinho comenta sobre renovação com o Santos: “Meses felizes”",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/coutinho-comenta-sobre-renovacao-com-o-santos-meses-felizes/"
-    },
-    {
-     "data": "2026-12-20T16:44:53",
-     "titulo": "São Paulo e Arboleda avançam para rescisão contratual",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-arboleda-avancam-para-rescisao-contratual/"
     }
    ]
   },
@@ -802,7 +802,60 @@
    "fonte": "Prefeitura de Louveira",
    "itens": [
     {
-     "erro": "HTTP Error 500: Internal Server Error"
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    },
+    {
+     "titulo": "Prefeitura realiza interdição preventiva na segunda entrada do bairro Nossa Senhora da Abadia",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-interdicao-preventiva-na-segunda-entrada-do-bairro-nossa-senhora-da-abadia"
+    },
+    {
+     "titulo": "Período de chuvas mantém Defesa Civil em alerta e intensifica serviços de zeladoria",
+     "url": "https://louveira.sp.gov.br/conteudo/periodo-de-chuvas-mantem-defesa-civil-em-alerta-e-intensifica-servicos-de-zeladoria"
+    },
+    {
+     "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
+     "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
     }
    ]
   },
@@ -1220,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste Não foram mais identificadas manchas de óleo no mar. Apenas pequenos fragmentos foram encontrados por equipes em vistorias na areia.",
+     "titulo": "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP Atualmente, o equipamento é acionado por centro de operações ou pelos próprios agentes.",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp"
+    },
+    {
+     "titulo": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf"
+    },
+    {
+     "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste"
     },
     {
@@ -1266,14 +1327,6 @@
     {
      "titulo": "Inep divulga resultados individuais do Encceja 2026",
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026"
-    },
-    {
-     "titulo": "Ação humana responde por 51,1% das mortes por calor entre pobres",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres"
-    },
-    {
-     "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
     }
    ]
   },
@@ -2201,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-21T21:57:40",
+     "titulo": "Caminhão com sucata tomba e provoca vazamento de combustível e congestionamento na Castelinho",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/caminhao-com-sucata-tomba-e-provoca-vazamento-de-combustivel-e-congestionamento-na-castelinho.ghtml"
+    },
+    {
      "data": "2026-12-21T21:38:57",
      "titulo": "VÍDEO: adolescente morre ao ser arremessada de moto atingida por carro em Porto Feliz",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/video-adolescente-morre-ao-ser-arremessada-de-moto-atingida-por-carro-em-porto-feliz.ghtml"
@@ -2394,11 +2452,6 @@
      "data": "2026-12-20T10:30:00",
      "titulo": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/projetos-com-cavalos-ajudam-criancas-e-jovens-na-regiao-de-presidente-prudente.ghtml"
-    },
-    {
-     "data": "2026-12-20T10:30:00",
-     "titulo": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml"
     }
    ]
   },
@@ -2466,7 +2519,7 @@
      "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/onibus-sp-por-todas-leva-servicos-de-protecao-as-mulheres-a-ilhabela-durante-o-pacto-verao/"
     },
     {
-     "data": "2026-12-21T08:13:51",
+     "data": "2026-12-21T08:03:00",
      "titulo": "Governador visita barragem do Retiro e anuncia novas medidas contra enchentes em São Paulo e no Alto Tietê",
      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governador-visita-barragem-do-retiro-e-anuncia-novas-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete/"
     },
