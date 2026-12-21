@@ -10,7 +10,14 @@
   "horario": "2026-12-21T21:00:00-03:00",
   "origem": "2026-12-21-2000-alfrettho-entretenimento-garoto-do-mic.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-21T20:01:02.111339-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18143468791733266",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4057376997092473387"
+    }
+  },
+  "movido_em": "2026-12-21T23:50:57.307662+00:00"
 }
