@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T21:26:20.241257+00:00",
+ "gerado_em": "2026-12-21T21:42:53.614709+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,10 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "EDUCAÇÃO Projeto Desperdício Zero premia 12 unidades escolares de Itupeva",
+     "url": "https://sampi.net.br/jundiai/noticias/3026866/regiao/2026/12/projeto-desperdicio-zero-premia-12-unidades-escolares-de-itupeva"
+    },
+    {
      "titulo": "FORTES CHUVAS Fundo Social e Defesa Civil promovem ação humánitaria",
      "url": "https://sampi.net.br/jundiai/noticias/3026862/regiao/2026/12/fundo-social-e-defesa-civil-promovem-acao-humanitaria"
     },
@@ -643,6 +647,10 @@
     {
      "titulo": "FRANCO DA ROCHA Visitante tenta entrar com drogas na perna em Penitenciária",
      "url": "https://sampi.net.br/jundiai/noticias/3026836/policia/2026/12/visitante-tenta-entrar-com-drogas-na-perna-em-penitenciaria"
+    },
+    {
+     "titulo": "INVESTIGAÇÃO Homem briga com colega após festa de empresa e morre",
+     "url": "https://sampi.net.br/jundiai/noticias/3026833/brasil-e-mundo/2026/12/homem-briga-com-colega-apos-festa-de-empresa-e-morre"
     },
     {
      "titulo": "FORMANDOS EM LUTO Professor João Gilberto tem parada cardíaca em discurso e morre",
@@ -675,10 +683,6 @@
     {
      "titulo": "CLIMA Defesa Civil prevê verão mais quente e chuvoso em SP",
      "url": "https://sampi.net.br/jundiai/noticias/3026762/jundiai/2026/12/defesa-civil-preve-verao-mais-quente-e-chuvoso-em-sp"
-    },
-    {
-     "titulo": "PONTE SÃO JOÃO Acidente com motorista embriagado deixa criança em coma",
-     "url": "https://sampi.net.br/jundiai/noticias/3026752/policia/2026/12/acidente-com-motorista-embriagado-deixa-crianca-em-coma"
     },
     {
      "titulo": "Acidente com motorista embriagado deixa criança em coma",
@@ -723,10 +727,6 @@
     {
      "titulo": "ARACAJU Advogado atira para afastar viciados e atinge carro de prefeita",
      "url": "https://sampi.net.br/jundiai/noticias/3026686/brasil-e-mundo/2026/12/advogado-atira-para-afastar-viciados-e-atinge-carro-de-prefeita"
-    },
-    {
-     "titulo": "INSCRIÇÕES ABERTAS Concurso da Receita oferece 146 vagas e salários de até R$22 mil",
-     "url": "https://sampi.net.br/jundiai/noticias/3026678/brasil-e-mundo/2026/12/concurso-da-receita-oferece-146-vagas-e-salarios-de-ate-r22-mil-"
     },
     {
      "titulo": "FALSETE MARCANTE Morre Frankie Valli, vocalista do The Four Seasons, aos 92 anos",
@@ -802,60 +802,7 @@
    "fonte": "Prefeitura de Louveira",
    "itens": [
     {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
-    },
-    {
-     "titulo": "Prefeitura realiza interdição preventiva na segunda entrada do bairro Nossa Senhora da Abadia",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-interdicao-preventiva-na-segunda-entrada-do-bairro-nossa-senhora-da-abadia"
-    },
-    {
-     "titulo": "Período de chuvas mantém Defesa Civil em alerta e intensifica serviços de zeladoria",
-     "url": "https://louveira.sp.gov.br/conteudo/periodo-de-chuvas-mantem-defesa-civil-em-alerta-e-intensifica-servicos-de-zeladoria"
-    },
-    {
-     "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
-     "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
+     "erro": "HTTP Error 500: Internal Server Error"
     }
    ]
   },
@@ -1273,7 +1220,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Helena, Cecília e Miguel foram os nomes mais registrados em 2026 Quatro dos cinco nomes mais escolhidos são femininos",
+     "titulo": "Governo aponta redução de óleo no litoral de três estados do Nordeste Não foram mais identificadas manchas de óleo no mar. Apenas pequenos fragmentos foram encontrados por equipes em vistorias na areia.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste"
+    },
+    {
+     "titulo": "Projéteis israelenses atingem depósito da ONU em Gaza e matam três",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/projeteis-israelenses-atingem-deposito-da-onu-em-gaza-e-matam-tres"
+    },
+    {
+     "titulo": "Defesa Civil do Rio alerta para chuva intensa na maior parte do estado",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado"
+    },
+    {
+     "titulo": "Helena, Cecília e Miguel foram os nomes mais registrados em 2026",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/helena-cecilia-e-miguel-foram-os-nomes-mais-registrados-em-2026"
     },
     {
@@ -1315,18 +1274,6 @@
     {
      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
-    },
-    {
-     "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro"
-    },
-    {
-     "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
-    },
-    {
-     "titulo": "Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bombeiros-encontram-mais-dois-corpos-apos-chuvas-em-juiz-de-fora"
     }
    ]
   },
@@ -2254,6 +2201,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-21T21:38:57",
+     "titulo": "VÍDEO: adolescente morre ao ser arremessada de moto atingida por carro em Porto Feliz",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/video-adolescente-morre-ao-ser-arremessada-de-moto-atingida-por-carro-em-porto-feliz.ghtml"
+    },
+    {
      "data": "2026-12-21T20:51:51",
      "titulo": "Acidente deixa dois mortos e três feridos em Araçariguama",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/acidente-deixa-dois-mortos-e-tres-feridos-em-aracariguama.ghtml"
@@ -2447,11 +2399,6 @@
      "data": "2026-12-20T10:30:00",
      "titulo": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml"
-    },
-    {
-     "data": "2026-12-20T07:00:00",
-     "titulo": "Por que um dos zoológicos mais tradicionais de SP está perdendo animais históricos após decisões judiciais?",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/por-que-um-dos-zoologicos-mais-tradicionais-de-sp-esta-perdendo-animais-historicos-apos-decisoes-judiciais.ghtml"
     }
    ]
   },
