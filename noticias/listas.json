@@ -1,10 +1,40 @@
 {
- "gerado_em": "2026-12-20T08:42:50.568251+00:00",
+ "gerado_em": "2026-12-21T08:42:46.692813+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-20T22:13:50",
+     "titulo": "Gilmar Colla segue na presidência do Atlântico Futebol Clube para o biênio 2027/2028",
+     "url": "https://jornalboavista.com.br/gilmar-colla-segue-na-presidencia-do-atlantico-futebol-clube-para-o-bienio-2027-2028/"
+    },
+    {
+     "data": "2026-12-20T19:17:11",
+     "titulo": "Dupla é presa por porte ilegal de arma de fogo em Erechim",
+     "url": "https://jornalboavista.com.br/dupla-e-presa-por-porte-ilegal-de-arma-de-fogo-em-erechim-2/"
+    },
+    {
+     "data": "2026-12-20T10:24:58",
+     "titulo": "Conta de água da Corsan terá cobrança extra para financiar obras de proteção contra eventos climáticos",
+     "url": "https://jornalboavista.com.br/conta-de-agua-da-corsan-tera-cobranca-extra-para-financiar-obras-de-protecao-contra-eventos-climaticos/"
+    },
+    {
+     "data": "2026-12-20T09:49:45",
+     "titulo": "Após pedido de confederações nacionais, governo propõe prorrogar testes da reforma tributária até março de 2027",
+     "url": "https://jornalboavista.com.br/apos-pedido-de-confederacoes-nacionais-governo-propoe-prorrogar-testes-da-reforma-tributaria-ate-marco-de-2027/"
+    },
+    {
+     "data": "2026-12-20T09:25:22",
+     "titulo": "Inadimplência empresarial cresce 9,5%, atinge quase 9,5 milhões de negócios e chega a R$ 254,2 bilhões",
+     "url": "https://jornalboavista.com.br/inadimplencia-empresarial-cresce-95-atinge-quase-95-milhoes-de-negocios-e-chega-a-r-2542-bilhoes/"
+    },
+    {
+     "data": "2026-12-20T09:14:44",
+     "titulo": "Exportações da indústria de transformação aumentam 10,6% no Rio Grande do Sul",
+     "url": "https://jornalboavista.com.br/exportacoes-da-industria-de-transformacao-aumentam-106-no-rio-grande-do-sul/"
+    },
     {
      "data": "2026-12-19T08:16:14",
      "titulo": "Banco Central estabelece limite de R$ 7 mil para movimentações noturnas a partir de março",
@@ -174,36 +204,6 @@
      "data": "2026-12-16T21:53:37",
      "titulo": "13º BPM realiza solenidade de entrega das obras de requalificação do quartel",
      "url": "https://jornalboavista.com.br/13o-bpm-realiza-solenidade-de-entrega-das-obras-de-requalificacao-do-quartel/"
-    },
-    {
-     "data": "2026-12-16T20:57:28",
-     "titulo": "Novos dirigentes da URI são empossados para o próximo mandato",
-     "url": "https://jornalboavista.com.br/novos-dirigentes-da-uri-sao-empossados-para-o-proximo-mandato/"
-    },
-    {
-     "data": "2026-12-16T16:24:37",
-     "titulo": "Vereador Araújo encerra o ano legislativo com pacote de demandas em infraestrutura, lazer e solidariedade",
-     "url": "https://jornalboavista.com.br/vereador-araujo-encerra-o-ano-legislativo-com-pacote-de-demandas-em-infraestrutura-lazer-e-solidariedade/"
-    },
-    {
-     "data": "2026-12-16T16:15:18",
-     "titulo": "Natal Erechim 2026 entra na última semana com atrações culturais e programação especial na Praça da Bandeira",
-     "url": "https://jornalboavista.com.br/natal-erechim-2026-entra-na-ultima-semana-com-atracoes-culturais-e-programacao-especial-na-praca-da-bandeira/"
-    },
-    {
-     "data": "2026-12-16T16:04:16",
-     "titulo": "Prefeitura de Erechim reforça prazo para renovação da isenção do IPTU para 2027",
-     "url": "https://jornalboavista.com.br/prefeitura-de-erechim-reforca-prazo-para-renovacao-da-isencao-do-iptu-para-2027/"
-    },
-    {
-     "data": "2026-12-16T15:44:28",
-     "titulo": "Estudante de Erechim conquista título de campeão estadual de salto em altura nos Jergs",
-     "url": "https://jornalboavista.com.br/estudante-de-erechim-conquista-titulo-de-campeao-estadual-de-salto-em-altura-nos-jergs/"
-    },
-    {
-     "data": "2026-12-16T15:03:29",
-     "titulo": "ACCIE Jovem encerra 2026 com renovação de diretoria e diálogo sobre o futuro da região",
-     "url": "https://jornalboavista.com.br/accie-jovem-encerra-2026-com-renovacao-de-diretoria-e-dialogo-sobre-o-futuro-da-regiao/"
     }
    ]
   },
@@ -416,6 +416,10 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
+     "titulo": "Colisão provoca duas mortes na ERS-487, em Benjamin Constant do Sul",
+     "url": "https://www.jornalbomdia.com.br/noticia/94419/colisao-provoca-duas-mortes-na-ers487-em-benjamin-constant-do-sul"
+    },
+    {
      "titulo": "57,43% da população de Getúlio Vargas segue o Jornal Bom Dia nas redes",
      "url": "https://www.jornalbomdia.com.br/noticia/94418/57-43-da-populacao-de-getulio-vargas-segue-o-jornal-bom-dia-nas-redes"
     },
@@ -464,16 +468,12 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94407/a-noticia-que-vira-historia-passa-pelo-jornal-bom-dia"
     },
     {
-     "titulo": "Dos Tempos de Erechim e região e a história contada através de imagens",
-     "url": "https://www.jornalbomdia.com.br/noticia/94406/dos-tempos-de-erechim-e-regiao-e-a-historia-contada-atraves-de-imagens"
+     "titulo": "Jornal Bom Dia ultrapassa 105 milhões de visualizações nas redes sociais em 2026",
+     "url": "https://www.jornalbomdia.com.br/noticia/94405/jornal-bom-dia-ultrapassa-105-milhoes-de-visualizacoes-nas-redes-sociais-em-2026"
     },
     {
      "titulo": "Sem jornalismo local, a cidade perde voz, fiscalização e memória",
      "url": "https://www.jornalbomdia.com.br/noticia/94404/sem-jornalismo-local-a-cidade-perde-voz-fiscalizacao-e-memoria"
-    },
-    {
-     "titulo": "Jornal Bom Dia 21 anos: credibilidade continua sendo um diferencial",
-     "url": "https://www.jornalbomdia.com.br/noticia/94403/jornal-bom-dia-21-anos-credibilidade-continua-sendo-um-diferencial"
     },
     {
      "titulo": "Erechim Rally Brasil 2027 está confirmado para os dias 20 a 23 de maio",
@@ -589,10 +589,6 @@
      "url": "https://www.oaltouruguai.com.br/noticia/estudante-do-iffar-fw-conquista-bolsa-de-cerca-de-r-2-milhoes-para-estudar-nos-estados-unidos/"
     },
     {
-     "titulo": "Defesa Civil alerta para tempestades no Norte gaúcho",
-     "url": "https://www.oaltouruguai.com.br/noticia/defesa-civil-alerta-para-tempestades-no-norte-gaucho/"
-    },
-    {
      "titulo": "Morre motorista envolvido em colisão na BR-386 em Seberi 17/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/morre-motorista-envolvido-em-colisao-na-br-386-em-seberi/"
     },
@@ -601,24 +597,28 @@
      "url": "https://www.oaltouruguai.com.br/noticia/colisao-entre-carro-e-moto-deixa-um-ferido-na-br-386-em-frederico-westphalen/"
     },
     {
-     "titulo": "Brigada Militar prende foragido da Justiça em Cerro Grande 18/12/2026",
+     "titulo": "Banrisul oferece antecipação do 13º salário de 2027",
+     "url": "https://www.oaltouruguai.com.br/noticia/banrisul-oferece-antecipacao-do-13o-salario-de-2027/"
+    },
+    {
+     "titulo": "Região Palmitinho inaugura sede própria do CRAS com investimento superior a R$ 700 mil 20/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/palmitinho-inaugura-sede-propria-do-cras-com-investimento-superior-a-r-700-mil/"
+    },
+    {
+     "titulo": "Segurança Pública Brigada Militar apreende arma em Planalto 20/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-apreende-arma-em-planalto/"
+    },
+    {
+     "titulo": "Segurança Pública Brigada Militar atende ocorrência de furto qualificado em comércio de Palmeira das Missões 20/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-atende-ocorrencia-de-furto-qualificado-em-comercio-em-palmeira-das-missoes/"
+    },
+    {
+     "titulo": "Polícia Brigada Militar prende foragido da Justiça em Cerro Grande 18/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-prende-foragido-da-justica-em-cerro-grande/"
     },
     {
      "titulo": "Geral Seberi realiza segunda edição da Ação Poste Limpo 18/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/seberi-realiza-segunda-edicao-da-acao-poste-limpo/"
-    },
-    {
-     "titulo": "Geral Rodeio Bonito receberá área para Parque de Máquinas 18/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/rodeio-bonito-recebera-area-para-parque-de-maquinas/"
-    },
-    {
-     "titulo": "Geral Dezembro pode terminar com o dobro da média de chuva 18/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/dezembro-pode-terminar-com-o-dobro-da-media-de-chuva/"
-    },
-    {
-     "titulo": "Festividades Taquaruçu do Sul promove programação natalina nesta sexta-feira 18/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/taquarucu-do-sul-promove-programacao-natalina-nesta-sexta-feira/"
     },
     {
      "titulo": "NOV 11 — NOV 15 Expofred 2027 Frederico Westphalen",
@@ -673,8 +673,8 @@
      "url": "https://www.oaltouruguai.com.br/noticia/corsan-realiza-buscas-por-possivel-rompimento-em-tubulacao-no-municipio-de-alpestre/"
     },
     {
-     "titulo": "Corsan monitora condições da água no Rio do Mel para retomar o … 15/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/corsan-monitora-condicoes-da-agua-no-rio-do-mel-para-retomar-o-abastecimento/"
+     "titulo": "Infraestrutura Rodeio Bonito receberá área para Parque de Máquinas 18/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/rodeio-bonito-recebera-area-para-parque-de-maquinas/"
     },
     {
      "titulo": "16/12/2026 Atacante de Rodeio Bonito, Perotti deve disputar a Série A pelo Novorizontino em 2027",
