@@ -16,7 +16,7 @@
   "foto_credito": "Arte: Revista Moderna",
   "licenca_verificada": false,
   "horario": "2026-12-20T22:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-20T06:16:39-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-20T06:16:39-03:00",
@@ -25,5 +25,23 @@
     "texto": "A Prefeitura de Campo Limpo Paulista abre em 18 de janeiro o período de agendamento para solicitação de vagas nas creches municipais para o ano letivo de 2027. O procedimento, organizado pela Secretaria Municipal de Educação, será feito exclusivamente pela internet e ficará disponível até 22 de janeiro.\n\nDepois do agendamento online, pais e responsáveis deverão ir pessoalmente à Secretaria Municipal de Educação entre 25 e 29 de janeiro para efetivar a inscrição da criança, com a documentação necessária. O endereço é Avenida Alfried Krupp, 995, Centro, atrás do Poupatempo.\n\nPara agendar, os responsáveis devem acessar o site oficial da Prefeitura, clicar no menu \"Serviços\", escolher a opção \"Inscrições para Creche\" e, na página seguinte, clicar em \"Clique aqui\" para preencher o formulário de cadastro.\n\nA Prefeitura alerta que quem fizer o agendamento e não comparecer à Secretaria no período indicado terá o processo cancelado e precisará fazer um novo agendamento em outra data.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-20-2230-itupeva2-campo-limpo-creches-2027-agendamento-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17935007865437142",
+      "link": "https://www.instagram.com/p/DhMSNshif9a/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1826056559524774"
+    },
+    "site": {
+      "id": 12624,
+      "link": "https://arevistamoderna.com.br/campo-limpo-paulista-abre-agendamento-online-para-vagas-em-creches-de-2027-de-18-a-22-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T01:21:16.158925+00:00"
 }
