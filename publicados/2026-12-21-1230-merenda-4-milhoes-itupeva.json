@@ -13,12 +13,27 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-21T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Merenda escolar de Itupeva deve passar de 4 milhões de refeições em 2026",
     "texto": "A merenda escolar de Itupeva deve encerrar 2026 com mais de 4 milhões de refeições servidas aos estudantes da rede municipal. A estimativa é da Prefeitura e considera a média diária de atendimento entre fevereiro e dezembro.\n\nSomente em novembro, o município registrou 379.126 refeições, com média de 19.954 por dia e atendimento diário a cerca de 6 mil alunos. O cardápio inclui lanches da manhã e da tarde, almoço e frutas.\n\nAs merendeiras preparam as refeições todos os dias, e as nutricionistas elaboram os cardápios de acordo com as necessidades de cada faixa etária. Estudantes com alergias alimentares ou orientações médicas têm cardápios exclusivos. A cidade também conta com iniciativas que aproximam a agricultura familiar das escolas, previstas na Política Municipal de Segurança Alimentar e Nutricional.\n\nA secretária de Educação, Monica Oliveira, destacou o trabalho dos profissionais: segundo ela, garantir uma alimentação escolar de qualidade é cuidar da saúde, do desenvolvimento e do aprendizado dos alunos.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-21-1230-merenda-4-milhoes-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18114628618925925",
+      "link": "https://www.instagram.com/p/DhNyZfqkV7C/"
+    },
+    "facebook": {
+      "id": "464166133630381_1724326372393101"
+    },
+    "site": {
+      "id": 12664,
+      "link": "https://arevistamoderna.com.br/merenda-escolar-de-itupeva-deve-passar-de-4-milhoes-de-refeicoes-em-2026/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T15:21:29.890429+00:00"
 }
