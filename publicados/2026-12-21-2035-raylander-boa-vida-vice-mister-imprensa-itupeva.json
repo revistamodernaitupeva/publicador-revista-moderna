@@ -17,7 +17,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-21T20:35:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar agora)",
   "site": {
     "titulo": "Morador de Itupeva conquista vice-liderança em concurso nacional e ganha destaque no cenário da beleza",
@@ -27,5 +27,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17971478393981421",
+      "link": "https://www.instagram.com/p/DhOp3nBDIXB/",
+      "colaboracao": {
+        "raylander_boavida": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1724656919026713"
+    },
+    "site": {
+      "id": 12692,
+      "link": "https://arevistamoderna.com.br/morador-de-itupeva-conquista-vice-lideranca-em-concurso-nacional-e-ganha-destaque-no-cenario-da-beleza/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T23:26:26.032970+00:00"
 }
