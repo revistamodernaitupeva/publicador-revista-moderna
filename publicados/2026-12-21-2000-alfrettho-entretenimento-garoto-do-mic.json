@@ -26,7 +26,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-21T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar 20:00)",
   "site": {
     "titulo": "Alfrettho: do sonho de criança ao universo do entretenimento",
@@ -36,5 +36,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18118856645463442",
+      "link": "https://www.instagram.com/p/DhOl8O-Gq7w/"
+    },
+    "facebook": {
+      "id": "464166133630381_1724636412362097"
+    },
+    "site": {
+      "id": 12686,
+      "link": "https://arevistamoderna.com.br/alfrettho-do-sonho-de-crianca-ao-universo-do-entretenimento/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T22:52:15.989965+00:00"
 }

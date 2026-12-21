@@ -16,7 +16,7 @@
   "foto_credito": "Imagem ilustrativa: 'Ceia de Natal' / Wikimedia Commons (licença livre; autor e licença exata a confirmar)",
   "licenca_verificada": false,
   "criado_em": "2026-12-21T15:25:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Ceia de Natal: preços de um mesmo produto variam até 192% nos mercados de Jundiaí",
     "texto": "Um levantamento do Procon-SP, em parceria com o Procon Municipal, identificou variações de até 192,20% nos preços de produtos tradicionais da ceia de Natal em Jundiaí. Na prática, um mesmo alimento, da mesma marca e quantidade, pode custar quase três vezes mais dependendo do mercado.\n\nA pesquisa analisou 93 produtos em sete supermercados de diferentes bairros, nos dias 8 e 9 de dezembro, entre eles carnes congeladas, azeites, bombons, lentilhas, conservas, farofas prontas, frutas em calda, panetones e chocotones.\n\nA maior variação foi a da farofa tradicional Yoki, de 400 gramas, encontrada entre R$ 3,59 e R$ 10,49. A lentilha da mesma marca variou de R$ 6,99 a R$ 15,39 (120,17%). O peito de Fiesta Seara com recheio de ervas custou de R$ 33,99 a R$ 64,98 o quilo (91,17%), o que significaria uma economia de R$ 61,98 em dois quilos. Também houve diferenças no azeite Gallo Reserva de 500 ml (47,20%), nos bombons Nestlé de 220 gramas (48,61%) e nos panetones Panco de 400 gramas (42,13%).\n\nO Atacadão teve a maior quantidade de produtos com o menor preço, 36 dos 69 itens encontrados na unidade, seguido do Tauste, com 24, e do Assaí, com 20. Como a coleta foi feita no início do mês, os valores podem ter mudado, e a recomendação é pesquisar antes de comprar.",
@@ -24,5 +24,23 @@
     "status": "publish"
   },
   "horario": "2026-12-21T20:00:00-03:00",
-  "aprovado_em": "2026-12-21T15:17:00-03:00"
+  "aprovado_em": "2026-12-21T15:17:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18032251835871844",
+      "link": "https://www.instagram.com/p/DhOmBJAGiWg/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1827168429413587"
+    },
+    "site": {
+      "id": 12688,
+      "link": "https://arevistamoderna.com.br/ceia-de-natal-precos-de-um-mesmo-produto-variam-ate-192-nos-mercados-de-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T22:52:44.404880+00:00"
 }
