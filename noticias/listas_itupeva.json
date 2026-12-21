@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T23:42:45.916672+00:00",
+ "gerado_em": "2026-12-21T08:47:41.718842+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,8 +629,24 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "FUTEBOL Brasileiros decidem e Al Jazira conquista Supercopa UAE-Qatar",
+     "url": "https://sampi.net.br/jundiai/noticias/3026634/esporte/2026/12/brasileiros-decidem-e-al-jazira-conquista-supercopa-uaeqatar"
+    },
+    {
+     "titulo": "FUTEBOL Sem gol de CR7, Al-Nassr vence e vai à final da Supercopa Saudita",
+     "url": "https://sampi.net.br/jundiai/noticias/3026633/esporte/2026/12/sem-gol-de-cr7-alnassr-vence-e-vai-a-final-da-supercopa-saudita"
+    },
+    {
+     "titulo": "FUTEBOL Corinthians faz acordo e tem até dia 4 para vender Yuri Alberto",
+     "url": "https://sampi.net.br/jundiai/noticias/3026631/esporte/2026/12/corinthians-faz-acordo-e-tem-ate-dia-4-para-vender-yuri-alberto"
+    },
+    {
      "titulo": "DOM GABRIEL Delegada decreta prisão de motorista após capotamento",
      "url": "https://sampi.net.br/jundiai/noticias/3026627/policia/2026/12/delegada-decreta-prisao-de-motorista-apos-capotamento"
+    },
+    {
+     "titulo": "Delegada decreta prisão de motorista após capotamento",
+     "url": "https://sampi.net.br/jundiai/noticias/3026627/geral/2026/12/delegada-decreta-prisao-de-motorista-apos-capotamento"
     },
     {
      "titulo": "FUTEBOL Monaco de Filipe Luís faz 6 a 0 e elimina rival na Copa da França",
@@ -641,7 +657,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026622/policia/2026/12/gm-apreende-veiculo-com-restricao-por-estelionato"
     },
     {
-     "titulo": "FUTEBOL FEMININO Palmeiras vira contra a Ferroviária e chega ao penta do Paulista",
+     "titulo": "FUTEBOL FEMININOPalmeiras vira contra a Ferroviária e chega ao penta do Paulista",
      "url": "https://sampi.net.br/jundiai/noticias/3026621/esporte/2026/12/palmeiras-vira-contra-a-ferroviaria-e-chega-ao-penta-do-paulista"
     },
     {
@@ -697,10 +713,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026529/geral/2026/12/jovens-de-jundiai-se-destacam-no-patins-estadual"
     },
     {
-     "titulo": "Quadrilha é presa após perseguição e cerco policial 'monstruoso'",
-     "url": "https://sampi.net.br/jundiai/noticias/3026525/geral/2026/12/quadrilha-e-presa-apos-perseguicao-e-cerco-policial-monstruoso"
-    },
-    {
      "titulo": "VIOLAÇÃO DE SIGILO STF condena ex-assessor de Moraes no TSE a 11 anos de prisão",
      "url": "https://sampi.net.br/jundiai/noticias/3026524/brasil-e-mundo/2026/12/stf-condena-exassessor-de-moraes-no-tse-a-11-anos-de-prisao"
     },
@@ -709,7 +721,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026523/brasil-e-mundo/2026/12/lula-acena-para-centro-com-trabuco-e-alckmin-mas-pt-predominara"
     },
     {
-     "titulo": "FERA DAS ONDAS Medina é tetra mundial e sobe mais um degrau no olimpo do surfe",
+     "titulo": "FERA DAS ONDASMedina é tetra mundial e sobe mais um degrau no olimpo do surfe",
      "url": "https://sampi.net.br/jundiai/noticias/3026522/esporte/2026/12/medina-e-tetra-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe"
     },
     {
@@ -717,7 +729,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026521/brasil-e-mundo/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-de-mais-40-condenados"
     },
     {
-     "titulo": "Esporte CBF divulga tabela do Brasileiro 2027; veja os jogos da 1ª rodada",
+     "titulo": "EsporteCBF divulga tabela do Brasileiro 2027; veja os jogos da 1ª rodada",
      "url": "https://sampi.net.br/jundiai/noticias/3026520/esporte/2026/12/cbf-divulga-tabela-do-brasileiro-2027-veja-os-jogos-da-1-rodada"
     },
     {
@@ -775,18 +787,6 @@
     {
      "titulo": "O QUE DÁ PRA FAZER RMJ se prepara para até 150 mm de chuva na reta final de dezembro",
      "url": "https://sampi.net.br/jundiai/noticias/3026348/jundiai/2026/12/rmj-se-prepara-para-ate-150-mm-de-chuva-na-reta-final-de-dezembro"
-    },
-    {
-     "titulo": "BALANÇO Jundiaí terá R$ 29 mi para recapeamento e novo terminal de ônibus",
-     "url": "https://sampi.net.br/jundiai/noticias/3026343/jundiai/2026/12/jundiai-tera-r-29-mi-para-recapeamento-e-novo-terminal-de-onibus"
-    },
-    {
-     "titulo": "José Milagre Herança digital: um patrimônio que vai além dos bens materiais",
-     "url": "https://sampi.net.br/jundiai/noticias/3026336/colunistas-sampi/2026/12/heranca-digital-um-patrimonio-que-vai-alem-dos-bens-materiais"
-    },
-    {
-     "titulo": "MISTÉRIO Agências bancárias aumentam em Jundiaí, mesmo sumindo dos bairros",
-     "url": "https://sampi.net.br/jundiai/noticias/3026294/jundiai/2026/12/agencias-bancarias-aumentam-em-jundiai-mesmo-sumindo-dos-bairros"
     }
    ]
   },
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    },
+    {
+     "titulo": "Prefeitura realiza interdição preventiva na segunda entrada do bairro Nossa Senhora da Abadia",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-realiza-interdicao-preventiva-na-segunda-entrada-do-bairro-nossa-senhora-da-abadia"
+    },
+    {
+     "titulo": "Período de chuvas mantém Defesa Civil em alerta e intensifica serviços de zeladoria",
+     "url": "https://louveira.sp.gov.br/conteudo/periodo-de-chuvas-mantem-defesa-civil-em-alerta-e-intensifica-servicos-de-zeladoria"
+    },
+    {
+     "titulo": "Atualização do Cartão Cidadão para os serviços municipais em 2027",
+     "url": "https://louveira.sp.gov.br/conteudo/atualizacao-do-cartao-cidadao-para-os-servicos-municipais-em-2027"
+    },
+    {
+     "titulo": "Famílias do Residencial Tabarana assinam contratos dos apartamentos",
+     "url": "https://louveira.sp.gov.br/conteudo/familias-do-residencial-tabarana-assinam-contratos-dos-apartamentos"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -2197,6 +2254,111 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-21T05:06:37",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:06:34",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:05:47",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:05:05",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:04:20",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:03:59",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:03:29",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:02:49",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:00:49",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:00:35",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:00:29",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-jundiai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:00:07",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itu-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T05:00:05",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itupeva-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:59:59",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:59:44",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-ipero-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:57:38",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:57:37",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:57:16",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:56:27",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:56:21",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-21T04:55:59",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
      "data": "2026-12-20T21:10:23",
      "titulo": "Motorista morre após capotar carro na Rodovia Raposo Tavares em Araçoiaba da Serra",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/20/motorista-morre-apos-capotar-carro-na-rodovia-raposo-tavares-em-aracoiaba-da-serra.ghtml"
@@ -2290,111 +2452,6 @@
      "data": "2026-12-20T05:00:59",
      "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-jundiai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:00:43",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itu-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:00:42",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:00:33",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:00:16",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-itupeva-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:00:14",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-ipero-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T04:58:12",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T04:57:56",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T04:57:54",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T04:56:42",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T04:56:39",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T04:56:11",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-19T21:58:11",
-     "titulo": "Câmara de Votorantim elege primeira mulher presidente; chapa vencedora vai comandar Mesa Diretora",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/camara-de-votorantim-elege-primeira-mulher-presidente-chapa-vencedora-vai-comandar-mesa-diretora.ghtml"
-    },
-    {
-     "data": "2026-12-19T20:00:08",
-     "titulo": "Chuva e vento forte provocam quedas de árvores e destelhamento de escola em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/chuva-e-vento-forte-provocam-quedas-de-arvores-e-destelhamento-de-escola-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-19T19:00:31",
-     "titulo": "Sesc Verão 2027 anuncia programação esportiva para o interior de SP",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/sesc-verao-2027-anuncia-programacao-esportiva-para-o-interior-de-sp.ghtml"
-    },
-    {
-     "data": "2026-12-19T15:34:55",
-     "titulo": "Homem é preso por suspeita de importunação sexual contra adolescente em ponto de ônibus em Cabreúva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/homem-e-preso-por-suspeita-de-importunacao-sexual-contra-adolescente-em-ponto-de-onibus-em-cabreuva.ghtml"
-    },
-    {
-     "data": "2026-12-19T14:15:54",
-     "titulo": "Cinco pessoas ficam feridas após serem atropeladas durante briga em adega no interior de SP",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/cinco-pessoas-ficam-feridas-apos-serem-atropeladas-durante-briga-em-adega-no-interior-de-sp.ghtml"
-    },
-    {
-     "data": "2026-12-19T13:11:29",
-     "titulo": "Homem é baleado e preso após agredir esposa e tentar atropelar agentes da GCM em Sorocaba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/homem-e-baleado-e-preso-apos-agredir-esposa-e-tentar-atropelar-agentes-da-gcm-em-sorocaba.ghtml"
-    },
-    {
-     "data": "2026-12-19T11:00:00",
-     "titulo": "Cidade dos Exageros: humorista que queria atrair turismo e investimentos é responsável por fama de Itu",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/cidade-dos-exageros-humorista-que-queria-atrair-turismo-e-investimentos-e-responsavel-por-fama-de-itu.ghtml"
-    },
-    {
-     "data": "2026-12-19T05:06:52",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-votorantim-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-19T05:06:38",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-19T05:05:52",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml"
     }
    ]
   },
