@@ -16,7 +16,7 @@
   "foto_credito": "Tribuna de Jundiaí (crédito não informado)",
   "licenca_verificada": false,
   "criado_em": "2026-12-21T15:25:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Natal na estrada: horários de pico na Anhanguera e na Bandeirantes",
     "texto": "Quem vai viajar no Natal ou na virada do ano deve programar a saída para fugir dos horários de maior movimento. A Motiva Autoban, concessionária do Sistema Anhanguera-Bandeirantes, estima que mais de 4,7 milhões de veículos circulem pelas rodovias nos dois feriados: 2,498 milhões no Natal e 2,251 milhões no Ano Novo.\n\nA previsão é que os horários de pico sejam os mesmos nos dois períodos. No Natal, de 23 a 27 de dezembro, os maiores fluxos são esperados na quarta-feira (23), das 16h às 20h; na quinta-feira (24), das 9h às 14h; e no domingo (27), no retorno, das 15h às 22h. No Ano Novo, de 30 de dezembro a 3 de janeiro, os horários se repetem na quarta-feira (30), das 16h às 20h; na quinta-feira (31), das 9h às 14h; e no domingo (3), no retorno, das 15h às 22h.\n\nPara atender o aumento de movimento, a concessionária mobilizará toda a frota de inspeção de tráfego, atendimento médico e socorro mecânico. O monitoramento será feito 24 horas por dia pelo Centro de Controle Operacional, com apoio da Polícia Militar Rodoviária, 110 câmeras e painéis de mensagens. Nas dez praças de pedágio do sistema há cabines de autoatendimento, com pagamento por aproximação.\n\nA orientação é reduzir a velocidade ao ver equipes de atendimento no acostamento, respeitar a sinalização, mudar de faixa quando for seguro e evitar o uso do celular. Em emergências, o contato é o WhatsApp 0800 055 55 50.",
@@ -24,5 +24,23 @@
     "status": "publish"
   },
   "horario": "2026-12-21T17:00:00-03:00",
-  "aprovado_em": "2026-12-21T15:15:00-03:00"
+  "aprovado_em": "2026-12-21T15:15:00-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18040701113668883",
+      "link": "https://www.instagram.com/p/DhORPvZDAaj/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1827041996092897"
+    },
+    "site": {
+      "id": 12676,
+      "link": "https://arevistamoderna.com.br/natal-na-estrada-horarios-de-pico-na-anhanguera-e-na-bandeirantes/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T19:51:14.282147+00:00"
 }
