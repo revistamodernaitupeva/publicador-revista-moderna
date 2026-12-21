@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-21T09:42:37.275463+00:00",
+ "gerado_em": "2026-12-21T11:42:48.521564+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-21T08:05:00",
+     "titulo": "Mais de 20 obras em andamento movimentam R$ 300 milhões em investimentos em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/mais-de-20-obras-em-andamento-movimentam-r-300-milhoes-em-investimentos-em-jundiai/"
+    },
     {
      "data": "2026-12-20T14:16:38",
      "titulo": "Jundiaí recebe investimentos e tecnologia para modernizar a coleta seletiva",
@@ -199,11 +204,6 @@
      "data": "2026-12-15T10:05:00",
      "titulo": "Coca-Cola FEMSA leva Papai Noel Sustentável ao Natal Encantado de Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/coca-cola-femsa-leva-papai-noel-sustentavel-ao-natal-encantado-de-jundiai/"
-    },
-    {
-     "data": "2026-12-15T09:25:00",
-     "titulo": "Cuidado integrado: Centro Girassóis transforma a rotina de famílias atípicas",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/15/cuidado-integrado-centro-girassois-transforma-a-rotina-de-familias-atipicas/"
     }
    ]
   },
@@ -416,6 +416,41 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-21T08:39:31",
+     "titulo": "São Paulo recebe cobrança do Sport por dívida",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-recebe-cobranca-do-sport-por-divida/"
+    },
+    {
+     "data": "2026-12-21T08:37:43",
+     "titulo": "STF derruba a idade mínima da aposentadoria especial; veja quem pode pedir agora",
+     "url": "https://tribunadejundiai.com.br/mais/opiniao/aposentadoria-especial-stf-derruba-idade-minima/"
+    },
+    {
+     "data": "2026-12-21T08:25:44",
+     "titulo": "Polícia Militar recupera motocicleta roubada momentos antes em Várzea Paulista",
+     "url": "https://tribunadejundiai.com.br/policia/policia-militar-recupera-motocicleta-roubada-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-21T08:05:15",
+     "titulo": "São Paulo supera rivais por Patrick e vive dia decisivo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-supera-rivais-por-patrick-e-vive-dia-decisivo/"
+    },
+    {
+     "data": "2026-12-21T07:26:04",
+     "titulo": "Corinthians já tem ofertas por Yuri Alberto? Entenda",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-ja-tem-ofertas-por-yuri-alberto-entenda/"
+    },
+    {
+     "data": "2026-12-21T06:24:15",
+     "titulo": "Santos se interessa na contratação de Jacy",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-se-interessa-na-contratacao-de-jacy/"
+    },
+    {
+     "data": "2026-12-21T05:48:52",
+     "titulo": "Yuri Alberto se despede como maior artilheiro do século XXI no Corinthians",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/yuri-alberto-se-despede-como-maior-artilheiro-do-seculo-xxi/"
+    },
+    {
      "data": "2026-12-20T19:18:16",
      "titulo": "São Paulo compra mais 10% dos direitos de Luis Osorio e passa a ter 80% do zagueiro",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-compra-mais-10-dos-direitos-de-luis-osorio-e-passa-a-ter-80-do-zagueiro/"
@@ -579,41 +614,6 @@
      "data": "2026-12-20T09:47:42",
      "titulo": "Como chegar à Festa da Uva 2027: ônibus, trem, carro e estacionamento",
      "url": "https://tribunadejundiai.com.br/festa-da-uva-2027/como-chegar-festa-da-uva-2027-onibus-estacionamento/"
-    },
-    {
-     "data": "2026-12-20T09:35:14",
-     "titulo": "Jundiaí tem alerta de tempestade neste domingo (20); veja a previsão do tempo",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-do-tempo-jundiai-20-de-dezembro/"
-    },
-    {
-     "data": "2026-12-20T09:21:36",
-     "titulo": "Festa da Uva 2027: veja a programação, os horários e as atrações fixas",
-     "url": "https://tribunadejundiai.com.br/festa-da-uva-2027/programacao-completa-festa-da-uva-2027/"
-    },
-    {
-     "data": "2026-12-20T08:36:32",
-     "titulo": "São Paulo mira volante do Vitória para 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-mira-volante-do-vitoria-para-2027/"
-    },
-    {
-     "data": "2026-12-20T07:51:16",
-     "titulo": "Palmeiras terá 2 jogos adiados por Supercopa e Recopa",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-tera-2-jogos-adiados-por-supercopa-e-recopa/"
-    },
-    {
-     "data": "2026-12-20T06:22:29",
-     "titulo": "São Paulo x Corinthians não deve ser no Morumbi",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-x-corinthians-nao-deve-ser-no-morumbi/"
-    },
-    {
-     "data": "2026-12-19T19:26:57",
-     "titulo": "Homem é preso em flagrante por furto em fábrica de bebidas em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/policia/furto-fabrica-bebidas-jundiai/"
-    },
-    {
-     "data": "2026-12-19T19:12:07",
-     "titulo": "Fazenda Grande ganha praça revitalizada com novos espaços de lazer para crianças e famílias",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/fazenda-grande-ganha-praca-revitalizada-com-novos-espacos-de-lazer-para-criancas-e-familias/"
     }
    ]
   },
@@ -628,6 +628,18 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "'ABANDONADO PELA PM' Professor espancado no RJ critica omissão da polícia",
+     "url": "https://sampi.net.br/jundiai/noticias/3026667/brasil-e-mundo/2026/12/professor-espancado-no-rj-critica-omissao-da-policia"
+    },
+    {
+     "titulo": "EM 2027 CNPJ de pessoa física será obrigatório para autônomos",
+     "url": "https://sampi.net.br/jundiai/noticias/3026666/jundiai/2026/12/cnpj-de-pessoa-fisica-sera-obrigatorio-para-autonomos"
+    },
+    {
+     "titulo": "FALSETE MARCANTE Morre Frankie Valli, vocalista do The Four Seasons, aos 92 anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3026665/celebs/2026/12/morre-frankie-valli-vocalista-do-the-four-seasons-aos-92-anos"
+    },
     {
      "titulo": "FUTEBOL Brasileiros decidem e Al Jazira conquista Supercopa UAE-Qatar",
      "url": "https://sampi.net.br/jundiai/noticias/3026634/esporte/2026/12/brasileiros-decidem-e-al-jazira-conquista-supercopa-uaeqatar"
@@ -667,10 +679,6 @@
     {
      "titulo": "ECONOMIA Compras de Natal se concentram na última semana",
      "url": "https://sampi.net.br/jundiai/noticias/3026608/jundiai/2026/12/compras-de-natal-se-concentram-na-ultima-semana"
-    },
-    {
-     "titulo": "VATICANO Papa pede paz definitiva entre Rússia e Ucrânia",
-     "url": "https://sampi.net.br/jundiai/noticias/3026606/jundiai/2026/12/papa-pede-paz-definitiva-entre-russia-e-ucrania"
     },
     {
      "titulo": "ELEIÇÕES 2026 TSE abre ação para apurar frota de ônibus em Salvador no 2º turno",
@@ -721,16 +729,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026524/brasil-e-mundo/2026/12/stf-condena-exassessor-de-moraes-no-tse-a-11-anos-de-prisao"
     },
     {
-     "titulo": "NOVO MINISTÉRIO Lula acena para centro com Trabuco e Alckmin, mas PT predominará",
-     "url": "https://sampi.net.br/jundiai/noticias/3026523/brasil-e-mundo/2026/12/lula-acena-para-centro-com-trabuco-e-alckmin-mas-pt-predominara"
-    },
-    {
      "titulo": "FERA DAS ONDASMedina é tetra mundial e sobe mais um degrau no olimpo do surfe",
      "url": "https://sampi.net.br/jundiai/noticias/3026522/esporte/2026/12/medina-e-tetra-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe"
-    },
-    {
-     "titulo": "DO 8 DE JANEIRO Moraes reduz penas de Fátima de Tubarão e de mais 40 condenados",
-     "url": "https://sampi.net.br/jundiai/noticias/3026521/brasil-e-mundo/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-de-mais-40-condenados"
     },
     {
      "titulo": "EsporteCBF divulga tabela do Brasileiro 2027; veja os jogos da 1ª rodada",
@@ -1273,6 +1273,18 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
+     "titulo": "Carro de prefeita de Aracaju é alvo de tiros Incidente ocorreu na noite desse domingo (20), quando Emília Corrêa retornava de um compromisso institucional, o desfile A Luz do Natal, no bairro América.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros"
+    },
+    {
+     "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/verao-sob-o-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas"
+    },
+    {
+     "titulo": "SP terá verão mais quente e chuvoso que a média histórica",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-tera-verao-mais-quente-e-chuvoso-que-media-historica"
+    },
+    {
      "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula"
     },
@@ -1315,18 +1327,6 @@
     {
      "titulo": "Resgate em mina de carvão na Índia entra na fase final",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/resgate-em-mina-de-carvao-na-india-entra-na-fase-final"
-    },
-    {
-     "titulo": "Marco Rubio diz que mudança política em Cuba vai demorar",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/marco-rubio-diz-que-mudanca-politica-em-cuba-vai-demorar"
-    },
-    {
-     "titulo": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv"
-    },
-    {
-     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-21T10:49:38",
+     "titulo": "Com dieta à base de vegetais, fisiculturista de Sorocaba conquista pódio nos EUA: 'Esporte me tornou vegana'",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/com-dieta-a-base-de-vegetais-fisiculturista-de-sorocaba-conquista-podio-nos-eua-esporte-me-tornou-vegana.ghtml"
+    },
+    {
+     "data": "2026-12-21T10:14:58",
+     "titulo": "'Golpe do amor': especialistas explicam sinais de alerta, impactos psicológicos e caminhos para denunciar o estelionato emocional",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/21/golpe-do-amor-especialistas-explicam-sinais-de-alerta-impactos-psicologicos-e-caminhos-para-denunciar-o-estelionato-emocional.ghtml"
+    },
+    {
      "data": "2026-12-21T05:06:37",
      "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
@@ -2270,7 +2280,7 @@
     },
     {
      "data": "2026-12-21T05:05:05",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
@@ -2285,22 +2295,22 @@
     },
     {
      "data": "2026-12-21T05:03:29",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
      "data": "2026-12-21T05:02:49",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-21T05:00:49",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-21T05:00:35",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
@@ -2320,7 +2330,7 @@
     },
     {
      "data": "2026-12-21T04:59:59",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml"
     },
     {
@@ -2345,12 +2355,12 @@
     },
     {
      "data": "2026-12-21T04:56:27",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-21T04:56:21",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
@@ -2442,22 +2452,22 @@
      "data": "2026-12-20T05:03:06",
      "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:01:12",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-20T05:00:59",
-     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-jundiai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-21T08:13:51",
+     "titulo": "Governador visita barragem do Retiro e anuncia novas medidas contra enchentes em São Paulo e no Alto Tietê",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governador-visita-barragem-do-retiro-e-anuncia-novas-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete/"
+    },
+    {
+     "data": "2026-12-21T07:51:00",
+     "titulo": "Abre e fecha no Natal: confira o funcionamento dos serviços estaduais",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/abre-e-fecha-no-natal-confira-o-funcionamento-dos-servicos-estaduais-2/"
+    },
     {
      "data": "2026-12-20T19:05:50",
      "titulo": "Defesa Civil prevê verão mais quente e chuvoso que a média histórica em São Paulo",
@@ -2647,16 +2657,6 @@
      "data": "2026-12-18T16:24:18",
      "titulo": "PM apreende cerca 160 quilos de drogas e prende quatro pessoas em Campinas",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-apreende-cerca-160-quilos-de-drogas-e-prende-quatro-pessoas-em-campinas/"
-    },
-    {
-     "data": "2026-12-18T15:42:43",
-     "titulo": "Governo de SP envia ajuda humanitária para famílias afetadas pela chuva no Jardim Pantanal e em Mogi das Cruzes",
-     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-envia-ajuda-humanitaria-para-familias-afetadas-pela-chuva-no-jardim-pantanal-e-em-mogi-das-cruzes/"
-    },
-    {
-     "data": "2026-12-18T15:31:01",
-     "titulo": "CDHU abre concurso público com 100 vagas e salários de até R$ 16,3 mil",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/cdhu-abre-concurso-publico-com-100-vagas-e-salarios-de-ate-r-163-mil/"
     }
    ]
   },
