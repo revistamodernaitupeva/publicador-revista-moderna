@@ -13,12 +13,27 @@
   "foto_credito": "Tribuna de Jundiaí (imagem ilustrativa)",
   "licenca_verificada": false,
   "horario": "2026-12-21T15:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar)",
   "site": {
     "titulo": "Ceia de Natal: o preço de um mesmo produto varia até 192% nos supermercados de Jundiaí",
     "texto": "A poucos dias do Natal, pesquisar antes de ir ao mercado pode fazer diferença no orçamento. Um levantamento do Procon-SP, em parceria com o Procon Municipal, analisou 93 produtos da ceia em sete supermercados de Jundiaí, nos dias 8 e 9 de dezembro, e encontrou variações de até 192,20%.\n\nA maior diferença foi na farofa pronta Yoki de 400 g, encontrada entre R$ 3,59 e R$ 10,49. A lentilha da mesma marca variou 120,17% (de R$ 6,99 a R$ 15,39) e o peito de Fiesta Seara com recheio de ervas, 91,17%.\n\nO Atacadão teve mais produtos com os menores preços (36 dos 69 itens encontrados), seguido por Tauste (24) e Assaí (20), mas nenhum mercado tem todos os itens mais baratos. Entre as dicas estão fazer lista de compras, comparar preços, conferir o peso das embalagens e checar o valor no caixa: se for diferente do da prateleira, o consumidor tem direito ao menor preço. Os valores são do período da coleta e podem ter mudado com as promoções.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-21-1530-ceia-natal-precos-procon-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18122997650036568",
+      "link": "https://www.instagram.com/p/DhOG9OtDskK/"
+    },
+    "facebook": {
+      "id": "464166133630381_1724471079045297"
+    },
+    "site": {
+      "id": 12674,
+      "link": "https://arevistamoderna.com.br/ceia-de-natal-o-preco-de-um-mesmo-produto-varia-ate-192-nos-supermercados-de-jundiai/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T18:21:14.593968+00:00"
 }
