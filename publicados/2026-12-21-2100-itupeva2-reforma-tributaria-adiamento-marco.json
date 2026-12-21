@@ -16,7 +16,7 @@
   "foto_credito": "Dennis Asfour / Wikimedia Commons / CC BY-SA 4.0",
   "licenca_verificada": true,
   "criado_em": "2026-12-21T20:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Reforma tributária: STF analisa acordo que adia para 1º de março a cobrança de CBS, IBS e Imposto Seletivo",
     "texto": "O Supremo Tribunal Federal (STF) analisa um acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança da Contribuição sobre Bens e Serviços (CBS), da aplicação das novas alíquotas do Imposto sobre Bens e Serviços (IBS) e da implementação do Imposto Seletivo. O ministro Dias Toffoli homologou o acordo e pediu o aval dos colegas. O presidente da Corte, Edson Fachin, convocou sessão virtual extraordinária do Plenário, que começou às 18h desta segunda-feira (21) e termina às 18h de terça-feira (22).\n\nO entendimento foi firmado entre a União, o Comitê Gestor do IBS e confederações nacionais de setores econômicos. Pelo acordo, o período de testes da reforma é prorrogado até 1º de março. Segundo o Ministério da Fazenda, o entendimento não suspende a exigibilidade de tributos: PIS, Cofins, IPI e IOF-Seguros continuam sendo cobrados até 28 de fevereiro. Até o STF se manifestar, segue valendo o calendário de janeiro.\n\nAs confederações argumentam que a alíquota de referência da CBS, fixada em 10,5% por resolução do Senado publicada em 11 de dezembro, foi definida sem antecedência suficiente para a cobrança em janeiro, e que não teria sido respeitada a noventena, prazo de 90 dias entre a criação ou o aumento de um tributo e sua cobrança. Elas também pedem a solução de pendências regulatórias, como regras para produtores rurais e o cronograma do pagamento dividido (split payment). Uma pesquisa da Confederação Nacional da Indústria divulgada em 11 de dezembro apontou que 77% dos empresários da indústria eram favoráveis ao adiamento.\n\nA posição do governo mudou: a União vinha defendendo a manutenção do cronograma. Na quarta-feira (16), Toffoli havia negado os pedidos de adiamento, destacando que a reforma foi aprovada após amplo debate no Congresso e que os trabalhos de adaptação estão em andamento há quase três anos. O plenário do STF referendou essa decisão por maioria na sexta-feira (18). Cálculos da Receita Federal enviados ao Supremo indicavam que um adiamento de 90 dias teria impacto de R$ 24,1 bilhões na arrecadação e um de 12 meses, de R$ 65,5 bilhões.\n\nA reforma tributária do consumo substitui gradualmente tributos como PIS, Cofins, ICMS e ISS pela CBS, federal, e pelo IBS, de estados e municípios, com transição até 2033. Empresários e contadores da região de Itupeva devem acompanhar o resultado do julgamento para saber se o calendário de janeiro será mantido.",
@@ -24,5 +24,23 @@
     "status": "publish"
   },
   "horario": "2026-12-21T20:17:22-03:00",
-  "aprovado_em": "2026-12-21T20:12:22-03:00"
+  "aprovado_em": "2026-12-21T20:12:22-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "17970750381227272",
+      "link": "https://www.instagram.com/p/DhOowjqjxSm/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1827184529411977"
+    },
+    "site": {
+      "id": 12690,
+      "link": "https://arevistamoderna.com.br/reforma-tributaria-stf-analisa-acordo-que-adia-para-1o-de-marco-a-cobranca-de-cbs-ibs-e-imposto-seletivo/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-21T23:16:42.265823+00:00"
 }
