@@ -153,3 +153,5 @@ Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna�
 - Para pausar: apague a chave "arevistamoderna" de `stories_auto`. Para mudar horários: edite a lista.
 
 - REGRA DO DONO (21/12/2026): todo post com tag Conheça leva, além do colaborador da pessoa, "revistamodernaitupeva" em colaboradores.
+
+REGRA DO DONO (21/12/2026 20:00): nas matérias, evitar post sem foto. Só fazer arte sem foto (fundo_texto) se a matéria for muito boa para o momento E não houver nenhuma opção de foto (artigo, usuário ou Commons creditado).
