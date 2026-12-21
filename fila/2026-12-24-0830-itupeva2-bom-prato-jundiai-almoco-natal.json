@@ -16,11 +16,13 @@
   "foto_credito": "Divulgação Bom Prato / Governo de SP (via Jornal de Jundiaí)",
   "licenca_verificada": false,
   "criado_em": "2026-12-21T18:45:00-03:00",
-  "status": "rascunho",
+  "status": "aprovado",
   "site": {
     "titulo": "Bom Prato de Jundiaí serve almoço especial de Natal por R$ 1 na quinta-feira (24)",
     "texto": "O Bom Prato, programa do Governo de São Paulo, por meio da Secretaria de Desenvolvimento Social, serve um almoço especial de Natal na quinta-feira, 24 de dezembro, na unidade de Jundiaí, na Rua Vigário João José Rodrigues, 1005.\n\nA refeição comemorativa custa R$ 1, o mesmo valor do almoço de todos os dias, e traz pratos tradicionais das festas de fim de ano: sobrecoxa desossada com mostarda, mel e alecrim, batata rústica e salpicão, com pão de mel de sobremesa. Mesmo com as receitas especiais, o cardápio segue os critérios de qualidade e equilíbrio nutricional do programa, que valoriza alimentos in natura e aproveita os ingredientes por inteiro, incluindo talos, folhas, sementes e cascas.\n\nA ação será realizada nas 71 unidades fixas do Estado, que recebem diariamente milhares de pessoas em situação de vulnerabilidade social. Na véspera de Natal, as unidades servirão exclusivamente o almoço especial e não haverá jantar. No dia 25, sexta-feira, funcionará apenas a unidade do Brás, na capital paulista.\n\nSegundo a coordenadora do programa, Fernanda Cassola, para muitas pessoas esse pode ser o único momento de celebração. O Bom Prato tem hoje 133 pontos de atendimento em 49 municípios paulistas e serve cerca de 146,9 mil refeições por dia útil.",
     "imagem": "2026-12-24-0830-itupeva2-bom-prato-jundiai-almoco-natal-site.jpg",
     "status": "publish"
-  }
+  },
+  "horario": "2026-12-24T08:30:00-03:00",
+  "aprovado_em": "2026-12-21T18:33:00-03:00"
 }

@@ -16,11 +16,13 @@
   "foto_credito": "Arquivo PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": true,
   "criado_em": "2026-12-21T18:45:00-03:00",
-  "status": "rascunho",
+  "status": "aprovado",
   "site": {
     "titulo": "Previsão da semana do Natal: calor de até 32 °C e chuvas rápidas em Jundiaí",
     "texto": "A semana do Natal começou com temperaturas altas e condições típicas de verão em Jundiaí. Entre a segunda-feira (21) e o domingo (27), a previsão é de predomínio de sol entre nuvens, calor e possibilidade de pancadas de chuva rápidas e isoladas, especialmente à tarde e à noite, segundo o boletim da Defesa Civil do Estado.\n\nAs temperaturas devem subir gradualmente ao longo da semana. Na terça-feira (22), a previsão é de mínima de 21 °C e máxima de 30 °C. Na quarta-feira (23) e na quinta-feira (24), véspera de Natal, o calor ganha força, com mínimas de 21 °C e máximas de 31 °C, e o aquecimento da tarde pode favorecer pancadas rápidas e localizadas, sem volumes expressivos de chuva.\n\nNo feriado de Natal, sexta-feira (25), a temperatura pode chegar a 32 °C, a máxima prevista para a semana, com mínima de 22 °C e possibilidade de chuva fraca e isolada em diferentes períodos do dia, inclusive à noite. No fim de semana, o calor continua: sábado (26) tem previsão de 22 °C a 31 °C, com chuva isolada principalmente à noite, e domingo (27) de 22 °C a 30 °C, com chuva fraca e localizada no fim do dia.\n\nEm caso de emergência, os telefones são: Defesa Civil, 199; Corpo de Bombeiros, 193; Guarda Municipal, 153 ou (11) 4492-9060; Polícia Militar, 190; e SAMU, 192.",
     "imagem": "2026-12-22-0645-itupeva2-previsao-semana-natal-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "horario": "2026-12-22T06:45:00-03:00",
+  "aprovado_em": "2026-12-21T18:33:00-03:00"
 }
