@@ -16,7 +16,7 @@
   "foto_credito": "Jornal de Jundiaí (Sampi)",
   "licenca_verificada": false,
   "horario": "2026-12-22T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T06:18:00-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-22T06:18:00-03:00",
@@ -25,5 +25,23 @@
     "texto": "O Instituto Jundiaiense Luiz Braille de Assistência ao Deficiente da Visão completou 85 anos no domingo, 20 de dezembro. A instituição, que atende pessoas com deficiência visual e baixa visão, funciona na Avenida Dr. Sebastião Mendes Silva, entre os números 510 e 550, no bairro Anhangabaú, em Jundiaí. O trabalho começou em 1941, com a fundação pelo maestro e professor Mario Chaves.\n\nSegundo o presidente, José Carlos de Lima, voluntário na instituição há mais de 20 anos, o Braille começou em um único prédio e passou 62 anos dedicado apenas à reabilitação. Em 2003, passou a oferecer também o serviço de Oftalmologia. Hoje são cinco prédios, com consultas, exames e cirurgias pelo SUS, um Centro de Referência em Glaucoma e a formação de residentes em Oftalmologia da Faculdade de Medicina de Jundiaí.\n\nA comemoração foi realizada no dia 15, no auditório do Fundo Social de Solidariedade de Jundiaí, com assistidos, familiares, equipe, voluntários e parceiros. Os integrantes do Coral Vida Iluminada apresentaram canções brasileiras e de Natal, e os vencedores do Concurso Literário Vida Iluminada leram seus textos. As duas iniciativas são feitas em parceria com a Associação Mulher Unimed Jundiaí.\n\nO Braille atende atualmente 200 pessoas, 72 delas crianças, de forma totalmente gratuita, nas áreas de Pedagogia, Psicologia, Fonoaudiologia, Terapia Ocupacional, Fisioterapia, Orientação e Mobilidade e Informática. A instituição montou recentemente a terceira sala cirúrgica, com recursos da Fundação Rotária e do Rotary Club Jundiaí, e quer avançar para o transplante de córneas, projeto que ainda aguarda recursos.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-22-1930-itupeva2-instituto-luiz-braille-85-anos-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18134650441911656",
+      "link": "https://www.instagram.com/p/DhRHRfPD_rg/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1828574519272978"
+    },
+    "site": {
+      "id": 12745,
+      "link": "https://arevistamoderna.com.br/instituto-luiz-braille-completa-85-anos-de-atendimento-gratuito-a-pessoas-com-deficiencia-visual/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-22T22:21:46.816881+00:00"
 }
