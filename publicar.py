@@ -197,7 +197,9 @@ def aceitar_colaboracao(media_id, colab):
 
 
 def _norm_leg(t):
-    return " ".join((t or "").split())[:200]
+    # A Meta tira o "@" das mencoes nas contas da chave do Alto Uruguai (Valinhos, Cajamar):
+    # sem ignorar o "@", a comparacao falhava e o post era tentado de novo (22/12/2026).
+    return " ".join((t or "").replace("@", "").split())[:200]
 
 
 def achar_ja_publicado(IG, T, legenda):
@@ -269,11 +271,13 @@ def publicar_instagram(post):
         esperar_pronto(c, token=T)
     try:
         media_id = api("POST", f"{IG}/media_publish", T, creation_id=c)["id"]
-    except MetaError:
+    except MetaError as e:
         if post["tipo"] == "feed":
             time.sleep(20)
             ja = achar_ja_publicado(IG, T, legenda)
             if ja:
+                if "2207051" in str(e):
+                    ja["aviso"] = "Instagram devolveu erro 2207051 (suspeita de spam), mas o post saiu"
                 return ja
         raise
     try:
