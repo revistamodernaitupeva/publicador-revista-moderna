@@ -28,5 +28,19 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17931245697202128",
+      "link": "https://www.instagram.com/p/DhQyGDMGTYE/",
+      "colaboracao": {
+        "chocolates_da_claudinha": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1725556275603444"
+    }
+  },
+  "tentativas": 1
 }
