@@ -1,0 +1,1824 @@
+{
+ "gerado_em": "2026-12-22T18:10:44.414521+00:00",
+ "grupo": "cajamar",
+ "fontes": {
+  "PCJ": {
+   "fonte": "Prefeitura de Cajamar",
+   "itens": [
+    {
+     "data": "2026-12-21T08:37:37",
+     "titulo": "Câmara Hiperbárica completa um ano no Complexo de Saúde de Cajamar com mais de 2 mil sessões realizadas",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/21/camara-hiperbarica-completa-um-ano-no-complexo-de-saude-de-cajamar-com-mais-de-2-mil-sessoes-realizadas/"
+    },
+    {
+     "data": "2026-12-17T15:34:00",
+     "titulo": "Cajamar conquista ouro, prata e bronze na final estadual dos Jogos da Melhor Idade 2026",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/17/cajamar-conquista-ouro-prata-e-bronze-na-final-estadual-dos-jogos-da-melhor-idade-2026/"
+    },
+    {
+     "data": "2026-12-16T15:00:00",
+     "titulo": "Natal Cajamar Feliz – Iluminado terá dia exclusivo para famílias atípicas",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/16/natal-cajamar-feliz-iluminado-tera-dia-exclusivo-para-familias-atipicas/"
+    },
+    {
+     "data": "2026-12-16T10:55:44",
+     "titulo": "Alunos da Ginástica Artística de Cajamar realizam apresentação de final de ano nesta sexta-feira (18)",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/16/alunos-da-ginastica-artistica-de-cajamar-realizam-apresentacao-de-final-de-ano-nesta-sexta-feira-18/"
+    },
+    {
+     "data": "2026-12-16T09:01:39",
+     "titulo": "Com o Smart Cajamar, GCM identifica suspeitos e recupera motocicleta roubada no Polvilho",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/16/com-o-smart-cajamar-gcm-identifica-suspeitos-e-recupera-motocicleta-roubada-no-polvilho/"
+    },
+    {
+     "data": "2026-12-15T10:44:58",
+     "titulo": "Cajamar supera média nacional em avaliação de transparência pública da CGU",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/15/cajamar-supera-media-nacional-em-avaliacao-de-transparencia-publica-da-cgu/"
+    },
+    {
+     "data": "2026-12-14T17:23:07",
+     "titulo": "Prefeitura de Cajamar lacra pet shop após denúncias de irregularidades e suspeita de contaminação por parvovirose",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/14/prefeitura-de-cajamar-lacra-pet-shop-apos-denuncias-de-irregularidades-e-suspeita-de-contaminacao-por-parvovirose/"
+    },
+    {
+     "data": "2026-12-14T16:08:12",
+     "titulo": "Clube do Livro “Além das Linhas” encerra atividades de 2026 e divulga calendário de leituras para 2027",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/14/clube-do-livro-alem-das-linhas-encerra-atividades-de-2026-e-divulga-calendario-de-leituras-para-2027/"
+    },
+    {
+     "data": "2026-12-14T08:30:00",
+     "titulo": "Após mais de 60 anos de espera, Água Fria recebe pavimentação asfáltica pela primeira vez na história",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/14/apos-mais-de-60-anos-de-espera-agua-fria-recebe-pavimentacao-asfaltica-pela-primeira-vez-na-historia/"
+    },
+    {
+     "data": "2026-12-12T11:17:00",
+     "titulo": "Natal Cajamar Feliz realizará tradicional entrega de presentes no dia 19 de dezembro",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/12/natal-cajamar-feliz-realizara-tradicional-entrega-de-presentes-no-dia-19-de-dezembro/"
+    },
+    {
+     "data": "2026-12-11T16:54:59",
+     "titulo": "Estreia do Sub-11 e do Sub-13 marca as finais do Campeonato Municipal de Futsal de Cajamar",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/11/estreia-do-sub-11-e-do-sub-13-marca-as-finais-do-campeonato-municipal-de-futsal-de-cajamar/"
+    },
+    {
+     "data": "2026-12-11T15:51:00",
+     "titulo": "Emprega Cajamar divulga 260 vagas de emprego em logística, limpeza e comércio",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/11/emprega-cajamar-divulga-260-vagas-de-emprego-em-logistica-limpeza-e-comercio/"
+    },
+    {
+     "data": "2026-12-11T11:33:32",
+     "titulo": "Cajamar reforça a Atenção Primária com a integração de novos profissionais e amplia a cobertura da Estratégia Saúde da Família",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/11/cajamar-reforca-a-atencao-primaria-com-a-integracao-de-novos-profissionais-e-amplia-a-cobertura-da-estrategia-saude-da-familia/"
+    },
+    {
+     "data": "2026-12-10T17:30:00",
+     "titulo": "Projeto Conectar para Trilhar forma nova turma em Cajamar",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/10/projeto-conectar-para-trilhar-forma-nova-turma-em-cajamar/"
+    },
+    {
+     "data": "2026-12-09T16:30:00",
+     "titulo": "Desenvolvimento Social promove passeio ao Guarujá e fortalece vínculos e inclusão social para pessoas idosas",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/09/desenvolvimento-social-promove-passeio-ao-guaruja-e-fortalece-vinculos-e-inclusao-social-para-pessoas-idosas/"
+    },
+    {
+     "data": "2026-12-09T15:20:00",
+     "titulo": "Procon Cajamar promove ações de orientação às famílias atendidas pelos CRAS do município",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/09/procon-cajamar-promove-acoes-de-orientacao-as-familias-atendidas-pelos-cras-do-municipio/"
+    },
+    {
+     "data": "2026-12-09T14:00:57",
+     "titulo": "Dicas de leitura de dezembro entram no clima natalino com histórias de mistério, amor e esperança",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/09/dicas-de-leitura-de-dezembro-entram-no-clima-natalino-com-historias-de-misterio-amor-e-esperanca/"
+    },
+    {
+     "data": "2026-12-09T11:02:00",
+     "titulo": "Horta Comunitária Guaturinho recebe mutirão gratuito de compostagem nesta sexta-feira (11)",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/09/horta-comunitaria-guaturinho-recebe-mutirao-gratuito-de-compostagem-nesta-sexta-feira-11/"
+    },
+    {
+     "data": "2026-12-08T16:30:00",
+     "titulo": "Cajamar conquista nota A em governança de tecnologia da informação",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/08/cajamar-conquista-nota-a-em-governanca-de-tecnologia-da-informacao/"
+    },
+    {
+     "data": "2026-12-08T11:28:25",
+     "titulo": "Prefeitura de Cajamar e Anhanguera Parque Shopping realizam Ação de Testagem Rápida da Campanha Fique Sabendo 2026",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/08/prefeitura-de-cajamar-e-anhanguera-parque-shopping-realizam-acao-de-testagem-rapida-da-campanha-fique-sabendo-2026/"
+    },
+    {
+     "data": "2026-12-08T09:40:03",
+     "titulo": "Cajamar realiza nova ação de doação de sangue no dia 16 de dezembro",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/08/cajamar-realiza-nova-acao-de-doacao-de-sangue-no-dia-16-de-dezembro/"
+    },
+    {
+     "data": "2026-12-07T18:00:00",
+     "titulo": "Prefeitura de Cajamar celebra o Dia Nacional da Assistência Social",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/07/prefeitura-de-cajamar-celebra-o-dia-nacional-da-assistencia-social/"
+    },
+    {
+     "data": "2026-12-07T16:18:11",
+     "titulo": "Cajamar realiza finais dos campeonatos municipais de futsal, futebol society e futebol de campo",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/07/cajamar-realiza-finais-dos-campeonatos-municipais-de-futsal-futebol-society-e-futebol-de-campo/"
+    },
+    {
+     "data": "2026-12-07T14:18:02",
+     "titulo": "Cajamar é premiada no Fórum Estadual de Tuberculose 2026 por excelência em ações preventivas",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/07/cajamar-e-premiada-no-forum-estadual-de-tuberculose-2026-por-excelencia-em-acoes-preventivas/"
+    },
+    {
+     "data": "2026-12-07T10:23:10",
+     "titulo": "Cajamar celebra talentos locais na premiação do 10º Concurso Literário",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/07/cajamar-celebra-talentos-locais-na-premiacao-do-10o-concurso-literario/"
+    },
+    {
+     "data": "2026-12-04T16:00:00",
+     "titulo": "Cajamar abre votação popular do Concurso Natal Iluminado 2026; escolha sua decoração favorita pelo App Cajamar",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/04/cajamar-abre-votacao-popular-do-concurso-natal-iluminado-2026-escolha-sua-decoracao-favorita-pelo-app-cajamar/"
+    },
+    {
+     "data": "2026-12-03T16:29:39",
+     "titulo": "Dezembro Verde em Cajamar orienta sobre os cuidados com cães e gatos nas férias",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/03/dezembro-verde-em-cajamar-orienta-sobre-os-cuidados-com-caes-e-gatos-nas-ferias/"
+    },
+    {
+     "data": "2026-12-03T16:10:56",
+     "titulo": "Oficinas Culturais de Cajamar oferecem aulas gratuitas de balé infantil na PEC",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/03/oficinas-culturais-de-cajamar-oferecem-aulas-gratuitas-de-bale-infantil-na-pec/"
+    },
+    {
+     "data": "2026-12-03T09:19:17",
+     "titulo": "Cajamar já está com matrículas abertas para a Educação de Jovens e Adultos",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/03/cajamar-ja-esta-com-matriculas-abertas-para-a-educacao-de-jovens-e-adultos/"
+    },
+    {
+     "data": "2026-12-02T12:57:31",
+     "titulo": "Smart Cajamar convida moradores e comércios a integrar câmeras particulares ao monitoramento da cidade",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/02/smart-cajamar-convida-moradores-e-comercios-a-integrar-cameras-particulares-ao-monitoramento-da-cidade/"
+    },
+    {
+     "data": "2026-12-02T11:32:00",
+     "titulo": "Emprega Cajamar divulga 36 vagas de emprego, sendo 30 exclusivas para pessoas com deficiência",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/02/emprega-cajamar-divulga-36-vagas-de-emprego-sendo-30-exclusivas-para-pessoas-com-deficiencia/"
+    },
+    {
+     "data": "2026-12-01T16:35:00",
+     "titulo": "CRAS Centro de Cajamar promove roda de conversa sobre saúde do homem",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/cras-centro-de-cajamar-promove-roda-de-conversa-sobre-saude-do-homem/"
+    },
+    {
+     "data": "2026-12-01T16:11:50",
+     "titulo": "Prazo para regularizar débitos pelo REFIS 2026 de Cajamar termina em 18 de dezembro",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/prazo-para-regularizar-debitos-pelo-refis-2026-de-cajamar-termina-em-18-de-dezembro/"
+    },
+    {
+     "data": "2026-12-01T13:19:03",
+     "titulo": "Cajamar realiza premiação do 10º Concurso Literário neste sábado (5)",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/cajamar-realiza-premiacao-do-10o-concurso-literario-neste-sabado-5/"
+    },
+    {
+     "data": "2026-12-01T09:04:00",
+     "titulo": "Fim de semana cultural em Cajamar reúne música, teatro e valorização dos talentos locais",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/fim-de-semana-cultural-em-cajamar-reune-musica-teatro-e-valorizacao-dos-talentos-locais/"
+    },
+    {
+     "data": "2026-11-30T15:52:59",
+     "titulo": "Programa SuperAção realiza visitas às famílias de Cajamar para oferecer acompanhamento e novas oportunidades",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/11/30/programa-superacao-realiza-visitas-as-familias-de-cajamar-para-oferecer-acompanhamento-e-novas-oportunidades/"
+    },
+    {
+     "data": "2026-11-30T11:32:00",
+     "titulo": "CRAS PEC promove oficina sobre igualdade racial e valorização da cultura negra",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/11/30/cras-pec-promove-oficina-sobre-igualdade-racial-e-valorizacao-da-cultura-negra/"
+    },
+    {
+     "data": "2026-11-30T08:30:00",
+     "titulo": "Cajamar abre inscrições para credenciamento de oficineiros esportivos até 8 de dezembro",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/11/30/cajamar-abre-inscricoes-para-credenciamento-de-oficineiros-esportivos-ate-8-de-dezembro/"
+    },
+    {
+     "data": "2026-11-27T16:59:00",
+     "titulo": "Prefeitura de Cajamar entrega EMEB Arnaldo Correa da Silveira reformada no Ponunduva",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/11/27/prefeitura-de-cajamar-entrega-emeb-arnaldo-correa-da-silveira-reformada-no-ponunduva/"
+    },
+    {
+     "data": "2026-11-26T13:11:33",
+     "titulo": "Zoonoses promove ação de conscientização na Semana de Combate à Dengue",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/11/26/zoonoses-promove-acao-de-conscientizacao-na-semana-de-combate-a-dengue/"
+    }
+   ]
+  },
+  "DR": {
+   "fonte": "Destaque Regional",
+   "itens": [
+    {
+     "data": "2026-12-22T10:11:24",
+     "titulo": "Dupla é presa por planejar assalto à casa do ex-prefeito Silvio Peccioli",
+     "url": "https://destaqueregional.com.br/dupla-e-presa-por-planejar-assalto-a-casa-do-ex-prefeito-silvio-peccioli/"
+    },
+    {
+     "data": "2026-12-21T08:38:12",
+     "titulo": "Verão começa com forte onda de calor em São Paulo e temporal isolado",
+     "url": "https://destaqueregional.com.br/verao-comeca-com-forte-onda-de-calor-em-sao-paulo-e-temporal-isolado/"
+    },
+    {
+     "data": "2026-12-20T09:40:27",
+     "titulo": "Motorista é preso por embriaguez após acidente com moto em Jordanésia",
+     "url": "https://destaqueregional.com.br/motorista-e-preso-por-embriaguez-apos-acidente-com-moto-em-jordanesia/"
+    },
+    {
+     "data": "2026-12-20T06:35:55",
+     "titulo": "Polícia realiza sonho de menino apaixonado pela corporação, em Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/policia-realiza-sonho-de-menino-apaixonado-pela-corporacao-em-santana-de-parnaiba/"
+    },
+    {
+     "data": "2026-12-19T19:15:13",
+     "titulo": "Prefeito Kauan entrega mais de 18 mil brinquedos em Cajamar",
+     "url": "https://destaqueregional.com.br/prefeito-kauan-entrega-mais-de-18-mil-brinquedos-em-cajamar/"
+    },
+    {
+     "data": "2026-12-19T19:08:08",
+     "titulo": "Homem tenta invadir casa da ex-esposa e é preso em Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/homem-tenta-invadir-casa-da-ex-esposa-e-e-preso-em-santana-de-parnaiba/"
+    },
+    {
+     "data": "2026-12-18T08:25:25",
+     "titulo": "Padaria é inaugurada no Centro de Detenção P. entre Jundiaí e Cajamar",
+     "url": "https://destaqueregional.com.br/padaria-e-inaugurada-no-centro-de-detencao-p-entre-jundiai-e-cajamar/"
+    },
+    {
+     "data": "2026-12-17T09:54:52",
+     "titulo": "Polícia investiga morte de mulher em piscina de chácara em Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/policia-investiga-morte-de-mulher-em-piscina-de-chacara-em-santana-de-parnaiba/"
+    },
+    {
+     "data": "2026-12-17T08:06:43",
+     "titulo": "Gravíssimo acidente com mortes interdita Anhanguera em Cajamar",
+     "url": "https://destaqueregional.com.br/gravissimo-acidente-com-mortes-interdita-anhanguera-em-cajamar/"
+    },
+    {
+     "data": "2026-12-16T23:58:33",
+     "titulo": "Homem arrastado por correnteza em Cajamar é encontrado vivo",
+     "url": "https://destaqueregional.com.br/homem-arrastado-por-correnteza-em-cajamar-e-encontrado-vivo/"
+    },
+    {
+     "data": "2026-12-16T12:09:51",
+     "titulo": "Chuva alaga Cajamar e região e homem é arrastado pelo rio",
+     "url": "https://destaqueregional.com.br/chuva-alaga-cajamar-e-regiao-e-homem-e-arrastado-pelo-rio/"
+    },
+    {
+     "data": "2026-12-16T10:00:00",
+     "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP",
+     "url": "https://destaqueregional.com.br/transito-ao-vivo-rodovia-anhanguera-km-36-cajamar-3/"
+    },
+    {
+     "data": "2026-12-16T08:58:34",
+     "titulo": "Família Cajamar: Kauãn anuncia pagamento e bônus de fim de ano",
+     "url": "https://destaqueregional.com.br/familia-cajamar-kauan-anuncia-pagamento-e-bonus-de-fim-de-ano/"
+    },
+    {
+     "data": "2026-12-16T07:54:50",
+     "titulo": "Prefeitura de Cajamar intensifica atendimento e limpeza após fortes chuvas",
+     "url": "https://destaqueregional.com.br/prefeitura-de-cajamar-intensifica-atendimento-e-limpeza-apos-fortes-chuvas/"
+    },
+    {
+     "data": "2026-12-15T18:36:10",
+     "titulo": "Trânsito: acidentes “travam” Anhanguera e Edgard Máximo Zambotto em Cajamar",
+     "url": "https://destaqueregional.com.br/transito-acidentes-travam-anhanguera-e-edgard-maximo-zambotto-em-cajamar/"
+    },
+    {
+     "data": "2026-12-15T18:13:26",
+     "titulo": "Defesa Civil alerta para mais chuva forte entre quarta e quinta-feira",
+     "url": "https://destaqueregional.com.br/defesa-civil-alerta-para-mais-chuva-forte-entre-quarta-e-quinta-feira/"
+    },
+    {
+     "data": "2026-12-15T10:33:31",
+     "titulo": "Chuvas afetam o abastecimento em Cajamar",
+     "url": "https://destaqueregional.com.br/chuvas-afetam-o-abastecimento-em-cajamar/"
+    },
+    {
+     "data": "2026-12-15T10:23:28",
+     "titulo": "GCM de Cajamar recupera moto roubada pelo sistema Smart Cajamar",
+     "url": "https://destaqueregional.com.br/gcm-de-cajamar-recupera-moto-roubada-pelo-sistema-smart-cajamar/"
+    },
+    {
+     "data": "2026-12-15T09:06:13",
+     "titulo": "Barueri e Santana de Parnaíba tem alvos da Polícia Federal nesta terça (15)",
+     "url": "https://destaqueregional.com.br/barueri-e-santana-de-parnaiba-tem-alvos-da-policia-federal-nesta-terca-15/"
+    },
+    {
+     "data": "2026-12-15T08:49:23",
+     "titulo": "Cajamar: após 60 anos, Água Fria recebe pavimentação asfáltica",
+     "url": "https://destaqueregional.com.br/cajamar-apos-60-anos-agua-fria-recebe-pavimentacao-asfaltica/"
+    },
+    {
+     "data": "2026-12-15T08:40:03",
+     "titulo": "Polícia Militar captura homem procurado pela Justiça em Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/policia-militar-captura-homem-procurado-pela-justica-em-santana-de-parnaiba/"
+    },
+    {
+     "data": "2026-12-15T07:45:48",
+     "titulo": "Temporal provoca danos e deixa ruas intransitáveis em Cajamar e Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/temporal-provoca-danos-e-deixa-ruas-intransitaveis-em-cajamar-e-santana-de-parnaiba/"
+    },
+    {
+     "data": "2026-12-14T18:19:20",
+     "titulo": "Prefeitura de Cajamar lacra pet shop após denúncias",
+     "url": "https://destaqueregional.com.br/prefeitura-de-cajamar-lacra-pet-shop-apos-denuncias/"
+    },
+    {
+     "data": "2026-12-14T14:12:35",
+     "titulo": "Carrefour abre vagas para auxiliar de logística no CD Sam’s em Cajamar",
+     "url": "https://destaqueregional.com.br/carrefour-abre-vagas-para-auxiliar-de-logistica-no-cd-sams-em-cajamar/"
+    },
+    {
+     "data": "2026-12-14T07:07:11",
+     "titulo": "20º BPM/M realiza Operação Impacto em Santana de Parnaíba, Barueri e região",
+     "url": "https://destaqueregional.com.br/20o-bpm-m-realiza-operacao-impacto-em-santana-de-parnaiba-barueri-e-regiao/"
+    },
+    {
+     "data": "2026-12-13T08:25:00",
+     "titulo": "Ao vivo – Avenida Tenente Marques em Cajamar",
+     "url": "https://destaqueregional.com.br/ao-vivo-avenida-tenente-marques-em-cajamar-4k-1/"
+    },
+    {
+     "data": "2026-12-12T08:52:09",
+     "titulo": "Cajamar tem 260 vagas de emprego em logística, limpeza e comércio",
+     "url": "https://destaqueregional.com.br/cajamar-tem-260-vagas-de-emprego-em-logistica-limpeza-e-comercio/"
+    },
+    {
+     "data": "2026-12-11T09:47:50",
+     "titulo": "GCM de Cajamar evita possível feminicídio e prende homem com facas",
+     "url": "https://destaqueregional.com.br/gcm-de-cajamar-evita-possivel-feminicidio-e-prende-homem-com-facas/"
+    },
+    {
+     "data": "2026-12-11T07:49:06",
+     "titulo": "Polícia Militar socorre bebê com reação alérgica grave em Cajamar",
+     "url": "https://destaqueregional.com.br/policia-militar-socorre-bebe-com-reacao-alergica-grave-em-cajamar/"
+    },
+    {
+     "data": "2026-12-11T07:34:05",
+     "titulo": "Defesa Civil alerta para temporais e chuva intensa entre sexta e domingo",
+     "url": "https://destaqueregional.com.br/defesa-civil-alerta-para-temporais-e-chuva-intensa-entre-sexta-e-domingo/"
+    },
+    {
+     "data": "2026-12-10T22:15:14",
+     "titulo": "Desfile de Natal de Santana de Parnaíba é adiado; veja datas",
+     "url": "https://destaqueregional.com.br/desfile-de-natal-de-santana-de-parnaiba-e-adiado-veja-datas/"
+    },
+    {
+     "data": "2026-12-10T21:12:21",
+     "titulo": "Cajamar: Kauãn anuncia entrega de presentes de Natal no dia 19",
+     "url": "https://destaqueregional.com.br/cajamar-kauan-anuncia-entrega-de-presentes-de-natal-no-dia-19/"
+    },
+    {
+     "data": "2026-12-10T15:20:30",
+     "titulo": "Capotamento fere policial no km 44 da Anhanguera, em Cajamar",
+     "url": "https://destaqueregional.com.br/capotamento-fere-policial-no-km-44-da-anhanguera-em-cajamar/"
+    },
+    {
+     "data": "2026-12-10T08:35:30",
+     "titulo": "PM localiza moto furtada e detém dois suspeitos em Cajamar",
+     "url": "https://destaqueregional.com.br/pm-localiza-moto-furtada-e-detem-dois-suspeitos-em-cajamar/"
+    },
+    {
+     "data": "2026-12-10T08:09:00",
+     "titulo": "Operação Cavalo de Aço realiza fiscalizações e apreensão de veículos em Barueri",
+     "url": "https://destaqueregional.com.br/operacao-cavalo-de-aco-realiza-fiscalizacoes-e-apreensao-de-veiculos-em-barueri/"
+    },
+    {
+     "data": "2026-12-10T07:47:00",
+     "titulo": "Semana segue abafada em SP e com risco de chuva forte e ventania",
+     "url": "https://destaqueregional.com.br/semana-segue-abafada-em-sp-e-com-risco-de-chuva-forte-e-ventania/"
+    },
+    {
+     "data": "2026-12-09T12:17:13",
+     "titulo": "Campanha de doação de sangue ocorre dia 16/12 em Cajamar",
+     "url": "https://destaqueregional.com.br/campanha-de-doacao-de-sangue-ocorre-dia-16-12-em-cajamar/"
+    },
+    {
+     "data": "2026-12-09T11:29:04",
+     "titulo": "Mulher morre esfaqueada após discussão no Jurupari, em Cajamar",
+     "url": "https://destaqueregional.com.br/mulher-morre-esfaqueada-apos-discussao-no-jurupari-em-cajamar/"
+    },
+    {
+     "data": "2026-12-09T10:03:04",
+     "titulo": "Saulo Anderson é eleito presidente da Câmara de Cajamar (2027-2028)",
+     "url": "https://destaqueregional.com.br/saulo-anderson-e-eleito-presidente-da-camara-de-cajamar-2027-2028/"
+    },
+    {
+     "data": "2026-12-09T09:27:19",
+     "titulo": "Josildo Ribeiro é eleito presidente da Câmara de Santana de Parnaíba – 2027-2028",
+     "url": "https://destaqueregional.com.br/josildo-ribeiro-e-eleito-presidente-da-camara-de-santana-de-parnaiba-2027-2028/"
+    }
+   ]
+  },
+  "MR": {
+   "fonte": "Metrópole Regional",
+   "itens": [
+    {
+     "titulo": "Saulo coroa 2026 com vitória histórica e volta à presidência da Câmara de Cajamar",
+     "url": "https://www.metropoleregional.com.br/noticia/1135/cajamar/noticias/saulo-coroa-2026-com-vitoria-historica-e-volta-a-presidencia-da-camara-de-cajamar.html"
+    },
+    {
+     "titulo": "Kauan Berto destaca um ano de funcionamento da Câmara Hiperbárica de Cajamar, com mais de 2 mil sessões gratuitas",
+     "url": "https://www.metropoleregional.com.br/noticia/1134/cajamar/noticias/kauan-berto-destaca-um-ano-de-funcionamento-da-camara-hiperbarica-de-cajamar-com-mais-de-2-mil-sessoes-gratuitas.html"
+    },
+    {
+     "titulo": "Mulher admite ter atingido companheiro com faca durante ocorrência de violência doméstica em Santana de Parnaíba",
+     "url": "https://www.metropoleregional.com.br/noticia/1133/cajamar/policia/mulher-admite-ter-atingido-companheiro-com-faca-durante-ocorrencia-de-violencia-domestica-em-santana-de-parnaiba.html"
+    },
+    {
+     "titulo": "Parques Cajamar Feliz e Conjunto Aquático terão horários especiais durante o Natal e o Ano Novo",
+     "url": "https://www.metropoleregional.com.br/noticia/1132/cajamar/noticias/parques-cajamar-feliz-e-conjunto-aquatico-terao-horarios-especiais-durante-o-natal-e-o-ano-novo.html"
+    },
+    {
+     "titulo": "Verão começa nesta segunda-feira e Cajamar terá semana de calor antes do Natal",
+     "url": "https://www.metropoleregional.com.br/noticia/1131/cajamar/noticias/verao-comeca-nesta-segunda-feira-e-cajamar-tera-semana-de-calor-antes-do-natal.html"
+    },
+    {
+     "titulo": "Reinaldo Santos destaca eleição da nova Mesa Diretora e balanço de 2026 com a bandeira da habitação em Cajamar",
+     "url": "https://www.metropoleregional.com.br/noticia/1130/cajamar/camara-cajamar/reinaldo-santos-destaca-eleicao-da-nova-mesa-diretora-e-balanco-de-2026-com-a-bandeira-da-habitacao-em-cajamar.html"
+    },
+    {
+     "titulo": "Metrópole Regional apresenta série especial com balanço da atuação dos vereadores de Cajamar em 2026",
+     "url": "https://www.metropoleregional.com.br/noticia/1129/cajamar/camara-cajamar/metropole-regional-apresenta-serie-especial-com-balanco-da-atuacao-dos-vereadores-de-cajamar-em-2026.html"
+    },
+    {
+     "titulo": "Saúde, inclusão, proteção às mulheres e valorização do servidor marcaram a atuação de Dr. Vinícius Zago na Câmara de Cajamar em 2026",
+     "url": "https://www.metropoleregional.com.br/noticia/1128/cajamar/camara-cajamar/saude-inclusao-protecao-as-mulheres-e-valorizacao-do-servidor-marcaram-a-atuacao-de-dr-vinicius-zago-na-camara-de-cajamar-em-2026.html"
+    },
+    {
+     "titulo": "Projetos sociais, mobilidade e melhorias nos bairros marcaram a atuação de Lê Martins na Câmara de Cajamar em 2026",
+     "url": "https://www.metropoleregional.com.br/noticia/1127/cajamar/camara-cajamar/projetos-sociais-mobilidade-e-melhorias-nos-bairros-marcaram-a-atuacao-de-le-martins-na-camara-de-cajamar-em-2026.html"
+    },
+    {
+     "titulo": "Pet shop é lacrado em Cajamar após denúncias de irregularidades e suspeita de parvovirose em animais",
+     "url": "https://www.metropoleregional.com.br/noticia/1126/cajamar/noticias/pet-shop-e-lacrado-em-cajamar-apos-denuncias-de-irregularidades-e-suspeita-de-parvovirose-em-animais.html"
+    }
+   ]
+  },
+  "CG": {
+   "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
+   "itens": [
+    {
+     "titulo": "Geral Baderneiras sociais são presas após invasão a supermercado Em vez de colocar a mão no próprio bolso para comprar cestas de Natal e distribuir às famílias necessitadas, militantes do Movimento de Luta nos Bairr... 21/12/2026, 11:31",
+     "url": "https://www.cajamargerais.com.br/news/baderneiras-sociais-sao-presas-apos-invasao-a-supermercado"
+    },
+    {
+     "titulo": "Geral Pai e filho morrem afogados no Guarujá 21/12/2026, 11:28",
+     "url": "https://www.cajamargerais.com.br/news/pai-e-filho-morrem-afogados-no-guaruja"
+    },
+    {
+     "titulo": "Geral Acidente entre carro e moto em Jordanésia 20/12/2026, 10:56",
+     "url": "https://www.cajamargerais.com.br/news/acidente-entre-carro-e-moto-em-jordanesia"
+    },
+    {
+     "titulo": "Geral Acidente entre moto e carro no Pontilhão de Jordanésia 19/12/2026, 18:50",
+     "url": "https://www.cajamargerais.com.br/news/acidente-entre-moto-e-carro-no-pontilhao-de-jordanesia"
+    },
+    {
+     "titulo": "Geral Luto na GCM: adeus, Joia (Antônio) 19/12/2026, 15:14",
+     "url": "https://www.cajamargerais.com.br/news/luto-na-gcm-adeus-joia-antonio"
+    },
+    {
+     "titulo": "Geral Pai e dois filhos morrem em trágico desabamento de imóvel em São Paulo 18/12/2026, 18:06",
+     "url": "https://www.cajamargerais.com.br/news/pai-e-dois-filhos-morrem-em-tragico-desabamento-de-imovel-em-sao-paulo"
+    },
+    {
+     "titulo": "Geral 🚨 Acidente gravíssimo próximo à Natura, no sentido Polvilho! 17/12/2026, 11:26",
+     "url": "https://www.cajamargerais.com.br/news/acidente-gravissimo-proximo-a-natura-no-sentido-polvilho"
+    },
+    {
+     "titulo": "Geral Viviane foi assassinada pelo próprio irmão, em um crime que choca o Brasil! 17/12/2026, 11:08",
+     "url": "https://www.cajamargerais.com.br/news/viviane-foi-assassinada-pelo-proprio-irmao-em-um-crime-que-choca-o-brasil"
+    },
+    {
+     "titulo": "Geral Rapaz que caiu no Ribeirão dos Cristais está VIVO 17/12/2026, 10:40",
+     "url": "https://www.cajamargerais.com.br/news/rapaz-que-caiu-no-ribeirao-dos-cristais-esta-vivo"
+    },
+    {
+     "titulo": "Geral NOTA DE FALECIMENTO: Leila Barbosa 15/12/2026, 13:40",
+     "url": "https://www.cajamargerais.com.br/news/nota-de-falecimento-leila-barbosa"
+    },
+    {
+     "titulo": "Geral Caio perde a vida para o MPOX (com apenas 30 anos) 15/12/2026, 11:02",
+     "url": "https://www.cajamargerais.com.br/news/caio-perde-a-vida-para-o-mpox-com-apenas-30-anos"
+    },
+    {
+     "titulo": "Geral Barranco desmorona e complica trânsito na Zambotto 15/12/2026, 10:59",
+     "url": "https://www.cajamargerais.com.br/news/barranco-desmorona-e-complica-transito-na-zambotto"
+    },
+    {
+     "titulo": "Geral Dona Jandira, descanse em paz 🕊️ 13/12/2026, 15:43",
+     "url": "https://www.cajamargerais.com.br/news/dona-jandira-descanse-em-paz"
+    },
+    {
+     "titulo": "Geral GCM reforça segurança para final da Primeira Divisão 12/12/2026, 17:44",
+     "url": "https://www.cajamargerais.com.br/news/gcm-reforca-seguranca-para-final-da-primeira-divisao"
+    },
+    {
+     "titulo": "Geral Corpo esquartejado em Campo Limpo Paulista é identificado 12/12/2026, 11:15",
+     "url": "https://www.cajamargerais.com.br/news/corpo-esquartejado-em-campo-limpo-paulista-e-identificado"
+    },
+    {
+     "titulo": "Geral 🚨 Lula é diplomado para o quarto mandato e anuncia cobrança de novos impostos para O POVO BRASILEIRO 11/12/2026, 13:55",
+     "url": "https://www.cajamargerais.com.br/news/lula-e-diplomado-para-o-quarto-mandato-e-anuncia-cobranca-de-novos-impostos-par"
+    },
+    {
+     "titulo": "Geral 🚨 GCM salva mulher, impede feminicídio e prende homem em Cajamar 11/12/2026, 13:17",
+     "url": "https://www.cajamargerais.com.br/news/gcm-salva-mulher-impede-feminicidio-e-prende-homem-em-cajamar"
+    },
+    {
+     "titulo": "Geral Irani foi morta pelo próprio filho 10/12/2026, 21:56",
+     "url": "https://www.cajamargerais.com.br/news/irani-foi-morta-pelo-proprio-filho"
+    },
+    {
+     "titulo": "Geral Policial sofre acidente de carro na Anhanguera 10/12/2026, 19:13",
+     "url": "https://www.cajamargerais.com.br/news/policial-sofre-acidente-de-carro-na-anhanguera"
+    },
+    {
+     "titulo": "Geral Lula cria novos impostos sobre investimentos imobiliário e agrário 10/12/2026, 16:44",
+     "url": "https://www.cajamargerais.com.br/news/lula-cria-novos-impostos-sobre-investimentos-imobiliario-e-agrario"
+    },
+    {
+     "titulo": "Geral Deputada do PSOL é contra a redução da maioridade penal 10/12/2026, 13:21",
+     "url": "https://www.cajamargerais.com.br/news/deputada-do-psol-e-contra-a-reducao-da-maioridade-penal"
+    },
+    {
+     "titulo": "Geral NTC é campeão do Futsal de Cajamar 2026 10/12/2026, 10:18",
+     "url": "https://www.cajamargerais.com.br/news/ntc-e-campeao-do-futsal-de-cajamar-2026"
+    },
+    {
+     "titulo": "Geral CRIMINOSOS? Polícia Federal emite relatório com graves indícios 09/12/2026, 21:28",
+     "url": "https://www.cajamargerais.com.br/news/criminosos-policia-federal-emite-relatorio-com-graves-indicios"
+    },
+    {
+     "titulo": "Geral Violência e morte de jovem assusta Cajamar 09/12/2026, 16:39",
+     "url": "https://www.cajamargerais.com.br/news/violencia-e-morte-de-jovem-assusta-cajamar"
+    },
+    {
+     "titulo": "Geral 🚨 Prefeito é assassinado a tiros na manhã desta quarta-feira no RJ 09/12/2026, 14:48",
+     "url": "https://www.cajamargerais.com.br/news/prefeito-e-assassinado-a-tiros-na-manha-desta-quarta-feira-no-rj"
+    },
+    {
+     "titulo": "Geral Saulo é eleito presidente da Câmara dos Vereadores de Cajamar 09/12/2026, 12:52",
+     "url": "https://www.cajamargerais.com.br/news/saulo-e-eleito-presidente-da-camara-dos-vereadores-de-cajamar"
+    },
+    {
+     "titulo": "Geral Presidente da Câmara dos Vereadores será escolhido nesta quarta-feira 09/12/2026, 09:21",
+     "url": "https://www.cajamargerais.com.br/news/presidente-da-camara-dos-vereadores-sera-escolhido-nesta-quarta-feira"
+    },
+    {
+     "titulo": "Geral 🚨 PADRE PAULO ESTÁ DESAPARECIDO 09/12/2026, 09:08",
+     "url": "https://www.cajamargerais.com.br/news/padre-paulo-esta-desaparecido"
+    },
+    {
+     "titulo": "Geral LUTO: Cidão (Aparecido Rodrigues) 08/12/2026, 14:16",
+     "url": "https://www.cajamargerais.com.br/news/luto-cidao-aparecido-rodrigues"
+    },
+    {
+     "titulo": "Geral 🚧 Estrada do Ponunduva tem tráfego prejudicado nesta terça-feira em razão de deslizamento de terra 08/12/2026, 14:01",
+     "url": "https://www.cajamargerais.com.br/news/estrada-do-ponunduva-tem-trafego-prejudicado-nesta-terca-feira-em-razao-de-desl"
+    },
+    {
+     "titulo": "Geral 🚨 GCM DE CAJAMAR RECUPERA VEÍCULO PRODUTO DE ROUBO DO ESTADO DE PERNAMBUCO 08/12/2026, 12:54",
+     "url": "https://www.cajamargerais.com.br/news/gcm-de-cajamar-recupera-veiculo-produto-de-roubo-do-estado-de-pernambuco"
+    },
+    {
+     "titulo": "Geral NOTA DE FALECIMENTO: José Roberto (Zé do Ginásio) 07/12/2026, 20:48",
+     "url": "https://www.cajamargerais.com.br/news/nota-de-falecimento-jose-roberto-ze-do-ginasio"
+    },
+    {
+     "titulo": "Geral Unidos do 12 x NTC: quem será o campeão do Futsal de Cajamar? 07/12/2026, 12:06",
+     "url": "https://www.cajamargerais.com.br/news/unidos-do-12-x-ntc-quem-sera-o-campeao-do-futsal-de-cajamar"
+    },
+    {
+     "titulo": "Geral Havan pode fechar loja e deixar mais de 200 trabalhadores desempregados 06/12/2026, 19:21",
+     "url": "https://www.cajamargerais.com.br/news/havan-pode-fechar-loja-e-deixar-mais-de-200-trabalhadores-desempregados"
+    },
+    {
+     "titulo": "Geral Bolsonaro teve alta médica e está em casa 06/12/2026, 16:54",
+     "url": "https://www.cajamargerais.com.br/news/bolsonaro-teve-alta-medica-e-esta-em-casa"
+    },
+    {
+     "titulo": "Geral 🥈 Joanderson conquista o segundo lugar na Fast Run 06/12/2026, 16:29",
+     "url": "https://www.cajamargerais.com.br/news/joanderson-conquista-o-segundo-lugar-na-fast-run"
+    },
+    {
+     "titulo": "Geral Presidente Lula recorre ao Hospital Sírio-Libanês para realizar cirurgias 06/12/2026, 15:44",
+     "url": "https://www.cajamargerais.com.br/news/presidente-lula-recorre-ao-hospital-sirio-libanes-para-realizar-cirurgias"
+    },
+    {
+     "titulo": "Geral Thamires, descanse em paz: candidata a miss morre aos 26 anos 06/12/2026, 15:11",
+     "url": "https://www.cajamargerais.com.br/news/thamires-descanse-em-paz-candidata-a-miss-morre-aos-26-anos"
+    },
+    {
+     "titulo": "Geral 🏆 Baré e SAP decidem o título da Primeira Divisão de Cajamar 06/12/2026, 15:00",
+     "url": "https://www.cajamargerais.com.br/news/bare-e-sap-decidem-o-titulo-da-primeira-divisao-de-cajamar"
+    },
+    {
+     "titulo": "Geral Jair Bolsonaro deve ter alta médica neste sábado 05/12/2026, 17:50",
+     "url": "https://www.cajamargerais.com.br/news/jair-bolsonaro-deve-ter-alta-medica-neste-sabado"
+    }
+   ]
+  },
+  "RN": {
+   "fonte": "RNews",
+   "itens": [
+    {
+     "data": "2026-12-22T13:59:11",
+     "titulo": "Mpox: São Paulo recebe novas vacinas; veja quem pode ser imunizado pelo SUS",
+     "url": "https://rnews.com.br/mpox-sao-paulo-novas-vacinas-quem-pode-tomar/"
+    },
+    {
+     "data": "2026-12-22T13:08:46",
+     "titulo": "Cajamar tem Natal gratuito exclusivo para famílias atípicas nesta terça-feira",
+     "url": "https://rnews.com.br/cajamar-natal-gratuito-familias-atipicas-22-dezembro/"
+    },
+    {
+     "data": "2026-12-18T16:34:26",
+     "titulo": "IPTU 2027 em Caieiras e região: veja como consultar a cobrança sem esperar o carnê",
+     "url": "https://rnews.com.br/iptu-2027-caieiras-regiao-consulta-carne-consulta/"
+    },
+    {
+     "data": "2026-12-17T19:39:27",
+     "titulo": "Brasil terá CEP Digital para facilitar entregas e localizar endereços com mais precisão",
+     "url": "https://rnews.com.br/cep-digital-brasil-correios-enderecos-e-entregas/"
+    },
+    {
+     "data": "2026-12-15T19:34:43",
+     "titulo": "Cajamar custeia R$145.633,33 por aluno no contrato com a UNORTE",
+     "url": "https://rnews.com.br/cajamar-custeia-145-mi-por-aluno-contrato-com-unorte/"
+    },
+    {
+     "data": "2026-12-15T13:49:36",
+     "titulo": "São Paulo confirma primeira morte por mpox em 2026 e já registra 897 casos da doença",
+     "url": "https://rnews.com.br/mpox-sao-paulo-primeira-morte-897-casos/"
+    },
+    {
+     "data": "2026-12-14T18:30:38",
+     "titulo": "Incêndio na 25 de Março interdita ruas e deixa prédio sob risco de desabamento a 11 dias do Natal",
+     "url": "https://rnews.com.br/incendio-na-25-de-marco-interdita-ruas-e-deixa-predio-sob-risco-de-desabamento/"
+    },
+    {
+     "data": "2026-12-14T09:14:00",
+     "titulo": "Água em São Paulo tem pior qualidade em dez anos e análises apontam contaminação por bactéria",
+     "url": "https://rnews.com.br/qualidade-agua-sao-paulo-pior-nivel-dez-anos-bacteria/"
+    },
+    {
+     "data": "2026-12-11T19:56:39",
+     "titulo": "Brasil enfrenta escassez de engenheiros e acende alerta para o futuro do país",
+     "url": "https://rnews.com.br/dia-do-engenheiro-escassez-profissionais-brasil/"
+    },
+    {
+     "data": "2026-12-08T11:59:36",
+     "titulo": "Temporais deixam seis mortos em sete dias em SP; desabamentos e alagamentos preocupam Defesa Civil",
+     "url": "https://rnews.com.br/temporais-sp-6-mortos-desabamento-alagamento-dezembro/"
+    },
+    {
+     "data": "2026-12-07T17:06:49",
+     "titulo": "Superfaturamento de 542 milhões leva contrato de Cajamar ao MPSP",
+     "url": "https://rnews.com.br/superfaturamento-542-milhoes-contrato-cajamar-mpsp/"
+    },
+    {
+     "data": "2026-12-06T20:17:56",
+     "titulo": "Chuvas deixam cidades do Cimbaju sob risco de enchentes e deslizamentos; semana exige atenção",
+     "url": "https://rnews.com.br/chuvas-risco-enchentes-deslizamentos-defesa-civil/"
+    },
+    {
+     "data": "2026-12-04T19:09:31",
+     "titulo": "Bolsa Família e INSS: prazo para cadastro biométrico termina em dezembro; veja quem precisa regularizar",
+     "url": "https://rnews.com.br/biometria-bolsa-familia-inss-prazo-dezembro-2026/"
+    },
+    {
+     "data": "2026-12-04T18:25:23",
+     "titulo": "Casos graves de Covid-19 voltam a crescer em SP e acendem alerta para crianças e idosos",
+     "url": "https://rnews.com.br/covid-19-casos-graves-aumentam-sp-fiocruz-alerta/"
+    },
+    {
+     "data": "2026-12-04T17:49:38",
+     "titulo": "Sabesp mantém redução da pressão da água por até 8 horas; veja como consultar seu bairro",
+     "url": "https://rnews.com.br/sabesp-reducao-pressao-agua-horarios-consultar-bairro/"
+    },
+    {
+     "data": "2026-12-04T17:20:33",
+     "titulo": "Vestibulinho das Etecs terá mais de 255 mil candidatos neste domingo; portões fecham às 13h30",
+     "url": "https://rnews.com.br/vestibulinho-etecs-domingo-portoes-fecham-as-13h30/"
+    },
+    {
+     "data": "2026-12-04T16:33:47",
+     "titulo": "Cajamar e Caieiras tomam golpe de 80 milhões da Urban Obras",
+     "url": "https://rnews.com.br/cajamar-e-caieiras-tomam-golpe-80-milhoes-urban-obras/"
+    },
+    {
+     "data": "2026-12-02T17:10:39",
+     "titulo": "Câncer de pele: mutirão gratuito neste sábado, 5, terá atendimento em Jundiaí e São Paulo",
+     "url": "https://rnews.com.br/cancer-de-pele-mutirao-exames-gratuitos-sabado-5/"
+    },
+    {
+     "data": "2026-12-02T14:14:25",
+     "titulo": "Conta de água da Sabesp vai subir em janeiro; veja quanto você poderá pagar a mais",
+     "url": "https://rnews.com.br/conta-agua-sabesp-subir-janeiro-quanto-pagar-a-mais/"
+    },
+    {
+     "data": "2026-12-01T15:25:10",
+     "titulo": "Bolsa Família muda calendário de dezembro e antecipa pagamento para todos os beneficiários",
+     "url": "https://rnews.com.br/bolsa-familia-de-dezembro-sera-pago-em-tres-dias/"
+    },
+    {
+     "data": "2026-11-30T14:18:17",
+     "titulo": "Feirão Serasa entra na reta final com dívidas que podem ser quitadas por até R$ 100",
+     "url": "https://rnews.com.br/feirao-serasa-limpa-nome-vai-dezembro-2026-dividas/"
+    },
+    {
+     "data": "2026-11-27T16:03:45",
+     "titulo": "Câncer deve atingir 781 mil brasileiros por ano; até cães ajudam a tornar o tratamento mais humano",
+     "url": "https://rnews.com.br/cancer-atinge-781-mil-brasileiros-por-ano-caes-ajudam/"
+    },
+    {
+     "data": "2026-11-27T15:54:03",
+     "titulo": "Transporte sustentável pode reduzir poluição e tempo perdido no trânsito; veja o que precisa mudar",
+     "url": "https://rnews.com.br/transporte-sustentavel-reduzir-poluicao-e-tempo/"
+    },
+    {
+     "data": "2026-11-27T12:04:36",
+     "titulo": "São Paulo terá Dia D contra a dengue neste sábado; estado já registra 45 mortes em 2026",
+     "url": "https://rnews.com.br/sao-paulo-tera-dia-d-contra-a-dengue-neste-sabado/"
+    },
+    {
+     "data": "2026-11-26T13:26:47",
+     "titulo": "Cajamar abre inscrições para corrida de 7,6 km; veja como garantir uma vaga",
+     "url": "https://rnews.com.br/cajamar-inscricoes-corrida-sao-sebastiao-de-cajamar/"
+    },
+    {
+     "data": "2026-11-26T12:56:58",
+     "titulo": "Cajamar abre 220 vagas de emprego com salários de até R$ 3.200; prazo termina sexta",
+     "url": "https://rnews.com.br/cajamar-vagas-de-emprego-salarios-3200-prazo-sexta/"
+    },
+    {
+     "data": "2026-11-26T11:45:07",
+     "titulo": "O lixo que você joga na rua pode voltar com a enchente; veja quem paga essa conta",
+     "url": "https://rnews.com.br/lixo-na-rua-volta-com-a-enchente-voce-prejudicado/"
+    },
+    {
+     "data": "2026-11-25T14:19:02",
+     "titulo": "Temporais provocam mortes e alagamentos em SP; Defesa Civil alerta para mais chuva até quinta",
+     "url": "https://rnews.com.br/temporais-provocam-mortes-e-alagamentos-em-sp/"
+    },
+    {
+     "data": "2026-11-23T19:26:46",
+     "titulo": "Mulher ameaçada não precisa esperar agressão para pedir proteção; veja como denunciar",
+     "url": "https://rnews.com.br/mulher-ameacada-nao-precisa-esperar-agressao-protecao/"
+    },
+    {
+     "data": "2026-11-23T15:34:16",
+     "titulo": "Doações de sangue podem cair 30% nas férias e acendem alerta nos hospitais antes do Natal",
+     "url": "https://rnews.com.br/doacoes-de-sangue-caem-ferias-alerta-hospitais-natal/"
+    },
+    {
+     "data": "2026-11-23T13:07:35",
+     "titulo": "Sabesp conclui obra no Cantareira, mas bairros de Francisco Morato ainda enfrentam falta d’água",
+     "url": "https://rnews.com.br/sabesp-obra-cantareira-francisco-morato-falta-dagua/"
+    },
+    {
+     "data": "2026-11-23T11:59:47",
+     "titulo": "Cajamar vai pagar até R$ 8 mil pelas melhores decorações de Natal; inscrições terminam quarta",
+     "url": "https://rnews.com.br/cajamar-vai-pagar-por-decoracoes-de-natal/"
+    },
+    {
+     "data": "2026-11-20T06:40:00",
+     "titulo": "Feriadão tem 111 praias próprias para banho em SP, mas 64 estão impróprias; veja onde consultar",
+     "url": "https://rnews.com.br/feriadao-111-praias-proprias-banho-sp-64-improprias/"
+    },
+    {
+     "data": "2026-11-19T12:54:08",
+     "titulo": "São Paulo vai receber mais de 500 mil vacinas contra Covid-19; veja quem pode tomar",
+     "url": "https://rnews.com.br/sao-paulo-recebe-500-mil-vacinas-contra-covid-19/"
+    },
+    {
+     "data": "2026-11-19T12:41:56",
+     "titulo": "SUS libera até 10 sessões gratuitas de saúde mental pelo celular; veja quem tem direito",
+     "url": "https://rnews.com.br/sus-libera-sessoes-gratis-de-saude-mental-por-celular/"
+    },
+    {
+     "data": "2026-11-19T12:34:15",
+     "titulo": "Dengue: 8 criadouros escondidos dentro de casa que podem passar despercebidos",
+     "url": "https://rnews.com.br/dengue-criadouros-escondidos-passar-despercebidos/"
+    },
+    {
+     "data": "2026-11-18T17:37:43",
+     "titulo": "Feriado de 20 de novembro: veja o que abre e fecha em São Paulo e na região",
+     "url": "https://rnews.com.br/feriado-20-novembro-abre-e-fecha-em-sp-na-regiao/"
+    },
+    {
+     "data": "2026-11-13T13:33:31",
+     "titulo": "Franco da Rocha terá carreata de Natal e atrações gratuitas neste sábado, 14",
+     "url": "https://rnews.com.br/franco-da-rocha-carreata-de-natal-atracoes-gratuitas/"
+    },
+    {
+     "data": "2026-11-13T12:33:30",
+     "titulo": "Covid-19 volta a crescer em São Paulo; Fiocruz alerta para casos graves",
+     "url": "https://rnews.com.br/covid-19-volta-a-crescer-em-sao-paulo-casos-graves/"
+    },
+    {
+     "data": "2026-11-13T11:42:47",
+     "titulo": "Fim de semana terá shows gratuitos, festivais, museus e diversão para toda a família em SP e região",
+     "url": "https://rnews.com.br/fim-de-semana-shows-gratuitos-festivais-e-diversao/"
+    }
+   ]
+  },
+  "JRG": {
+   "fonte": "Jornal da Região – Cajamar",
+   "itens": [
+    {
+     "data": "2026-12-21T12:26:03",
+     "titulo": "Cajamar está com matrículas abertas para a Educação de Jovens e Adultos",
+     "url": "https://jr.jor.br/2026/12/21/cajamar-esta-com-matriculas-abertas-para-a-educacao-de-jovens-e-adultos/"
+    },
+    {
+     "data": "2026-12-21T10:56:05",
+     "titulo": "Motorista de aplicativo é investigado após denúncia de estupro de Jundiaí a Cajamar",
+     "url": "https://jr.jor.br/2026/12/21/motorista-de-aplicativo-e-investigado-apos-denuncia-de-estupro-de-jundiai-a-cajamar/"
+    },
+    {
+     "data": "2026-12-17T07:59:51",
+     "titulo": "Engavetamento entre caminhões deixa um morto na Anhanguera, em Cajamar",
+     "url": "https://jr.jor.br/2026/12/17/2w43engavetamento-entre-caminhoes-deixa-um-morto-na-anhanguera-em-cajamar/"
+    },
+    {
+     "data": "2026-12-16T14:54:58",
+     "titulo": "Motorista deve evitar região de alagamento da Anhanguera",
+     "url": "https://jr.jor.br/2026/12/16/motorista-deve-evitar-regiao-de-alagamento-da-anhanguera/"
+    },
+    {
+     "data": "2026-12-09T13:13:56",
+     "titulo": "Engavetamento de caminhões interdita quatro faixas da Bandeirantes",
+     "url": "https://jr.jor.br/2026/12/09/engavetamento-de-caminhoes-interdita-quatro-faixas-da-bandeirantes/"
+    },
+    {
+     "data": "2026-12-07T06:52:00",
+     "titulo": "Zambotto tem várias quedas de árvores",
+     "url": "https://jr.jor.br/2026/12/07/zambotto-tem-varias-quedas-de-arvores/"
+    },
+    {
+     "data": "2026-12-04T14:49:28",
+     "titulo": "Natal Cajamar Feliz – Iluminado permanece aberto até dia 3 de janeiro",
+     "url": "https://jr.jor.br/2026/12/04/natal-cajamar-feliz-iluminado-permanece-aberto-ate-dia-3-de-janeiro/"
+    },
+    {
+     "data": "2026-12-03T09:11:26",
+     "titulo": "DEIC faz operação contra TV Pirata em Cajamar",
+     "url": "https://jr.jor.br/2026/12/03/deic-faz-operacao-contra-tv-pirata-em-cajamar/"
+    },
+    {
+     "data": "2026-11-24T07:52:33",
+     "titulo": "Acidente com moto interdita a Rodovia Silvio Santos",
+     "url": "https://jr.jor.br/2026/11/24/acidente-com-moto-interdita-a-rodovia-silvio-santos/"
+    },
+    {
+     "data": "2026-11-13T21:05:51",
+     "titulo": "Banco do Brasil faz leilão de imóvel em Cajamar",
+     "url": "https://jr.jor.br/2026/11/13/banco-do-brasil-faz-leilao-de-imovel-em-cajamar/"
+    },
+    {
+     "data": "2026-11-11T10:01:42",
+     "titulo": "Vendedor de carros de Jundiaí e Cajamar é encontrado morto em cemitério",
+     "url": "https://jr.jor.br/2026/11/11/vendedor-de-carros-de-jundiai-e-cajamar-e-encontrado-morto-em-cemiterio/"
+    },
+    {
+     "data": "2026-11-09T16:40:38",
+     "titulo": "Ônibus da Prefeitura de Cajamar bate na traseira de carreta na Rodovia Silvio Santos",
+     "url": "https://jr.jor.br/2026/11/09/onibus-da-prefeitura-de-cajamar-bate-na-traseira-de-carreta-na-rodovia-silvio-santos/"
+    },
+    {
+     "data": "2026-11-09T09:48:42",
+     "titulo": "Receita apreende R$ 3 milhões em entorpecentes, medicamentos, mercadorias e peças de fuzis",
+     "url": "https://jr.jor.br/2026/11/09/receita-apreende-r-3-milhoes-em-entorpecentes-medicamentos-mercadorias-e-pecas-de-fuzis/"
+    },
+    {
+     "data": "2026-11-06T18:38:27",
+     "titulo": "Homem pelado é atropelado por carreta na Rodovia Silvio Santos",
+     "url": "https://jr.jor.br/2026/11/06/homem-pelado-e-atropelado-por-carreta-na-rodovia-silvio-santos/"
+    },
+    {
+     "data": "2026-10-25T20:39:25",
+     "titulo": "Deslizamento de terra no Km 43, em Cajamar, coloca motoristas em alerta",
+     "url": "https://jr.jor.br/2026/10/25/deslizamento-de-terra-no-km-43-em-cajamar-coloca-motoristas-em-alerta/"
+    },
+    {
+     "data": "2026-10-23T07:10:35",
+     "titulo": "Carro e moto batem na Rodovia Silvio Santos",
+     "url": "https://jr.jor.br/2026/10/23/carro-e-moto-batem-na-rodovia-silvio-santos/"
+    },
+    {
+     "data": "2026-10-14T20:51:43",
+     "titulo": "Danilo Joan faz a maior votação da história de um candidato da região",
+     "url": "https://jr.jor.br/2026/10/14/danilo-joan-faz-a-maior-votacao-da-historia-de-um-candidato-da-regiao/"
+    },
+    {
+     "data": "2026-10-04T21:42:24",
+     "titulo": "Região de Jundiaí passa a ter três na Assembleia: Danilo Joan, João Paulo e Basson",
+     "url": "https://jr.jor.br/2026/10/04/regiao-de-jundiai-passa-a-ter-tres-na-assembleia-danilo-joan-joao-paulo-e-basson/"
+    },
+    {
+     "data": "2026-10-01T16:19:02",
+     "titulo": "Rodovia dos Bandeirantes terá comboios para obras de elevação de passarela",
+     "url": "https://jr.jor.br/2026/10/01/rodovia-dos-bandeirantes-tera-comboios-para-obras-de-elevacao-de-passarela/"
+    },
+    {
+     "data": "2026-09-28T10:32:41",
+     "titulo": "Policial penal é preso em Cajamar suspeito de matar a esposa Aline Bugni",
+     "url": "https://jr.jor.br/2026/09/28/policial-penal-e-preso-em-cajamar-suspeito-de-matar-a-esposa-aline-bugni/"
+    },
+    {
+     "data": "2026-09-27T20:50:03",
+     "titulo": "Acidente na Rodovia Silvio Santos envolve 4 motos speed e um piloto morreu",
+     "url": "https://jr.jor.br/2026/09/27/acidente-na-rodovia-silvio-santos-envolve-4-motos-speed-e-um-piloto-morreu/"
+    },
+    {
+     "data": "2026-09-26T13:59:08",
+     "titulo": "Campanha de Danilo Joan para estadual é uma das mais fortes e têm apoio de Nadja Haddad e Felipe Araújo",
+     "url": "https://jr.jor.br/2026/09/26/campanha-de-danilo-joan-para-estadual-e-uma-das-mais-fortes-e-tem-apoio-de-nadja-haddad-e-felipe-araujo/"
+    },
+    {
+     "data": "2026-09-23T09:17:16",
+     "titulo": "Cajamar é alvo de operação do DOPE contra crimes digitais que movimentaram R$ 2 milhões",
+     "url": "https://jr.jor.br/2026/09/23/cajamar-e-alvo-de-operacao-do-dope-contra-crimes-digitais-que-movimentaram-r-2-milhoes/"
+    },
+    {
+     "data": "2026-09-22T09:31:39",
+     "titulo": "Garupa saltou ao ver que ocorreria acidente que matou piloto de moto em Cajamar",
+     "url": "https://jr.jor.br/2026/09/22/garupa-saltou-ao-ver-que-ocorreria-acidente-que-matou-piloto-de-moto-em-cajamar/"
+    },
+    {
+     "data": "2026-09-21T21:56:21",
+     "titulo": "Motociclista morre ao bater em carreta em Cajamar",
+     "url": "https://jr.jor.br/2026/09/21/motociclista-morre-ao-bater-em-carreta-em-cajamar/"
+    },
+    {
+     "data": "2026-09-14T15:22:58",
+     "titulo": "Motorista morre após acidente na Bandeirantes, em Cajamar",
+     "url": "https://jr.jor.br/2026/09/14/motorista-morre-apos-acidente-na-bandeirantes-em-cajamar/"
+    },
+    {
+     "data": "2026-09-14T08:18:37",
+     "titulo": "Motorista enfrenta lentidão na Rodovia Silvio Santos sentido Jundiaí",
+     "url": "https://jr.jor.br/2026/09/14/motorista-enfrenta-lentidao-na-rodovia-silvio-santos-sentido-jundiai/"
+    },
+    {
+     "data": "2026-09-13T08:14:28",
+     "titulo": "Caminhoneiros relatam arrombamentos e furtos em Cajamar",
+     "url": "https://jr.jor.br/2026/09/13/caminhoneiros-relatam-arrombamentos-e-furtos-em-cajamar/"
+    },
+    {
+     "data": "2026-09-10T14:49:42",
+     "titulo": "Motociclista morre em acidente na rodovia dos Bandeirantes",
+     "url": "https://jr.jor.br/2026/09/10/motociclista-morre-em-acidente-na-rodovia-dos-bandeirantes/"
+    },
+    {
+     "data": "2026-09-09T15:22:43",
+     "titulo": "Enel abre cadastro para troca de geladeiras em Cajamar",
+     "url": "https://jr.jor.br/2026/09/09/enel-abre-cadastro-para-troca-de-geladeiras-em-cajamar/"
+    },
+    {
+     "data": "2026-08-28T10:03:26",
+     "titulo": "Bandidos roubam carga de R$ 745 mil em remédios oncológicos",
+     "url": "https://jr.jor.br/2026/08/28/bandidos-roubam-carga-de-r-745-mil-em-remedios-oncologicos/"
+    },
+    {
+     "data": "2026-08-24T18:33:50",
+     "titulo": "Prefeito Kauãn abraça campanha de Danilo Joan para deputado estadual",
+     "url": "https://jr.jor.br/2026/08/24/prefeito-kauan-abraca-campanha-de-danilo-joan-para-deputado-estadual/"
+    },
+    {
+     "data": "2026-08-24T07:48:27",
+     "titulo": "Carreta com batatas tomba na Rodovia Silvio Santos, em Cajamar",
+     "url": "https://jr.jor.br/2026/08/24/carreta-com-batatas-tomba-na-rodovia-silvio-santos-em-cajamar/"
+    },
+    {
+     "data": "2026-08-20T16:22:39",
+     "titulo": "Troca gratuita de geladeiras e lâmpadas volta a Cajamar",
+     "url": "https://jr.jor.br/2026/08/20/troca-gratuita-de-geladeiras-e-lampadas-volta-a-cajamar/"
+    },
+    {
+     "data": "2026-08-19T14:54:28",
+     "titulo": "Colisão entre caminhões deixa um morto e três feridos",
+     "url": "https://jr.jor.br/2026/08/19/colisao-entre-caminhoes-deixa-um-morto-e-tres-feridos/"
+    },
+    {
+     "data": "2026-08-19T12:55:08",
+     "titulo": "Motoboy de Jundiaí é identificado pela Polícia por furto de 20 calcinhas em Cajamar",
+     "url": "https://jr.jor.br/2026/08/19/motoboy-de-jundiai-e-identificado-pela-policia-por-furto-de-20-calcinhas-em-cajamar/"
+    },
+    {
+     "data": "2026-08-18T07:33:07",
+     "titulo": "Danilo Joan adesiva mais de 3 mil carros na disputa para deputado estadual",
+     "url": "https://jr.jor.br/2026/08/18/1808danilo-joan-adesiva-mais-de-3-mil-carros-na-disputa-para-deputado-estadual/"
+    },
+    {
+     "data": "2026-08-17T15:29:24",
+     "titulo": "Curso do Qualifica SP conecta com vagas de emprego abertas em Cajamar e Jundiaí",
+     "url": "https://jr.jor.br/2026/08/17/curso-do-qualifica-sp-conecta-com-vagas-de-emprego-abertas-em-cajamar-e-jundiai/"
+    },
+    {
+     "data": "2026-08-13T19:41:51",
+     "titulo": "DEIC fecha “Central de Golpes Bancários” em Franco da Rocha",
+     "url": "https://jr.jor.br/2026/08/13/deic-fecha-central-de-golpes-bancarios-em-franco-da-rocha/"
+    },
+    {
+     "data": "2026-08-10T19:05:42",
+     "titulo": "Morre a 3ª vítima de capotamento na Rodovia Silvio Santos",
+     "url": "https://jr.jor.br/2026/08/10/morre-a-3a-vitima-de-capotamento-na-rodovia-silvio-santos/"
+    }
+   ]
+  },
+  "TCJ": {
+   "fonte": "Tribuna de Jundiaí – Cajamar",
+   "itens": [
+    {
+     "data": "2026-12-13T10:15:41",
+     "titulo": "Emprega Cajamar divulga 260 vagas de emprego em logística, limpeza e comércio",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cajamar-divulga-260-vagas-de-emprego/"
+    },
+    {
+     "data": "2026-12-13T09:24:44",
+     "titulo": "Natal Cajamar Feliz: entrega de presentes será realizada em quatro pontos da cidade no dia 19",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/natal-cajamar-feliz-entrega-presentes-2026/"
+    },
+    {
+     "data": "2026-12-04T17:19:08",
+     "titulo": "Câmeras de casas e comércios podem integrar sistema de segurança de Cajamar",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/smart-cajamar-integracao-cameras-particulares-monitoramento/"
+    },
+    {
+     "data": "2026-11-26T19:45:23",
+     "titulo": "Emprega Cajamar oferece 220 vagas de emprego nas áreas de logística, gastronomia e atendimento",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/emprega-cajamar-oferece-220-vagas-de-emprego-nas-areas-de-logistica-gastronomia-e-atendimento/"
+    },
+    {
+     "data": "2026-11-26T16:27:40",
+     "titulo": "Além do Outubro Rosa: Cajamar mantém oferta de mamografias até o fim do ano",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/mamografia-sem-agendamento-cajamar/"
+    },
+    {
+     "data": "2026-11-25T11:22:22",
+     "titulo": "Cajamar mantém IPTU congelado em 2027 pelo oitavo ano consecutivo",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cajamar-mantem-iptu-congelado-2027/"
+    },
+    {
+     "data": "2026-06-24T11:05:10",
+     "titulo": "Carro cai em cratera que se abriu após a chuva em Cajamar",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cratera-em-cajamar-carro-chuva/"
+    },
+    {
+     "data": "2026-05-13T11:38:04",
+     "titulo": "Novas elevatórias no Polvilho: o que muda no abastecimento de água em Cajamar?",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/novas-elevatorias-polvilho-abastecimento-agua-cajamar/"
+    },
+    {
+     "data": "2026-05-08T16:40:48",
+     "titulo": "Transporte público em Cajamar: os desafios de conectar o interior aos polos logísticos",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/transporte-publico-cajamar-desafios-polos-logisticos-mobilidade-regional/"
+    },
+    {
+     "data": "2026-02-18T16:27:20",
+     "titulo": "Cajamar celebra 67 anos e reforça protagonismo industrial com apoio do CIESP Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cajamar-67-anos-protagonismo-industrial-ciesp-jundiai/"
+    },
+    {
+     "data": "2025-05-08T10:21:16",
+     "titulo": "Henrique & Juliano e Jorge & Mateus são os astros da segunda semana do Cajamar Rodeo Fest 2025",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/henrique-juliano-e-jorge-mateus-sao-os-astros-da-segunda-semana-do-cajamar-rodeo-fest-2025/"
+    },
+    {
+     "data": "2025-05-06T09:56:10",
+     "titulo": "Primeira semana do Cajamar Rodeo Fest 2025 é um sucesso com shows inesquecíveis e público gigante",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/primeira-semana-do-cajamar-rodeo-fest-2025-e-um-sucesso-com-shows-inesqueciveis-e-publico-gigante/"
+    },
+    {
+     "data": "2025-04-26T12:59:44",
+     "titulo": "Prefeitura de Cajamar entrega nova unidade do CAEE para fortalecer inclusão escolar",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/prefeitura-de-cajamar-entrega-nova-unidade-do-caee-para-fortalecer-inclusao-escolar/"
+    },
+    {
+     "data": "2025-04-25T10:08:28",
+     "titulo": "Cajamar Rodeo Fest 2025 inicia contagem regressiva com megaestrutura e atrações de peso",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cajamar-rodeo-fest-2025-shows-rodeio-ingressos/"
+    },
+    {
+     "data": "2025-04-23T10:43:53",
+     "titulo": "Passeio Ciclístico do Dia do Trabalhador agita Cajamar com sorteio de bicicletas e solidariedade",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/passeio-ciclistico-do-dia-do-trabalhador-agita-cajamar-com-sorteio-de-bicicletas-e-solidariedade/"
+    },
+    {
+     "data": "2025-04-17T09:53:46",
+     "titulo": "Cajamar Rodeo Fest terá shows de Zé Neto & Cristiano, Luan Santana, Ana Castela e mais",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cajamar-rodeo-fest-2025-programacao-shows-rodeio/"
+    },
+    {
+     "data": "2025-04-01T10:08:58",
+     "titulo": "1º Cajamar Vintage estreia com sucesso e atrai fãs de carros clássicos",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/1o-cajamar-vintage-estreia-com-sucesso/"
+    },
+    {
+     "data": "2025-03-28T16:51:58",
+     "titulo": "Cajamar se prepara para o Baile da Rainha 2025 no próximo 5 de abril",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/cajamar-se-prepara-para-o-baile-da-rainha-2025-no-proximo-5-de-abril/"
+    },
+    {
+     "data": "2025-03-26T19:31:57",
+     "titulo": "Kauãn Berto inaugura Centro de Hemodiálise e reforça compromisso com a saúde em Cajamar",
+     "url": "https://tribunadejundiai.com.br/cidades/cajamar/centro-de-hemodialise-cajamar/"
+    }
+   ]
+  },
+  "PFR": {
+   "fonte": "Prefeitura de Franco da Rocha",
+   "itens": [
+    {
+     "data": "2026-12-22T11:19:58",
+     "titulo": "Franco da Rocha elege representantes da sociedade civil para o Conselho Municipal de Diversidade Sexual e de Gênero",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/22/franco-da-rocha-elege-representantes-da-sociedade-civil-para-o-conselho-municipal-de-diversidade-sexual-e-de-genero/"
+    },
+    {
+     "data": "2026-12-16T17:57:53",
+     "titulo": "Declaração sobre as chuvas – 16 de dezembro de 2026",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/16/declaracao-sobre-as-chuvas-16-de-dezembro-de-2026/"
+    },
+    {
+     "data": "2026-12-10T17:42:02",
+     "titulo": "Franco Natal de Luz começa nesta sexta-feira (11) com chegada do Papai Noel e parada natalina",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/10/franco-natal-de-luz-comeca-nesta-sexta-feira-11-com-chegada-do-papai-noel-e-parada-natalina/"
+    },
+    {
+     "data": "2026-12-02T09:39:46",
+     "titulo": "Franco da Rocha inaugura base descentralizada do SAMU",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/02/franco-da-rocha-inaugura-base-descentralizada-do-samu/"
+    },
+    {
+     "data": "2026-11-30T15:42:05",
+     "titulo": "Centro Cultural Newton Gomes de Sá é reinaugurado após reforma em Franco da Rocha",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/30/centro-cultural-newton-gomes-de-sa-e-reinaugurado-apos-reforma-em-franco-da-rocha/"
+    },
+    {
+     "data": "2026-11-29T15:48:11",
+     "titulo": "Prefeitura inicia obra de contenção, novo escadão e pavimentação na rua Alexandre Herculano",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/29/prefeitura-inicia-obra-de-contencao-novo-escadao-e-pavimentacao-na-rua-alexandre-herculano/"
+    },
+    {
+     "data": "2026-11-28T21:44:31",
+     "titulo": "Barões da Pisadinha encerram as comemorações de aniversário de Franco da Rocha neste domingo (29)",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/28/baroes-da-pisadinha-encerram-as-comemoracoes-de-aniversario-de-franco-da-rocha-neste-domingo-29/"
+    },
+    {
+     "data": "2026-11-28T12:47:28",
+     "titulo": "Prefeitura entrega reforma do Ginásio Paulo Rogério, lança Bolsa Atleta e anuncia reforma do parque municipal",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/28/prefeitura-entrega-reforma-do-ginasio-paulo-rogerio-lanca-bolsa-atleta-e-anuncia-reforma-do-parque-municipal/"
+    },
+    {
+     "data": "2026-11-28T10:50:15",
+     "titulo": "Marcha para Jesus terá apresentações de artistas locais e nomes da música gospel neste sábado (28)",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/28/marcha-para-jesus-reune-sete-atracoes-gospel-neste-sabado-28-em-franco-da-rocha/"
+    },
+    {
+     "data": "2026-11-27T11:45:43",
+     "titulo": "Franco Protege amplia estrutura da GCM com novos agentes, viaturas e tecnologia",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/27/franco-protege-amplia-estrutura-da-gcm-com-novos-agentes-viaturas-e-tecnologia/"
+    },
+    {
+     "data": "2026-11-27T10:43:49",
+     "titulo": "Franco Axé e Tambores da Alvorada celebram cultura afro-brasileira em três dias de programação",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/27/franco-axe-e-tambores-da-alvorada-celebram-cultura-afro-brasileira-em-tres-dias-de-programacao/"
+    },
+    {
+     "data": "2026-11-26T14:21:24",
+     "titulo": "Nova UBS do Jardim Bandeirantes será inaugurada nesta sexta-feira (27)",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/26/nova-ubs-do-jardim-bandeirantes-sera-inaugurada-nesta-sexta-feira-27/"
+    },
+    {
+     "data": "2026-11-26T12:05:39",
+     "titulo": "Campo da Cibam ganha gramado sintético e nova estrutura para o esporte e o lazer no Parque Industrial",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/26/campo-da-cibam-ganha-gramado-sintetico-e-nova-estrutura-para-o-esporte-e-o-lazer-no-parque-industrial/"
+    },
+    {
+     "data": "2026-11-25T08:57:55",
+     "titulo": "Declaração sobre as chuvas – 25 de novembro de 2026",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/25/declaracao-sobre-as-chuvas-25-de-novembro-de-2026/"
+    },
+    {
+     "data": "2026-11-24T15:26:41",
+     "titulo": "Franco da Rocha inicia reforma e ampliação do Centro Dia do Idoso",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/24/franco-da-rocha-inicia-reforma-e-ampliacao-do-centro-dia-do-idoso/"
+    },
+    {
+     "data": "2026-11-23T17:56:47",
+     "titulo": "Programa Primeira Oportunidade abre caminhos para jovens iniciarem a vida profissional",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/23/programa-primeira-oportunidade-abre-caminhos-para-jovens-iniciarem-a-vida-profissional/"
+    },
+    {
+     "data": "2026-11-21T14:30:12",
+     "titulo": "Prefeitura lança VieElas, programa que leva mais iluminação, segurança e acolhimento a 11 pontos da cidade",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/21/prefeitura-lanca-vieelas-programa-que-leva-mais-iluminacao-seguranca-e-acolhimento-a-11-pontos-da-cidade/"
+    },
+    {
+     "data": "2026-11-21T13:39:55",
+     "titulo": "Parque Vitória vai ganhar nova área de lazer com quadras esportivas",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/21/parque-vitoria-vai-ganhar-nova-area-de-lazer-com-quadras-esportivas/"
+    },
+    {
+     "data": "2026-11-20T21:45:19",
+     "titulo": "Novo Campo da Cibam será entregue neste sábado (21)",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/20/franco-da-rocha-entrega-o-novo-campo-da-cibam-neste-sabado-21/"
+    },
+    {
+     "data": "2026-11-20T18:21:30",
+     "titulo": "Franco Celebra reúne fiéis no parque municipal em manhã de fé e música",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/20/franco-celebra-reune-fieis-no-parque-municipal-em-manha-de-fe-e-musica/"
+    },
+    {
+     "data": "2026-11-20T08:31:00",
+     "titulo": "Franco da Rocha celebra 82 anos com programação especial ao longo de novembro",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/20/__trashed-3/"
+    },
+    {
+     "data": "2026-11-19T08:42:14",
+     "titulo": "Franco Axé e Tambores da Alvorada terão três dias de música e celebração da cultura afro-brasileira",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/19/franco-axe-e-tambores-da-alvorada-terao-tres-dias-de-musica-e-celebracao-da-cultura-afro-brasileira/"
+    },
+    {
+     "data": "2026-11-13T11:56:22",
+     "titulo": "Franco 82 anos: Lançamento da nova área de lazer da av. Giovani Rinaldi será neste domingo (15)",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/13/franco-82-anos-lancamento-da-nova-area-de-lazer-da-av-giovani-rinaldi-sera-neste-domingo-15/"
+    },
+    {
+     "data": "2026-11-13T09:18:24",
+     "titulo": "Franco Celebra terá missa e show do Padre Denis-Ricard no aniversário da cidade",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/13/franco-celebra-tera-missa-e-show-do-padre-denis-ricard-nos-82-anos-da-cidade/"
+    },
+    {
+     "data": "2026-11-12T10:59:46",
+     "titulo": "Carreta ‘Caminho da Capacitação’ inicia cursos gratuitos de mecânica e manutenção automotiva",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/12/carreta-do-caminho-da-capacitacao-chega-a-franco-da-rocha-com-formacao-na-area-automotiva/"
+    },
+    {
+     "data": "2026-11-10T18:27:44",
+     "titulo": "Quer fazer parte da festa? Prefeitura abre inscrições para a praça gastronômica da Marcha para Jesus e do aniversário de Franco",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/10/quer-fazer-parte-da-festa-prefeitura-abre-inscricoes-para-a-praca-gastronomica-da-marcha-para-jesus-e-do-aniversario-de-franco/"
+    },
+    {
+     "data": "2026-11-10T17:44:28",
+     "titulo": "Casamento comunitário realiza sonho de nove casais franco-rochenses",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/10/casamento-comunitario-realiza-sonho-de-nove-casais-em-franco-da-rocha/"
+    },
+    {
+     "data": "2026-11-04T15:34:39",
+     "titulo": "Representantes da sociedade civil são eleitos para o Conselho Municipal da Juventude",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/04/franco-da-rocha-elege-representantes-da-sociedade-civil-para-o-conselho-municipal-da-juventude/"
+    },
+    {
+     "data": "2026-11-04T11:41:10",
+     "titulo": "Tecendo a Inclusão: Franco da Rocha realiza 1ª Mostra de Práticas e Saberes de Educação Especial",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/04/tecendo-a-inclusao-franco-da-rocha-realiza-1a-mostra-de-praticas-e-saberes-de-educacao-especial/"
+    },
+    {
+     "data": "2026-11-03T16:00:44",
+     "titulo": "Secretaria de Educação promove palestra sobre afeto e educação antirracista na primeira infância",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/11/03/secretaria-de-educacao-promove-palestra-sobre-afeto-e-educacao-antirracista-na-primeira-infancia/"
+    },
+    {
+     "data": "2026-10-26T18:19:26",
+     "titulo": "Franco da Rocha apresenta políticas de incentivo à geração de renda na Feira do Empreendedor 2026",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/26/franco-da-rocha-apresenta-politicas-de-incentivo-a-geracao-de-renda-na-feira-do-empreendedor-2026/"
+    },
+    {
+     "data": "2026-10-26T18:14:27",
+     "titulo": "Formação de guardas municipais avança na preparação para a primeira ROMU de Franco da Rocha",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/26/formacao-de-guardas-municipais-avanca-na-preparacao-para-a-primeira-romu-de-franco-da-rocha/"
+    },
+    {
+     "data": "2026-10-26T10:48:22",
+     "titulo": "Menos Pausa, Mais Vida: Secretaria de Saúde inicia projeto de atenção à saúde da mulher",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/26/menos-pausa-mais-vida-secretaria-de-saude-inicia-projeto-de-atencao-a-saude-da-mulher/"
+    },
+    {
+     "data": "2026-10-23T18:31:47",
+     "titulo": "EMEB Luiz Simionato, no Jardim Luciana, ganha Biblioteca Futuro com 1.200 livros e espaço de aprendizagem",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/23/emeb-luiz-simionato-no-jardim-luciana-ganha-biblioteca-futuro-com-1-200-livros-e-espaco-de-aprendizagem/"
+    },
+    {
+     "data": "2026-10-23T13:49:49",
+     "titulo": "Bola rolando! Copa Menino de Ouro começa com recorde de 200 inscritos",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/23/copa-menino-de-ouro-comeca-com-recorde-de-200-criancas-em-franco-da-rocha-no-parque-municipal/"
+    },
+    {
+     "data": "2026-10-16T15:35:00",
+     "titulo": "Franco da Rocha tem um encontro marcado com a arte e a cultura: vem aí a MAC 2026",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/16/franco-da-rocha-tem-um-encontro-marcado-com-a-arte-e-a-cultura-vem-ai-a-mac-2026/"
+    },
+    {
+     "data": "2026-10-16T14:15:24",
+     "titulo": "Formação LEEI encerra percurso de aprendizagem para profissionais da Educação Infantil",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/16/formacao-leei-encerra-percurso-de-aprendizagem-para-profissionais-da-educacao-infantil/"
+    },
+    {
+     "data": "2026-10-16T12:51:46",
+     "titulo": "Agita Criançada 2026 reúne famílias em um dia de brincadeiras, música e fantasia",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/16/agita-criancada-2026-reune-familias-em-um-dia-de-brincadeiras-musica-e-fantasia/"
+    },
+    {
+     "data": "2026-10-15T16:37:18",
+     "titulo": "Secretaria de Esportes abre inscrições para novas vagas de natação e hidroginástica",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/15/secretaria-de-esportes-abre-inscricoes-para-novas-vagas-de-natacao-e-hidroginastica/"
+    },
+    {
+     "data": "2026-10-09T10:19:15",
+     "titulo": "Novo prédio da UBS do Jardim Bandeirantes entra em reta final de construção",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/09/novo-predio-da-ubs-do-jardim-bandeirantes-entra-na-reta-final-de-construcao/"
+    }
+   ]
+  },
+  "DO": {
+   "fonte": "Jornal Digital da Região Oeste (reserva; repete a Prefeitura)",
+   "itens": [
+    {
+     "data": "2026-12-22T08:00:13",
+     "titulo": "Kauãn destaca um ano de funcionamento da Câmara Hiperbárica de Cajamar, com mais de 2 mil sessões gratuitas",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-destaca-um-ano-de-funcionamento-da-camara-hiperbarica-de-cajamar-com-mais-de-2-mil-sessoes-gratuitas/"
+    },
+    {
+     "data": "2026-12-20T08:00:56",
+     "titulo": "Cajamar conquista ouro, prata e bronze na final estadual dos Jogos da Melhor Idade 2026",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-ouro-prata-e-bronze-na-final-estadual-dos-jogos-da-melhor-idade-2026/"
+    },
+    {
+     "data": "2026-12-19T08:00:14",
+     "titulo": "Cajamar supera média nacional em avaliação de transparência pública da CGU",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-supera-media-nacional-em-avaliacao-de-transparencia-publica-da-cgu/"
+    },
+    {
+     "data": "2026-12-18T08:06:45",
+     "titulo": "Com o Smart Cajamar, GCM identifica suspeitos e recupera motocicleta roubada",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/com-o-smart-cajamar-gcm-identifica-suspeitos-e-recupera-motocicleta-roubada/"
+    },
+    {
+     "data": "2026-12-17T17:02:27",
+     "titulo": "CIOESTE apresenta plataforma de inteligência turística aos municípios da região",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cioeste-apresenta-plataforma-de-inteligencia-turistica-aos-municipios-da-regiao/"
+    },
+    {
+     "data": "2026-12-17T08:00:18",
+     "titulo": "Kauãn anuncia pagamento e bônus de fim de ano para famílias do Família Cajamar",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-anuncia-pagamento-e-bonus-de-fim-de-ano-para-familias-do-familia-cajamar/"
+    },
+    {
+     "data": "2026-12-16T08:00:06",
+     "titulo": "Cajamar intensifica atendimento às famílias e limpeza de vias após fortes chuvas",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-intensifica-atendimento-as-familias-e-limpeza-de-vias-apos-fortes-chuvas/"
+    },
+    {
+     "data": "2026-12-15T08:06:06",
+     "titulo": "Prefeitura de Cajamar lacra pet shop após denúncias de irregularidades e suspeita de contaminação por parvovirose",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeitura-de-cajamar-lacra-pet-shop-apos-denuncias-de-irregularidades-e-suspeita-de-contaminacao-por-parvovirose/"
+    },
+    {
+     "data": "2026-12-14T08:06:46",
+     "titulo": "Emprega Cajamar divulga 260 vagas de emprego em logística, limpeza e comércio",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/emprega-cajamar-divulga-260-vagas-de-emprego-em-logistica-limpeza-e-comercio/"
+    },
+    {
+     "data": "2026-12-13T08:04:05",
+     "titulo": "Prefeito Kauãn anuncia entrega de presentes de Natal para crianças de Cajamar no dia 19 de dezembro",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeito-kauan-anuncia-entrega-de-presentes-de-natal-para-criancas-de-cajamar-no-dia-19-de-dezembro/"
+    },
+    {
+     "data": "2026-12-12T08:00:59",
+     "titulo": "Cajamar conquista nota A em governança de tecnologia da informação",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-nota-a-em-governanca-de-tecnologia-da-informacao/"
+    },
+    {
+     "data": "2026-12-11T08:00:08",
+     "titulo": "Dicas de leitura de dezembro entram no clima natalino com histórias de mistério, amor e esperança em Cajamar",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/dicas-de-leitura-de-dezembro-entram-no-clima-natalino-com-historias-de-misterio-amor-e-esperanca-em-cajamar/"
+    },
+    {
+     "data": "2026-12-10T08:04:54",
+     "titulo": "Procon Cajamar promove ações de orientação às famílias atendidas pelos CRAS do município",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/procon-cajamar-promove-acoes-de-orientacao-as-familias-atendidas-pelos-cras-do-municipio/"
+    },
+    {
+     "data": "2026-12-09T17:30:06",
+     "titulo": "CCR Rodoanel agora é Motiva Anel_Oeste: nova fase reforça o compromisso com a modernização da SP-021",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/ccr-rodoanel-agora-e-motiva-anel_oeste-nova-fase-reforca-o-compromisso-com-a-modernizacao-da-sp-021/"
+    },
+    {
+     "data": "2026-12-09T10:27:06",
+     "titulo": "Cajamar realiza nova ação de doação de sangue no dia 16 de dezembro",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-realiza-nova-acao-de-doacao-de-sangue-no-dia-16-de-dezembro/"
+    },
+    {
+     "data": "2026-12-08T08:06:41",
+     "titulo": "Cajamar é premiada no Fórum Estadual de Tuberculose 2026 por excelência em ações preventivas",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-e-premiada-no-forum-estadual-de-tuberculose-2026-por-excelencia-em-acoes-preventivas/"
+    },
+    {
+     "data": "2026-12-07T09:05:32",
+     "titulo": "Ecovias Raposo Castello programa obras de conservação e sinalização nas rodovias entre 7 e 13 de dezembro",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/ecovias-raposo-castello-programa-obras-de-conservacao-e-sinalizacao-nas-rodovias-entre-7-e-13-de-dezembro/"
+    },
+    {
+     "data": "2026-12-06T08:06:51",
+     "titulo": "Dezembro Verde em Cajamar orienta sobre os cuidados com cães e gatos nas férias",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/dezembro-verde-em-cajamar-orienta-sobre-os-cuidados-com-caes-e-gatos-nas-ferias/"
+    },
+    {
+     "data": "2026-12-05T08:08:38",
+     "titulo": "Cajamar abre votação popular do Concurso Natal Iluminado 2026; escolha sua decoração favorita pelo App Cajamar",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-abre-votacao-popular-do-concurso-natal-iluminado-2026-escolha-sua-decoracao-favorita-pelo-app-cajamar/"
+    },
+    {
+     "data": "2026-12-04T15:47:53",
+     "titulo": "Cajamar oferece aulas gratuitas de balé infantil na PEC e Oficinas Culturais",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-oferece-aulas-gratuitas-de-bale-infantil-na-pec-e-oficinas-culturais/"
+    },
+    {
+     "data": "2026-12-03T08:08:15",
+     "titulo": "Emprega Cajamar divulga 36 vagas de emprego, sendo 30 exclusivas para pessoas com deficiência",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/emprega-cajamar-divulga-36-vagas-de-emprego-sendo-30-exclusivas-para-pessoas-com-deficiencia/"
+    },
+    {
+     "data": "2026-12-02T08:10:56",
+     "titulo": "Prefeito Kauan entrega mais uma escola reformada pelo Colégio do Futuro em Cajamar",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeito-kauan-entrega-mais-uma-escola-reformada-pelo-colegio-do-futuro-em-cajamar/"
+    },
+    {
+     "data": "2026-12-01T15:15:27",
+     "titulo": "Cajamar reúne música, teatro e valorização dos talentos locais",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-reune-musica-teatro-e-valorizacao-dos-talentos-locais/"
+    },
+    {
+     "data": "2026-11-27T08:04:38",
+     "titulo": "Cajamar facilita acesso ao IPTU Digital enviado o carnê por e-mail. Veja como!",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-facilita-acesso-ao-iptu-digital-enviado-o-carne-por-e-mail-veja-como/"
+    },
+    {
+     "data": "2026-11-26T08:02:45",
+     "titulo": "Inscrições para a 34ª Corrida de São Sebastião de Cajamar abre hoje, 26",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/inscricoes-para-a-34a-corrida-de-sao-sebastiao-de-cajamar-abre-hoje-26/"
+    },
+    {
+     "data": "2026-11-25T08:04:03",
+     "titulo": "Cajamar mantém IPTU congelado pelo oitavo ano consecutivo",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-mantem-iptu-congelado-pelo-oitavo-ano-consecutivo/"
+    },
+    {
+     "data": "2026-11-24T16:20:18",
+     "titulo": "Cajamar vive noite inesquecível com show de drones e grande acender das luzes de Natal",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-vive-noite-inesquecivel-com-show-de-drones-e-grande-acender-das-luzes-de-natal/"
+    },
+    {
+     "data": "2026-11-24T11:00:00",
+     "titulo": "CIOESTE recebe deputados federais e estaduais no próximo dia 1º para discutir demandas da Região Oeste",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cioeste-recebe-deputados-federais-e-estaduais-no-proximo-dia-1o-para-discutir-demandas-da-regiao-oeste/"
+    },
+    {
+     "data": "2026-11-22T08:02:05",
+     "titulo": "Serasa inicia o Feirão Limpa Nome no próximo dia 26",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/serasa-inicia-o-feirao-limpa-nome-no-proximo-dia-26/"
+    },
+    {
+     "data": "2026-11-21T08:00:59",
+     "titulo": "Pesquisa do Sebrae-SP aponta que 59% dos consumidores de pequenos negócios pretendem gastar mais na Black Friday",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/pesquisa-do-sebrae-sp-aponta-que-59-dos-consumidores-de-pequenos-negocios-pretendem-gastar-mais-na-black-friday/"
+    },
+    {
+     "data": "2026-11-20T08:04:22",
+     "titulo": "O grande acender das luzes marca o início do Natal Cajamar Feliz – Iluminado em 21 de novembro",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/o-grande-acender-das-luzes-marca-o-inicio-do-natal-cajamar-feliz-iluminado-em-21-de-novembro/"
+    },
+    {
+     "data": "2026-11-19T08:06:08",
+     "titulo": "Cajamar conquista título inédito no Miss e Mister Melhor Idade do Estado de São Paulo 2026",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-titulo-inedito-no-miss-e-mister-melhor-idade-do-estado-de-sao-paulo-2026/"
+    },
+    {
+     "data": "2026-11-18T08:06:22",
+     "titulo": "Emprega Cajamar oferece 61 vagas de emprego sem exigência de experiência",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/emprega-cajamar-oferece-61-vagas-de-emprego-sem-exigencia-de-experiencia/"
+    },
+    {
+     "data": "2026-11-17T08:04:55",
+     "titulo": "Cajamar conquista Selo Prata em premiação estadual de Boas Práticas em HIV/Aids",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-selo-prata-em-premiacao-estadual-de-boas-praticas-em-hiv-aids/"
+    },
+    {
+     "data": "2026-11-16T10:56:29",
+     "titulo": "Cajamar promove palestra em conscientização ao Novembro Roxo, mês da prematuridade",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-promove-palestra-em-conscientizacao-ao-novembro-roxo-mes-da-prematuridade/"
+    },
+    {
+     "data": "2026-11-15T11:34:37",
+     "titulo": "LFA consagra Natalia Alves e João Paulo Silva campeões mundiais em noite de casa cheia em Cajamar",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/lfa-246-consagra-natalia-alves-e-joao-paulo-silva-campeoes-mundiais-em-noite-de-casa-cheia-em-cajamar/"
+    },
+    {
+     "data": "2026-11-13T08:08:46",
+     "titulo": "Cajamar abre inscrições para a 2ª edição do Concurso Natal Iluminado, com prêmios de até R$ 8 mil",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-abre-inscricoes-para-a-2a-edicao-do-concurso-natal-iluminado-com-premios-de-ate-r-8-mil/"
+    },
+    {
+     "data": "2026-11-12T19:15:39",
+     "titulo": "Rodrigo França apresenta o solo “Eu Sou Um Hamlet” em Cajamar (SP), no dia 21 de novembro",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/rodrigo-franca-apresenta-o-solo-eu-sou-um-hamlet-em-cajamar-sp-no-dia-21-de-novembro/"
+    },
+    {
+     "data": "2026-11-11T08:08:51",
+     "titulo": "Barueri e municípios da Região Oeste registram queda nos índices de criminalidade",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/barueri-e-municipios-da-regiao-oeste-registram-queda-nos-indices-de-criminalidade/"
+    },
+    {
+     "data": "2026-11-11T08:00:19",
+     "titulo": "Prefeitura de Cajamar realiza audiência pública para discutir orçamento municipal de 2027",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeitura-de-cajamar-realiza-audiencia-publica-para-discutir-orcamento-municipal-de-2027/"
+    }
+   ]
+  },
+  "SPC": {
+   "fonte": "Agência SP – busca Cajamar (reserva)",
+   "itens": [
+    {
+     "data": "2026-12-20T12:00:45",
+     "titulo": "R$ 230 milhões, moradias e ajuda humanitária: veja o apoio do Governo de SP às cidades do Alto Tietê atingidas pelas chuvas",
+     "url": "https://www.agenciasp.sp.gov.br/social/r-230-milhoes-moradias-e-ajuda-humanitaria-veja-o-apoio-do-governo-de-sp-as-cidades-atingidas-pelas-chuvas/"
+    },
+    {
+     "data": "2026-12-18T20:17:53",
+     "titulo": "Governo de SP amplia ajuda humanitária com geladeiras e fogões para mais famílias afetadas pelas enchentes",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-amplia-ajuda-humanitaria-com-geladeiras-e-fogoes-para-mais-familias-afetadas-pelas-enchentes/"
+    },
+    {
+     "data": "2026-12-18T15:42:43",
+     "titulo": "Governo de SP envia ajuda humanitária para famílias afetadas pela chuva no Jardim Pantanal e em Mogi das Cruzes",
+     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-envia-ajuda-humanitaria-para-familias-afetadas-pela-chuva-no-jardim-pantanal-e-em-mogi-das-cruzes/"
+    },
+    {
+     "data": "2026-12-17T19:19:40",
+     "titulo": "Fundo Social de SP e Defesa Civil reforçam ajuda humanitária a cinco municípios atingidos pelas chuvas",
+     "url": "https://www.agenciasp.sp.gov.br/social/fundo-social-de-sp-e-defesa-civil-reforcam-ajuda-humanitaria-a-cinco-municipios-atingidos-pelas-chuvas/"
+    },
+    {
+     "data": "2026-12-17T08:40:47",
+     "titulo": "Governo de SP mobiliza ajuda para municípios afetados pelas chuvas",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/"
+    },
+    {
+     "data": "2026-12-04T19:19:15",
+     "titulo": "Polícia Civil prende sete em ação contra tráfico de drogas e armas e comércio ilegal de medicamentos em SP",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-prende-sete-em-acao-contra-trafico-de-drogas-e-armas-e-comercio-ilegal-de-medicamentos-em-sp/"
+    },
+    {
+     "data": "2026-12-04T18:32:47",
+     "titulo": "Governo de SP entrega mais 27 novos veículos e reforça ações dos Fundos Sociais Municipais na Grande São Paulo",
+     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-entrega-mais-27-novos-veiculos-e-reforca-acoes-dos-fundos-sociais-municipais-na-grande-sao-paulo/"
+    },
+    {
+     "data": "2026-12-04T17:27:26",
+     "titulo": "SuperAção SP reforça atendimento porta a porta com 98 novos profissionais em 25 municípios",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/superacao-sp-reforca-atendimento-porta-a-porta-com-98-novos-profissionais-em-25-municipios/"
+    },
+    {
+     "data": "2026-12-04T07:46:52",
+     "titulo": "Carreta do Cozinhalimento capacita quase 7 mil pessoas em 43 municípios no primeiro ano de programa",
+     "url": "https://www.agenciasp.sp.gov.br/agro/carreta-do-cozinhalimento-capacita-quase-7-mil-pessoas-em-43-municipios-no-primeiro-ano/"
+    },
+    {
+     "data": "2026-12-03T08:40:05",
+     "titulo": "Polícia Civil de SP atua em operação contra pirataria em serviços de TV e streaming",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-de-sp-participa-de-operacao-nacional-contra-pirataria-em-servicos-de-tv-e-streaming/"
+    },
+    {
+     "data": "2026-11-19T13:21:35",
+     "titulo": "Sistema Cantareira recebe modernização histórica para reforçar segurança hídrica para 9 milhões de pessoas",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sistema-cantareira-recebe-modernizacao-historica-para-reforcar-seguranca-hidrica-para-9-milhoes-de-pessoas/"
+    },
+    {
+     "data": "2026-11-15T07:01:00",
+     "titulo": "Veja as cidades paulistas campeãs de emprego em setembro e no ano",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/veja-as-cidades-paulistas-campeas-de-emprego-em-setembro-e-no-ano/"
+    },
+    {
+     "data": "2026-11-10T18:23:00",
+     "titulo": "Caminho da Capacitação inicia aulas em 18 municípios da Grande São Paulo",
+     "url": "https://www.agenciasp.sp.gov.br/social/caminho-da-capacitacao-grande-sp/"
+    },
+    {
+     "data": "2026-11-06T07:11:00",
+     "titulo": "Revelando SP: festival divulga programação completa para a edição da capital paulista",
+     "url": "https://www.agenciasp.sp.gov.br/cultura/revelando-edicao-capital-paulista/"
+    },
+    {
+     "data": "2026-11-05T07:15:00",
+     "titulo": "Caminho da Capacitação entra na reta final de inscrições para 1,3 mil vagas em 18 cidades da Grande SP",
+     "url": "https://www.agenciasp.sp.gov.br/social/caminh-capacitacao-inscricoes-gd-sp/"
+    },
+    {
+     "data": "2026-10-28T13:43:28",
+     "titulo": "Caminho da Capacitação abre 1,3 mil vagas em 19 cidades da Grande São Paulo",
+     "url": "https://www.agenciasp.sp.gov.br/social/caminho-da-capacitacao-abre-13-mil-vagas-em-19-cidades-da-grande-sao-paulo/"
+    },
+    {
+     "data": "2026-10-25T13:50:03",
+     "titulo": "Boletim – 25/10 – 14h – Governo de São Paulo mobiliza atendimentos após chuvas de até 120 milímetros no estado",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/boletim-25-10-14h-governo-de-sao-paulo-mobiliza-atendimentos-apos-chuvas-de-ate-120-milimetros-no-estado/"
+    },
+    {
+     "data": "2026-10-13T16:02:55",
+     "titulo": "Integra Tietê: esgoto equivalente a 4 mil piscinas olímpicas deixou de ser jogado no Rio Tietê todos os meses",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/integra-tiete-esgoto-equivalente-a-4-mil-piscinas-olimpicas-deixou-de-ser-jogado-no-rio-tiete-todos-os-meses/"
+    },
+    {
+     "data": "2026-10-10T09:01:00",
+     "titulo": "Conheça os municípios da Grande São Paulo que vão receber 460 km de tubulações e mais de 100 estações para retirar esgoto dos rios e mananciais",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/conheca-os-municipios-da-grande-sao-paulo-que-vao-receber-460-km-de-tubulacoes-e-mais-de-100-estacoes-para-retirar-esgoto-dos-rios-e-mananciais/"
+    },
+    {
+     "data": "2026-10-06T08:11:00",
+     "titulo": "Veja as cidades campeãs de emprego em agosto e no ano no estado de SP",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/veja-as-cidades-campeas-de-emprego-em-agosto-e-no-ano-no-estado-de-sp/"
+    },
+    {
+     "data": "2026-09-21T17:34:00",
+     "titulo": "Novo pacote de obras para despoluir o Rio Tietê vai alcançar 1,75 milhão de pessoas sem tratamento de esgoto com investimento de R$ 25 bi em SP",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/novo-pacote-de-obras-para-despoluir-o-rio-tiete-vai-alcancar-175-milhao-de-pessoas-sem-tratamento-de-esgoto-com-investimento-de-r-25-bi-em-sp/"
+    },
+    {
+     "data": "2026-08-31T15:40:15",
+     "titulo": "Veja como se inscrever para mais de 900 vagas de cursos gratuitos em 18 cidades no estado",
+     "url": "https://www.agenciasp.sp.gov.br/cultura/cultsp-pro-veja-como-se-inscrever-para-mais-de-900-vagas-de-cursos-gratuitos-em-18-cidades-no-estado/"
+    },
+    {
+     "data": "2026-08-31T08:50:51",
+     "titulo": "Um quinto da população do país, maior número de cidades com mais de 1 milhão de habitantes e cidade mais populosa: veja os números do estado de SP",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/um-quinto-da-populacao-do-pais-maior-numero-de-cidades-com-mais-de-1-milhao-de-habitantes-e-capital-mais-populosa-veja-os-numeros-do-estado-de-sp/"
+    },
+    {
+     "data": "2026-08-18T09:12:00",
+     "titulo": "Cajamar e Jundiaí recebem cursos do Qualifica SP; veja como se inscrever",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/qualifica-sp-vagas-abertas-cajamar-jundiai/"
+    },
+    {
+     "data": "2026-08-07T15:54:25",
+     "titulo": "Veja as cidades campeãs de emprego no estado de SP no semestre",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/veja-as-cidades-campeas-de-emprego-no-estado-de-sp-no-semestre/"
+    },
+    {
+     "data": "2026-08-05T15:46:23",
+     "titulo": "Cursos de capacitação profissional estão com inscrições abertas para moradores da Grande São Paulo",
+     "url": "https://www.agenciasp.sp.gov.br/social/cursos-de-capacitacao-profissional-estao-com-inscricoes-abertas-para-moradores-da-grande-sao-paulo/"
+    },
+    {
+     "data": "2026-08-03T18:20:46",
+     "titulo": "Grande São Paulo tem inscrições abertas para cursos gratuitos de capacitação profissional; veja como se inscrever",
+     "url": "https://www.agenciasp.sp.gov.br/social/carretas-de-capacitacao-abre-inscricoes-para-cursos-gratuitos-na-grande-sao-paulo/"
+    },
+    {
+     "data": "2026-07-03T07:00:00",
+     "titulo": "Veja as cidades campeãs de emprego em maio",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/veja-as-cidades-campeas-de-emprego-em-maio/"
+    },
+    {
+     "data": "2026-06-25T21:28:20",
+     "titulo": "Caravana 3D: Governo de SP investe mais de R$ 13 bi na Grande SP, com foco em saneamento e infraestrutura",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/caravana-3d-governo-de-sp-investe-mais-de-r-13-bi-na-grande-sp-com-foco-em-saneamento-e-infraestrutura/"
+    },
+    {
+     "data": "2026-06-24T10:47:07",
+     "titulo": "Cidades de SP registram em um dia volume de chuva esperado para o mês todo; Defesa Civil alerta para continuidade do tempo instável",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/cidades-de-sp-registram-dia-chuva-esperado/"
+    },
+    {
+     "data": "2026-06-16T18:50:56",
+     "titulo": "Defesa Civil entrega kits de estiagem para 32 municípios da Grande São Paulo",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-entrega-kits-de-estiagem-para-32-municipios-da-grande-sao-paulo/"
+    },
+    {
+     "data": "2026-06-16T11:26:22",
+     "titulo": "Polícia e MP de SP fazem operação contra esquema de tráfico e lavagem de dinheiro",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-e-mp-de-sp-fazem-operacao-contra-esquema-de-trafico-e-lavagem-de-dinheiro/"
+    },
+    {
+     "data": "2026-06-10T17:33:00",
+     "titulo": "Governo de SP e Emae investem R$ 24 milhões em melhorias no Rio Pinheiros",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/sp-e-emae-r-24-milhoes-rio-pinheiros/"
+    },
+    {
+     "data": "2026-06-09T10:06:02",
+     "titulo": "Primeira usina que transforma água do mar em água potável de SP será construída em Ilhabela",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/primeira-usina-que-transforma-agua-do-mar-em-agua-potavel-de-sp-sera-construida-em-ilhabela/"
+    },
+    {
+     "data": "2026-06-07T08:28:00",
+     "titulo": "Cajamar, na Grande SP, salta de 0% para 79% de coleta de esgoto e avança na universalização do saneamento",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/cajamar-na-grande-sp-salta-de-0-para-79-de-coleta-de-esgoto-e-avanca-na-universalizacao-do-saneamento/"
+    },
+    {
+     "data": "2026-06-06T15:27:23",
+     "titulo": "3 ações de saneamento que ampliaram o tratamento de esgoto em Guarulhos e ajudaram a recuperar o Rio Tietê",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/3-acoes-de-saneamento-que-ampliaram-o-tratamento-de-esgoto-em-guarulhos-e-ajudaram-a-recuperar-o-rio-tiete/"
+    },
+    {
+     "data": "2026-06-03T17:49:00",
+     "titulo": "Obras do programa IntegraTietê avançam em Cajamar com R$ 132 milhões em investimentos em saneamento",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/obras-do-programa-integratiete-avancam-em-cajamar-com-r-132-milhoes-em-investimentos-em-saneamento/"
+    },
+    {
+     "data": "2026-06-03T07:11:00",
+     "titulo": "Veja as cidades campeãs de emprego no estado de SP em abril e no quadrimestre",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/veja-as-cidades-campeas-de-emprego-no-estado-de-sp-em-abril-e-no-quadrimestre/"
+    },
+    {
+     "data": "2026-06-01T13:02:00",
+     "titulo": "Governo de SP faz seleção para 100 vagas de emprego na área logística em Cajamar nesta terça (2)",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/governo-de-sp-faz-selecao-para-100-vagas-de-emprego-na-area-logistica-em-cajamar-nesta-terca-2/"
+    },
+    {
+     "data": "2026-06-01T08:33:00",
+     "titulo": "Governo de SP começa período de vazio sanitário da soja nesta segunda-feira (1)",
+     "url": "https://www.agenciasp.sp.gov.br/agro/governo-de-sp-comeca-periodo-de-vazio-sanitario-da-soja-nesta-segunda-feira-1/"
+    }
+   ]
+  },
+  "PI": {
+   "fonte": "Jornal Primeira Impressão (reserva; foco em Caieiras)",
+   "itens": [
+    {
+     "titulo": "Natal milionário: levantamento aponta mais de R$ 1 milhão em despesas atribuídas à decoração natalina de Caieiras",
+     "url": "https://www.jornalprimeiraimpressao.net/post/natal-milionário-levantamento-aponta-mais-de-r-1-milhão-em-despesas-atribuídas-à-decoração-natalin"
+    },
+    {
+     "titulo": "Marcos Milanez é homenageado por sua trajetória e contribuição à história de Caieiras",
+     "url": "https://www.jornalprimeiraimpressao.net/post/marcos-milanez-é-homenageado-por-sua-trajetória-e-contribuição-à-história-de-caieiras"
+    },
+    {
+     "titulo": "68 anos de Caieiras: o que temos para comemorar?",
+     "url": "https://www.jornalprimeiraimpressao.net/post/68-anos-de-caieiras-o-que-temos-para-comemorar"
+    },
+    {
+     "titulo": "EXCLUSIVO | Caieiras prepara festa de aniversário com João Bosco & Vinícius e Kamisa 10",
+     "url": "https://www.jornalprimeiraimpressao.net/post/exclusivo-caieiras-prepara-festa-de-aniversário-com-joão-bosco-vinícius-e-kamisa-10"
+    },
+    {
+     "titulo": "Novo aeroporto: enquanto São Paulo discute o futuro da aviação, Caieiras precisa desengavetar o antigo projeto",
+     "url": "https://www.jornalprimeiraimpressao.net/post/novo-aeroporto-enquanto-são-paulo-discute-o-futuro-da-aviação-caieiras-precisa-desengavetar-o-anti"
+    },
+    {
+     "titulo": "Mulher é morta a facadas pelo marido em Franco da Rocha; homem é preso após acidente e confronto com policiais",
+     "url": "https://www.jornalprimeiraimpressao.net/post/mulher-é-morta-a-facadas-pelo-marido-em-franco-da-rocha-homem-é-preso-após-acidente-e-confronto-com"
+    },
+    {
+     "titulo": "Caieiras: bebidas alcoólicas e drogas são encontradas em carro envolvido na morte de Murilo",
+     "url": "https://www.jornalprimeiraimpressao.net/post/caieiras-bebidas-alcoólicas-e-drogas-são-encontradas-em-carro-envolvido-na-morte-de-murilo"
+    },
+    {
+     "titulo": "Corpo em decomposição é encontrado dentro de piscinão em Francisco Morato",
+     "url": "https://www.jornalprimeiraimpressao.net/post/corpo-em-decomposição-é-encontrado-dentro-de-piscinão-em-francisco-morato"
+    },
+    {
+     "titulo": "Recuperação de créditos pode ajudar empresas a aliviar os custos do 13º salário ainda em 2026",
+     "url": "https://www.jornalprimeiraimpressao.net/post/recuperação-de-créditos-pode-ajudar-empresas-a-aliviar-os-custos-do-13º-salário-ainda-em-2026"
+    },
+    {
+     "titulo": "Five Travel realiza mais uma Experiência, dessa vez o destino foi a cidade de Cunha",
+     "url": "https://www.jornalprimeiraimpressao.net/post/five-travel-realiza-mais-uma-experiência-dessa-vez-o-destino-foi-a-cidade-de-cunha"
+    },
+    {
+     "titulo": "MP cobra adequação de cargos comissionados em Caieiras e alerta para eventual crime de responsabilidade do prefeito",
+     "url": "https://www.jornalprimeiraimpressao.net/post/mp-cobra-adequação-de-cargos-comissionados-em-caieiras-e-alerta-para-eventual-crime-de-responsabilid"
+    },
+    {
+     "titulo": "Jornal Primeira Impressão edição 467 - Março de 2025",
+     "url": "https://www.jornalprimeiraimpressao.net/post/jornal-primeira-impressão-edição-467-março-de-2025"
+    },
+    {
+     "titulo": "Edição de Aniversário 19 anos de JPI - Maio de 2024",
+     "url": "https://www.jornalprimeiraimpressao.net/post/cópia-de-edição-de-aniversário-19-anos-de-jpi-maio-de-2024"
+    },
+    {
+     "titulo": "Edição 461 de Novembro de 2023",
+     "url": "https://www.jornalprimeiraimpressao.net/post/edição-461-de-novembro-de-2023"
+    },
+    {
+     "titulo": "Edição 460 de 10 de Outubro de 2023",
+     "url": "https://www.jornalprimeiraimpressao.net/post/cópia-de-edição-460-de-10-de-outubro-de-2023"
+    },
+    {
+     "titulo": "Edição 459 de 18 de agosto de 2023",
+     "url": "https://www.jornalprimeiraimpressao.net/post/edição-459-de-18-de-agosto-de-2023"
+    },
+    {
+     "titulo": "Edição 458 - de 24 de julho de 2023",
+     "url": "https://www.jornalprimeiraimpressao.net/post/edição-458-de-24-de-julho-de-2023"
+    }
+   ]
+  }
+ }
+}
