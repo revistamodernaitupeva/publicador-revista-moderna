@@ -10,7 +10,14 @@
   "horario": "2026-12-22T21:00:00-03:00",
   "origem": "2026-12-22-2000-kaka-princesa-festa-do-peao-campo-limpo-paulista.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T20:01:03.194358-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17903770686396077",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4058102008736858599"
+    }
+  },
+  "movido_em": "2026-12-22T23:51:30.898522+00:00"
 }
