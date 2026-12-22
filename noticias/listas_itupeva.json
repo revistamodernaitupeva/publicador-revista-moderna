@@ -1,10 +1,25 @@
 {
- "gerado_em": "2026-12-22T17:43:31.368005+00:00",
+ "gerado_em": "2026-12-22T19:42:44.396859+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-22T16:25:00",
+     "titulo": "Natal e Ano Novo: confira o que abre e fecha nos serviços públicos de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/natal-e-ano-novo-confira-o-que-abre-e-fecha-nos-servicos-publicos-de-jundiai/"
+    },
+    {
+     "data": "2026-12-22T16:21:54",
+     "titulo": "Jundiaí passa a ter DDM 24 horas e amplia proteção às mulheres",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/jundiai-passa-a-ter-ddm-24-horas-e-amplia-protecao-as-mulheres/"
+    },
+    {
+     "data": "2026-12-22T15:23:00",
+     "titulo": "Fundo Social de Jundiaí reforça estrutura de acolhimento às famílias em situações de emergência com doação de colchões da Esplanada Móveis",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/fundo-social-de-jundiai-reforca-estrutura-de-acolhimento-as-familias-em-situacoes-de-emergencia-com-doacao-de-colchoes-da-esplanada-moveis/"
+    },
     {
      "data": "2026-12-22T13:58:00",
      "titulo": "Ceia de Natal: preços variam até 192% em supermercados de Jundiaí, aponta Procon",
@@ -189,21 +204,6 @@
      "data": "2026-12-16T14:41:59",
      "titulo": "Com previsão de chuvas intensas até domingo (20), Defesa Civil de Jundiaí reforça orientações de segurança",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/com-previsao-de-chuvas-intensas-ate-domingo-20-defesa-civil-de-jundiai-reforca-orientacoes-de-seguranca/"
-    },
-    {
-     "data": "2026-12-16T13:18:03",
-     "titulo": "Com reforço de equipes e novos veículos, Jundiaí amplia estrutura do SAMU para reduzir tempo de resposta à população",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/com-reforco-de-equipes-e-novos-veiculos-jundiai-amplia-estrutura-do-samu-para-reduzir-tempo-de-resposta-a-populacao/"
-    },
-    {
-     "data": "2026-12-16T12:18:00",
-     "titulo": "CECE Benedito de Lima, no Retiro, terá estrutura para competições estaduais de futebol de base com investimento de cerca de R$ 1 milhão via parceria público-privada",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/cece-benedito-de-lima-no-retiro-sera-preparado-para-receber-competicoes-estaduais-de-futebol-de-base-com-investimento-de-quase-r-1-milhao-por-meio-de-parceria-publico-privada/"
-    },
-    {
-     "data": "2026-12-16T11:37:32",
-     "titulo": "UBS Vila Rio Branco completa um ano em novo espaço com cerca de 10 mil atendimentos mensais e estrutura ampliada",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/ubs-vila-rio-branco-completa-um-ano-em-novo-espaco-com-cerca-de-10-mil-atendimentos-mensais-e-estrutura-ampliada/"
     }
    ]
   },
@@ -629,8 +629,16 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
-     "titulo": "BALANÇO 2026 Fundo Social arrecada 90 toneladas de alimentos em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027001/jundiai/2026/12/fundo-social-arrecada-90-toneladas-de-alimentos-em-jundiai"
+     "titulo": "24 HORAS Jundiaí passa a ter DDM 24 horas e amplia proteção às mulheres",
+     "url": "https://sampi.net.br/jundiai/noticias/3027051/jundiai/2026/12/jundiai-passa-a-ter-ddm-24-horas-e-amplia-protecao-as-mulheres"
+    },
+    {
+     "titulo": "ESQUARTEJADA Mulher trans morta em Jundiaí é sepultada no interior de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3027046/policia/2026/12/mulher-trans-morta-em-jundiai-e-sepultada-no-interior-de-sp"
+    },
+    {
+     "titulo": "PEGO DE SURPRESA Flávio Bolsonaro critica operação de busca autorizada por Moraes",
+     "url": "https://sampi.net.br/jundiai/noticias/3027043/brasil-e-mundo/2026/12/flavio-bolsonaro-critica-operacao-de-busca-autorizada-por-moraes"
     },
     {
      "titulo": "NATAL E ANO-NOVO CPFL alerta para horário de atendimento nas festas de fim de ano",
@@ -639,14 +647,6 @@
     {
      "titulo": "JUNDIAÍ-SP Deslizamento de talude no Botujuru afeta circulação de trens",
      "url": "https://sampi.net.br/jundiai/noticias/3026994/regiao/2026/12/deslizamento-de-talude-no-botujuru-afeta-circulacao-de-trens"
-    },
-    {
-     "titulo": "NA 9 DE JULHO Mulher é presa com carro furtado e clone de um veículo de MG",
-     "url": "https://sampi.net.br/jundiai/noticias/3026992/policia/2026/12/mulher-e-presa-com-carro-furtado-e-clone-de-um-veiculo-de-mg"
-    },
-    {
-     "titulo": "COMÉRCIO Gasto previsto com presentes de Natal cai na Capital paulista",
-     "url": "https://sampi.net.br/jundiai/noticias/3026982/jundiai/2026/12/gasto-previsto-com-presentes-de-natal-cai-na-capital-paulista"
     },
     {
      "titulo": "TRÁFEGO INTENSO Fim de ano levará milhões de veículos às rodovias da região",
@@ -659,10 +659,6 @@
     {
      "titulo": "Mulher morre após o amigo capotar o carro; ele estava bêbado",
      "url": "https://sampi.net.br/jundiai/noticias/3026951/geral/2026/12/mulher-morre-apos-o-amigo-capotar-o-carro-ele-estava-bebado"
-    },
-    {
-     "titulo": "PERÍODO DE FESTAS Veja o funcionamento dos parques de Jundiaí neste fim de ano",
-     "url": "https://sampi.net.br/jundiai/noticias/3026948/jundiai/2026/12/veja-o-funcionamento-dos-parques-de-jundiai-neste-fim-de-ano"
     },
     {
      "titulo": "EXTREMOS CLIMÁTICOS Casa da Família completa um ano de acolhimento a desabrigados",
@@ -681,12 +677,24 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026934/jundiai/2026/12/hospital-sao-vicente-celebra-124-anos-de-caridade-e-cuidado"
     },
     {
+     "titulo": "CASO MASTER Mendonça atende a pedido da PF e autoriza inquérito contra Motta",
+     "url": "https://sampi.net.br/jundiai/noticias/3026922/brasil-e-mundo/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta"
+    },
+    {
      "titulo": "PREJUÍZO Adiamento da reforma tributária pode custar R$ 16,9 bi ao Brasil",
      "url": "https://sampi.net.br/jundiai/noticias/3026890/brasil-e-mundo/2026/12/adiamento-da-reforma-tributaria-pode-custar-r-169-bi-ao-brasil"
     },
     {
+     "titulo": "JUSTIÇA PMs da operação Contenção viram réus por suspeita de tortura",
+     "url": "https://sampi.net.br/jundiai/noticias/3026888/brasil-e-mundo/2026/12/pms-da-operacao-contencao-viram-reus-por-suspeita-de-tortura"
+    },
+    {
      "titulo": "FUTEBOL Neymar renova com o Santos até o fim de 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3026885/esporte/2026/12/neymar-renova-com-o-santos-ate-o-fim-de-2027"
+    },
+    {
+     "titulo": "ILEGAL Justiça dá 15 dias para empresário remover muro de praia",
+     "url": "https://sampi.net.br/jundiai/noticias/3026883/brasil-e-mundo/2026/12/justica-da-15-dias-para-empresario-remover-muro-de-praia"
     },
     {
      "titulo": "JOGAVA BOLA Adolescente morre depois de ser atingido por raio",
@@ -713,16 +721,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026848/jundiai/2026/12/trabalhador-morre-ao-sofrer-queda-enquanto-pintava-predio"
     },
     {
-     "titulo": "INVESTIGADO PM do Bope é preso por bater na esposa e filhas bebês",
-     "url": "https://sampi.net.br/jundiai/noticias/3026845/brasil-e-mundo/2026/12/pm-do-bope-e-preso-por-bater-na-esposa-e-filhas-bebes"
-    },
-    {
-     "titulo": "A PARTIR DE 2027 Latam terá voos diretos de 3 capitais para a Argentina; confira",
-     "url": "https://sampi.net.br/jundiai/noticias/3026842/brasil-e-mundo/2026/12/latam-tera-voos-diretos-de-3-capitais-para-a-argentina-confira"
-    },
-    {
-     "titulo": "ENCHENTES Tarcísio anuncia obra para bombear água do Tietê para o Pinheiros",
-     "url": "https://sampi.net.br/jundiai/noticias/3026841/brasil-e-mundo/2026/12/tarcisio-anuncia-obra-para-bombear-agua-do-tiete-para-o-pinheiros"
+     "titulo": "VIROU POLÊMICA Lula diz que mpox é doença de 'público específico'",
+     "url": "https://sampi.net.br/jundiai/noticias/3026840/brasil-e-mundo/2026/12/lula-diz-que-mpox-e-doenca-de-publico-especifico"
     },
     {
      "titulo": "UNIDADES FIXAS Bom Prato de Jundiaí oferece almoço especial de Natal por R$ 1",
@@ -733,7 +733,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026752/geral/2026/12/acidente-com-motorista-embriagado-deixa-crianca-em-coma"
     },
     {
-     "titulo": "2 EM JUNDIAÍ Homem tem mal-estar após beber com o irmão, sofre queda e morre",
+     "titulo": "1 EM JUNDIAÍ Homem tem mal-estar após beber com o irmão, sofre queda e morre",
      "url": "https://sampi.net.br/jundiai/noticias/3026710/geral/2026/12/homem-tem-malestar-apos-beber-com-o-irmao-sofre-queda-e-morre"
     },
     {
@@ -753,7 +753,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026631/esporte/2026/12/corinthians-faz-acordo-e-tem-ate-dia-4-para-vender-yuri-alberto"
     },
     {
-     "titulo": "1 DOM GABRIEL Delegada decreta prisão de motorista após capotamento",
+     "titulo": "2 DOM GABRIEL Delegada decreta prisão de motorista após capotamento",
      "url": "https://sampi.net.br/jundiai/noticias/3026627/geral/2026/12/delegada-decreta-prisao-de-motorista-apos-capotamento"
     },
     {
@@ -1273,8 +1273,12 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Brasil registra 3.379 casos em 2026 e reforça vacinação Segundo o Ministério da Saúde, 94,3% das pessoas que adoeceram são do sexo masculino e 44,8% têm entre 30 e 39 anos. Brasil já distribuiu mais de 107 mil doses da vacina, das quais mais de 72 mil foram aplicadas.",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-registra-3379-casos-em-2026-e-reforca-vacinacao"
+     "titulo": "Morte de Maradona: tribunal argentino condena 6 réus de equipe médica Entre os seis membros condenados, está o neurocirurgião Leopoldo Luque, punido com a prisão mais longa: 10 anos. Também foram sentenciados psiquiatra (nove anos), coordenadora de cuidados domiciliares (oito), psicólogo (quatro) e dois enfermeiros (cada um com três anos).",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/morte%20de%20maradona-tribunal-argentino-condena-6-reus-de-equipe-medica"
+    },
+    {
+     "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao"
     },
     {
      "titulo": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
@@ -1289,12 +1293,12 @@
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso"
     },
     {
-     "titulo": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo"
-    },
-    {
      "titulo": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste"
+    },
+    {
+     "titulo": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo"
     },
     {
      "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
@@ -1323,10 +1327,6 @@
     {
      "titulo": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz"
-    },
-    {
-     "titulo": "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-22T19:27:36",
+     "titulo": "Mulher finge pedir delivery para denunciar agressões do namorado e suspeito é preso em Votorantim",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/22/mulher-finge-pedir-delivery-para-denunciar-agressoes-do-namorado-e-suspeito-e-preso-em-votorantim.ghtml"
+    },
+    {
+     "data": "2026-12-22T17:40:20",
+     "titulo": "Aluno-soldado que passou mal durante treinamento da PM e foi parar na UTI apresenta melhora: 'Quase tiraram a vida dele', diz irmão",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/22/aluno-soldado-que-passou-mal-durante-treinamento-da-pm-e-foi-parar-na-uti-apresenta-melhora-quase-tiraram-a-vida-dele-diz-irmao.ghtml"
+    },
+    {
      "data": "2026-12-22T17:22:47",
      "titulo": "Várzea Paulista avança em saúde e mobilidade com novos serviços e obras",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/especial-publicitario/prefeitura-de-varzea-paulista/noticia/2026/12/22/varzea-paulista-avanca-em-saude-e-mobilidade-com-novos-servicos-e-obras.ghtml"
@@ -2442,22 +2452,27 @@
      "data": "2026-12-21T16:16:55",
      "titulo": "Motorista que capotou carro e matou adolescente na SP-300 em Jundiaí é preso",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/motorista-que-capotou-carro-e-matou-adolescente-na-sp-300-em-jundiai-e-preso.ghtml"
-    },
-    {
-     "data": "2026-12-21T14:26:28",
-     "titulo": "Pilotos da Mila Moto encerram 2026 com títulos e pódios no Brasil e exterior",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/especial-publicitario/mila-moto/noticia/2026/12/21/pilotos-da-mila-moto-encerram-2026-com-titulos-e-podios-no-brasil-e-exterior.ghtml"
-    },
-    {
-     "data": "2026-12-21T13:33:33",
-     "titulo": "Concurso em Sorocaba abre 37 vagas de níveis médio e superior; salários chegam a R$ 9,8 mil",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/21/concurso-em-sorocaba-abre-37-vagas-de-niveis-medio-e-superior-salarios-chegam-a-r-98-mil.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-22T16:04:29",
+     "titulo": "Centro Paula Souza divulga lista de aprovados para o Intercâmbio Cultural 2027",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/centro-paula-souza-divulga-lista-de-aprovados-para-o-intercambio-cultural-2027/"
+    },
+    {
+     "data": "2026-12-22T15:35:42",
+     "titulo": "Rodovias estaduais de SP devem receber mais de 105 milhões de veículos durante as festas de Natal e Ano Novo",
+     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/rodovias-estaduais-de-sp-devem-receber-mais-de-105-milhoes-de-veiculos-durante-as-festas-de-natal-e-ano-novo/"
+    },
+    {
+     "data": "2026-12-22T14:52:50",
+     "titulo": "De bombas para reduzir enchentes a pacote de R$ 230 milhões: veja as ações do Governo de SP para apoiar municípios e famílias afetados por fortes chuvas",
+     "url": "https://www.agenciasp.sp.gov.br/social/de-bombas-para-reduzir-enchentes-a-pacote-de-r-230-milhoes-veja-as-acoes-do-governo-de-sp-para-apoiar-municipios-e-familias-afetados-por-fortes-chuvas/"
+    },
     {
      "data": "2026-12-22T13:20:43",
      "titulo": "Casa Paulista entrega mais de 150 casas na região de Araçatuba",
@@ -2642,21 +2657,6 @@
      "data": "2026-12-20T10:36:37",
      "titulo": "Idosos representam 40% dos atendimentos por dengue no Hospital do Servidor Público Estadual",
      "url": "https://www.agenciasp.sp.gov.br/saude/idosos-representam-40-dos-atendimentos-por-dengue-no-hospital-do-servidor-publico-estadual/"
-    },
-    {
-     "data": "2026-12-20T08:59:00",
-     "titulo": "Procon-SP dá dicas de planejamento de gastos durante as férias",
-     "url": "https://www.agenciasp.sp.gov.br/turismo/procon-sp-da-dicas-de-planejamento-de-gastos-durante-as-ferias/"
-    },
-    {
-     "data": "2026-12-20T07:43:00",
-     "titulo": "Ipem/SP orienta sobre a compra de produtos típicos do fim do ano",
-     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/ipem-sp-orienta-sobre-a-compra-de-produtos-tipicos-do-fim-do-ano/"
-    },
-    {
-     "data": "2026-12-19T19:03:45",
-     "titulo": "PM de SP emprega drones e motocicletas para reforçar segurança na Baixada Santista durante Operação Verão Integrada",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-emprega-drones-para-reforcar-seguranca-na-baixada-santista-neste-fim-de-semana/"
     }
    ]
   },
@@ -2672,20 +2672,24 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "MEIO AMBIENTE O que acontece com o entulho depois que a caçamba sai da sua rua?",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-que-acontece-com-o-entulho-depois-que-a-cacamba-sai-da-sua-rua-2636"
+     "titulo": "ESPORTE Guardas da ROMU de Cabreúva sobem ao pódio no powerlifting e no fisiculturismo",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/guardas-da-romu-de-cabreuva-sobem-ao-podio-no-powerlifting-e-no-fisiculturismo-4907"
     },
     {
-     "titulo": "POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva Homem de 48 anos foi preso em flagrante após adolescente de 17 anos denunciar importunação sexu...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
+     "titulo": "MEIO AMBIENTE O que acontece com o entulho depois que a caçamba sai da sua rua? Na FW Ambiental, a triagem começa no pedido da caçamba. Cada carga é analisada e parte dos resí...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-que-acontece-com-o-entulho-depois-que-a-cacamba-sai-da-sua-rua-2636"
     },
     {
      "titulo": "Autoestima Cabelo afinando e entradas aumentando? Hudson apresenta novidade em Cabreúva Com mais de dez anos de experiência, barbeiro investe em tecnologia e terapia capilar para aten...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabelo-afinando-e-entradas-aumentando-hudson-apresenta-novidade-em-cabreuva-5317"
     },
     {
-     "titulo": "5 DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
+     "titulo": "4 DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
+    },
+    {
+     "titulo": "POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
     },
     {
      "titulo": "3 LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
@@ -2708,7 +2712,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/tonico-voltou-a-andar-os-primeiros-passos-com-as-proteses-que-cabreuva-ajudou-a-comprar-1614"
     },
     {
-     "titulo": "Atenção Rio Tietê atinge nível de emergência e chuva deve continuar em Cabreúva",
+     "titulo": "6 Atenção Rio Tietê atinge nível de emergência e chuva deve continuar em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/rio-tiete-atinge-nivel-de-emergencia-e-chuva-deve-continuar-em-cabreuva-3030"
     },
     {
@@ -2724,18 +2728,19 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/esportes/casal-don-e-natassia-domina-categorias-e-coroa-team-don-como-top-coach-de-2026-3445"
     },
     {
-     "titulo": "6 RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês",
+     "titulo": "5 RECURSOS HÍDRICOS Após anunciar água só para escritórios, data centers do Pinhal projetam 4,2 milhões L/mês",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-anunciar-agua-so-para-escritorios-data-centers-do-pinhal-projetam-42-milhoes-lmes-1937"
-    },
-    {
-     "titulo": "4 Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/iml-revela-o-que-provocou-a-morte-de-motorista-de-caminhao-no-cecom-5330"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-22T15:46:52",
+     "titulo": "DDM de Jundiaí passará a funcionar 24 horas a partir desta quarta-feira (23)",
+     "url": "https://poptvweb.com.br/ddm-de-jundiai-passara-a-funcionar-24-horas-a-partir-desta-quarta-feira-23/"
+    },
     {
      "data": "2026-12-22T07:30:34",
      "titulo": "Mulher morre após Jeep capotar durante a madrugada na Vila Nambi, em Jundiaí",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-14T11:02:54",
      "titulo": "Tenente-coronel Marcelo Estevão de Oliveira deixa o comando do 4º BPRv após mais de 30 anos na Polícia Militar",
      "url": "https://poptvweb.com.br/tenente-coronel-marcelo-estevao-de-oliveira-deixa-o-comando-do-4o-bprv-apos-mais-de-30-anos-na-policia-militar/"
-    },
-    {
-     "data": "2026-12-14T10:50:24",
-     "titulo": "Coronel PM Turolla assume o comando do CPI-2 e Coronel Takahashi segue para nova missão na Polícia Militar",
-     "url": "https://poptvweb.com.br/coronel-pm-turolla-assume-o-comando-do-cpi-2-e-coronel-takahashi-segue-para-nova-missao-na-policia-militar/"
     }
    ]
   }
