@@ -384,22 +384,10 @@ def main():
     os.makedirs("noticias", exist_ok=True)
     agora = datetime.now(timezone.utc).isoformat()
     if modo == "listas" and grupo == "cajamar":
-        import subprocess
-        ls = {}
-        for u in ["https://www.metropoleregional.com.br/noticias/noticias/cajamar","https://www.camaracajamar.sp.gov.br/central-de-noticias","https://www.camaracajamar.sp.gov.br/noticias/","https://portalnoticia360.com.br/sitemap.xml","https://www.caieiras.sp.gov.br/?id=central-noticia"]:
-            try:
-                h = baixar(u)
-                pg = Pagina(); pg.feed(h)
-                t = re.search(r"<title[^>]*>(.*?)</title>", h, re.S | re.I)
-                ls[u] = {"titulo": limpa(t.group(1)) if t else None, "tam": len(h), "links": pg.links, "ini": h[:6000]}
-                hs = [urllib.parse.urljoin(u, x) for x, _ in pg.links]
-                cand = [x for x in dict.fromkeys(hs) if re.search(r"/noticias?/.*-.*-.*-|/central-de-noticias/.+|/noticia/|id=(?:noticia|central-noticia)&|[?&]noticia=", x)][:3]
-                ls[u]["amostra"] = materias(cand)
-            except Exception as e:
-                ls[u] = {"erro": str(e)}
-        p = json.loads(baixar("https://cajamar.sp.gov.br/noticias/wp-json/wp/v2/posts?per_page=4"))
-        ls["PCJ"] = [{"link": x["link"], "fm": x.get("featured_media"), "imgs": re.findall(r'<(?:img|a)[^>]+(?:src|href)="([^"]+[.](?:jpe?g|png|webp))"', x["content"]["rendered"])[:5]} for x in p]
-        json.dump(ls, open("noticias/teste3_cajamar.json", "w"), ensure_ascii=False, indent=1)
+        hoje = {}
+        for u in ["https://www.metropoleregional.com.br/noticia/1135/cajamar/noticias/saulo-coroa-2026-com-vitoria-historica-e-volta-a-presidencia-da-camara-de-cajamar.html", "https://www.metropoleregional.com.br/noticia/1133/cajamar/policia/mulher-admite-ter-atingido-companheiro-com-faca-durante-ocorrencia-de-violencia-domestica-em-santana-de-parnaiba.html"]:
+            hoje[u] = baixar(u)
+        json.dump(hoje, open("noticias/teste4_cajamar.json", "w"), ensure_ascii=False, indent=1)
         return
     if modo == "listas":
         res = {"gerado_em": agora, "grupo": grupo, "fontes": listas(grupo)}
