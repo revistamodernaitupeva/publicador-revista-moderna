@@ -116,6 +116,9 @@ FONTES = {
 }
 
 
+FONTES.update({'PCJ': {'grupo': 'cajamar', 'nome': 'Prefeitura de Cajamar', 'tipo': 'wp', 'base': 'https://cajamar.sp.gov.br/noticias', 'home': 'https://cajamar.sp.gov.br/noticias/', 'padrao': 'generico'}, 'CMC1': {'grupo': 'cajamar', 'nome': 'Camara cajamar.sp.leg.br', 'tipo': 'wp', 'base': 'https://www.cajamar.sp.leg.br', 'home': 'https://www.cajamar.sp.leg.br/', 'padrao': 'generico'}, 'CMC2': {'grupo': 'cajamar', 'nome': 'Camara camaracajamar.sp.gov.br', 'tipo': 'wp', 'base': 'https://www.camaracajamar.sp.gov.br', 'home': 'https://www.camaracajamar.sp.gov.br/', 'padrao': 'generico'}, 'CMC3': {'grupo': 'cajamar', 'nome': 'Camara cmdc', 'tipo': 'wp', 'base': 'https://www.cmdc.sp.gov.br', 'home': 'https://www.cmdc.sp.gov.br/', 'padrao': 'generico'}, 'DR': {'grupo': 'cajamar', 'nome': 'Destaque Regional', 'tipo': 'wp', 'base': 'https://destaqueregional.com.br', 'home': 'https://destaqueregional.com.br/', 'padrao': 'generico'}, 'CG': {'grupo': 'cajamar', 'nome': 'Cajamar Gerais', 'tipo': 'wp', 'base': 'https://www.cajamargerais.com.br', 'home': 'https://www.cajamargerais.com.br/', 'padrao': '/news/[a-z0-9-]+'}, 'DO': {'grupo': 'cajamar', 'nome': 'Jornal Digital da Regiao Oeste', 'tipo': 'wp', 'base': 'https://jornaldigitaldaregiaooeste.com.br', 'home': 'https://jornaldigitaldaregiaooeste.com.br/cajamar/', 'padrao': 'generico', 'categoria': 'cajamar'}, 'RN': {'grupo': 'cajamar', 'nome': 'RNews', 'tipo': 'wp', 'base': 'https://rnews.com.br', 'home': 'https://rnews.com.br/rnews-cidades/cajamar/', 'padrao': 'generico', 'consulta': '&search=Cajamar&orderby=date&order=desc'}, 'FR': {'grupo': 'cajamar', 'nome': 'Fala Regional', 'tipo': 'wp', 'base': 'https://falaregional.com.br', 'home': 'https://falaregional.com.br/', 'padrao': 'generico', 'consulta': '&search=Cajamar&orderby=date&order=desc'}, 'PI': {'grupo': 'cajamar', 'nome': 'Jornal Primeira Impressao', 'tipo': 'wp', 'base': 'https://www.jornalprimeiraimpressao.net', 'home': 'https://www.jornalprimeiraimpressao.net/', 'padrao': '/post/'}, 'JRG': {'grupo': 'cajamar', 'nome': 'Jornal da Regiao', 'tipo': 'wp', 'base': 'https://jr.jor.br', 'home': 'https://jr.jor.br/category/cidades/cajamar/', 'padrao': 'generico', 'categoria': 'cajamar'}, 'TCJ': {'grupo': 'cajamar', 'nome': 'Tribuna de Jundiai - Cajamar', 'tipo': 'wp', 'base': 'https://tribunadejundiai.com.br', 'home': 'https://tribunadejundiai.com.br/cidades/cajamar/', 'padrao': 'generico', 'categoria': 'cajamar'}, 'N3': {'grupo': 'cajamar', 'nome': 'Portal Noticia 360', 'tipo': 'wp', 'base': 'https://portalnoticia360.com.br', 'home': 'https://portalnoticia360.com.br/', 'padrao': 'generico'}, 'MR': {'grupo': 'cajamar', 'nome': 'Metropole Regional', 'tipo': 'wp', 'base': 'https://metropoleregional.com.br', 'home': 'https://metropoleregional.com.br/', 'padrao': 'generico'}, 'CB2': {'grupo': 'cajamar', 'nome': 'Cimbaju', 'tipo': 'wp', 'base': 'https://cimbaju.com.br', 'home': 'https://cimbaju.com.br/', 'padrao': 'generico'}, 'SPC': {'grupo': 'cajamar', 'nome': 'Agencia SP - Cajamar', 'tipo': 'wp', 'base': 'https://www.agenciasp.sp.gov.br', 'home': 'https://www.agenciasp.sp.gov.br/', 'padrao': 'generico', 'consulta': '&search=Cajamar&orderby=date&order=desc'}, 'PCA': {'grupo': 'cajamar', 'nome': 'Prefeitura de Caieiras', 'tipo': 'wp', 'base': 'https://www.caieiras.sp.gov.br', 'home': 'https://www.caieiras.sp.gov.br/', 'padrao': 'generico'}, 'PFR': {'grupo': 'cajamar', 'nome': 'Prefeitura de Franco da Rocha', 'tipo': 'wp', 'base': 'https://www.francodarocha.sp.gov.br', 'home': 'https://www.francodarocha.sp.gov.br/', 'padrao': 'generico'}, 'PSP': {'grupo': 'cajamar', 'nome': 'Prefeitura de Santana de Parnaiba', 'tipo': 'wp', 'base': 'https://www.santanadeparnaiba.sp.gov.br', 'home': 'https://www.santanadeparnaiba.sp.gov.br/', 'padrao': 'generico'}})
+
+
 def autorizado(url):
     p = urllib.parse.urlsplit(url)
     host = (p.hostname or "").lower()
@@ -380,6 +383,20 @@ def main():
     sufixo = "" if grupo == "altouruguai" else "_" + grupo
     os.makedirs("noticias", exist_ok=True)
     agora = datetime.now(timezone.utc).isoformat()
+    if modo == "listas" and grupo == "cajamar":
+        ls = listas(grupo)
+        for k, v in ls.items():
+            us = [i["url"] for i in v["itens"] if i.get("url")][:2]
+            v["amostra"] = materias(us)
+            for m in v["amostra"]:
+                try:
+                    u = urllib.parse.quote(urllib.parse.urljoin(m["url"], m["foto"]), safe="/:%?=&,@+")
+                    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r:
+                        m["foto_teste"] = [r.status, r.headers.get("Content-Type"), len(r.read(LIMITE))]
+                except Exception as e:
+                    m["foto_teste"] = str(e)
+        json.dump(ls, open("noticias/teste_cajamar.json", "w"), ensure_ascii=False, indent=1)
+        return
     if modo == "listas":
         res = {"gerado_em": agora, "grupo": grupo, "fontes": listas(grupo)}
         destino = f"noticias/listas{sufixo}.json"
