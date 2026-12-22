@@ -14,7 +14,14 @@
   "foto_credito": "Arquivo/Prefeitura de Cajamar",
   "licenca_verificada": false,
   "criado_em": "2026-12-22T15:50:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-22T18:30:00-03:00",
-  "aprovado_em": "2026-12-22T15:48:44-03:00"
+  "aprovado_em": "2026-12-22T15:48:44-03:00",
+  "resultado": {
+    "instagram": {
+      "id": "18139129861735063",
+      "link": "https://www.instagram.com/p/DhRAW1tjcx1/"
+    }
+  },
+  "movido_em": "2026-12-22T21:21:07.566628+00:00"
 }
