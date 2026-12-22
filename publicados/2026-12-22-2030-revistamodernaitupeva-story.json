@@ -10,8 +10,15 @@
   "horario": "2026-12-22T20:30:00-03:00",
   "origem": "2026-12-22-1930-itupeva2-instituto-luiz-braille-85-anos.json",
   "titulo": "Instituto Luiz Braille completa 85 anos em Jundiaí",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T19:30:57.460709-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "17965191450271202",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4058087071453013772"
+    }
+  },
+  "movido_em": "2026-12-22T23:21:49.588450+00:00"
 }
