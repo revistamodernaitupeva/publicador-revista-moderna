@@ -10,8 +10,15 @@
   "horario": "2026-12-22T09:00:00-03:00",
   "origem": "2026-12-22-0700-altouruguai-erechim-coleta-seletiva-sem-quartas-feiras.json",
   "titulo": "Coleta seletiva de Erechim deixa de passar às quartas-feiras e não terá recolhimento em 25 de dezembro e 1º de janeiro",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T08:01:04.466433-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18620597905067130",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4057739435106282157"
+    }
+  },
+  "movido_em": "2026-12-22T11:51:09.320231+00:00"
 }

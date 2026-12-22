@@ -10,8 +10,15 @@
   "horario": "2026-12-22T09:00:00-03:00",
   "origem": "2026-12-22-0730-itupeva2-jundiai-parcelamento-dividas-60-vezes.json",
   "titulo": "Câmara de Jundiaí vota hoje parcelamento de dívidas em até 60 vezes",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T08:01:04.466433-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18096690395219669",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4057739550994907116"
+    }
+  },
+  "movido_em": "2026-12-22T11:51:24.358694+00:00"
 }
