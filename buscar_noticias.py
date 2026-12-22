@@ -14,6 +14,8 @@ Grupos (variável BUSCA_GRUPO):
                           listas_itupeva.json e materias_itupeva.json
   valinhosvinhedo      -> fontes de Valinhos e Vinhedo; arquivos
                           listas_valinhosvinhedo.json e materias_valinhosvinhedo.json
+  cajamar              -> fontes de Cajamar e região; arquivos
+                          listas_cajamar.json e materias_cajamar.json
 
 Pedido por arquivo (alternativa ao disparo por API): se BUSCA_MODO vier vazio, lê
 pedidos/buscar.json -> {"modo": "listas|materias", "grupo": "itupeva", "urls": ["..."]}
@@ -113,6 +115,30 @@ FONTES = {
     "EX": {"grupo": "valinhosvinhedo", "nome": "Grupo Expresso News", "tipo": "html", "base": "https://grupoexpressonews.com.br",
            "home": "https://grupoexpressonews.com.br/", "padrao": r"Publicacao\.aspx\?id=\d+$",
            "ordem": r"id=(\d+)"},
+    # ---- Cajamar e região (testadas em 22/12/2026)
+    "PCJ": {"grupo": "cajamar", "nome": "Prefeitura de Cajamar", "tipo": "wp", "base": "https://cajamar.sp.gov.br/noticias"},
+    "DR": {"grupo": "cajamar", "nome": "Destaque Regional", "tipo": "wp", "base": "https://destaqueregional.com.br",
+           "home": "https://destaqueregional.com.br/", "padrao": "generico"},
+    "MR": {"grupo": "cajamar", "nome": "Metrópole Regional", "tipo": "html", "base": "https://www.metropoleregional.com.br",
+           "home": "https://www.metropoleregional.com.br/noticias/noticias/cajamar", "padrao": r"/noticia/\d+/[^\"'#?\s<>]+",
+           "ordem": r"/noticia/(\d+)/"},
+    "CG": {"grupo": "cajamar", "nome": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)", "tipo": "html",
+           "base": "https://www.cajamargerais.com.br", "home": "https://www.cajamargerais.com.br/", "padrao": r"/news/[a-z0-9-]+"},
+    "RN": {"grupo": "cajamar", "nome": "RNews", "tipo": "wp", "base": "https://rnews.com.br",
+           "consulta": "&search=Cajamar&orderby=date&order=desc",
+           "home": "https://rnews.com.br/rnews-cidades/cajamar/", "padrao": "generico"},
+    "JRG": {"grupo": "cajamar", "nome": "Jornal da Região – Cajamar", "tipo": "wp", "base": "https://jr.jor.br", "categoria": "cajamar",
+            "home": "https://jr.jor.br/category/cidades/cajamar/", "padrao": "generico"},
+    "TCJ": {"grupo": "cajamar", "nome": "Tribuna de Jundiaí – Cajamar", "tipo": "wp", "base": "https://tribunadejundiai.com.br",
+            "categoria": "cajamar", "home": "https://tribunadejundiai.com.br/cidades/cajamar/", "padrao": "generico"},
+    "PFR": {"grupo": "cajamar", "nome": "Prefeitura de Franco da Rocha", "tipo": "wp", "base": "https://www.francodarocha.sp.gov.br"},
+    # Cajamar: reserva (só quando as de cima tiverem pouco)
+    "DO": {"grupo": "cajamar", "nome": "Jornal Digital da Região Oeste (reserva; repete a Prefeitura)", "tipo": "wp",
+           "base": "https://jornaldigitaldaregiaooeste.com.br", "categoria": "cajamar"},
+    "SPC": {"grupo": "cajamar", "nome": "Agência SP – busca Cajamar (reserva)", "tipo": "wp", "base": "https://www.agenciasp.sp.gov.br",
+            "consulta": "&search=Cajamar&orderby=date&order=desc"},
+    "PI": {"grupo": "cajamar", "nome": "Jornal Primeira Impressão (reserva; foco em Caieiras)", "tipo": "html",
+           "base": "https://www.jornalprimeiraimpressao.net", "home": "https://www.jornalprimeiraimpressao.net/", "padrao": r"/post/"},
 }
 
 
@@ -312,6 +338,9 @@ def materia_wp(base, url):
         md = m[0].get("media_details") or {}
         if md.get("width"):
             tam = f"{md['width']}x{md.get('height')}"
+    if not foto:  # sem imagem destacada (ex.: Prefeitura de Cajamar): usa a primeira foto do texto
+        im = re.search(r'<img[^>]+src="(https://[^"]+?\.(?:jpe?g|png|webp))"', p["content"]["rendered"], re.I)
+        foto = html.unescape(im.group(1)) if im else None
     conteudo = re.sub(r"<style[\s\S]*?</style>", " ", p["content"]["rendered"])
     pars = [limpa(x) for x in re.split(r"</p>|<br\s*/?>", conteudo)]
     texto = "\n".join(x for x in pars if len(x) > 1)
@@ -335,6 +364,11 @@ def materia_html(url):
     pg = Pagina()
     bruto = baixar(url)
     pg.feed(bruto)
+    corpo = re.search(r'class="texto_noticia"[^>]*>([\s\S]*?)<div class="widget', bruto)
+    if corpo:  # Metrópole Regional: só o corpo da matéria, sem os avisos e formulários da página
+        so_corpo = Pagina()
+        so_corpo.feed(corpo.group(1))
+        pg.pars = so_corpo.pars or pg.pars
     if not pg.pars:
         pg.pars = [texto_blocos(bruto)] if texto_blocos(bruto) else []
     data = pg.meta.get("article:published_time") or pg.meta.get("og:updated_time")

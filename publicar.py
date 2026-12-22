@@ -564,6 +564,11 @@ def main():
             print(f"[{jf.name}] ainda nao e hora ({post['horario']}).")
             continue
 
+        trava = RAIZ / f"PAUSA_{post['conta']}" if post.get("conta") else None
+        if trava and trava.exists():
+            print(f"[{jf.name}] conta pausada ({trava.name}): nao publica.")
+            continue
+
         if agora > horario + ATRASO_MAX:
             print(f"[{jf.name}] atrasado demais: indo para atrasados/.")
             if not SIMULACAO:
@@ -598,7 +603,7 @@ def main():
                 print(f"[{jf.name}] sem plataforma depois de tirar o Facebook da conta padrao; use \"conta\" para outra Pagina.")
                 continue
         resultado = post.setdefault("resultado", {})
-        falhou = False
+        falhou = spam = False
         for nome, funcao in (("instagram", publicar_instagram),
                              ("facebook", publicar_facebook),
                              ("site", publicar_site)):
@@ -614,6 +619,7 @@ def main():
             except Exception as e:
                 falhou = True
                 print(f"[{jf.name}] ERRO no {nome}: {e}")
+                spam = spam or (nome == "instagram" and "2207051" in str(e))
 
         # TikTok: opcional. Falha ou ausencia de segredos nao trava o resto.
         if ("tiktok" in post and "tiktok" not in resultado and not falhou
@@ -634,6 +640,15 @@ def main():
                     print(f"[{jf.name}] ERRO no tiktok (nao bloqueia): {e}")
 
         if SIMULACAO:
+            continue
+        if spam and conta_cfg.get("parar_em_spam"):
+            # Erro 2207051 (suspeita de spam): nao insiste e pausa so esta conta.
+            houve_erro = True
+            trava.write_text("Erro 2207051 (suspeita de spam) em " + jf.name
+                             + "\nConfira o perfil antes de apagar este arquivo.\n", encoding="utf-8")
+            mover(jf, post, "atrasados", "suspeita_spam",
+                  "erro 2207051 do Instagram: conferir no perfil se o post saiu")
+            print(f"[{jf.name}] conta {post['conta']} pausada por suspeita de spam.")
             continue
         if falhou:
             houve_erro = True

@@ -95,6 +95,20 @@ O workflow **Buscar noticias** lê as fontes do Alto Uruguai direto do GitHub, s
 - Grade: 12 posts/dia (07:00 a 23:30, a cada 90 min), alternando Valinhos e Vinhedo e sem repetir fonte em seguida. Os jornais repetem comunicados das prefeituras: cada assunto entra uma vez só.
 - Stories automáticos: para ligar, acrescente `"valinhosvinhedo": [...]` em `stories_auto` (o @ vem de `contas.valinhosvinhedo.perfil`).
 
+## Cajamar (@revistamoderna.cajamar) – criado em 22/12/2026
+- Conta `"conta": "cajamar"` em `config.json` → `contas` (só Instagram; nunca vai para o site nem para as outras contas). Usa a mesma chave do Alto Uruguai (`META_TOKEN_ALTOURUGUAI`, usuário do sistema "Publicador Alto Uruguai", portfólio "Look do dia"): o Instagram precisa ser compartilhado como parceiro com o Look do dia. **Enquanto `instagram_id` estiver vazio, o robô não publica nesta conta.**
+- Fluxo: rascunho → dono responde "postar"/"aprovado" → fila. A rotina diária (06:00, direto na fila) só vale depois que o dono aprovar; começa com 4 posts por dia (07:30, 12:30, 18:00 e 21:30). Subir para 6 e depois 8 só a pedido dele e com a conta estável.
+- Busca: workflow "Buscar noticias" com `-f "inputs[grupo]=cajamar"` → `noticias/listas_cajamar.json` e `noticias/materias_cajamar.json`.
+  Fontes: PCJ Prefeitura de Cajamar, DR Destaque Regional, MR Metrópole Regional, CG Cajamar Gerais (só o que for de Cajamar e região), RN RNews, JRG Jornal da Região, TCJ Tribuna de Jundiaí – Cajamar, PFR Prefeitura de Franco da Rocha. Reserva: DO Jornal Digital da Região Oeste, SPC Agência SP, PI Jornal Primeira Impressão.
+  Faltando assunto, o dono autorizou (22/12/2026) procurar em outros sites e perfis da região (WebSearch/WebFetch). Perfis do Instagram (@cajamardicas, @emcajamar, @clickportaloficial, @caieirasaquisefala) servem só como ideia de pauta: confirmar o fato em outra fonte.
+  Sem leitura pelo robô: Câmara de Cajamar (404), Portal Notícia 360 e Prefeitura de Caieiras.
+- O Metrópole Regional já publicou título com o texto de outra matéria: confira se título e texto combinam.
+- Arte: `python3 -I arte/montar_arte_cajamar.py FOTO SAIDA.jpg "Título longo" crop=x0,y0,x1,y1` (modelo `arte/template_cajamar.png`, por enquanto cópia de Valinhos e Vinhedo). Título de 80 a 110 caracteres, sem "|"; crop com proporção 1,25. Fotos: seguir "Direitos autorais" em "Regras da Meta".
+- Legenda: primeira linha `📲 Siga @revistamoderna.cajamar e fique por dentro das notícias de Cajamar.`; linha em branco; emoji e parágrafo com os fatos; segundo parágrafo com detalhes; `Fonte: ... Foto: ...`; linha em branco; exatamente 5 hashtags sem acento: `#RevistaModerna #Tema1 #Tema2 #GrandeSaoPaulo #Cidade` (a última é a cidade da matéria, ex.: `#Cajamar`, `#FrancoDaRocha`).
+- Conteúdo: pular política, partidos, editais e propaganda. Crime e acidente só sem imagem explícita, com "suspeito" e sem nome que a polícia não divulgou. Nunca identificar menores (em situação negativa) nem vítimas de crime sexual; nunca foto de pessoa pública. Não repetir assunto de `publicados/`, `fila/`, `atrasados/` ou `rascunhos/`, nem o mesmo release por duas fontes.
+- Nome dos arquivos: `AAAA-MM-DD-HHMM-cajamar-assunto`. Stories automáticos: desligados.
+- **Suspeita de spam (erro 2207051):** com `"parar_em_spam": true`, o robô não tenta de novo, manda o post para `atrasados/` (status `suspeita_spam`) e cria `PAUSA_cajamar` na raiz, que pausa só esta conta. Conferir no perfil se o post saiu, avisar o dono e só apagar o arquivo com o aval dele. (Um arquivo `PAUSA_<conta>` pausa qualquer conta extra.)
+
 ## Colunista (regra do dono, 09/12/2026)
 Quando o texto enviado pelo dono COMEÇAR com a palavra "Colunista" (ex.: "Colunista Aline Rizzo: ..."), a arte usa o layout de colunista, e não o layout comum:
 - Script: `cd arte; python3 -I montar_arte_colunista.py FOTO SAIDA.jpg "Nome do colunista" "Título da coluna" [rosto=0.30] [titulo_tamanho=56]` (template_colunista.png, 1068x1337 → saída 1068x1335).

@@ -47,6 +47,17 @@
       "colaboradores_padrao": [
         "arevistamoderna"
       ]
+    },
+    "cajamar": {
+      "nome": "Revista Moderna Cajamar (@revistamoderna.cajamar)",
+      "perfil": "@revistamoderna.cajamar",
+      "instagram_id": "",
+      "pagina_id": "",
+      "plataformas": [
+        "instagram"
+      ],
+      "token_env": "META_TOKEN_ALTOURUGUAI",
+      "parar_em_spam": true
     }
   },
   "dominios_foto": [
@@ -85,7 +96,16 @@
     "poptvweb.com.br",
     "jtv.com.br",
     "cbncampinas.com.br",
-    "media.cbncampinas.com.br"
+    "media.cbncampinas.com.br",
+    "cajamar.sp.gov.br",
+    "destaqueregional.com.br",
+    "metropoleregional.com.br",
+    "cajamargerais.com.br",
+    "rnews.com.br",
+    "jr.jor.br",
+    "francodarocha.sp.gov.br",
+    "jornaldigitaldaregiaooeste.com.br",
+    "jornalprimeiraimpressao.net"
   ],
   "stories_auto": {
     "altouruguai": [
@@ -137,7 +157,16 @@
     "agenciasp.sp.gov.br",
     "portaldacidade.com",
     "poptvweb.com.br",
-    "jtv.com.br"
+    "jtv.com.br",
+    "cajamar.sp.gov.br",
+    "destaqueregional.com.br",
+    "metropoleregional.com.br",
+    "cajamargerais.com.br",
+    "rnews.com.br",
+    "jr.jor.br",
+    "francodarocha.sp.gov.br",
+    "jornaldigitaldaregiaooeste.com.br",
+    "jornalprimeiraimpressao.net"
   ],
   "obs_padrao": "13/12/2026: @arevistamoderna (conta padrão) está ligado à Página Revista Moderninha (464166133630381, compartilhada como parceira com o portfólio Revista Moderna Itupeva e atribuída ao Publicador) e, por pedido do dono, publica nela também (Instagram + Facebook Revista Moderninha + site). A Página Revista Moderna - Itupeva e região (1048345461884189) é do @revistamodernaitupeva: para postar nela use \"conta\": \"revistamodernaitupeva\".",
   "facebook_padrao": true,

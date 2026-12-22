@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       grupo:
-        description: "altouruguai (padrão), itupeva (Itupeva, Jundiaí, região e Brasil) ou valinhosvinhedo"
+        description: "altouruguai (padrão), itupeva (Itupeva, Jundiaí, região e Brasil), valinhosvinhedo ou cajamar"
         required: false
         default: altouruguai
       modo:
