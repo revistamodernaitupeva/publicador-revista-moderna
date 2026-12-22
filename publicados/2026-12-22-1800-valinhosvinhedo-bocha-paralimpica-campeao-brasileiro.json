@@ -15,7 +15,15 @@
   "licenca_verificada": false,
   "criado_em": "2026-12-22T06:22:02-03:00",
   "horario": "2026-12-22T18:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T06:22:02-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "resultado": {
+    "instagram": {
+      "id": "17915405262670255",
+      "link": "https://www.instagram.com/p/DhQ87XUD1yo/",
+      "aviso": "Instagram devolveu erro 2207051 (suspeita de spam), mas o post saiu"
+    }
+  },
+  "movido_em": "2026-12-22T20:51:23.848773+00:00"
 }
