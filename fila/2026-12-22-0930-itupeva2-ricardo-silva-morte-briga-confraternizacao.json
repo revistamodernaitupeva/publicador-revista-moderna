@@ -16,11 +16,13 @@
   "foto_credito": "Arquivo enviado à redação",
   "licenca_verificada": false,
   "criado_em": "2026-12-22T07:30:00-03:00",
-  "status": "rascunho",
+  "status": "aprovado",
   "site": {
     "titulo": "Ricardo Luiz da Silva morre após briga com colega em confraternização de fim de ano em São Paulo",
     "texto": "Ricardo Luiz da Silva morreu após se envolver em uma briga com um colega de trabalho durante uma confraternização de fim de ano, na zona sul de São Paulo.\n\nA discussão teria começado por causa dos presentes do amigo secreto e de um panetone. Depois, os dois voltaram a se encontrar e entraram em confronto físico.\n\nRicardo passou mal, recebeu atendimento, mas não resistiu. A Polícia investiga o caso e exames deverão esclarecer a causa da morte.",
     "imagem": "2026-12-22-0930-itupeva2-ricardo-silva-morte-briga-confraternizacao-site.jpg",
     "status": "publish"
-  }
+  },
+  "horario": "2026-12-22T09:30:00-03:00",
+  "aprovado_em": "2026-12-22T07:21:00-03:00"
 }
