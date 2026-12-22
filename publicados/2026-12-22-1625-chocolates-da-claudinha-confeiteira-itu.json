@@ -18,7 +18,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-22T16:25:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar agora)",
   "site": {
     "titulo": "Chocolates da Claudinha: 11 anos transformando sonhos em doces histórias",
@@ -40,7 +40,13 @@
     },
     "facebook": {
       "id": "464166133630381_1725556275603444"
+    },
+    "site": {
+      "id": 12741,
+      "link": "https://arevistamoderna.com.br/chocolates-da-claudinha-11-anos-transformando-sonhos-em-doces-historias/",
+      "status": "publish"
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-22T19:22:29.817315+00:00"
 }
