@@ -172,3 +172,8 @@ Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna�
 REGRA DO DONO (21/12/2026 20:00): nas matérias, evitar post sem foto. Só fazer arte sem foto (fundo_texto) se a matéria for muito boa para o momento E não houver nenhuma opção de foto (artigo, usuário ou Commons creditado).
 
 REGRA DO DONO (22/12/2026 15:20) – REPORTAGEM ESPECIAL SEMANAL (@revistamodernaitupeva): sempre sobre algo POSITIVO para a cidade de Itupeva (conquistas, empregos, investimentos, obras entregues, serviços novos, gente e iniciativas locais). Nada de tema negativo, polêmico ou político-partidário. Tom jornalístico, só fatos confirmados em 2 ou mais fontes públicas, foto obrigatória (Prefeitura/jornal local/Commons com crédito), texto de 6 a 8 parágrafos no site e arte única ou carrossel. A rotina diária (trig do @revistamodernaitupeva) deve ler esta regra: toda terça-feira um dos 6 horários (preferência 19:30) é a reportagem especial.
+
+### Valinhos e Vinhedo no site (22/12/2026)
+- A conta `valinhosvinhedo` publica tambem no site arevistamoderna.com.br, categoria "Valinhos / Vinhedo" (ID 59, `contas.valinhosvinhedo.site_categorias`). Usa as credenciais padrao (WP_USUARIO/WP_SENHA).
+- Todo post leva `"plataformas": ["instagram","site"]` e o bloco `site` {titulo curto sem emoji, texto com 3 a 5 paragrafos jornalisticos sem hashtags nem "Siga", terminando em "Fonte: VEICULO | Texto de Revista Moderna", imagem NOME-site.jpg, status "publish", tags ["Valinhos"] ou ["Vinhedo"]}. A foto do site sai de `arte/foto_site.py FOTO NOME-site.jpg crop=...` (1200x800, so a foto).
+- Se o Instagram estiver bloqueado, um post so de site usa `"plataformas": ["site"]`.

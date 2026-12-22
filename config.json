@@ -23,9 +23,14 @@
       "instagram_id": "17841473757388386",
       "pagina_id": "",
       "plataformas": [
-        "instagram"
+        "instagram",
+        "site"
       ],
-      "token_env": "META_TOKEN_ALTOURUGUAI"
+      "token_env": "META_TOKEN_ALTOURUGUAI",
+      "site_categorias": [
+        59
+      ],
+      "obs": "22/12/2026: publica tambem no site arevistamoderna.com.br, categoria 'Valinhos / Vinhedo' (ID 59), com as credenciais padrao WP_USUARIO/WP_SENHA."
     },
     "revistamodernaitupeva": {
       "nome": "Revista Moderna Itupeva (@revistamodernaitupeva)",

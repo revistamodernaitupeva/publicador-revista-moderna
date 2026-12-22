@@ -392,8 +392,9 @@ def publicar_site(post):
              "featured_media": midia["id"]}
     if cfg.get("resumo"):
         corpo["excerpt"] = cfg["resumo"]
-    if cfg.get("categorias"):
-        corpo["categories"] = cfg["categorias"]
+    cats = cfg.get("categorias") or CONTAS.get(post.get("conta") or "", {}).get("site_categorias")
+    if cats:
+        corpo["categories"] = cats
     if cfg.get("tags"):
         ids = []
         for nome_tag in cfg["tags"]:
