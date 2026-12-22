@@ -10,8 +10,15 @@
   "horario": "2026-12-22T15:00:00-03:00",
   "origem": "2026-12-22-1300-altouruguai-fw-higor-campeao-gaucho-velocross-55cc.json",
   "titulo": "Piloto de Frederico Westphalen é campeão gaúcho de velocross na estreia e vice-campeão brasileiro na categoria 55cc",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T14:01:06.990500-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18452193574180498",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4057920685166373356"
+    }
+  },
+  "movido_em": "2026-12-22T17:51:16.052067+00:00"
 }
