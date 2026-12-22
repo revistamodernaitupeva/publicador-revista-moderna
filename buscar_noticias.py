@@ -384,18 +384,19 @@ def main():
     os.makedirs("noticias", exist_ok=True)
     agora = datetime.now(timezone.utc).isoformat()
     if modo == "listas" and grupo == "cajamar":
-        ls = listas(grupo)
-        for k, v in ls.items():
-            us = [i["url"] for i in v["itens"] if i.get("url")][:2]
-            v["amostra"] = materias(us)
-            for m in v["amostra"]:
-                try:
-                    u = urllib.parse.quote(urllib.parse.urljoin(m["url"], m["foto"]), safe="/:%?=&,@+")
-                    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r:
-                        m["foto_teste"] = [r.status, r.headers.get("Content-Type"), len(r.read(LIMITE))]
-                except Exception as e:
-                    m["foto_teste"] = str(e)
-        json.dump(ls, open("noticias/teste_cajamar.json", "w"), ensure_ascii=False, indent=1)
+        import subprocess
+        ls = {}
+        for u in ["https://www.camaracajamar.sp.gov.br/","https://www.camaracajamar.sp.gov.br/noticias","https://www.cmdc.sp.gov.br/","https://www.cmdc.sp.gov.br/noticias","https://www.metropoleregional.com.br/","https://portalnoticia360.com.br/","https://portalnoticia360.com.br/noticias","https://portalnoticia360.com.br/rss.xml","https://portalnoticia360.com.br/sitemap.xml","https://www.caieiras.sp.gov.br/","https://www.caieiras.sp.gov.br/noticias","https://www.santanadeparnaiba.sp.gov.br/","https://www.santanadeparnaiba.sp.gov.br/Plataforma/noticia"]:
+            try:
+                h = baixar(u)
+                pg = Pagina(); pg.feed(h)
+                t = re.search(r"<title[^>]*>(.*?)</title>", h, re.S | re.I)
+                ls[u] = {"titulo": limpa(t.group(1)) if t else None, "tam": len(h), "links": pg.links[:200], "ini": h[:300]}
+            except Exception as e:
+                ls[u] = {"erro": str(e)}
+        p = json.loads(baixar("https://cajamar.sp.gov.br/noticias/wp-json/wp/v2/posts?per_page=4"))
+        ls["PCJ"] = [{"link": x["link"], "fm": x.get("featured_media"), "imgs": re.findall(r'<(?:img|a)[^>]+(?:src|href)="([^"]+[.](?:jpe?g|png|webp))"', x["content"]["rendered"])[:5]} for x in p]
+        json.dump(ls, open("noticias/teste2_cajamar.json", "w"), ensure_ascii=False, indent=1)
         return
     if modo == "listas":
         res = {"gerado_em": agora, "grupo": grupo, "fontes": listas(grupo)}
