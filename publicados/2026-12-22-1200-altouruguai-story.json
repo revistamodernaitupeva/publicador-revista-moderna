@@ -10,8 +10,15 @@
   "horario": "2026-12-22T12:00:00-03:00",
   "origem": "2026-12-22-1000-altouruguai-erechim-cit-sunset-pitches-startups.json",
   "titulo": "Centro de Inovação e Tecnologia de Erechim encerra 2026 com Sunset e pitches de startups e de jovens empreendedores",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T11:01:03.468050-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18386285449242116",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4057829998936544336"
+    }
+  },
+  "movido_em": "2026-12-22T14:50:59.893248+00:00"
 }
