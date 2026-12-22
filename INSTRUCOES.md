@@ -170,3 +170,5 @@ Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna�
 - REGRA DO DONO (21/12/2026): todo post com tag Conheça leva, além do colaborador da pessoa, "revistamodernaitupeva" em colaboradores.
 
 REGRA DO DONO (21/12/2026 20:00): nas matérias, evitar post sem foto. Só fazer arte sem foto (fundo_texto) se a matéria for muito boa para o momento E não houver nenhuma opção de foto (artigo, usuário ou Commons creditado).
+
+REGRA DO DONO (22/12/2026 15:20) – REPORTAGEM ESPECIAL SEMANAL (@revistamodernaitupeva): sempre sobre algo POSITIVO para a cidade de Itupeva (conquistas, empregos, investimentos, obras entregues, serviços novos, gente e iniciativas locais). Nada de tema negativo, polêmico ou político-partidário. Tom jornalístico, só fatos confirmados em 2 ou mais fontes públicas, foto obrigatória (Prefeitura/jornal local/Commons com crédito), texto de 6 a 8 parágrafos no site e arte única ou carrossel. A rotina diária (trig do @revistamodernaitupeva) deve ler esta regra: toda terça-feira um dos 6 horários (preferência 19:30) é a reportagem especial.
