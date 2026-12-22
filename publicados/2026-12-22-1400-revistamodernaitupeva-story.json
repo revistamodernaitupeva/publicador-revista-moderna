@@ -10,8 +10,15 @@
   "horario": "2026-12-22T14:00:00-03:00",
   "origem": "2026-12-22-1300-itupeva2-saude-bucal-escola-6-mil-alunos.json",
   "titulo": "Saúde Bucal na Escola atende mais de 6 mil alunos em Itupeva",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T13:01:26.462089-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18131312920924198",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4057890405521111073"
+    }
+  },
+  "movido_em": "2026-12-22T16:51:05.361125+00:00"
 }

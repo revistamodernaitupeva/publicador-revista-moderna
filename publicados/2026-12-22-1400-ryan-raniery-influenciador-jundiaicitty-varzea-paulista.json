@@ -20,7 +20,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-22T14:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar amanha 14:00)",
   "site": {
     "titulo": "Ryan Raniery: do interior à criação de conteúdo em Jundiaí e região",
@@ -30,5 +30,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18085097234386013",
+      "link": "https://www.instagram.com/p/DhQhgk3l1Ha/",
+      "colaboracao": {
+        "raniery0fc": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1725447262281012"
+    },
+    "site": {
+      "id": 12733,
+      "link": "https://arevistamoderna.com.br/ryan-raniery-do-interior-a-criacao-de-conteudo-em-jundiai-e-regiao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-22T16:51:51.979953+00:00"
 }
