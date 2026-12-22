@@ -196,6 +196,27 @@ def aceitar_colaboracao(media_id, colab):
     return res
 
 
+def _norm_leg(t):
+    return " ".join((t or "").split())[:200]
+
+
+def achar_ja_publicado(IG, T, legenda):
+    """A Meta as vezes devolve erro em media_publish mas publica mesmo assim.
+    Antes de tentar de novo (e duplicar o post), procura nas ultimas midias
+    da conta uma com a mesma legenda."""
+    alvo = _norm_leg(legenda)
+    if not alvo:
+        return None
+    try:
+        r = api("GET", f"{IG}/media", T, fields="id,caption,permalink,timestamp", limit=15)
+    except MetaError:
+        return None
+    for m in r.get("data", []):
+        if _norm_leg(m.get("caption")) == alvo:
+            return {"id": m["id"], "link": m.get("permalink")}
+    return None
+
+
 def publicar_instagram(post):
     IG, _ = conta_do_post(post)
     T = token_da_conta(post)
@@ -206,6 +227,10 @@ def publicar_instagram(post):
             r["colaboracao"] = aceitar_colaboracao(r["id"], colab)
         return r
     imgs, legenda = post["imagens"], post["legenda"]
+    if post["tipo"] == "feed" and post.get("tentativas", 0) > 0:
+        ja = achar_ja_publicado(IG, T, legenda)
+        if ja:
+            return ja
     if post["tipo"] == "story":
         c = api("POST", f"{IG}/media", T,
                 image_url=url_imagem(imgs[0]), media_type="STORIES")["id"]
@@ -242,7 +267,15 @@ def publicar_instagram(post):
             c = api("POST", f"{IG}/media", T, media_type="CAROUSEL",
                     children=",".join(filhos), caption=legenda)["id"]
         esperar_pronto(c, token=T)
-    media_id = api("POST", f"{IG}/media_publish", T, creation_id=c)["id"]
+    try:
+        media_id = api("POST", f"{IG}/media_publish", T, creation_id=c)["id"]
+    except MetaError:
+        if post["tipo"] == "feed":
+            time.sleep(20)
+            ja = achar_ja_publicado(IG, T, legenda)
+            if ja:
+                return ja
+        raise
     try:
         link = api("GET", media_id, T, fields="permalink").get("permalink")
     except MetaError:
