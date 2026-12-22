@@ -1,135 +1,126 @@
 #!/usr/bin/env python3
-"""Reel vertical (1080x1920, ~12 s) da Revista Moderna Valinhos e Vinhedo.
+"""Reel vertical (1080x1920, ~12 s) com a MESMA arte do feed de Valinhos e Vinhedo.
 
 Uso: python3 -I arte/montar_reel_valinhosvinhedo.py FOTO SAIDA.mp4 CAPA.jpg \
-        "KICKER" "Titulo 60 a 100 caracteres" crop=x0,y0,x1,y1 [seg=12]
+        "Titulo 80 a 110 caracteres" crop=x0,y0,x1,y1 [seg=12] [alinhar=centro]
 
-- FOTO: foto original; crop com proporcao livre (a foto e ampliada para
-  encher a largura, com zoom suave de 100% para 112%).
-- Sem musica (evita problema de direitos autorais); a trilha de audio e
-  silenciosa, so para o Instagram aceitar o arquivo.
-- Imagem do medalhao "moderna" vem de arte/template_valinhosvinhedo.png.
+- A arte (faixa, logo, titulo e rodape) e identica a do post estatico
+  (montar_arte_valinhosvinhedo.py). So a foto se move: zoom suave de 100% a 112%.
+- A arte 4:5 fica no centro do quadro 9:16, sobre um fundo desfocado da propria arte.
+- Sem musica (evita problema de direitos autorais); a trilha de audio e silenciosa,
+  so para o Instagram aceitar o arquivo.
 """
+import importlib.util
 import subprocess
 import sys
-import textwrap
 from pathlib import Path
 
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 AQUI = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location("arte_vv", AQUI / "montar_arte_valinhosvinhedo.py")
+A = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(A)
+
 W, H, FPS = 1080, 1920, 30
-AZUL = (13, 37, 76)
-AMARELO = (255, 205, 0)
-PERFIL = "@revistamoderna.valinhosvinhedo"
+AW, AH = A.LARGURA, 1335          # arte 1068x1335
+ESC = W / AW                       # arte ampliada para a largura do quadro
+OUT_H = int(round(AH * ESC))      # ~1350
+Y_ART = (H - OUT_H) // 2
 
 
 def parse(args):
-    crop, seg = None, 12
-    resto = []
+    opts, resto = {}, []
     for a in args:
-        if a.startswith("crop="):
-            crop = [int(v) for v in a[5:].split(",")]
-        elif a.startswith("seg="):
-            seg = int(a[4:])
+        k, sep, v = a.partition("=")
+        if sep and k in ("crop", "seg", "alinhar", "tamanho"):
+            opts[k] = v
         else:
             resto.append(a)
-    return resto, crop, seg
+    return resto, opts
 
 
-def medalhao():
-    """Recorta o medalhao 'moderna' do template (circulo no centro da faixa)."""
-    t = Image.open(AQUI / "template_valinhosvinhedo.png").convert("RGBA")
-    cx, cy, r = 529, 847, 69  # mesmo MEDALHAO de montar_arte_valinhosvinhedo.py
-    rec = t.crop((cx - r, cy - r, cx + r, cy + r)).resize((190, 190), Image.LANCZOS)
-    m = Image.new("L", rec.size, 0)
-    ImageDraw.Draw(m).ellipse((0, 0, rec.size[0] - 1, rec.size[1] - 1), fill=255)
-    rec.putalpha(m)
-    return rec
-
-
-def camada_texto(kicker, titulo):
-    f_k = ImageFont.truetype(str(AQUI / "anton.ttf"), 46)
-    f_t = ImageFont.truetype(str(AQUI / "anton.ttf"), 84)
-    f_p = ImageFont.truetype(str(AQUI / "anton.ttf"), 40)
-    topo = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    base = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(topo)
-    d.rectangle((0, 0, W, 190), fill=AZUL + (255,))
-    d.text((60, 70), kicker.upper(), font=f_k, fill=AMARELO + (255,))
-    topo.alpha_composite(medalhao().resize((150, 150)), (W - 210, 20))
-    # faixa inferior com titulo
-    d = ImageDraw.Draw(base)
-    linhas = textwrap.wrap(titulo, width=24)[:4]
-    alt = 90 + len(linhas) * 100
-    y0 = 1690 - alt
-    d.rectangle((0, y0, W, 1920), fill=(245, 245, 245, 255))
-    d.rectangle((0, 1780, W, 1920), fill=AZUL + (255,))
-    for i, ln in enumerate(linhas):
-        d.text((60, y0 + 40 + i * 100), ln, font=f_t, fill=AZUL + (255,))
-    d.text((60, 1822), PERFIL, font=f_p, fill=(255, 255, 255, 255))
-    d.text((W - 360, 1822), "SIGA E COMPARTILHE", font=f_p, fill=AMARELO + (255,))
-    return np.array(topo), np.array(base), y0
-
-
-def sobrepor(frame, camada, alpha=1.0):
-    a = (camada[:, :, 3:4].astype(np.float32) / 255.0) * alpha
-    rgb = camada[:, :, 2::-1]  # camada em RGB, frame em BGR
-    frame[:] = (frame * (1 - a) + rgb * a).astype(np.uint8)
+def camada_modelo(titulo, tamanho, centro):
+    """Modelo (faixa, logo, rodape) + titulo, como RGBA 1068x1335; a foto fica por baixo."""
+    modelo = Image.open(A.TEMPLATE).convert("RGBA")
+    cam = modelo.crop((0, 0, AW, AH))
+    fonte, linhas, entrelinha = A.ajustar_titulo(titulo, tamanho)
+    y = A.TITULO_Y0 + (A.TITULO_Y1 - A.TITULO_Y0 - entrelinha * len(linhas)) // 2
+    d = ImageDraw.Draw(cam)
+    for ln in linhas:
+        x = (AW - fonte.getlength(ln)) / 2 if centro else A.MARGEM
+        d.text((x, y), ln, font=fonte, fill=(0, 23, 44, 255))
+        y += entrelinha
+    return np.array(cam)  # RGBA
 
 
 def main():
-    resto, crop, seg = parse(sys.argv[1:])
-    foto_p, saida, capa, kicker, titulo = resto
+    resto, opts = parse(sys.argv[1:])
+    if len(resto) != 4:
+        raise SystemExit(__doc__)
+    foto_p, saida, capa, titulo = resto
+    seg = int(opts.get("seg", 12))
+    tamanho = int(opts.get("tamanho", A.TAMANHO_MAX))
+    centro = opts.get("alinhar") == "centro"
     img = cv2.imread(foto_p)
-    if crop:
-        x0, y0, x1, y1 = crop
+    if "crop" in opts:
+        x0, y0, x1, y1 = [int(v) for v in opts["crop"].split(",")]
         img = img[y0:y1, x0:x1]
-    # fundo: a mesma foto desfocada e escurecida, preenchendo tudo
-    fundo = cv2.resize(img, (W, H), interpolation=cv2.INTER_AREA)
-    fundo = cv2.GaussianBlur(cv2.resize(fundo, (W // 4, H // 4)), (0, 0), 9)
-    fundo = cv2.resize(fundo, (W, H))
-    fundo = (fundo * 0.45).astype(np.uint8)
+    # recorta a foto na proporcao da area da foto da arte (1068x852)
     ih, iw = img.shape[:2]
-    topo, base, ytit = camada_texto(kicker, titulo)
-    area_t, area_b = 190, ytit  # a foto vive entre o topo e a faixa do titulo
-    area_h = area_b - area_t
+    alvo = AW / A.FOTO_H
+    if iw / ih > alvo:
+        nw = int(ih * alvo)
+        xx = (iw - nw) // 2
+        img = img[:, xx:xx + nw]
+    else:
+        nh = int(iw / alvo)
+        yy = (ih - nh) // 2
+        img = img[yy:yy + nh, :]
+    ih, iw = img.shape[:2]
+
+    cam = camada_modelo(titulo, tamanho, centro)
+    alfa = cam[:, :, 3:4].astype(np.float32) / 255.0
+    rgb = cam[:, :, 2::-1].astype(np.float32)   # RGBA -> BGR
+    branco = np.full((AH, AW, 3), 255, np.float32)
     total = seg * FPS
+
+    # fundo desfocado a partir da arte final (foto sem zoom)
+    base = branco.copy()
+    base[:A.FOTO_H] = cv2.resize(img, (AW, A.FOTO_H), interpolation=cv2.INTER_AREA)
+    arte0 = (base * (1 - alfa) + rgb * alfa).astype(np.uint8)
+    fundo = cv2.resize(arte0, (W, H), interpolation=cv2.INTER_AREA)
+    fundo = cv2.GaussianBlur(cv2.resize(fundo, (W // 6, H // 6)), (0, 0), 7)
+    fundo = (cv2.resize(fundo, (W, H)) * 0.5).astype(np.uint8)
+
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24",
            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo", "-t", str(seg),
+           "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", str(seg),
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "96k", "-shortest", "-movflags", "+faststart", saida]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    capa_salva = False
+    capa_ok = False
     for i in range(total):
         t = i / (total - 1)
-        zoom = 1.0 + 0.12 * (t * t * (3 - 2 * t))
-        # escala base: encher a largura
-        esc = W / iw * zoom
-        nw, nh = int(iw * esc), int(ih * esc)
-        grande = cv2.resize(img, (nw, nh), interpolation=cv2.INTER_LINEAR)
-        # janela da foto (W x area_h), centro levemente acima do meio
-        cx, cy = nw // 2, int(nh * 0.42)
-        x0 = max(0, min(nw - W, cx - W // 2))
-        y0 = max(0, min(nh - area_h, cy - area_h // 2))
-        if nh < area_h:  # foto baixa: preenche o resto com o fundo
-            janela = np.zeros((area_h, W, 3), np.uint8)
-            off = (area_h - nh) // 2
-            janela[off:off + nh] = grande[:, x0:x0 + W]
-            janela[:off] = fundo[area_t:area_t + off]
-            janela[off + nh:] = fundo[area_t + off + nh:area_b]
-        else:
-            janela = grande[y0:y0 + area_h, x0:x0 + W]
+        e = t * t * (3 - 2 * t)
+        z = 1.0 + 0.12 * e
+        cw, ch = iw / z, ih / z
+        cx0, cy0 = (iw - cw) / 2, (ih - ch) * 0.35   # zoom levemente voltado para cima
+        M = np.float32([[AW / cw, 0, -cx0 * AW / cw],
+                        [0, A.FOTO_H / ch, -cy0 * A.FOTO_H / ch]])
+        foto = cv2.warpAffine(img, M, (AW, A.FOTO_H), flags=cv2.INTER_LINEAR,
+                              borderMode=cv2.BORDER_REPLICATE)
+        tela = branco.copy()
+        tela[:A.FOTO_H] = foto
+        arte = (tela * (1 - alfa) + rgb * alfa).astype(np.uint8)
+        arte = cv2.resize(arte, (W, OUT_H), interpolation=cv2.INTER_AREA)
         frame = fundo.copy()
-        frame[area_t:area_b] = janela
-        sobrepor(frame, topo, min(1.0, t * 12))
-        sobrepor(frame, base, min(1.0, 0.0 + (i / FPS) / 0.6))
-        if not capa_salva and i >= int(1.6 * FPS):
+        frame[Y_ART:Y_ART + OUT_H] = arte
+        if not capa_ok and i >= int(1.6 * FPS):
             cv2.imwrite(capa, frame, [cv2.IMWRITE_JPEG_QUALITY, 92])
-            capa_salva = True
+            capa_ok = True
         p.stdin.write(frame.tobytes())
     p.stdin.close()
     p.wait()
