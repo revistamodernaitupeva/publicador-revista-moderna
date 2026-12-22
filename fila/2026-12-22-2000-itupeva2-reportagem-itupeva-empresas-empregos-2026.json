@@ -15,11 +15,13 @@
   "foto_credito": "Prefeitura de Itupeva",
   "licenca_verificada": false,
   "criado_em": "2026-12-22T15:40:00-03:00",
-  "status": "rascunho",
+  "status": "aprovado",
   "site": {
     "titulo": "Reportagem especial: Itupeva tem 12,6 mil empresas ativas e está entre as 30 cidades paulistas que mais geram empregos",
     "texto": "Itupeva fecha 2026 com indicadores de crescimento na economia e no mercado de trabalho. Segundo o Cadastro Nacional de Pessoas Jurídicas e o Mapa de Empresas do governo federal, a cidade tem 12.621 empresas ativas. Apenas no primeiro semestre, 1.763 novos negócios iniciaram atividades, a maior parte deles microempreendedores individuais e pequenas empresas do comércio e de serviços, com destaque também para indústria, logística e tecnologia.\n\nNo emprego formal, os dados do Cadastro Geral de Empregados e Desempregados (Caged), do Ministério do Trabalho e Emprego, apontam que Itupeva criou 1.358 vagas com carteira assinada entre janeiro e julho, o maior saldo entre os sete municípios da Região Metropolitana de Jundiaí. A indústria foi o setor com melhor desempenho, com 608 vagas. Segundo a Secretaria Municipal de Indústria, Comércio e Desenvolvimento Econômico, o resultado representa crescimento superior a 700% sobre o mesmo período de 2025.\n\nEm levantamento da Fundação Seade, com base no Caged, Itupeva aparece na 26ª posição entre os municípios paulistas em geração de empregos nos últimos 12 meses, com saldo de 1.361 vagas. Em setembro, o saldo mensal foi de 231 postos de trabalho, o que colocou a cidade na 22ª colocação no mês.\n\nA logística é um dos motores desse crescimento. Em maio, a Prefeitura anunciou que o Mercado Livre escolheu Itupeva para um novo centro de distribuição de 52 mil metros quadrados, com operação 24 horas e previsão de cerca de 2.400 empregos.\n\nA infraestrutura acompanha. A Sabesp iniciou em setembro obras de água e esgoto no Vale das Pedras, numa intervenção de R$ 7,8 milhões que faz parte do cronograma de universalização do saneamento básico em Itupeva até 2029. A cidade também entregou as obras de canalização e urbanização do Córrego da Lagoa, voltadas a reduzir alagamentos em período de chuvas.\n\nFonte: Tribuna de Jundiaí, Jornal de Jundiaí e Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-22-2000-itupeva2-reportagem-itupeva-empresas-empregos-2026-site.jpg",
     "status": "publish"
-  }
+  },
+  "horario": "2026-12-22T20:00:00-03:00",
+  "aprovado_em": "2026-12-22T15:25:00-03:00"
 }
