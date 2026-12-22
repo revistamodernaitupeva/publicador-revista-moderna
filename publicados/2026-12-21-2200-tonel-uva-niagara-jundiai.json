@@ -13,12 +13,27 @@
   "foto_credito": "Fotógrafo PMJ/Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-21T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
     "titulo": "Tonel em frente ao Parque da Uva vai contar a história da Uva Niagara Rosada",
     "texto": "Quem passa pela Avenida Jundiaí, em frente ao Parque da Uva, já pode acompanhar as obras de um novo atrativo turístico de Jundiaí. Doado pela empresa Cereser, um tonel de madeira será preparado para abrigar uma exposição permanente sobre a história da viticultura e da Uva Niagara Rosada de Jundiahy. A Cereser também é responsável pela montagem da estrutura.\n\nO projeto quer valorizar a tradição da produção de uvas, reconhecer a contribuição das famílias produtoras e destacar a importância da Niagara Rosada para a identidade do município. A exposição também vai apresentar a conquista da Indicação Geográfica (IG).\n\nO espaço será acessível, com rampas, uma maquete sensorial para pessoas com deficiência visual e QR-code com conteúdo em Libras.\n\nPara receber os visitantes, a Prefeitura faz obras no entorno: passeios públicos, base para o letreiro turístico da cidade, rampas de acessibilidade, iluminação e paisagismo. A inauguração está prevista para o início de 2027.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-21-2200-tonel-uva-niagara-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18138369188498067",
+      "link": "https://www.instagram.com/p/DhOzo5DGj_Q/"
+    },
+    "facebook": {
+      "id": "464166133630381_1724705285688543"
+    },
+    "site": {
+      "id": 12700,
+      "link": "https://arevistamoderna.com.br/tonel-em-frente-ao-parque-da-uva-vai-contar-a-historia-da-uva-niagara-rosada/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-22T00:51:40.567439+00:00"
 }

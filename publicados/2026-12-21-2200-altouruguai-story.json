@@ -10,8 +10,15 @@
   "horario": "2026-12-21T22:00:00-03:00",
   "origem": "2026-12-21-2030-altouruguai-planalto-brigada-militar-apreende-revolver-38.json",
   "titulo": "Brigada Militar apreende revólver calibre .38 com seis munições em Planalto depois que homem foge para área de mata",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-21T21:01:02.810071-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18116978441240982",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4057407315989139274"
+    }
+  },
+  "movido_em": "2026-12-22T00:51:17.117668+00:00"
 }
