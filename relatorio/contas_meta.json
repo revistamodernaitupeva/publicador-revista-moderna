@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T15:34:20.951066+00:00",
+ "gerado_em": "2026-12-22T18:18:25.010061+00:00",
  "chaves": {
   "META_TOKEN": {
    "eu": {
@@ -94,6 +94,9 @@
   "META_TOKEN_VALINHOSVINHEDO": "nao configurada",
   "META_TOKEN_ITUPEVA2": "nao configurada"
  },
+ "nao_encontrado": {
+  "cajamar": "(#10) Application does not have permission for this action"
+ },
  "teste_contas": {
   "padrao_itupeva": {
    "perfil": {
@@ -103,7 +106,7 @@
    "limite": {
     "data": [
      {
-      "quota_usage": 8,
+      "quota_usage": 14,
       "config": {
        "quota_total": 100,
        "quota_duration": 86400
@@ -128,7 +131,7 @@
    "limite": {
     "data": [
      {
-      "quota_usage": 18,
+      "quota_usage": 17,
       "config": {
        "quota_total": 100,
        "quota_duration": 86400
@@ -145,7 +148,7 @@
    "limite": {
     "data": [
      {
-      "quota_usage": 7,
+      "quota_usage": 0,
       "config": {
        "quota_total": 100,
        "quota_duration": 86400
@@ -162,7 +165,7 @@
    "limite": {
     "data": [
      {
-      "quota_usage": 6,
+      "quota_usage": 13,
       "config": {
        "quota_total": 100,
        "quota_duration": 86400
@@ -187,45 +190,45 @@
  "ultimos_posts": {
   "ig_padrao": [
    {
-    "id": "18130924294906499",
-    "caption": "Siga: @arevistamoderna\n\nCampeãs invictas: basquete feminino Sub-16 de ",
-    "permalink": "https://www.instagram.com/p/Dg5L80dDaM5/",
-    "timestamp": "2026-12-13T15:20:31+0000",
+    "id": "18085097234386013",
+    "caption": "Siga: @arevistamoderna\n\n📲 Ryan Raniery: do interior à criação de conte",
+    "permalink": "https://www.instagram.com/p/DhQhgk3l1Ha/",
+    "timestamp": "2026-12-22T16:51:30+0000",
     "username": "arevistamoderna"
    },
    {
-    "id": "18112704800251690",
-    "caption": "Siga: @arevistamoderna\n\nCompras de Natal de última hora aumentam o ris",
-    "permalink": "https://www.instagram.com/p/Dg4mN2hjL36/",
-    "timestamp": "2026-12-13T09:50:47+0000",
+    "id": "18018587109005493",
+    "caption": "Siga: @arevistamoderna\n\n🏅 Itupeva premia 12 unidades escolares no Proj",
+    "permalink": "https://www.instagram.com/p/DhQXKlMI46T/",
+    "timestamp": "2026-12-22T15:21:05+0000",
     "username": "arevistamoderna"
    },
    {
-    "id": "17930832672440876",
-    "caption": "Siga: @arevistamoderna\n\n🏆 Jundiaí tem 31 escolas municipais premiadas ",
-    "permalink": "https://www.instagram.com/p/Dg4CNlSDoo9/",
-    "timestamp": "2026-12-13T04:36:17+0000",
+    "id": "17899679607653640",
+    "caption": "Siga: @arevistamoderna\n\n📚 Danilo Godoy: professor e criador de conteúd",
+    "permalink": "https://www.instagram.com/p/DhQGGJ0DZ9x/",
+    "timestamp": "2026-12-22T12:51:58+0000",
     "username": "arevistamoderna"
    },
    {
-    "id": "18117084146129598",
-    "caption": "Siga: @arevistamoderna\n\n👂 Jundiaí inicia entrega de aparelhos auditivo",
-    "permalink": "https://www.instagram.com/p/Dg3r3I1jMyq/",
-    "timestamp": "2026-12-13T01:20:58+0000",
+    "id": "18054377066820486",
+    "caption": "Siga: @arevistamoderna\n\n🐶 Itupeva chega a 1.017 castrações de cães e g",
+    "permalink": "https://www.instagram.com/p/DhPxbn4nS6I/",
+    "timestamp": "2026-12-22T09:51:20+0000",
     "username": "arevistamoderna"
    },
    {
-    "id": "17916554886592103",
-    "caption": "Siga: @arevistamoderna\n\n💻 CCI de Itupeva forma a 2ª turma do curso de ",
-    "permalink": "https://www.instagram.com/p/Dg3ocoSie15/",
-    "timestamp": "2026-12-13T00:51:08+0000",
+    "id": "18084722552390015",
+    "caption": "Siga: @arevistamoderna\n\nA diretoria do Instituto Bandeirante de Itupev",
+    "permalink": "https://www.instagram.com/reel/DhO0kgxR4oV/",
+    "timestamp": "2026-12-22T01:00:57+0000",
     "username": "arevistamoderna"
    },
    {
-    "id": "18106568525651772",
-    "caption": "Siga: @arevistamoderna\n\nImagens gravadas no Balneário La Toma, em Cosq",
-    "permalink": "https://www.instagram.com/reel/Dg3bxCmuT1e/",
-    "timestamp": "2026-12-12T23:00:05+0000",
+    "id": "18138369188498067",
+    "caption": "Siga: @arevistamoderna\n\n🍇 Tonel em frente ao Parque da Uva vai contar ",
+    "permalink": "https://www.instagram.com/p/DhOzo5DGj_Q/",
+    "timestamp": "2026-12-22T00:51:28+0000",
     "username": "arevistamoderna"
    }
   ],
@@ -234,133 +237,133 @@
   },
   "ig_altouruguai": [
    {
-    "id": "18134975665794360",
+    "id": "18002590371021374",
     "caption": "📲 Siga revistamoderna.altouruguai e fique por dentro das notícias da r",
-    "permalink": "https://www.instagram.com/p/Dg5FFyoDMu5/",
-    "timestamp": "2026-12-13T14:20:34+0000",
+    "permalink": "https://www.instagram.com/p/DhQk8cIpSDu/",
+    "timestamp": "2026-12-22T17:21:27+0000",
     "username": "revistamoderna.altouruguai"
    },
    {
-    "id": "18119313641152178",
+    "id": "18032167430947000",
     "caption": "📲 Siga revistamoderna.altouruguai e fique por dentro das notícias da r",
-    "permalink": "https://www.instagram.com/p/Dg461RVD28J/",
-    "timestamp": "2026-12-13T12:51:03+0000",
+    "permalink": "https://www.instagram.com/p/DhQamSnJB_j/",
+    "timestamp": "2026-12-22T15:51:02+0000",
     "username": "revistamoderna.altouruguai"
    },
    {
-    "id": "18106223759670770",
+    "id": "18117284045259310",
     "caption": "📲 Siga revistamoderna.altouruguai e fique por dentro das notícias da r",
-    "permalink": "https://www.instagram.com/p/Dg4whLdDNq2/",
-    "timestamp": "2026-12-13T11:20:50+0000",
+    "permalink": "https://www.instagram.com/p/DhQQT7gia55/",
+    "timestamp": "2026-12-22T14:21:15+0000",
     "username": "revistamoderna.altouruguai"
    },
    {
-    "id": "17916464532575058",
+    "id": "18151686325582975",
     "caption": "📲 Siga revistamoderna.altouruguai e fique por dentro das notícias da r",
-    "permalink": "https://www.instagram.com/p/Dg4mMI4DPvq/",
-    "timestamp": "2026-12-13T09:50:39+0000",
+    "permalink": "https://www.instagram.com/p/DhQGAXGjc2S/",
+    "timestamp": "2026-12-22T12:51:12+0000",
     "username": "revistamoderna.altouruguai"
    },
    {
-    "id": "17932177593426265",
+    "id": "18185291932448166",
     "caption": "📲 Siga revistamoderna.altouruguai e fique por dentro das notícias da r",
-    "permalink": "https://www.instagram.com/p/Dg3yt6kGteq/",
-    "timestamp": "2026-12-13T02:20:52+0000",
+    "permalink": "https://www.instagram.com/p/DhP7uPsgF--/",
+    "timestamp": "2026-12-22T11:21:15+0000",
     "username": "revistamoderna.altouruguai"
    },
    {
-    "id": "18104047100423169",
+    "id": "18131727923285515",
     "caption": "📲 Siga revistamoderna.altouruguai e fique por dentro das notícias da r",
-    "permalink": "https://www.instagram.com/p/Dg3o-2-lGju/",
-    "timestamp": "2026-12-13T00:55:48+0000",
+    "permalink": "https://www.instagram.com/p/DhPxaGjJObh/",
+    "timestamp": "2026-12-22T09:51:09+0000",
     "username": "revistamoderna.altouruguai"
    }
   ],
   "ig_valinhosvinhedo": [
    {
-    "id": "18124791871995542",
+    "id": "17980926033187624",
     "caption": "📲 Siga revistamoderna.valinhosvinhedo e fique por dentro das notícias ",
-    "permalink": "https://www.instagram.com/p/Dg5GPfPETzt/",
-    "timestamp": "2026-12-13T14:30:39+0000",
+    "permalink": "https://www.instagram.com/p/DhQXNMyDRmD/",
+    "timestamp": "2026-12-22T15:21:29+0000",
     "username": "revistamoderna.valinhosvinhedo"
    },
    {
-    "id": "18114825263246807",
+    "id": "18103567343407011",
     "caption": "📲 Siga revistamoderna.valinhosvinhedo e fique por dentro das notícias ",
-    "permalink": "https://www.instagram.com/p/Dg5Fp1HjgW9/",
-    "timestamp": "2026-12-13T14:25:32+0000",
+    "permalink": "https://www.instagram.com/p/DhP04Xukeba/",
+    "timestamp": "2026-12-22T10:21:34+0000",
     "username": "revistamoderna.valinhosvinhedo"
    },
    {
-    "id": "17908026795673081",
+    "id": "18112749650340266",
     "caption": "📲 Siga revistamoderna.valinhosvinhedo e fique por dentro das notícias ",
-    "permalink": "https://www.instagram.com/p/Dg5FGx9DAej/",
-    "timestamp": "2026-12-13T14:20:43+0000",
+    "permalink": "https://www.instagram.com/p/DhIDCDYFRu5/",
+    "timestamp": "2026-12-19T09:51:12+0000",
     "username": "revistamoderna.valinhosvinhedo"
    },
    {
-    "id": "17997827751062105",
+    "id": "18158765317542607",
     "caption": "📲 Siga revistamoderna.valinhosvinhedo e fique por dentro das notícias ",
-    "permalink": "https://www.instagram.com/p/Dg47WbmF1VN/",
-    "timestamp": "2026-12-13T12:55:29+0000",
+    "permalink": "https://www.instagram.com/p/Dg_HU6lF3Xz/",
+    "timestamp": "2026-12-15T22:35:39+0000",
     "username": "revistamoderna.valinhosvinhedo"
    },
    {
-    "id": "18078408374503553",
-    "caption": "📲 Siga revistamoderna.valinhosvinhedo e fique por dentro das notícias ",
-    "permalink": "https://www.instagram.com/p/Dg46_deDNuR/",
-    "timestamp": "2026-12-13T12:52:20+0000",
+    "id": "17945933274383312",
+    "caption": "Siga revistamoderna.valinhosvinhedo e fique por dentro das notícias de",
+    "permalink": "https://www.instagram.com/p/Dg8Z67AzwrP/",
+    "timestamp": "2026-12-14T21:20:21+0000",
     "username": "revistamoderna.valinhosvinhedo"
    },
    {
-    "id": "18112581818263109",
+    "id": "18105044183649326",
     "caption": "📲 Siga revistamoderna.valinhosvinhedo e fique por dentro das notícias ",
-    "permalink": "https://www.instagram.com/p/Dg463cYD781/",
-    "timestamp": "2026-12-13T12:51:16+0000",
+    "permalink": "https://www.instagram.com/p/Dg7YJnujsQA/",
+    "timestamp": "2026-12-14T11:45:38+0000",
     "username": "revistamoderna.valinhosvinhedo"
    }
   ],
   "ig_revistamodernaitupeva": [
    {
-    "id": "17873565543661900",
-    "caption": "Siga: @arevistamoderna\n\n☀️ Domingão de energia: Loja St Christ promove",
-    "permalink": "https://www.instagram.com/p/Dg5NOepDhxc/",
-    "timestamp": "2026-12-13T15:31:41+0000",
+    "id": "18233646421330837",
+    "caption": "Uma pesquisa realizada pelo Procon-SP, em parceria com o Procon de Jun",
+    "permalink": "https://www.instagram.com/p/DhQmSWwFviD/",
+    "timestamp": "2026-12-22T17:33:07+0000",
     "username": "revistamodernaitupeva"
    },
    {
-    "id": "18004603614043516",
-    "caption": "Siga: @arevistamoderna\n\n☀️ Domingão de energia: Loja St Christ promove",
-    "permalink": "https://www.instagram.com/p/Dg5NHXkjKDn/",
-    "timestamp": "2026-12-13T15:30:42+0000",
+    "id": "18132077290909923",
+    "caption": "Siga: @revistamodernaitupeva\n\n🦷 Saúde Bucal na Escola atendeu mais de ",
+    "permalink": "https://www.instagram.com/p/DhQanVyJTYO/",
+    "timestamp": "2026-12-22T15:51:11+0000",
     "username": "revistamodernaitupeva"
    },
    {
-    "id": "17982970035158410",
-    "caption": "VOLTAMOS\n\nDepois de cerca de quatro meses fora do ar, o perfil @revist",
-    "permalink": "https://www.instagram.com/reel/Dg5BuFoM8Ia/",
-    "timestamp": "2026-12-13T13:51:27+0000",
+    "id": "18150210688591498",
+    "caption": "Os parques municipais de Jundiaí terão funcionamento diferenciado dura",
+    "permalink": "https://www.instagram.com/p/DhQRVlnk8uW/",
+    "timestamp": "2026-12-22T14:30:03+0000",
     "username": "revistamodernaitupeva"
    },
    {
-    "id": "18136440766686046",
-    "caption": "Siga: @revistamodernaitupeva\n\n🎮 Jogos e arte digital de graça em Várze",
-    "permalink": "https://www.instagram.com/p/Dg4pnNajrOg/",
-    "timestamp": "2026-12-13T10:20:34+0000",
+    "id": "18580886539078780",
+    "caption": "Cerca de 2,498 milhões de veículos devem circular pelo Sistema Anhangu",
+    "permalink": "https://www.instagram.com/p/DhQK7H6FuGh/",
+    "timestamp": "2026-12-22T13:34:01+0000",
     "username": "revistamodernaitupeva"
    },
    {
-    "id": "18152992144607722",
-    "caption": "Siga: @revistamodernaitupeva\n\n⛈️ Domingo de alerta para temporais em t",
-    "permalink": "https://www.instagram.com/p/Dg4CKXlDsqB/",
-    "timestamp": "2026-12-13T04:35:51+0000",
+    "id": "18185994952447341",
+    "caption": "Siga: @revistamodernaitupeva\n\n🕊️ Ricardo Luiz da Silva morre após brig",
+    "permalink": "https://www.instagram.com/p/DhQCkZyjb-_/",
+    "timestamp": "2026-12-22T12:21:10+0000",
     "username": "revistamodernaitupeva"
    },
    {
-    "id": "17952735033359665",
-    "caption": "Siga: @revistamodernaitupeva\n\n📦 40 vagas de auxiliar de logística na c",
-    "permalink": "https://www.instagram.com/p/Dg36vDNjDlT/",
-    "timestamp": "2026-12-13T03:30:55+0000",
+    "id": "17925893196522187",
+    "caption": "Um homem morreu após sofrer uma queda enquanto pintava um prédio na Ru",
+    "permalink": "https://www.instagram.com/p/DhP-PYSFu-p/",
+    "timestamp": "2026-12-22T11:43:11+0000",
     "username": "revistamodernaitupeva"
    }
   ],
