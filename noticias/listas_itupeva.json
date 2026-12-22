@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-22T11:42:47.944618+00:00",
+ "gerado_em": "2026-12-22T13:42:44.147361+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-22T09:10:41",
+     "titulo": "Hospital São Vicente celebra 124 anos de história, caridade e compromisso com a vida",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/hospital-sao-vicente-celebra-124-anos-de-historia-caridade-e-compromisso-com-a-vida/"
+    },
+    {
+     "data": "2026-12-22T08:56:00",
+     "titulo": "Parques municipais terão horários especiais de funcionamento durante as festas de fim de ano",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/parques-municipais-terao-horarios-especiais-de-funcionamento-durante-as-festas-de-fim-de-ano/"
+    },
     {
      "data": "2026-12-22T07:53:00",
      "titulo": "Casa da Família completa um ano de acolhimento para vítimas de extremos climáticos",
@@ -194,16 +204,6 @@
      "data": "2026-12-16T10:30:00",
      "titulo": "Foxconn e KiSabor abrem 60 vagas de emprego em mutirões no Jundiaí Empreendedora",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/foxconn-e-kisabor-abrem-60-vagas-de-emprego-em-mutiroes-no-jundiai-empreendedora/"
-    },
-    {
-     "data": "2026-12-16T09:37:00",
-     "titulo": "Vila do Vinho reúne produtores tradicionais de Jundiaí na Festa da Uva",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/vila-do-vinho-reune-produtores-tradicionais-de-jundiai-na-festa-da-uva/"
-    },
-    {
-     "data": "2026-12-16T08:10:00",
-     "titulo": "Jundiaí fortalece ações de inclusão para tornar os serviços públicos mais acessíveis e acolhedores",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/jundiai-fortalece-acoes-de-inclusao-para-tornar-os-servicos-publicos-mais-acessiveis-e-acolhedores/"
     }
    ]
   },
@@ -629,6 +629,22 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "TRÁFEGO INTENSO Fim de ano levará milhões de veículos às rodovias da região",
+     "url": "https://sampi.net.br/jundiai/noticias/3026953/regiao/2026/12/fim-de-ano-levara-milhoes-de-veiculos-as-rodovias-da-regiao"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Mulher morre após o amigo capotar o carro; ele estava bêbado",
+     "url": "https://sampi.net.br/jundiai/noticias/3026951/policia/2026/12/mulher-morre-apos-o-amigo-capotar-o-carro-ele-estava-bebado"
+    },
+    {
+     "titulo": "PERÍODO DE FESTAS Veja o funcionamento dos parques de Jundiaí neste fim de ano",
+     "url": "https://sampi.net.br/jundiai/noticias/3026948/jundiai/2026/12/veja-o-funcionamento-dos-parques-de-jundiai-neste-fim-de-ano"
+    },
+    {
+     "titulo": "EXTREMOS CLIMÁTICOS Casa da Família completa um ano de acolhimento a desabrigados",
+     "url": "https://sampi.net.br/jundiai/noticias/3026945/jundiai/2026/12/casa-da-familia-completa-um-ano-de-acolhimento-a-desabrigados"
+    },
+    {
      "titulo": "UNIDADE DE JUNDIAÍ Bom Prato recebe investimento de R$ 2,1 milhões para modernização",
      "url": "https://sampi.net.br/jundiai/noticias/3026938/jundiai/2026/12/bom-prato-recebe-investimento-de-r-21-milhoes-para-modernizacao"
     },
@@ -645,8 +661,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026922/brasil-e-mundo/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta"
     },
     {
-     "titulo": "JUSTIÇA PMs da operação Contenção viram réus por suspeita de tortura",
-     "url": "https://sampi.net.br/jundiai/noticias/3026888/brasil-e-mundo/2026/12/pms-da-operacao-contencao-viram-reus-por-suspeita-de-tortura"
+     "titulo": "PREJUÍZO Adiamento da reforma tributária pode custar R$ 16,9 bi ao Brasil",
+     "url": "https://sampi.net.br/jundiai/noticias/3026890/brasil-e-mundo/2026/12/adiamento-da-reforma-tributaria-pode-custar-r-169-bi-ao-brasil"
     },
     {
      "titulo": "EM PRAÇA PÚBLICA Adolescente morre ao tomar choque elétrico em decoração de Natal",
@@ -657,55 +673,47 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026885/esporte/2026/12/neymar-renova-com-o-santos-ate-o-fim-de-2027"
     },
     {
-     "titulo": "LEI Senado aprova criação da profissão de brigadista florestal",
-     "url": "https://sampi.net.br/jundiai/noticias/3026884/brasil-e-mundo/2026/12/senado-aprova-criacao-da-profissao-de-brigadista-florestal"
-    },
-    {
      "titulo": "ILEGAL Justiça dá 15 dias para empresário remover muro de praia",
      "url": "https://sampi.net.br/jundiai/noticias/3026883/brasil-e-mundo/2026/12/justica-da-15-dias-para-empresario-remover-muro-de-praia"
+    },
+    {
+     "titulo": "PELA ORDEM Pendências com a Santa Casa de Itatiba",
+     "url": "https://sampi.net.br/jundiai/noticias/3026879/politica/2026/12/-pendencias-com-a-santa-casa-de-itatiba"
     },
     {
      "titulo": "CAMPO LIMPO PAULISTA Câmara julga hoje pedido de cassação de Adeildo Nogueira",
      "url": "https://sampi.net.br/jundiai/noticias/3026878/politica/2026/12/camara-julga-hoje-pedido-de-cassacao-de-adeildo-nogueira"
     },
     {
-     "titulo": "FORTES CHUVAS Fundo Social e Defesa Civil promovem ação humánitaria",
-     "url": "https://sampi.net.br/jundiai/noticias/3026862/regiao/2026/12/fundo-social-e-defesa-civil-promovem-acao-humanitaria"
-    },
-    {
      "titulo": "TEMPERATURA Calor de 32°C e temporais marcam chegada do verão em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3026854/jundiai/2026/12/calor-de-32c-e-temporais-marcam-chegada-do-verao-em-jundiai"
     },
     {
-     "titulo": "TRÂNSITO TRÁGICO Fim de semana foi de atropelamentos, capotamentos e mortes",
-     "url": "https://sampi.net.br/jundiai/noticias/3026852/jundiai/2026/12/fim-de-semana-foi-de-atropelamentos-capotamentos-e-mortes"
+     "titulo": "Trabalhador morre ao sofrer queda enquanto pintava prédio",
+     "url": "https://sampi.net.br/jundiai/noticias/3026848/jundiai/2026/12/trabalhador-morre-ao-sofrer-queda-enquanto-pintava-predio"
     },
     {
-     "titulo": "INVESTIGAÇÃO Trabalhador morre ao sofrer queda enquanto pintava prédio",
-     "url": "https://sampi.net.br/jundiai/noticias/3026848/jundiai/2026/12/trabalhador-morre-ao-sofrer-queda-enquanto-pintava-predio"
+     "titulo": "A PARTIR DE 2027 Latam terá voos diretos de 3 capitais para a Argentina; confira",
+     "url": "https://sampi.net.br/jundiai/noticias/3026842/brasil-e-mundo/2026/12/latam-tera-voos-diretos-de-3-capitais-para-a-argentina-confira"
+    },
+    {
+     "titulo": "ENCHENTES Tarcísio anuncia obra para bombear água do Tietê para o Pinheiros",
+     "url": "https://sampi.net.br/jundiai/noticias/3026841/brasil-e-mundo/2026/12/tarcisio-anuncia-obra-para-bombear-agua-do-tiete-para-o-pinheiros"
     },
     {
      "titulo": "VIROU POLÊMICA Lula diz que mpox é doença de 'público específico'",
      "url": "https://sampi.net.br/jundiai/noticias/3026840/brasil-e-mundo/2026/12/lula-diz-que-mpox-e-doenca-de-publico-especifico"
     },
     {
-     "titulo": "INVESTIGAÇÃO Homem briga com colega após festa de empresa e morre",
-     "url": "https://sampi.net.br/jundiai/noticias/3026833/brasil-e-mundo/2026/12/homem-briga-com-colega-apos-festa-de-empresa-e-morre"
-    },
-    {
      "titulo": "UNIDADES FIXAS Bom Prato de Jundiaí oferece almoço especial de Natal por R$ 1",
      "url": "https://sampi.net.br/jundiai/noticias/3026818/jundiai/2026/12/bom-prato-de-jundiai-oferece-almoco-especial-de-natal-por-r-1-"
-    },
-    {
-     "titulo": "INVESTIGAÇÃO Corpo é encontrado no Rio Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3026785/policia/2026/12/corpo-e-encontrado-no-rio-jundiai"
     },
     {
      "titulo": "CLIMA Defesa Civil prevê verão mais quente e chuvoso em SP",
      "url": "https://sampi.net.br/jundiai/noticias/3026762/jundiai/2026/12/defesa-civil-preve-verao-mais-quente-e-chuvoso-em-sp"
     },
     {
-     "titulo": "Acidente com motorista embriagado deixa criança em coma",
+     "titulo": "3 PONTE SÃO JOÃO Acidente com motorista embriagado deixa criança em coma",
      "url": "https://sampi.net.br/jundiai/noticias/3026752/geral/2026/12/acidente-com-motorista-embriagado-deixa-crianca-em-coma"
     },
     {
@@ -721,12 +729,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026721/jundiai/2026/12/braille-comemora-85-anos-de-atendimento-a-pessoa-com-deficiencia"
     },
     {
-     "titulo": "3 EM JUNDIAÍ Homem tem mal-estar após beber com o irmão, sofre queda e morre",
+     "titulo": "2 EM JUNDIAÍ Homem tem mal-estar após beber com o irmão, sofre queda e morre",
      "url": "https://sampi.net.br/jundiai/noticias/3026710/geral/2026/12/homem-tem-malestar-apos-beber-com-o-irmao-sofre-queda-e-morre"
-    },
-    {
-     "titulo": "INCLUSÃO Centro de Convivência da Apae encerra 2026 com apresentação",
-     "url": "https://sampi.net.br/jundiai/noticias/3026707/jundiai/2026/12/centro-de-convivencia-da-apae-encerra-2026-com-apresentacao"
     },
     {
      "titulo": "CONSUMO Ceia de Natal: em Jundiaí, preços podem variar até 120%",
@@ -749,7 +753,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026631/esporte/2026/12/corinthians-faz-acordo-e-tem-ate-dia-4-para-vender-yuri-alberto"
     },
     {
-     "titulo": "2 DOM GABRIEL Delegada decreta prisão de motorista após capotamento",
+     "titulo": "1 DOM GABRIEL Delegada decreta prisão de motorista após capotamento",
      "url": "https://sampi.net.br/jundiai/noticias/3026627/geral/2026/12/delegada-decreta-prisao-de-motorista-apos-capotamento"
     },
     {
@@ -761,16 +765,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026621/esporte/2026/12/palmeiras-vira-contra-a-ferroviaria-e-chega-ao-penta-do-paulista"
     },
     {
+     "titulo": "Família de vítima é localizada após uma semana",
+     "url": "https://sampi.net.br/jundiai/noticias/3026603/geral/2026/12/familia-de-vitima-e-localizada-apos-uma-semana"
+    },
+    {
      "titulo": "POLÍTICA Posse de Lula terá Ney, Vittar, Alceu Valença e Baiana System",
      "url": "https://sampi.net.br/jundiai/noticias/3026597/celebridades/2026/12/posse-de-lula-tera-ney-vittar-alceu-valenca-e-baiana-system"
     },
     {
      "titulo": "CULINÁRIA Doce de manga verde",
      "url": "https://sampi.net.br/jundiai/noticias/3026557/receitas-da-sonia/2026/12/doce-de-manga-verde"
-    },
-    {
-     "titulo": "1 DOM GABRIEL Capotamento deixa mulher morta e duas pessoas feridas em Rodovia",
-     "url": "https://sampi.net.br/jundiai/noticias/3026549/jundiai/2026/12/capotamento-deixa-mulher-morta-e-duas-pessoas-feridas-em-rodovia"
     },
     {
      "titulo": "Roller Freestyle Jovens de Jundiaí se destacam no patins estadual",
@@ -783,10 +787,6 @@
     {
      "titulo": "EsporteCBF divulga tabela do Brasileiro 2027; veja os jogos da 1ª rodada",
      "url": "https://sampi.net.br/jundiai/noticias/3026520/esporte/2026/12/cbf-divulga-tabela-do-brasileiro-2027-veja-os-jogos-da-1-rodada"
-    },
-    {
-     "titulo": "É TETRA Gabriel Medina conquista o tetracampeonato mundial",
-     "url": "https://sampi.net.br/jundiai/noticias/3026493/geral/2026/12/gabriel-medina-conquista-o-tetracampeonato-mundial"
     }
    ]
   },
@@ -1273,6 +1273,26 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
+     "titulo": "André Mendonça suspende julgamento de decisões monocráticas Julgamento iniciado nesta segunda-feira (21) foi suspenso por até 90 dias, com o início da contagem a partir do dia 1º de fevereiro, quando termina o recesso do Judiciário.",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas"
+    },
+    {
+     "titulo": "China adverte EUA para que não prejudiquem relações com América Latina",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/china-adverte-eua-para-que-nao-prejudiquem-relacoes-com-america-latina"
+    },
+    {
+     "titulo": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado"
+    },
+    {
+     "titulo": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz"
+    },
+    {
+     "titulo": "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo"
+    },
+    {
      "titulo": "Bancos terão horários especiais de funcionamento no fim do ano",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano"
     },
@@ -1307,26 +1327,6 @@
     {
      "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
-    },
-    {
-     "titulo": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online"
-    },
-    {
-     "titulo": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao"
-    },
-    {
-     "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty"
-    },
-    {
-     "titulo": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria"
-    },
-    {
-     "titulo": "Policiais são denunciados por tortura na Operação Contenção, no RJ",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-22T12:56:49",
+     "titulo": "Polícia investiga responsável por avançar em cruzamento e causar morte de adolescente em Porto Feliz",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/22/policia-investiga-responsavel-por-avancar-em-cruzamento-e-causar-morte-de-adolescente-em-porto-feliz.ghtml"
+    },
+    {
+     "data": "2026-12-22T12:00:07",
+     "titulo": "Caminhão tomba e derrama carga de sucata e combustível em rodovia de Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/22/tombamento-de-caminhao-derrama-carga-de-sucata-e-combustivel-em-rodovia-de-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-22T10:36:36",
      "titulo": "Ursos transferidos para santuário em Joanópolis ganham novos nomes; soltura em recinto será nesta terça",
      "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/22/ursos-transferidos-para-santuario-em-joanopolis-ganham-novos-nomes-soltura-em-recinto-sera-nesta-terca.ghtml"
@@ -2442,22 +2452,27 @@
      "data": "2026-12-21T05:06:37",
      "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-21T05:06:34",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-21T05:05:47",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-22T10:08:00",
+     "titulo": "Uma obra a cada 4 horas: SP investe cerca de R$ 4 bilhões e entrega seis obras por dia em escolas e creches",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/uma-obra-a-cada-4-horas-sp-investe-cerca-de-r-4-bilhoes-e-entrega-seis-obras-por-dia-em-escolas-e-creches/"
+    },
+    {
+     "data": "2026-12-22T09:59:30",
+     "titulo": "PM e MP de SP prendem 21 pessoas em operação contra o crime organizado na região de Franca",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-e-mp-de-sp-prendem-21-pessoas-em-operacao-contra-o-crime-organizado-na-regiao-de-franca/"
+    },
+    {
+     "data": "2026-12-22T09:35:45",
+     "titulo": "Mpox: tire suas dúvidas sobre vacinação, sintomas e prevenção",
+     "url": "https://www.agenciasp.sp.gov.br/saude/mpox-tire-suas-duvidas-sobre-vacinacao-sintomas-e-prevencao/"
+    },
     {
      "data": "2026-12-22T08:40:00",
      "titulo": "Pela 1ª vez, auxílio-aluguel do Estado abre caminho para recomeço a mais de 11,3 mil mulheres vítimas de violência",
@@ -2466,7 +2481,7 @@
     {
      "data": "2026-12-22T08:30:26",
      "titulo": "Polícia Civil e MP fazem operação contra o tráfico de drogas e lavagem de dinheiro em SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-e-mp-fazem-trafico-de-drogas-e-lavagem-de-dinheiro-em-sp/"
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-e-mp-fazem-operacao-contra-o-trafico-de-drogas-e-lavagem-de-dinheiro/"
     },
     {
      "data": "2026-12-22T08:29:00",
@@ -2642,21 +2657,6 @@
      "data": "2026-12-19T14:02:43",
      "titulo": "Governo de SP anuncia pacote de R$ 230 milhões para recuperar cidades do Alto Tietê atingidas pelas chuvas",
      "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-anuncia-pacote-de-r-230-milhoes-para-recuperar-cidades-do-alto-tiete-atingidas-pelas-chuvas/"
-    },
-    {
-     "data": "2026-12-19T13:32:20",
-     "titulo": "Agência SP Verifica: Barragem da Penha integra sistema de controle de cheias da capital e não é responsável pela inundação no Alto Tietê nem no Jardim Pantanal",
-     "url": "https://www.agenciasp.sp.gov.br/verifica-sp/agencia-sp-verifica-barragem-da-penha-integra-sistema-de-controle-de-cheias-da-capital-e-nao-e-responsavel-pela-inundacao-de-bairros-como-o-jardim-pantanal/"
-    },
-    {
-     "data": "2026-12-19T13:10:00",
-     "titulo": "Novo centro de pesquisa e inovação da Fapesp busca respostas integradas para adaptação a emergências planetárias",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/novo-centro-de-pesquisa-e-inovacao-da-fapesp-busca-respostas-integradas-para-adaptacao-a-emergencias-planetarias/"
-    },
-    {
-     "data": "2026-12-19T12:34:05",
-     "titulo": "Polícia Civil de SP liberta reféns e prende suspeitos de roubo a transportadora em Guarulhos",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-de-sp-liberta-refens-e-prende-suspeitos-de-roubo-a-transportadora-em-guarulhos/"
     }
    ]
   },
@@ -2672,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva",
+     "titulo": "MEIO AMBIENTE O que acontece com o entulho depois que a caçamba sai da sua rua?",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-que-acontece-com-o-entulho-depois-que-a-cacamba-sai-da-sua-rua-2636"
+    },
+    {
+     "titulo": "POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva Homem de 48 anos foi preso em flagrante após adolescente de 17 anos denunciar importunação sexu...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
     },
     {
@@ -2680,11 +2684,11 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabelo-afinando-e-entradas-aumentando-hudson-apresenta-novidade-em-cabreuva-5317"
     },
     {
-     "titulo": "DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região Gabriel e Pietro saíram de casa na noite de domingo, 20, no bairro Fazenda Grande, e não foram...",
+     "titulo": "5 DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
     },
     {
-     "titulo": "4 LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
+     "titulo": "3 LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
     },
     {
@@ -2724,7 +2728,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-anunciar-agua-so-para-escritorios-data-centers-do-pinhal-projetam-42-milhoes-lmes-1937"
     },
     {
-     "titulo": "3 Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom",
+     "titulo": "4 Caso esclarecido IML revela o que provocou a morte de motorista de caminhão no Cecom",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/iml-revela-o-que-provocou-a-morte-de-motorista-de-caminhao-no-cecom-5330"
     },
     {
