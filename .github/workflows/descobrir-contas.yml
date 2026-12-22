@@ -89,24 +89,6 @@ jobs:
                       saida.setdefault("preenchido", {})[nome] = {"instagram_id": ig, "chave": VAR, "pagina": pg}
                       mudou = True
                       break
-          # Ainda sem ID: consulta o @ publico (business_discovery) por outra conta da mesma chave.
-          for nome, c in cfg.get("contas", {}).items():
-              usuario = (c.get("perfil") or "").lstrip("@").lower()
-              if c.get("instagram_id") or not usuario:
-                  continue
-              T = os.environ.get(c.get("token_env") or "META_TOKEN", "")
-              outra = next((o["instagram_id"] for o in cfg["contas"].values()
-                            if o.get("instagram_id") and o.get("token_env") == c.get("token_env")), None)
-              if not T or not outra:
-                  continue
-              r = get(T, outra, fields=f"business_discovery.username({usuario}){{id,username}}")
-              achado = (r.get("business_discovery") or {})
-              if achado.get("username", "").lower() == usuario and achado.get("id"):
-                  c["instagram_id"] = achado["id"]
-                  saida.setdefault("preenchido", {})[nome] = {"instagram_id": achado["id"], "por": "business_discovery"}
-                  mudou = True
-              else:
-                  saida.setdefault("nao_encontrado", {})[nome] = r.get("erro", "sem resposta")
           # Teste direto de cada conta com instagram_id: a chave dela enxerga o perfil?
           saida["teste_contas"] = {}
           T0 = os.environ.get("META_TOKEN", "")
