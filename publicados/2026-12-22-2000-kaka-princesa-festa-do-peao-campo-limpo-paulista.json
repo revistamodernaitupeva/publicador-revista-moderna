@@ -23,7 +23,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-22T20:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar amanha 20:00)",
   "site": {
     "titulo": "Kaká: o caminho inesperado pelo mundo das cortes",
@@ -33,5 +33,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18158985022534243",
+      "link": "https://www.instagram.com/p/DhRKvy3DTK-/",
+      "colaboracao": {
+        "k.andreatt": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1725698425589229"
+    },
+    "site": {
+      "id": 12749,
+      "link": "https://arevistamoderna.com.br/kaka-o-caminho-inesperado-pelo-mundo-das-cortes/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-22T22:52:21.973582+00:00"
 }
