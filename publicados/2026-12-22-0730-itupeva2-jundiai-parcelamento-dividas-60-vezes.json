@@ -16,7 +16,7 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-22T07:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T06:16:00-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-22T06:16:00-03:00",
@@ -25,5 +25,23 @@
     "texto": "A Câmara Municipal de Jundiaí realiza nesta terça-feira (22), às 9h, uma sessão extraordinária, convocada em regime de urgência, para analisar dois projetos de lei complementar enviados pela Prefeitura que tratam do parcelamento de impostos e de outros débitos inscritos na Dívida Ativa do município.\n\nO PLC 1203/2026 cria a Lei Geral Municipal de Parcelamento Administrativo, uma regra permanente que permitirá a pessoas físicas e empresas dividir débitos tributários e não tributários, como IPTU, ISS e taxas, em até 60 parcelas, em qualquer época do ano. O acordo poderá ser feito pela internet. A proposta não prevê desconto sobre o valor principal nem sobre multas, e os valores serão corrigidos pela taxa Selic. A parcela mínima será de 20% da Unidade Fiscal do Município (UFM) para pessoas físicas e de uma UFM para empresas.\n\nJá o PLC 1204/2026 prorroga até 30 de junho de 2027 o prazo de adesão ao Programa de Pagamento Incentivado de Parcelamento Administrativo (PPIPA-VI), que oferece descontos sobre os encargos legais e condições facilitadas para quem regularizar dívidas com o município. Segundo a Prefeitura, a janela prorrogada funcionará como uma transição até a regra permanente.\n\nDe acordo com a Secretaria Municipal de Finanças, a arrecadação da Dívida Ativa cresceu 12,07% entre janeiro e outubro de 2026 em relação ao mesmo período de 2025, um acréscimo de R$ 5,21 milhões. As duas propostas ainda dependem da aprovação dos vereadores para entrar em vigor.\n\nFonte: Tribuna de Jundiaí e Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-22-0730-itupeva2-jundiai-parcelamento-dividas-60-vezes-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18125841884472791",
+      "link": "https://www.instagram.com/p/DhP00mlERCQ/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1827871196009977"
+    },
+    "site": {
+      "id": 12708,
+      "link": "https://arevistamoderna.com.br/camara-de-jundiai-vota-hoje-parcelamento-de-dividas-em-ate-60-vezes-e-prorrogacao-de-descontos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-22T10:21:21.887526+00:00"
 }
