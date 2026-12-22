@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-22T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva abre acolhimento noturno para pessoas em situação de rua durante o período de chuvas",
     "texto": "Pessoas em situação de rua de Itupeva passaram a contar com um espaço seguro para dormir, fazer refeições e cuidar da higiene pessoal durante o período de maior incidência de chuvas. A Prefeitura iniciou na quinta-feira (17) o Acolhimento Provisório Noturno, que funcionará por 60 dias.\n\nA ação é realizada pela Associação SOS Cristão, em parceria com o Centro de Referência Especializado de Assistência Social (CREAS). O espaço oferece dormitórios e banheiros, jantar e café da manhã, máquina de lavar roupas, atividades educativas e orientação e acompanhamento socioassistencial.\n\nO acolhimento é destinado exclusivamente ao público masculino e permite que os participantes permaneçam acompanhados de seus animais de estimação. Todas as vagas já foram preenchidas por pessoas cadastradas e acompanhadas pelo CREAS, conforme critérios da equipe técnica. Durante o dia, os participantes realizam suas atividades normalmente e retornam ao local à noite.\n\nA iniciativa dá continuidade ao trabalho da Operação Noites Frias, que atendeu a população em situação de rua no inverno. A Secretaria de Desenvolvimento Social manterá o acompanhamento mesmo durante o recesso de fim de ano, e a Guarda Civil Municipal disponibilizará pelo menos um agente no período noturno.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-22-1900-acolhimento-noturno-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18012269033791492",
+      "link": "https://www.instagram.com/p/DhRDybUjaO9/"
+    },
+    "facebook": {
+      "id": "464166133630381_1725662025592869"
+    },
+    "site": {
+      "id": 12743,
+      "link": "https://arevistamoderna.com.br/itupeva-abre-acolhimento-noturno-para-pessoas-em-situacao-de-rua-durante-o-periodo-de-chuvas-2/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-22T21:51:14.036443+00:00"
 }
