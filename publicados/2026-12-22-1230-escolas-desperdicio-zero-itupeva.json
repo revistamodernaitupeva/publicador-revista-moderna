@@ -13,11 +13,26 @@
   "foto_credito": "Jornal de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-22T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva premia 12 unidades escolares no Projeto Desperdício Zero",
     "texto": "A Prefeitura de Itupeva, por meio da Secretaria de Educação, realizou na manhã de quinta-feira (17) a cerimônia de encerramento e premiação do Projeto Desperdício Zero, iniciativa que mobilizou a rede municipal de ensino ao longo de 2026, com foco no consumo responsável, na redução do desperdício de alimentos e na valorização da alimentação escolar.\n\nDoze unidades escolares foram reconhecidas, avaliadas em duas categorias. Na quantitativa, foram premiadas as creches CEMEB Iracema Pessini Raymundo e CEMEB Renato Foga e as escolas CEMEB Catarina Reinholz Sabó e CEMEB Professora Thereza Angelina Lourençón.\n\nNa categoria qualitativa, foram reconhecidas as unidades CEMEB Cleusa Marchi Barbi, CEMEB Aparecida Pickles Oliveira, CEMEB José Egídio, CEMEB Jacob Victor Levis, CEMEB Cássio Bussab, CEMEB Vereador Edicarlos Candiani Luna, CEMEB Professora Thereza Angelina Lourençón, CEMEB Professora Maria Stella Sales Izzo, CEMEB Iracema Pessini Raymundo e CEMEB Maria José de Melo.\n\nDurante o evento, representantes de cinco unidades compartilharam as ações desenvolvidas e os resultados observados, e a equipe de nutrição apresentou os critérios usados na avaliação.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-22-1230-escolas-desperdicio-zero-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18018587109005493",
+      "link": "https://www.instagram.com/p/DhQXKlMI46T/"
+    },
+    "facebook": {
+      "id": "464166133630381_1725370192288719"
+    },
+    "site": {
+      "id": 12729,
+      "link": "https://arevistamoderna.com.br/itupeva-premia-12-unidades-escolares-no-projeto-desperdicio-zero/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-22T15:21:18.714754+00:00"
 }

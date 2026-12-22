@@ -17,5 +17,7 @@
   "horario": "2026-12-22T12:30:00-03:00",
   "status": "aprovado",
   "aprovado_em": "2026-12-22T06:22:02-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "resultado": {},
+  "tentativas": 1
 }
