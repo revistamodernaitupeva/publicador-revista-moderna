@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T21:43:07.913615+00:00",
+ "gerado_em": "2026-12-23T23:43:13.595863+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,31 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-23T19:38:07",
+     "titulo": "Santos assina renovação com Arthur até o fim de 2028",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-assina-renovacao-com-arthur-ate-o-fim-de-2028/"
+    },
+    {
+     "data": "2026-12-23T19:05:51",
+     "titulo": "Palmeiras contrata 2º reforço para próxima temporada",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-contrata-2o-reforco-para-proxima-temporada/"
+    },
+    {
+     "data": "2026-12-23T18:23:58",
+     "titulo": "São Paulo na Copinha 2027: Veja os inscritos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-na-copinha-2027-veja-os-inscritos/"
+    },
+    {
+     "data": "2026-12-23T17:40:29",
+     "titulo": "Santos sofre 2 condenações e pode sofrer mais transfer bans",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-sofre-2-condenacoes-e-pode-sofrer-mais-transfer-bans/"
+    },
+    {
+     "data": "2026-12-23T16:59:19",
+     "titulo": "Caso Yuri Alberto: Zenit ameaça processar o clube no CAS ou FIFA",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/caso-yuri-alberto-zenit-ameaca-processar-o-clube-no-cas-ou-fifa/"
+    },
+    {
      "data": "2026-12-23T16:26:14",
      "titulo": "Lateral do São Paulo desperta interesse de 3 times",
      "url": "https://tribunadejundiai.com.br/mais/esportes/lateral-do-sao-paulo-desperta-interesse-de-3-times/"
@@ -589,31 +614,6 @@
      "data": "2026-12-23T06:41:56",
      "titulo": "Salário de Gabigol vira principal entrave para permanência",
      "url": "https://tribunadejundiai.com.br/mais/esportes/salario-de-gabigol-vira-principal-entrave-para-permanencia/"
-    },
-    {
-     "data": "2026-12-23T06:15:11",
-     "titulo": "São Paulo e Arboleda chegam a acordo para saída, mas dívida com empresário trava",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-arboleda-chegam-a-acordo-para-saida-mas-divida-com-empresario-trava/"
-    },
-    {
-     "data": "2026-12-22T21:25:59",
-     "titulo": "Santos confirma local de pré-temporada e estreia do Paulistão",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-confirma-local-de-pre-temporada-e-estreia-do-paulistao/"
-    },
-    {
-     "data": "2026-12-22T21:08:16",
-     "titulo": "Corinthians avança por André Ramalho e trabalha por 4 renovações",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-avanca-por-andre-ramalho-e-trabalha-por-4-renovacoes/"
-    },
-    {
-     "data": "2026-12-22T20:30:15",
-     "titulo": "Santos conversa com Ganso, mas salário é entrave",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-conversa-com-ganso-mas-salario-e-entrave/"
-    },
-    {
-     "data": "2026-12-22T20:05:57",
-     "titulo": "Santos avança para fechar com 1º reforço de 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-avanca-para-fechar-com-1o-reforco-de-2027/"
     }
    ]
   },
@@ -628,6 +628,10 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "POLÍTICA Lula confirma Camilo, Gleisi e mais 8 em recorde de ministérios",
+     "url": "https://sampi.net.br/jundiai/noticias/3027379/brasil-e-mundo/2026/12/lula-confirma-camilo-gleisi-e-mais-8-em-recorde-de-ministerios"
+    },
     {
      "titulo": "2027 Lula confirma ministros para o quarto mandato",
      "url": "https://sampi.net.br/jundiai/noticias/3027334/politica/2026/12/lula-confirma-ministros-para-o-quarto-mandato"
@@ -723,10 +727,6 @@
     {
      "titulo": "LUTO Morre Clint Eastwood, lenda do cinema mundial, aos 96 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027162/celebridades/2026/12/morre-clint-eastwood-lenda-do-cinema-mundial-aos-96-anos"
-    },
-    {
-     "titulo": "SAÚDE Anvisa monitora gravidez durante uso de canetas emagrecedoras",
-     "url": "https://sampi.net.br/jundiai/noticias/3027160/brasil-e-mundo/2026/12/anvisa-monitora-gravidez-durante-uso-de-canetas-emagrecedoras"
     },
     {
      "titulo": "'CALA-TE' Leonardo faz comentário homofóbico em show e nora reage",
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Receita apreende produtos com indícios de irregularidades no Rio As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de falsa declaração de conteúdo e violações de direitos de propriedade intelectual.",
+     "titulo": "Fachin: ameaças a membros do STF afrontam independência do Judiciário O planejamento foi desmontado pela Operação Anti Impetum, deflagrada em oito estados com a coordenação da Polícia Civil do Distrito Federal (PCDF).",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario"
+    },
+    {
+     "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica"
+    },
+    {
+     "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado"
+    },
+    {
+     "titulo": "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez"
+    },
+    {
+     "titulo": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia"
+    },
+    {
+     "titulo": "BNDES seleciona instituições para o Restaura Rio Doce",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce"
+    },
+    {
+     "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio"
-    },
-    {
-     "titulo": "Crimes contra mulheres tem aumento no estado de São Paulo",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/crimes-contra-mulheres-tem-aumento-no-estado-de-sao-paulo"
-    },
-    {
-     "titulo": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b"
-    },
-    {
-     "titulo": "Governo do Rio alerta municípios para cuidados com calor extremo",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo"
-    },
-    {
-     "titulo": "Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media"
-    },
-    {
-     "titulo": "Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia"
-    },
-    {
-     "titulo": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-23T22:15:30",
+     "titulo": "Corpo de homem é encontrado em estado de decomposição dentro de carro em São Roque",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/corpo-de-homem-e-encontrado-em-estado-de-decomposicao-dentro-de-carro-em-sao-roque.ghtml"
+    },
+    {
      "data": "2026-12-23T21:12:45",
      "titulo": "Indústria química com operações em Salto oferece centenas de vagas de trabalho; confira",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/industria-quimica-com-operacoes-em-salto-oferece-centenas-de-vagas-de-trabalho-confira.ghtml"
@@ -2447,11 +2452,6 @@
      "data": "2026-12-22T12:56:49",
      "titulo": "Polícia investiga responsável por avançar em cruzamento e causar morte de adolescente em Porto Feliz",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/22/policia-investiga-responsavel-por-avancar-em-cruzamento-e-causar-morte-de-adolescente-em-porto-feliz.ghtml"
-    },
-    {
-     "data": "2026-12-22T12:00:07",
-     "titulo": "Tombamento de carreta deixa duas pessoas feridas na SP-360 em Itatiba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/22/tombamento-de-caminhao-derrama-carga-de-sucata-e-combustivel-em-rodovia-de-sorocaba.ghtml"
     }
    ]
   },
@@ -2737,6 +2737,11 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
+     "data": "2026-12-23T19:54:15",
+     "titulo": "Boa noite da PM! PM vai conferir se presos da “saidinha” estão em casa durante a noite",
+     "url": "https://poptvweb.com.br/boa-noite-da-pm-pm-vai-conferir-se-presos-da-saidinha-estao-em-casa-durante-a-noite/"
+    },
+    {
      "data": "2026-12-23T16:49:34",
      "titulo": "Traficante preso pela DISE de Jundiaí com 25 tijolos de maconha vai passar o Natal na cadeia",
      "url": "https://poptvweb.com.br/traficante-preso-pela-dise-de-jundiai-com-25-tijolos-de-maconha-vai-passar-o-natal-na-cadeia/"
@@ -2930,11 +2935,6 @@
      "data": "2026-12-16T14:40:32",
      "titulo": "Idosa de 67 anos morre após passar mal e cair na rua em Várzea Paulista",
      "url": "https://poptvweb.com.br/idosa-de-67-anos-morre-apos-passar-mal-e-cair-na-rua-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-15T19:37:59",
-     "titulo": "Idoso é esfaqueado dentro de pensão e fica em estado grave; uma idosa também é atingida",
-     "url": "https://poptvweb.com.br/idoso-e-esfaqueado-dentro-de-pensao-e-fica-em-estado-grave-uma-idosa-tambem-e-atingida/"
     }
    ]
   }
