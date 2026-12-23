@@ -15,11 +15,13 @@
   "foto_credito": "Arquivo enviado à redação",
   "licenca_verificada": false,
   "criado_em": "2026-12-23T07:25:00-03:00",
-  "status": "rascunho",
+  "status": "aprovado",
   "site": {
     "titulo": "Câmara de Campo Limpo Paulista decide pela cassação do mandato do prefeito Adeildo Nogueira",
     "texto": "A Câmara Municipal de Campo Limpo Paulista decidiu cassar o mandato do prefeito Adeildo Nogueira (PL). A votação ocorreu em uma sessão que se estendeu até a madrugada desta quarta-feira (23).\n\nDos sete itens de acusação votados pelos vereadores, quatro foram aceitos pelo Legislativo, o que resultou na perda do mandato.\n\nNa votação, os vereadores Kesley Foresto e Edão, do PL, mesmo partido do prefeito, votaram a favor da cassação na maior parte das acusações. Paulo Preza, Fernando do Transporte e Dr. Gilberto votaram alinhados à defesa do prefeito. Dr. Cléber do Esporte e João Pintor tiveram votos favoráveis e contrários, de acordo com cada acusação.\n\nA decisão deverá ser encaminhada à Justiça Eleitoral.",
     "imagem": "2026-12-23-0830-itupeva2-campo-limpo-paulista-cassacao-prefeito-site.jpg",
     "status": "publish"
-  }
+  },
+  "horario": "2026-12-23T07:25:33-03:00",
+  "aprovado_em": "2026-12-23T07:20:33-03:00"
 }
