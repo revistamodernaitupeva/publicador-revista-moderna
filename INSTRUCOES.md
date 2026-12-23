@@ -131,6 +131,11 @@ O rodapé do template passou a ter a Invictus Barbearia no lugar do último "SUA
 - Grade: 07:30, 13:00, 19:30 e 22:30 (meia hora depois da @arevistamoderna). **Assuntos diferentes dos da @arevistamoderna no mesmo dia e no dia anterior:** a Meta reduz o alcance de conteúdo repetido/não original entre contas.
 
 ## Fontes da busca – grupo itupeva (atualizado em 12/12/2026)
+
+FONTES INDICADAS PELO DONO (23/12/2026) – perfis do Instagram para PAUTAS (somente como pista de assunto):
+- @jardimsantagertrudes.oficial (https://www.instagram.com/jardimsantagertrudes.oficial)
+- @regiaodoretiro (https://www.instagram.com/regiaodoretiro)
+Uso: a rotina e o robô NÃO conseguem abrir o Instagram (robots_disallowed / bloqueio), então estes perfis entram na busca por WebSearch ("Jardim Santa Gertrudes", "Região do Retiro" + assunto, Itupeva/Jundiaí) e quando o dono mandar print, texto ou link de um post específico. Nunca repostar arte, vídeo ou foto desses perfis (regra da Meta: sem foto de rede social); confirmar o fato em outra fonte pública quando possível, reescrever com palavras próprias, usar foto própria/da prefeitura/jornal ou Commons e creditar o perfil na legenda ("Informação: @perfil") quando ele for a única fonte.
 Testadas pelo robô em 12/12/2026 (ok): J Prefeitura de Jundiaí · TI Tribuna–Itupeva · T Tribuna geral · JJ Jornal de Jundiaí (Sampi; corrigido) · LV Louveira · G Agência Brasil · TE Tribuna–Empreenda (perfis de gente e negócios) · TV Tribuna–Vagas e concursos · TLV/TVP/TCL/TJA Tribuna–Louveira, Várzea Paulista, Campo Limpo Paulista e Jarinu · G1 g1 Sorocaba e Jundiaí (RSS; **só texto, foto do g1 nunca**) · SP Agência SP (Governo do Estado: serviços, vagas, Poupatempo, operações de feriado) · PC Portal da Cidade Cabreúva · PT Pop TV (muito conteúdo policial: usar só serviço, gente e cidade). Bloqueadas ao robô (403): P Prefeitura de Itupeva, CB Cabreúva, Campo Limpo e Jarinu → usar WebSearch/WebFetch. Sem site acessível: Conexão Itupeva, A Voz da Região, Câmara de Itupeva, Jornal Expressão.
 
 ## O que dá engajamento (relatório de métricas até 07/12/2026, 107 posts da @arevistamoderna)
