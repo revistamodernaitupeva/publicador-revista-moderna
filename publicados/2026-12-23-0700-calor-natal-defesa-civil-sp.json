@@ -13,11 +13,26 @@
   "foto_credito": "Agência SP",
   "licenca_verificada": false,
   "horario": "2026-12-23T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Defesa Civil alerta para onda de calor entre quarta (23) e domingo (27), com até 39 °C no interior de SP",
     "texto": "A Defesa Civil do Estado de São Paulo alerta para uma onda de calor entre esta quarta-feira (23) e o domingo (27). Em algumas regiões do interior, os termômetros podem chegar a 39 °C.\n\nA capital paulista registrou na terça-feira (22) a temperatura mais alta do ano até agora: 35,5 °C, na região de Interlagos, zona sul. Na quarta (23) e na quinta (24), véspera de Natal, a previsão é de sol e possibilidade de pancadas isoladas de chuva. No feriado de Natal, sexta (25), o calor continua, com chuva localizada à tarde e à noite. No sábado (26), a sensação de abafamento deve persistir, e no domingo (27) as temperaturas podem começar a diminuir em parte do estado.\n\nA combinação de calor e umidade favorece pancadas de verão, principalmente à tarde e à noite, que podem vir com raios e rajadas de vento. Em caso de chuva forte com raios, a orientação é buscar abrigo em local fechado e não ficar em áreas abertas ou sob árvores.\n\nPara reduzir os efeitos do calor, a Defesa Civil recomenda beber água com frequência, evitar o sol forte nos horários mais quentes, manter os ambientes arejados, redobrar os cuidados com crianças, idosos e pessoas com doenças crônicas e garantir água fresca e sombra para os animais. Crianças e animais nunca devem ficar dentro de veículos estacionados.\n\nAlertas da Defesa Civil podem ser recebidos por SMS, enviando o CEP para o número 40199. Em emergências, os telefones são 199 (Defesa Civil) e 193 (Corpo de Bombeiros).\n\nFonte: Agência SP | Texto de Revista Moderna",
     "imagem": "2026-12-23-0700-calor-natal-defesa-civil-sp-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18171675658489486",
+      "link": "https://www.instagram.com/p/DhSWQsLD7Gk/"
+    },
+    "facebook": {
+      "id": "464166133630381_1726134518878953"
+    },
+    "site": {
+      "id": 12755,
+      "link": "https://arevistamoderna.com.br/defesa-civil-alerta-para-onda-de-calor-entre-quarta-23-e-domingo-27-com-ate-39-c-no-interior-de-sp/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T09:51:57.701964+00:00"
 }
