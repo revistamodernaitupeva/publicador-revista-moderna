@@ -20,7 +20,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-23T10:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar 23/12 10:00)",
   "site": {
     "titulo": "Camila Brenda: a segunda princesa que quer deixar um legado",
@@ -30,5 +30,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18395099989227199",
+      "link": "https://www.instagram.com/p/DhSq2S2DYg3/",
+      "colaboracao": {
+        "camilabrenda__": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1726314258860979"
+    },
+    "site": {
+      "id": 12775,
+      "link": "https://arevistamoderna.com.br/camila-brenda-a-segunda-princesa-que-quer-deixar-um-legado/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T12:52:02.490892+00:00"
 }

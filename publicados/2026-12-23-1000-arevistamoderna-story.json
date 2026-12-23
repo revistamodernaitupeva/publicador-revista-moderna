@@ -10,7 +10,14 @@
   "horario": "2026-12-23T10:00:00-03:00",
   "origem": "2026-12-23-0900-caio-waldorf-bastidores-eventos-criador-conteudo.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-23T09:01:04.071107-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18391376794235785",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4058494402443557094"
+    }
+  },
+  "movido_em": "2026-12-23T12:51:04.400045+00:00"
 }
