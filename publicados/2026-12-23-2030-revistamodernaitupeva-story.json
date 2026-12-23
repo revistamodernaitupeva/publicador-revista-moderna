@@ -10,8 +10,15 @@
   "horario": "2026-12-23T20:30:00-03:00",
   "origem": "2026-12-23-1930-itupeva2-fusca-luiz-da-adelia-cabreuva.json",
   "titulo": "Cabreúva tem 782 Fuscas registrados, e Luiz da Adélia preserva um deles",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-23T19:31:04.308090-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18042890255849574",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4058811793062279108"
+    }
+  },
+  "movido_em": "2026-12-23T23:21:44.199800+00:00"
 }
