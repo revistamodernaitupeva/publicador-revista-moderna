@@ -1,0 +1,6 @@
+Rodada 23/12/2026 (rotina diaria Itupeva, direto na fila)
+Robo: listas ok (J, TI, T, JJ, TE, TLV, TVP, TCL, G, SP, PT, G1, LV, PC, TJA); P Prefeitura de Itupeva e CB Prefeitura de Cabreuva: HTTP 403 (usado WebFetch na Prefeitura de Itupeva, ok ate 19/12). Materias: 10 de 12 ok; 2 de Louveira sem retorno. Fotos pelo robo: 5 ok.
+Consideradas: Nucleo V.I.V.A. (12/12, antiga), RD Saude vagas (mutirao ja passou, descartada), Hospital Sao Vicente 124 anos, Parques de Jundiai (horarios fim de ano), ROMU Cabreuva (podio), Fuscas Cabreuva, Anac fiscais (Agencia Brasil), Circuito das Frutas (foto 1024x471, sem uso), DDM 24h Jundiai (tema violencia domestica, proibido), Pop TV (so policial).
+Descartes por repeticao: castracao, Desperdicio Zero, merenda, acolhimento noturno, chuva, Natal Encantado (ja publicados).
+Enfileirado: 07:00 calor Natal (Agencia SP, Defesa Civil); 12:30 maior panetone do Brasil em Varzea Paulista (Tribuna, gente e conquistas); 19:00 Family Cirkus em Itupeva (Prefeitura de Itupeva); 22:00 Saude de Itupeva 8 mil consultas e exames (Tribuna). Itupeva: 2 de 4. Brasil/mundo: nenhum.
+Fotos: todas da propria materia da fonte (Agencia SP, Tribuna, ecrie/Prefeitura de Itupeva). Calor: foto de arquivo da Agencia SP de pessoas na rua (nao identificaveis); licenca_verificada false.
