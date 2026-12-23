@@ -14,7 +14,7 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "criado_em": "2026-12-23T09:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Férias com o pai autorizam desconto na pensão alimentícia? Por Dra. Letícia Gomes Marques | Colunista",
     "texto": "Com a chegada das férias escolares, muitas famílias se deparam com uma dúvida importante. Quando os filhos passam parte das férias com o genitor que paga a pensão alimentícia, o valor pode ser reduzido?\n\nA resposta é que não existe redução automática, pois mesmo durante as férias, despesas do filho como moradia e mensalidade escolar continuam existindo.\n\nAlém disso, com a aproximação do novo ano letivo, surgem outros gastos, como materiais escolares, uniformes, livros e matrículas, cujo custeio deve observar o que foi estabelecido no acordo homologado ou na decisão judicial.\n\nPor isso, formalizar tanto a pensão alimentícia quanto o regime de convivência é fundamental para garantir segurança jurídica e organização financeira às famílias.\n\nDra. Letícia Gomes Marques\nAdvogada | OAB/SP 496.417",
@@ -27,5 +27,21 @@
   ],
   "horario": "2026-12-23T11:30:00-03:00",
   "aprovado_em": "2026-12-23T09:24:00-03:00",
-  "aprovacao": "aprovado pelo usuario"
+  "aprovacao": "aprovado pelo usuario",
+  "resultado": {
+    "instagram": {
+      "id": "18141096787656359",
+      "link": "https://www.instagram.com/p/DhS1LN3mjeX/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente",
+        "leticiagomes.advocacia": "convite enviado (aceitar no app)"
+      }
+    },
+    "site": {
+      "id": 12786,
+      "link": "https://arevistamoderna.com.br/ferias-com-o-pai-autorizam-desconto-na-pensao-alimenticia-por-dra-leticia-gomes-marques-colunista/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T14:22:01.489949+00:00"
 }
