@@ -177,3 +177,5 @@ REGRA DO DONO (22/12/2026 15:20) – REPORTAGEM ESPECIAL SEMANAL (@revistamodern
 - A conta `valinhosvinhedo` publica tambem no site arevistamoderna.com.br, categoria "Valinhos / Vinhedo" (ID 59, `contas.valinhosvinhedo.site_categorias`). Usa as credenciais padrao (WP_USUARIO/WP_SENHA).
 - Todo post leva `"plataformas": ["instagram","site"]` e o bloco `site` {titulo curto sem emoji, texto com 3 a 5 paragrafos jornalisticos sem hashtags nem "Siga", terminando em "Fonte: VEICULO | Texto de Revista Moderna", imagem NOME-site.jpg, status "publish", tags ["Valinhos"] ou ["Vinhedo"]}. A foto do site sai de `arte/foto_site.py FOTO NOME-site.jpg crop=...` (1200x800, so a foto).
 - Se o Instagram estiver bloqueado, um post so de site usa `"plataformas": ["site"]`.
+
+REGRA DO DONO (23/12/2026 07:19): texto enviado pelo dono SEMPRE é reescrito com palavras próprias (mantendo os fatos), a não ser que ele peça expressamente para não mudar. Toda vez que montar um rascunho, MANDAR NA CONVERSA o texto completo (legenda e texto do site) para ele ver, não só a arte.
