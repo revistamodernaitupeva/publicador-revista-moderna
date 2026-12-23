@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-22T18:10:44.414521+00:00",
+ "gerado_em": "2026-12-23T08:39:04.253659+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
    "fonte": "Prefeitura de Cajamar",
    "itens": [
+    {
+     "data": "2026-12-22T15:05:00",
+     "titulo": "Jantar de fim de ano do Núcleo do Idoso de Cajamar promove integração e fortalece vínculos sociais",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/22/jantar-de-fim-de-ano-do-nucleo-do-idoso-de-cajamar-promove-integracao-e-fortalece-vinculos-sociais/"
+    },
     {
      "data": "2026-12-21T08:37:37",
      "titulo": "Câmara Hiperbárica completa um ano no Complexo de Saúde de Cajamar com mais de 2 mil sessões realizadas",
@@ -199,11 +204,6 @@
      "data": "2026-11-27T16:59:00",
      "titulo": "Prefeitura de Cajamar entrega EMEB Arnaldo Correa da Silveira reformada no Ponunduva",
      "url": "https://cajamar.sp.gov.br/noticias/2026/11/27/prefeitura-de-cajamar-entrega-emeb-arnaldo-correa-da-silveira-reformada-no-ponunduva/"
-    },
-    {
-     "data": "2026-11-26T13:11:33",
-     "titulo": "Zoonoses promove ação de conscientização na Semana de Combate à Dengue",
-     "url": "https://cajamar.sp.gov.br/noticias/2026/11/26/zoonoses-promove-acao-de-conscientizacao-na-semana-de-combate-a-dengue/"
     }
    ]
   },
@@ -211,204 +211,167 @@
    "fonte": "Destaque Regional",
    "itens": [
     {
-     "data": "2026-12-22T10:11:24",
+     "aviso": "API WordPress indisponível (HTTP Error 403: Forbidden); lista lida da página inicial"
+    },
+    {
+     "titulo": "Contato",
+     "url": "https://destaqueregional.com.br/contato-fale-com-o-destaque-regional/"
+    },
+    {
      "titulo": "Dupla é presa por planejar assalto à casa do ex-prefeito Silvio Peccioli",
      "url": "https://destaqueregional.com.br/dupla-e-presa-por-planejar-assalto-a-casa-do-ex-prefeito-silvio-peccioli/"
     },
     {
-     "data": "2026-12-21T08:38:12",
      "titulo": "Verão começa com forte onda de calor em São Paulo e temporal isolado",
      "url": "https://destaqueregional.com.br/verao-comeca-com-forte-onda-de-calor-em-sao-paulo-e-temporal-isolado/"
     },
     {
-     "data": "2026-12-20T09:40:27",
      "titulo": "Motorista é preso por embriaguez após acidente com moto em Jordanésia",
      "url": "https://destaqueregional.com.br/motorista-e-preso-por-embriaguez-apos-acidente-com-moto-em-jordanesia/"
     },
     {
-     "data": "2026-12-20T06:35:55",
      "titulo": "Polícia realiza sonho de menino apaixonado pela corporação, em Santana de Parnaíba",
      "url": "https://destaqueregional.com.br/policia-realiza-sonho-de-menino-apaixonado-pela-corporacao-em-santana-de-parnaiba/"
     },
     {
-     "data": "2026-12-19T19:15:13",
-     "titulo": "Prefeito Kauan entrega mais de 18 mil brinquedos em Cajamar",
-     "url": "https://destaqueregional.com.br/prefeito-kauan-entrega-mais-de-18-mil-brinquedos-em-cajamar/"
-    },
-    {
-     "data": "2026-12-19T19:08:08",
-     "titulo": "Homem tenta invadir casa da ex-esposa e é preso em Santana de Parnaíba",
-     "url": "https://destaqueregional.com.br/homem-tenta-invadir-casa-da-ex-esposa-e-e-preso-em-santana-de-parnaiba/"
-    },
-    {
-     "data": "2026-12-18T08:25:25",
-     "titulo": "Padaria é inaugurada no Centro de Detenção P. entre Jundiaí e Cajamar",
-     "url": "https://destaqueregional.com.br/padaria-e-inaugurada-no-centro-de-detencao-p-entre-jundiai-e-cajamar/"
-    },
-    {
-     "data": "2026-12-17T09:54:52",
-     "titulo": "Polícia investiga morte de mulher em piscina de chácara em Santana de Parnaíba",
-     "url": "https://destaqueregional.com.br/policia-investiga-morte-de-mulher-em-piscina-de-chacara-em-santana-de-parnaiba/"
-    },
-    {
-     "data": "2026-12-17T08:06:43",
-     "titulo": "Gravíssimo acidente com mortes interdita Anhanguera em Cajamar",
-     "url": "https://destaqueregional.com.br/gravissimo-acidente-com-mortes-interdita-anhanguera-em-cajamar/"
-    },
-    {
-     "data": "2026-12-16T23:58:33",
-     "titulo": "Homem arrastado por correnteza em Cajamar é encontrado vivo",
-     "url": "https://destaqueregional.com.br/homem-arrastado-por-correnteza-em-cajamar-e-encontrado-vivo/"
-    },
-    {
-     "data": "2026-12-16T12:09:51",
-     "titulo": "Chuva alaga Cajamar e região e homem é arrastado pelo rio",
-     "url": "https://destaqueregional.com.br/chuva-alaga-cajamar-e-regiao-e-homem-e-arrastado-pelo-rio/"
-    },
-    {
-     "data": "2026-12-16T10:00:00",
-     "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP",
-     "url": "https://destaqueregional.com.br/transito-ao-vivo-rodovia-anhanguera-km-36-cajamar-3/"
-    },
-    {
-     "data": "2026-12-16T08:58:34",
-     "titulo": "Família Cajamar: Kauãn anuncia pagamento e bônus de fim de ano",
-     "url": "https://destaqueregional.com.br/familia-cajamar-kauan-anuncia-pagamento-e-bonus-de-fim-de-ano/"
-    },
-    {
-     "data": "2026-12-16T07:54:50",
-     "titulo": "Prefeitura de Cajamar intensifica atendimento e limpeza após fortes chuvas",
-     "url": "https://destaqueregional.com.br/prefeitura-de-cajamar-intensifica-atendimento-e-limpeza-apos-fortes-chuvas/"
-    },
-    {
-     "data": "2026-12-15T18:36:10",
-     "titulo": "Trânsito: acidentes “travam” Anhanguera e Edgard Máximo Zambotto em Cajamar",
-     "url": "https://destaqueregional.com.br/transito-acidentes-travam-anhanguera-e-edgard-maximo-zambotto-em-cajamar/"
-    },
-    {
-     "data": "2026-12-15T18:13:26",
-     "titulo": "Defesa Civil alerta para mais chuva forte entre quarta e quinta-feira",
-     "url": "https://destaqueregional.com.br/defesa-civil-alerta-para-mais-chuva-forte-entre-quarta-e-quinta-feira/"
-    },
-    {
-     "data": "2026-12-15T10:33:31",
-     "titulo": "Chuvas afetam o abastecimento em Cajamar",
-     "url": "https://destaqueregional.com.br/chuvas-afetam-o-abastecimento-em-cajamar/"
-    },
-    {
-     "data": "2026-12-15T10:23:28",
-     "titulo": "GCM de Cajamar recupera moto roubada pelo sistema Smart Cajamar",
-     "url": "https://destaqueregional.com.br/gcm-de-cajamar-recupera-moto-roubada-pelo-sistema-smart-cajamar/"
-    },
-    {
-     "data": "2026-12-15T09:06:13",
      "titulo": "Barueri e Santana de Parnaíba tem alvos da Polícia Federal nesta terça (15)",
      "url": "https://destaqueregional.com.br/barueri-e-santana-de-parnaiba-tem-alvos-da-policia-federal-nesta-terca-15/"
     },
     {
-     "data": "2026-12-15T08:49:23",
-     "titulo": "Cajamar: após 60 anos, Água Fria recebe pavimentação asfáltica",
-     "url": "https://destaqueregional.com.br/cajamar-apos-60-anos-agua-fria-recebe-pavimentacao-asfaltica/"
-    },
-    {
-     "data": "2026-12-15T08:40:03",
-     "titulo": "Polícia Militar captura homem procurado pela Justiça em Santana de Parnaíba",
-     "url": "https://destaqueregional.com.br/policia-militar-captura-homem-procurado-pela-justica-em-santana-de-parnaiba/"
-    },
-    {
-     "data": "2026-12-15T07:45:48",
      "titulo": "Temporal provoca danos e deixa ruas intransitáveis em Cajamar e Santana de Parnaíba",
      "url": "https://destaqueregional.com.br/temporal-provoca-danos-e-deixa-ruas-intransitaveis-em-cajamar-e-santana-de-parnaiba/"
     },
     {
-     "data": "2026-12-14T18:19:20",
-     "titulo": "Prefeitura de Cajamar lacra pet shop após denúncias",
-     "url": "https://destaqueregional.com.br/prefeitura-de-cajamar-lacra-pet-shop-apos-denuncias/"
-    },
-    {
-     "data": "2026-12-14T14:12:35",
-     "titulo": "Carrefour abre vagas para auxiliar de logística no CD Sam’s em Cajamar",
-     "url": "https://destaqueregional.com.br/carrefour-abre-vagas-para-auxiliar-de-logistica-no-cd-sams-em-cajamar/"
-    },
-    {
-     "data": "2026-12-14T07:07:11",
      "titulo": "20º BPM/M realiza Operação Impacto em Santana de Parnaíba, Barueri e região",
      "url": "https://destaqueregional.com.br/20o-bpm-m-realiza-operacao-impacto-em-santana-de-parnaiba-barueri-e-regiao/"
     },
     {
-     "data": "2026-12-13T08:25:00",
+     "titulo": "Prefeito Kauan entrega mais de 18 mil brinquedos em Cajamar",
+     "url": "https://destaqueregional.com.br/prefeito-kauan-entrega-mais-de-18-mil-brinquedos-em-cajamar/"
+    },
+    {
+     "titulo": "Gravíssimo acidente com mortes interdita Anhanguera em Cajamar",
+     "url": "https://destaqueregional.com.br/gravissimo-acidente-com-mortes-interdita-anhanguera-em-cajamar/"
+    },
+    {
+     "titulo": "Homem arrastado por correnteza em Cajamar é encontrado vivo",
+     "url": "https://destaqueregional.com.br/homem-arrastado-por-correnteza-em-cajamar-e-encontrado-vivo/"
+    },
+    {
+     "titulo": "Chuva alaga Cajamar e região e homem é arrastado pelo rio",
+     "url": "https://destaqueregional.com.br/chuva-alaga-cajamar-e-regiao-e-homem-e-arrastado-pelo-rio/"
+    },
+    {
+     "titulo": "Família Cajamar: Kauãn anuncia pagamento e bônus de fim de ano",
+     "url": "https://destaqueregional.com.br/familia-cajamar-kauan-anuncia-pagamento-e-bonus-de-fim-de-ano/"
+    },
+    {
+     "titulo": "Trânsito ao vivo Rodovia Anhanguera, km 36 – Cajamar/SP",
+     "url": "https://destaqueregional.com.br/transito-ao-vivo-rodovia-anhanguera-km-36-cajamar-3/"
+    },
+    {
      "titulo": "Ao vivo – Avenida Tenente Marques em Cajamar",
      "url": "https://destaqueregional.com.br/ao-vivo-avenida-tenente-marques-em-cajamar-4k-1/"
     },
     {
-     "data": "2026-12-12T08:52:09",
+     "titulo": "Ao vivo: Jordanésia, Cajamar/SP – Anhanguera/Edgard M. Zambotto",
+     "url": "https://destaqueregional.com.br/ao-vivo-jordanesia-cajamar-sp-anhanguera-edgard-m-zambotto-2/"
+    },
+    {
+     "titulo": "Carrefour abre vagas para auxiliar de logística no CD Sam’s em Cajamar",
+     "url": "https://destaqueregional.com.br/carrefour-abre-vagas-para-auxiliar-de-logistica-no-cd-sams-em-cajamar/"
+    },
+    {
      "titulo": "Cajamar tem 260 vagas de emprego em logística, limpeza e comércio",
      "url": "https://destaqueregional.com.br/cajamar-tem-260-vagas-de-emprego-em-logistica-limpeza-e-comercio/"
     },
     {
-     "data": "2026-12-11T09:47:50",
+     "titulo": "Assaí está com mais de 60 vagas para atuação no CD de Cajamar",
+     "url": "https://destaqueregional.com.br/assai-esta-com-mais-de-60-vagas-para-atuacao-no-cd-de-cajamar/"
+    },
+    {
+     "titulo": "Emprega Cajamar oferece 61 vagas de emprego até 26 de novembro",
+     "url": "https://destaqueregional.com.br/emprega-cajamar-oferece-61-vagas-de-emprego-ate-26-de-novembro/"
+    },
+    {
+     "titulo": "Prefeitura de Santana de Parnaíba abre concurso público com 76 vagas",
+     "url": "https://destaqueregional.com.br/prefeitura-de-santana-de-parnaiba-abre-concurso-publico-com-76-vagas/"
+    },
+    {
+     "titulo": "Homem tenta invadir casa da ex-esposa e é preso em Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/homem-tenta-invadir-casa-da-ex-esposa-e-e-preso-em-santana-de-parnaiba/"
+    },
+    {
+     "titulo": "Polícia investiga morte de mulher em piscina de chácara em Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/policia-investiga-morte-de-mulher-em-piscina-de-chacara-em-santana-de-parnaiba/"
+    },
+    {
+     "titulo": "GCM de Cajamar recupera moto roubada pelo sistema Smart Cajamar",
+     "url": "https://destaqueregional.com.br/gcm-de-cajamar-recupera-moto-roubada-pelo-sistema-smart-cajamar/"
+    },
+    {
+     "titulo": "Polícia Militar captura homem procurado pela Justiça em Santana de Parnaíba",
+     "url": "https://destaqueregional.com.br/policia-militar-captura-homem-procurado-pela-justica-em-santana-de-parnaiba/"
+    },
+    {
      "titulo": "GCM de Cajamar evita possível feminicídio e prende homem com facas",
      "url": "https://destaqueregional.com.br/gcm-de-cajamar-evita-possivel-feminicidio-e-prende-homem-com-facas/"
     },
     {
-     "data": "2026-12-11T07:49:06",
      "titulo": "Polícia Militar socorre bebê com reação alérgica grave em Cajamar",
      "url": "https://destaqueregional.com.br/policia-militar-socorre-bebe-com-reacao-alergica-grave-em-cajamar/"
     },
     {
-     "data": "2026-12-11T07:34:05",
-     "titulo": "Defesa Civil alerta para temporais e chuva intensa entre sexta e domingo",
-     "url": "https://destaqueregional.com.br/defesa-civil-alerta-para-temporais-e-chuva-intensa-entre-sexta-e-domingo/"
-    },
-    {
-     "data": "2026-12-10T22:15:14",
-     "titulo": "Desfile de Natal de Santana de Parnaíba é adiado; veja datas",
-     "url": "https://destaqueregional.com.br/desfile-de-natal-de-santana-de-parnaiba-e-adiado-veja-datas/"
-    },
-    {
-     "data": "2026-12-10T21:12:21",
-     "titulo": "Cajamar: Kauãn anuncia entrega de presentes de Natal no dia 19",
-     "url": "https://destaqueregional.com.br/cajamar-kauan-anuncia-entrega-de-presentes-de-natal-no-dia-19/"
-    },
-    {
-     "data": "2026-12-10T15:20:30",
-     "titulo": "Capotamento fere policial no km 44 da Anhanguera, em Cajamar",
-     "url": "https://destaqueregional.com.br/capotamento-fere-policial-no-km-44-da-anhanguera-em-cajamar/"
-    },
-    {
-     "data": "2026-12-10T08:35:30",
      "titulo": "PM localiza moto furtada e detém dois suspeitos em Cajamar",
      "url": "https://destaqueregional.com.br/pm-localiza-moto-furtada-e-detem-dois-suspeitos-em-cajamar/"
     },
     {
-     "data": "2026-12-10T08:09:00",
      "titulo": "Operação Cavalo de Aço realiza fiscalizações e apreensão de veículos em Barueri",
      "url": "https://destaqueregional.com.br/operacao-cavalo-de-aco-realiza-fiscalizacoes-e-apreensao-de-veiculos-em-barueri/"
     },
     {
-     "data": "2026-12-10T07:47:00",
-     "titulo": "Semana segue abafada em SP e com risco de chuva forte e ventania",
-     "url": "https://destaqueregional.com.br/semana-segue-abafada-em-sp-e-com-risco-de-chuva-forte-e-ventania/"
+     "titulo": "Acidente no Rodoanel envolveu fretado com funcionários da Amazon de Cajamar",
+     "url": "https://destaqueregional.com.br/acidente-no-rodoanel-envolveu-fretado-com-funcionarios-da-amazon-de-cajamar/"
     },
     {
-     "data": "2026-12-09T12:17:13",
+     "titulo": "Polícia recupera carga de cerveja roubada e recupera produtos em Barueri",
+     "url": "https://destaqueregional.com.br/policia-recupera-carga-de-cerveja-roubada-e-recupera-produtos-em-barueri/"
+    },
+    {
+     "titulo": "Tratamento contra câncer é inaugurado no Hospital Regional de Barueri",
+     "url": "https://destaqueregional.com.br/tratamento-contra-cancer-e-inaugurado-no-hospital-regional-de-barueri/"
+    },
+    {
+     "titulo": "Homem é preso por importunação sexual contra mulheres em Barueri",
+     "url": "https://destaqueregional.com.br/homem-e-preso-por-importunacao-sexual-contra-mulheres-em-barueri/"
+    },
+    {
+     "titulo": "Desfile de Natal de Santana de Parnaíba é adiado; veja datas",
+     "url": "https://destaqueregional.com.br/desfile-de-natal-de-santana-de-parnaiba-e-adiado-veja-datas/"
+    },
+    {
+     "titulo": "Casa de shows que é tradição em Cajamar realizará festa em comemoração aos seus 15 anos de história",
+     "url": "https://destaqueregional.com.br/casa-de-shows-que-e-tradicao-em-cajamar-realizara-festa-em-comemoracao-aos-seus-15-anos-de-historia/"
+    },
+    {
+     "titulo": "Abertura do Natal Luz de Santana de Parnaíba 2026 será dia 27/11",
+     "url": "https://destaqueregional.com.br/abertura-do-natal-luz-de-santana-de-parnaiba-2026-sera-dia-27-11/"
+    },
+    {
+     "titulo": "Chuvas afetam o abastecimento em Cajamar",
+     "url": "https://destaqueregional.com.br/chuvas-afetam-o-abastecimento-em-cajamar/"
+    },
+    {
      "titulo": "Campanha de doação de sangue ocorre dia 16/12 em Cajamar",
      "url": "https://destaqueregional.com.br/campanha-de-doacao-de-sangue-ocorre-dia-16-12-em-cajamar/"
     },
     {
-     "data": "2026-12-09T11:29:04",
-     "titulo": "Mulher morre esfaqueada após discussão no Jurupari, em Cajamar",
-     "url": "https://destaqueregional.com.br/mulher-morre-esfaqueada-apos-discussao-no-jurupari-em-cajamar/"
+     "titulo": "Empreendimento Lumy Martina chega ao distrito do Polvilho, em Cajamar",
+     "url": "https://destaqueregional.com.br/empreendimento-lumy-martina-chega-ao-distrito-do-polvilho-em-cajamar/"
     },
     {
-     "data": "2026-12-09T10:03:04",
-     "titulo": "Saulo Anderson é eleito presidente da Câmara de Cajamar (2027-2028)",
-     "url": "https://destaqueregional.com.br/saulo-anderson-e-eleito-presidente-da-camara-de-cajamar-2027-2028/"
-    },
-    {
-     "data": "2026-12-09T09:27:19",
-     "titulo": "Josildo Ribeiro é eleito presidente da Câmara de Santana de Parnaíba – 2027-2028",
-     "url": "https://destaqueregional.com.br/josildo-ribeiro-e-eleito-presidente-da-camara-de-santana-de-parnaiba-2027-2028/"
+     "titulo": "Smart Cajamar convida moradores e comércios a integrar câmeras ao monitoramento da cidade",
+     "url": "https://destaqueregional.com.br/smart-cajamar-convida-moradores-e-comercios-a-integrar-cameras-ao-monitoramento-da-cidade/"
     }
    ]
   },
@@ -416,8 +379,8 @@
    "fonte": "Metrópole Regional",
    "itens": [
     {
-     "titulo": "Saulo coroa 2026 com vitória histórica e volta à presidência da Câmara de Cajamar",
-     "url": "https://www.metropoleregional.com.br/noticia/1135/cajamar/noticias/saulo-coroa-2026-com-vitoria-historica-e-volta-a-presidencia-da-camara-de-cajamar.html"
+     "titulo": "Parque de diversões do Natal Cajamar Feliz terá programação exclusiva para famílias atípicas nesta terça-feira (22)",
+     "url": "https://www.metropoleregional.com.br/noticia/1136/cajamar/noticias/parque-de-diversoes-do-natal-cajamar-feliz-tera-programacao-exclusiva-para-familias-atipicas-nesta-terca-feira-22.html"
     },
     {
      "titulo": "Kauan Berto destaca um ano de funcionamento da Câmara Hiperbárica de Cajamar, com mais de 2 mil sessões gratuitas",
@@ -626,6 +589,11 @@
    "fonte": "RNews",
    "itens": [
     {
+     "data": "2026-12-22T15:19:48",
+     "titulo": "Rodízio suspenso em SP: veja até quando carros podem circular sem restrição de placa",
+     "url": "https://rnews.com.br/rodizio-suspenso-sp-dezembro-2026-janeiro-2027/"
+    },
+    {
      "data": "2026-12-22T13:59:11",
      "titulo": "Mpox: São Paulo recebe novas vacinas; veja quem pode ser imunizado pelo SUS",
      "url": "https://rnews.com.br/mpox-sao-paulo-novas-vacinas-quem-pode-tomar/"
@@ -819,11 +787,6 @@
      "data": "2026-11-13T12:33:30",
      "titulo": "Covid-19 volta a crescer em São Paulo; Fiocruz alerta para casos graves",
      "url": "https://rnews.com.br/covid-19-volta-a-crescer-em-sao-paulo-casos-graves/"
-    },
-    {
-     "data": "2026-11-13T11:42:47",
-     "titulo": "Fim de semana terá shows gratuitos, festivais, museus e diversão para toda a família em SP e região",
-     "url": "https://rnews.com.br/fim-de-semana-shows-gratuitos-festivais-e-diversao/"
     }
    ]
   },
@@ -1141,6 +1104,11 @@
      "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/22/franco-da-rocha-elege-representantes-da-sociedade-civil-para-o-conselho-municipal-de-diversidade-sexual-e-de-genero/"
     },
     {
+     "data": "2026-12-17T15:22:30",
+     "titulo": "Novo prédio da UBS do Jardim Bandeirantes amplia espaço e estrutura de atendimento à população",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/17/novo-predio-da-ubs-do-jardim-bandeirantes-amplia-espaco-e-estrutura-de-atendimento-a-populacao/"
+    },
+    {
      "data": "2026-12-16T17:57:53",
      "titulo": "Declaração sobre as chuvas – 16 de dezembro de 2026",
      "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/16/declaracao-sobre-as-chuvas-16-de-dezembro-de-2026/"
@@ -1329,11 +1297,6 @@
      "data": "2026-10-15T16:37:18",
      "titulo": "Secretaria de Esportes abre inscrições para novas vagas de natação e hidroginástica",
      "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/15/secretaria-de-esportes-abre-inscricoes-para-novas-vagas-de-natacao-e-hidroginastica/"
-    },
-    {
-     "data": "2026-10-09T10:19:15",
-     "titulo": "Novo prédio da UBS do Jardim Bandeirantes entra em reta final de construção",
-     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/09/novo-predio-da-ubs-do-jardim-bandeirantes-entra-na-reta-final-de-construcao/"
     }
    ]
   },
@@ -1341,204 +1304,7 @@
    "fonte": "Jornal Digital da Região Oeste (reserva; repete a Prefeitura)",
    "itens": [
     {
-     "data": "2026-12-22T08:00:13",
-     "titulo": "Kauãn destaca um ano de funcionamento da Câmara Hiperbárica de Cajamar, com mais de 2 mil sessões gratuitas",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-destaca-um-ano-de-funcionamento-da-camara-hiperbarica-de-cajamar-com-mais-de-2-mil-sessoes-gratuitas/"
-    },
-    {
-     "data": "2026-12-20T08:00:56",
-     "titulo": "Cajamar conquista ouro, prata e bronze na final estadual dos Jogos da Melhor Idade 2026",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-ouro-prata-e-bronze-na-final-estadual-dos-jogos-da-melhor-idade-2026/"
-    },
-    {
-     "data": "2026-12-19T08:00:14",
-     "titulo": "Cajamar supera média nacional em avaliação de transparência pública da CGU",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-supera-media-nacional-em-avaliacao-de-transparencia-publica-da-cgu/"
-    },
-    {
-     "data": "2026-12-18T08:06:45",
-     "titulo": "Com o Smart Cajamar, GCM identifica suspeitos e recupera motocicleta roubada",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/com-o-smart-cajamar-gcm-identifica-suspeitos-e-recupera-motocicleta-roubada/"
-    },
-    {
-     "data": "2026-12-17T17:02:27",
-     "titulo": "CIOESTE apresenta plataforma de inteligência turística aos municípios da região",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cioeste-apresenta-plataforma-de-inteligencia-turistica-aos-municipios-da-regiao/"
-    },
-    {
-     "data": "2026-12-17T08:00:18",
-     "titulo": "Kauãn anuncia pagamento e bônus de fim de ano para famílias do Família Cajamar",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-anuncia-pagamento-e-bonus-de-fim-de-ano-para-familias-do-familia-cajamar/"
-    },
-    {
-     "data": "2026-12-16T08:00:06",
-     "titulo": "Cajamar intensifica atendimento às famílias e limpeza de vias após fortes chuvas",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-intensifica-atendimento-as-familias-e-limpeza-de-vias-apos-fortes-chuvas/"
-    },
-    {
-     "data": "2026-12-15T08:06:06",
-     "titulo": "Prefeitura de Cajamar lacra pet shop após denúncias de irregularidades e suspeita de contaminação por parvovirose",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeitura-de-cajamar-lacra-pet-shop-apos-denuncias-de-irregularidades-e-suspeita-de-contaminacao-por-parvovirose/"
-    },
-    {
-     "data": "2026-12-14T08:06:46",
-     "titulo": "Emprega Cajamar divulga 260 vagas de emprego em logística, limpeza e comércio",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/emprega-cajamar-divulga-260-vagas-de-emprego-em-logistica-limpeza-e-comercio/"
-    },
-    {
-     "data": "2026-12-13T08:04:05",
-     "titulo": "Prefeito Kauãn anuncia entrega de presentes de Natal para crianças de Cajamar no dia 19 de dezembro",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeito-kauan-anuncia-entrega-de-presentes-de-natal-para-criancas-de-cajamar-no-dia-19-de-dezembro/"
-    },
-    {
-     "data": "2026-12-12T08:00:59",
-     "titulo": "Cajamar conquista nota A em governança de tecnologia da informação",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-nota-a-em-governanca-de-tecnologia-da-informacao/"
-    },
-    {
-     "data": "2026-12-11T08:00:08",
-     "titulo": "Dicas de leitura de dezembro entram no clima natalino com histórias de mistério, amor e esperança em Cajamar",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/dicas-de-leitura-de-dezembro-entram-no-clima-natalino-com-historias-de-misterio-amor-e-esperanca-em-cajamar/"
-    },
-    {
-     "data": "2026-12-10T08:04:54",
-     "titulo": "Procon Cajamar promove ações de orientação às famílias atendidas pelos CRAS do município",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/procon-cajamar-promove-acoes-de-orientacao-as-familias-atendidas-pelos-cras-do-municipio/"
-    },
-    {
-     "data": "2026-12-09T17:30:06",
-     "titulo": "CCR Rodoanel agora é Motiva Anel_Oeste: nova fase reforça o compromisso com a modernização da SP-021",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/ccr-rodoanel-agora-e-motiva-anel_oeste-nova-fase-reforca-o-compromisso-com-a-modernizacao-da-sp-021/"
-    },
-    {
-     "data": "2026-12-09T10:27:06",
-     "titulo": "Cajamar realiza nova ação de doação de sangue no dia 16 de dezembro",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-realiza-nova-acao-de-doacao-de-sangue-no-dia-16-de-dezembro/"
-    },
-    {
-     "data": "2026-12-08T08:06:41",
-     "titulo": "Cajamar é premiada no Fórum Estadual de Tuberculose 2026 por excelência em ações preventivas",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-e-premiada-no-forum-estadual-de-tuberculose-2026-por-excelencia-em-acoes-preventivas/"
-    },
-    {
-     "data": "2026-12-07T09:05:32",
-     "titulo": "Ecovias Raposo Castello programa obras de conservação e sinalização nas rodovias entre 7 e 13 de dezembro",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/ecovias-raposo-castello-programa-obras-de-conservacao-e-sinalizacao-nas-rodovias-entre-7-e-13-de-dezembro/"
-    },
-    {
-     "data": "2026-12-06T08:06:51",
-     "titulo": "Dezembro Verde em Cajamar orienta sobre os cuidados com cães e gatos nas férias",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/dezembro-verde-em-cajamar-orienta-sobre-os-cuidados-com-caes-e-gatos-nas-ferias/"
-    },
-    {
-     "data": "2026-12-05T08:08:38",
-     "titulo": "Cajamar abre votação popular do Concurso Natal Iluminado 2026; escolha sua decoração favorita pelo App Cajamar",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-abre-votacao-popular-do-concurso-natal-iluminado-2026-escolha-sua-decoracao-favorita-pelo-app-cajamar/"
-    },
-    {
-     "data": "2026-12-04T15:47:53",
-     "titulo": "Cajamar oferece aulas gratuitas de balé infantil na PEC e Oficinas Culturais",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-oferece-aulas-gratuitas-de-bale-infantil-na-pec-e-oficinas-culturais/"
-    },
-    {
-     "data": "2026-12-03T08:08:15",
-     "titulo": "Emprega Cajamar divulga 36 vagas de emprego, sendo 30 exclusivas para pessoas com deficiência",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/emprega-cajamar-divulga-36-vagas-de-emprego-sendo-30-exclusivas-para-pessoas-com-deficiencia/"
-    },
-    {
-     "data": "2026-12-02T08:10:56",
-     "titulo": "Prefeito Kauan entrega mais uma escola reformada pelo Colégio do Futuro em Cajamar",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeito-kauan-entrega-mais-uma-escola-reformada-pelo-colegio-do-futuro-em-cajamar/"
-    },
-    {
-     "data": "2026-12-01T15:15:27",
-     "titulo": "Cajamar reúne música, teatro e valorização dos talentos locais",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-reune-musica-teatro-e-valorizacao-dos-talentos-locais/"
-    },
-    {
-     "data": "2026-11-27T08:04:38",
-     "titulo": "Cajamar facilita acesso ao IPTU Digital enviado o carnê por e-mail. Veja como!",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-facilita-acesso-ao-iptu-digital-enviado-o-carne-por-e-mail-veja-como/"
-    },
-    {
-     "data": "2026-11-26T08:02:45",
-     "titulo": "Inscrições para a 34ª Corrida de São Sebastião de Cajamar abre hoje, 26",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/inscricoes-para-a-34a-corrida-de-sao-sebastiao-de-cajamar-abre-hoje-26/"
-    },
-    {
-     "data": "2026-11-25T08:04:03",
-     "titulo": "Cajamar mantém IPTU congelado pelo oitavo ano consecutivo",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-mantem-iptu-congelado-pelo-oitavo-ano-consecutivo/"
-    },
-    {
-     "data": "2026-11-24T16:20:18",
-     "titulo": "Cajamar vive noite inesquecível com show de drones e grande acender das luzes de Natal",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-vive-noite-inesquecivel-com-show-de-drones-e-grande-acender-das-luzes-de-natal/"
-    },
-    {
-     "data": "2026-11-24T11:00:00",
-     "titulo": "CIOESTE recebe deputados federais e estaduais no próximo dia 1º para discutir demandas da Região Oeste",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cioeste-recebe-deputados-federais-e-estaduais-no-proximo-dia-1o-para-discutir-demandas-da-regiao-oeste/"
-    },
-    {
-     "data": "2026-11-22T08:02:05",
-     "titulo": "Serasa inicia o Feirão Limpa Nome no próximo dia 26",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/serasa-inicia-o-feirao-limpa-nome-no-proximo-dia-26/"
-    },
-    {
-     "data": "2026-11-21T08:00:59",
-     "titulo": "Pesquisa do Sebrae-SP aponta que 59% dos consumidores de pequenos negócios pretendem gastar mais na Black Friday",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/pesquisa-do-sebrae-sp-aponta-que-59-dos-consumidores-de-pequenos-negocios-pretendem-gastar-mais-na-black-friday/"
-    },
-    {
-     "data": "2026-11-20T08:04:22",
-     "titulo": "O grande acender das luzes marca o início do Natal Cajamar Feliz – Iluminado em 21 de novembro",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/o-grande-acender-das-luzes-marca-o-inicio-do-natal-cajamar-feliz-iluminado-em-21-de-novembro/"
-    },
-    {
-     "data": "2026-11-19T08:06:08",
-     "titulo": "Cajamar conquista título inédito no Miss e Mister Melhor Idade do Estado de São Paulo 2026",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-titulo-inedito-no-miss-e-mister-melhor-idade-do-estado-de-sao-paulo-2026/"
-    },
-    {
-     "data": "2026-11-18T08:06:22",
-     "titulo": "Emprega Cajamar oferece 61 vagas de emprego sem exigência de experiência",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/emprega-cajamar-oferece-61-vagas-de-emprego-sem-exigencia-de-experiencia/"
-    },
-    {
-     "data": "2026-11-17T08:04:55",
-     "titulo": "Cajamar conquista Selo Prata em premiação estadual de Boas Práticas em HIV/Aids",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-conquista-selo-prata-em-premiacao-estadual-de-boas-praticas-em-hiv-aids/"
-    },
-    {
-     "data": "2026-11-16T10:56:29",
-     "titulo": "Cajamar promove palestra em conscientização ao Novembro Roxo, mês da prematuridade",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-promove-palestra-em-conscientizacao-ao-novembro-roxo-mes-da-prematuridade/"
-    },
-    {
-     "data": "2026-11-15T11:34:37",
-     "titulo": "LFA consagra Natalia Alves e João Paulo Silva campeões mundiais em noite de casa cheia em Cajamar",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/lfa-246-consagra-natalia-alves-e-joao-paulo-silva-campeoes-mundiais-em-noite-de-casa-cheia-em-cajamar/"
-    },
-    {
-     "data": "2026-11-13T08:08:46",
-     "titulo": "Cajamar abre inscrições para a 2ª edição do Concurso Natal Iluminado, com prêmios de até R$ 8 mil",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-abre-inscricoes-para-a-2a-edicao-do-concurso-natal-iluminado-com-premios-de-ate-r-8-mil/"
-    },
-    {
-     "data": "2026-11-12T19:15:39",
-     "titulo": "Rodrigo França apresenta o solo “Eu Sou Um Hamlet” em Cajamar (SP), no dia 21 de novembro",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/rodrigo-franca-apresenta-o-solo-eu-sou-um-hamlet-em-cajamar-sp-no-dia-21-de-novembro/"
-    },
-    {
-     "data": "2026-11-11T08:08:51",
-     "titulo": "Barueri e municípios da Região Oeste registram queda nos índices de criminalidade",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/barueri-e-municipios-da-regiao-oeste-registram-queda-nos-indices-de-criminalidade/"
-    },
-    {
-     "data": "2026-11-11T08:00:19",
-     "titulo": "Prefeitura de Cajamar realiza audiência pública para discutir orçamento municipal de 2027",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/prefeitura-de-cajamar-realiza-audiencia-publica-para-discutir-orcamento-municipal-de-2027/"
+     "erro": "Expecting value: line 1 column 1 (char 0)"
     }
    ]
   },
