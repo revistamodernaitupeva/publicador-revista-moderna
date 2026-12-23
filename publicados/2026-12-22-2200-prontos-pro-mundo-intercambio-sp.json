@@ -13,11 +13,26 @@
   "foto_credito": "Divulgação/Governo de São Paulo",
   "licenca_verificada": false,
   "horario": "2026-12-22T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "SP já selecionou 2.500 estudantes da rede pública para intercâmbio no exterior",
     "texto": "A Secretaria da Educação do Estado de São Paulo já selecionou 2.500 estudantes da rede pública estadual para intercâmbio no exterior por meio do programa Prontos pro Mundo. Segundo o Governo, aproximadamente 2 mil alunos já embarcaram, e o programa oferece mil vagas por ano para viagens internacionais.\n\nOs próximos 500 intercambistas serão selecionados após prova realizada entre o fim de novembro e o início de dezembro, com resultado previsto para fevereiro. Os aprovados embarcam no segundo semestre de 2027 para países de língua inglesa: Austrália, Canadá, Irlanda, Nova Zelândia e Reino Unido.\n\nO intercâmbio, na modalidade high school, é gratuito para estudantes e famílias: o Estado custeia passagens aéreas, hospedagem, alimentação, matrícula escolar, seguro-viagem, traslados e documentos, além de bolsa mensal durante os três meses fora do país.\n\nA seleção tem duas etapas. Alunos com bom desempenho no Saresp do 9º ano garantem vaga em curso intensivo de inglês gratuito. Para disputar uma das vagas de viagem, é preciso ter frequência mínima de 90% no curso e nas aulas regulares, média igual ou superior a 7 em todas as disciplinas e cumprir critérios de conduta escolar. No próximo ano, serão 15 mil alunos selecionados para o curso preparatório.\n\nFonte: Agência SP | Texto de Revista Moderna",
     "imagem": "2026-12-22-2200-prontos-pro-mundo-intercambio-sp-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18160697065535225",
+      "link": "https://www.instagram.com/p/DhRYbkupauS/"
+    },
+    "facebook": {
+      "id": "464166133630381_1725779572247781"
+    },
+    "site": {
+      "id": 12751,
+      "link": "https://arevistamoderna.com.br/sp-ja-selecionou-2-500-estudantes-da-rede-publica-para-intercambio-no-exterior/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T00:51:40.038349+00:00"
 }
