@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-23T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Várzea Paulista conquista o título de maior panetone do Brasil e mira o recorde mundial",
     "texto": "A cidade de Várzea Paulista, vizinha de Itupeva, entrou para o livro dos recordes brasileiros a poucos dias do Natal. Na quinta-feira (17), o município conquistou o título de maior panetone do Brasil, com homologação oficial da Rank Brasil, instituição responsável pelo registro de recordes nacionais.\n\nO panetone gigante é resultado de uma parceria entre a Prefeitura de Várzea Paulista e a Romanato Alimentos, indústria de panificação e confeitaria sediada na cidade. O desafio foi idealizado pelo empresário Romulo Romanato e exigiu o desenvolvimento de uma receita específica, adaptações em equipamentos industriais, soluções de engenharia e mudanças nos processos de fabricação. A responsabilidade técnica ficou com o engenheiro de alimentos Juliano Pedrussi.\n\nA escolha da cidade tem motivo: a Romanato Alimentos tem capacidade para produzir cerca de 300 mil panetones por dia, produção anual estimada em 10 mil toneladas, cerca de 300 colaboradores ao longo do ano e aproximadamente 800 no período natalino. Os produtos são distribuídos para todos os estados e exportados para Paraguai, Uruguai, República Dominicana e Venezuela.\n\nO recorde integra o projeto “Várzea Paulista – Capital Nacional do Panetone”, lançado em 1º de dezembro de 2025, que busca transformar a vocação industrial em atrativo turístico. Agora, a expectativa é que, entre 2027 e 2028, a parceria produza o maior panetone do mundo.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-23-1230-panetone-varzea-paulista-recorde-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18205942021389308",
+      "link": "https://www.instagram.com/p/DhS79OLjrdl/"
+    },
+    "facebook": {
+      "id": "464166133630381_1726451785513893"
+    },
+    "site": {
+      "id": 12792,
+      "link": "https://arevistamoderna.com.br/varzea-paulista-conquista-o-titulo-de-maior-panetone-do-brasil-e-mira-o-recorde-mundial-2/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T15:21:09.285486+00:00"
 }
