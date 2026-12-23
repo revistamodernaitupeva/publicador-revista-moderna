@@ -1,0 +1,33 @@
+Rodada @revistamodernaitupeva - 23/12/2026 (quarta-feira), iniciada 06:05 BRT
+Grade: 07:30, 10:30, 13:00, 16:00, 19:30, 22:30. Sem reportagem especial (a da semana saiu em 22/12).
+Plataformas usadas: as de config.json > contas > revistamodernaitupeva = instagram, facebook, site.
+
+FONTES
+- Busca do robo: usada a lista noticias/listas_itupeva.json gerada as 05:48 BRT (17 min antes) e noticias/materias_itupeva.json das 05:52 (pedidos da rotina @arevistamoderna); nao foi disparada nova busca.
+  ok: J, TI, T, JJ, LV, TL, J2, G, TE, TLV, TVP, TCL, TJA, G1, SP, PC, PT. Erro/vazio: P (Prefeitura de Itupeva, 403) e CB (403), como sempre.
+  TI (Tribuna-Itupeva) mais recente: 20/12, tudo ja publicado pelas duas contas.
+- WebSearch/WebFetch: itupeva.sp.gov.br/noticias (ultima noticia 19/12; Prefeitura em recesso), ianoticias.jor.br (Itupeva Agora), tribunadeitupeva.com.br (so noticias de vereadores, sem data), jundiagora.com.br, folha.qconcursos.com.
+  tribunadeitupeva (materia USF Rio das Pedras): WebFetch nao autorizado.
+
+ESCOLHIDAS
+07:30 Itupeva - coleta de lixo no Natal/Ano Novo e recesso da Prefeitura (Itupeva Agora, 2 paginas; Decreto 4.311/26). Foto: Prefeitura de Itupeva (Paco, arquivo).
+      Obs.: as 2 paginas divergiam no horario da farmacia do hospital (7h x 8h): horario omitido.
+10:30 Regiao - parques de Jundiai com horario especial no Natal/Ano Novo; Corrupira fechado ate 7/1 (Prefeitura de Jundiai). Foto: Arquivo PMJ.
+13:00 Itupeva - Concurso 005/2026 da Prefeitura, 7 vagas (motorista, condutor de urgencia, empilhadeira), inscricoes ate 27/12 (Prefeitura de Itupeva + Folha Dirigida). Foto: mesma foto do Paco, outro recorte.
+16:00 Gente e conquistas - guardas da ROMU de Cabreuva no podio (powerlifting e fisiculturismo) (Portal da Cidade Cabreuva). Foto: ROMU.
+19:30 Gente - Cabreuva tem 782 Fuscas e Luiz da Adelia preserva um de 1979 (Portal da Cidade Cabreuva). Foto: arquivo pessoal.
+22:30 VAZIO - sem materia boa e nova (ver descartes).
+
+DESCARTES
+- Ja publicados/na fila pelas duas contas: Family Cirkus, Saude 8 mil consultas, panetone Varzea, calor no Natal, Desperdicio Zero, castracoes, merenda, acolhimento noturno, Circuito das Frutas (vinhos), Fundo Social, Natal Encantado, basquete Sub-16, Presepio Vivo do Solar (13/12), Bom Prato (fila 24/12), Procon ceia, servicos estaduais.
+- Inflow abre pop-up no Outlet Premium Itupeva: release pago (Dino), seria propaganda.
+- Hospital Sao Vicente 124 anos (Jundiai): institucional, baixo engajamento; ficou como reserva.
+- Anac fiscais em aeroportos: Brasil, pouco util para o leitor.
+- Concurso 004/2026 suspenso pelo TCE, leis urbanisticas (audiencia de 2/12), cursos de jardinagem (1-4/12), consulta do Plano de Educacao (ate 11/12), volei adaptado: antigos ou polemicos.
+- DDM 24h Jundiai: tema ligado a violencia contra a mulher (evitado). Pop TV: so policial.
+- Fotos descartadas: arte do concurso da Prefeitura (so texto); Commons Itupeva panoramio 468/681 (autor e licenca nao confirmados).
+
+FOTOS baixadas (apagadas depois de usar): it2-recesso-pref, it2-parques-jundiai, it2-romu-cabreuva, it2-fusca-luiz-adelia, it2-hsv-124, it2-itupeva-vista-468, it2-itupeva-vista-681, it2-concurso-itupeva-pref(+m).
+
+SIMULACAO: os 5 posts aceitos ("publicaria no instagram/facebook/site").
+Ontem (22/12): 7 posts itupeva2 publicados com links no Instagram, Facebook e site; nada em atrasados/.
