@@ -10,8 +10,15 @@
   "horario": "2026-12-23T14:00:00-03:00",
   "origem": "2026-12-23-1300-itupeva2-concurso-itupeva-7-vagas-motorista.json",
   "titulo": "Concurso da Prefeitura de Itupeva tem 7 vagas com inscrições até domingo (27)",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-23T13:01:12.433009-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18028871078716855",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4058615724708975182"
+    }
+  },
+  "movido_em": "2026-12-23T16:52:06.068919+00:00"
 }

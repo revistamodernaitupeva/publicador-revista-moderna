@@ -22,7 +22,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-23T14:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar 23/12 14:00)",
   "site": {
     "titulo": "Maria Eduarda Roveri: das batalhas à força de recomeçar",
@@ -32,5 +32,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18134505871844262",
+      "link": "https://www.instagram.com/p/DhTGTQ7DnGG/",
+      "colaboracao": {
+        "dudaroveri": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1726529338839471"
+    },
+    "site": {
+      "id": 12799,
+      "link": "https://arevistamoderna.com.br/maria-eduarda-roveri-das-batalhas-a-forca-de-recomecar/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T16:51:58.024802+00:00"
 }
