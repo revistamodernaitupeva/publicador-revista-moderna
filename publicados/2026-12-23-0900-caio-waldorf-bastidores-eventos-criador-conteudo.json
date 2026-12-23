@@ -21,7 +21,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-23T09:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar amanha 09:00)",
   "site": {
     "titulo": "Caio Waldorf: dos bastidores dos grandes eventos à criação de conteúdo",
@@ -31,5 +31,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18180290338458603",
+      "link": "https://www.instagram.com/p/DhSj_9MD3f-/",
+      "colaboracao": {
+        "caiowaldorf": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1726256652200073"
+    },
+    "site": {
+      "id": 12770,
+      "link": "https://arevistamoderna.com.br/caio-waldorf-dos-bastidores-dos-grandes-eventos-a-criacao-de-conteudo/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T11:52:13.242853+00:00"
 }

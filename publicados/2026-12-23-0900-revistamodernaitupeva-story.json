@@ -10,8 +10,15 @@
   "horario": "2026-12-23T09:00:00-03:00",
   "origem": "2026-12-23-0730-itupeva2-coleta-lixo-natal-recesso.json",
   "titulo": "Natal em Itupeva: coleta de lixo muda nos dias 24 e 25",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-23T08:01:06.117354-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18124685098756253",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4058464860207283788"
+    }
+  },
+  "movido_em": "2026-12-23T11:52:26.882298+00:00"
 }
