@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-23T19:43:24.036267+00:00",
+ "gerado_em": "2026-12-23T21:43:07.913615+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-23T18:34:49",
+     "titulo": "DDM inicia funcionamento 24 horas em Jundiaí e fortalece atuação integrada de proteção às mulheres",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/23/ddm-inicia-funcionamento-24-horas-em-jundiai-e-fortalece-atuacao-integrada-de-protecao-as-mulheres/"
+    },
     {
      "data": "2026-12-23T16:22:01",
      "titulo": "Defesa Civil alerta para sequência de dias de calor intenso em Jundiaí durante o Natal",
@@ -199,11 +204,6 @@
      "data": "2026-12-17T12:44:56",
      "titulo": "Acelera Saúde: Jundiaí mobiliza rede municipal para realizar 1.450 consultas e exames especializados em um único dia",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/acelera-saude-jundiai-mobiliza-rede-municipal-para-realizar-1-450-consultas-e-exames-especializados-em-um-unico-dia/"
-    },
-    {
-     "data": "2026-12-17T11:11:00",
-     "titulo": "Entre uma entrega e outra: Espaço Motoboy completa um ano de cuidado com os trabalhadores em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/aqui-salva-todos-os-dias-inaugurado-ha-1-ano-espaco-motoboy-faz-a-diferenca-na-rotina-dos-entregadores-em-jundiai/"
     }
    ]
   },
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "2027 Lula confirma ministros para o quarto mandato",
+     "url": "https://sampi.net.br/jundiai/noticias/3027334/politica/2026/12/lula-confirma-ministros-para-o-quarto-mandato"
+    },
+    {
+     "titulo": "DECISÃO DE IMPACTO Congresso derruba proteção e aborto legal a crianças estupradas",
+     "url": "https://sampi.net.br/jundiai/noticias/3027327/brasil-e-mundo/2026/12/congresso-derruba-protecao-e-aborto-legal-a-criancas-estupradas"
+    },
+    {
      "titulo": "QUENTE DEMAIS Inmet emite alerta máximo de calor para 12 estados e DF",
      "url": "https://sampi.net.br/jundiai/noticias/3027318/brasil-e-mundo/2026/12/inmet-emite-alerta-maximo-de-calor-para-12-estados-e-df"
     },
@@ -689,16 +697,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027234/jundiai/2026/12/sao-vicente-une-inteligencia-artificial-e-inovacao-para-controle"
     },
     {
-     "titulo": "NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
-     "url": "https://sampi.net.br/jundiai/noticias/3027225/policia/2026/12/homem-falta-ao-trabalho-dois-dias-e-e-encontrado-morto-em-casa"
-    },
-    {
-     "titulo": "Homem falta ao trabalho dois dias e é encontrado morto em casa",
+     "titulo": "3 NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
      "url": "https://sampi.net.br/jundiai/noticias/3027225/geral/2026/12/homem-falta-ao-trabalho-dois-dias-e-e-encontrado-morto-em-casa"
     },
     {
      "titulo": "TEMPO Defesa Civil alerta para onda de calor no Natal em SP",
      "url": "https://sampi.net.br/jundiai/noticias/3027222/jundiai/2026/12/defesa-civil-alerta-para-onda-de-calor-no-natal-em-sp"
+    },
+    {
+     "titulo": "Bandida que aplicava o golpe do falso Pix é presa em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027216/geral/2026/12/bandida-que-aplicava-o-golpe-do-falso-pix-e-presa-em-jundiai"
     },
     {
      "titulo": "APÓS SERVIÇO Circulação da Linha 7-Rubi é retomada de forma integral",
@@ -731,14 +739,6 @@
     {
      "titulo": "FUTEBOL Morte de Maradona: Justiça condena seis profissionais de saúde",
      "url": "https://sampi.net.br/jundiai/noticias/3027156/esporte/2026/12/morte-de-maradona-justica-condena-seis-profissionais-de-saude"
-    },
-    {
-     "titulo": "POLÍTICA Valdemar aposta em saída de Tarcísio, mas não o convidará ao PL",
-     "url": "https://sampi.net.br/jundiai/noticias/3027155/brasil-e-mundo/2026/12/valdemar-aposta-em-saida-de-tarcisio-mas-nao-o-convidara-ao-pl"
-    },
-    {
-     "titulo": "POLÍTICA 'Quem for para o governo é para ser 100% governo', diz ministro",
-     "url": "https://sampi.net.br/jundiai/noticias/3027154/brasil-e-mundo/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro"
     },
     {
      "titulo": "FUTEBOL Veja datas, horários e onde assistir aos jogos do Paulistão",
@@ -781,12 +781,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027085/brasil-e-mundo/2026/12/brasil-tem-3379-casos-de-mpox-e-cinco-mortes-em-2026"
     },
     {
-     "titulo": "2 ESQUARTEJADA Mulher trans morta em Jundiaí é sepultada no interior de SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3027046/geral/2026/12/mulher-trans-morta-em-jundiai-e-sepultada-no-interior-de-sp"
+     "titulo": "NO SHOPPING Mulher toma voadora por filmar casal hostilizando criança; VÍDEO",
+     "url": "https://sampi.net.br/jundiai/noticias/3027078/brasil-e-mundo/2026/12/mulher-toma-voadora-por-filmar-casal-hostilizando-crianca-video"
     },
     {
-     "titulo": "3 EM JUNDIAÍ Mulher morre após o amigo capotar o carro; ele estava bêbado",
-     "url": "https://sampi.net.br/jundiai/noticias/3026951/geral/2026/12/mulher-morre-apos-o-amigo-capotar-o-carro-ele-estava-bebado"
+     "titulo": "1 ESQUARTEJADA Mulher trans morta em Jundiaí é sepultada no interior de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3027046/geral/2026/12/mulher-trans-morta-em-jundiai-e-sepultada-no-interior-de-sp"
     }
    ]
   },
@@ -1273,7 +1273,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio O envio sonoro foi às 13h30 de terça-feira (22), informando que a cidade havia entrado no nível Calor 4 e recomendando a hidratação.",
+     "titulo": "Receita apreende produtos com indícios de irregularidades no Rio As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de falsa declaração de conteúdo e violações de direitos de propriedade intelectual.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio"
+    },
+    {
+     "titulo": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos"
+    },
+    {
+     "titulo": "Lula assina indulto de Natal que exclui crimes contra a democracia",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia"
+    },
+    {
+     "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros"
+    },
+    {
+     "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus"
+    },
+    {
+     "titulo": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura"
+    },
+    {
+     "titulo": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som"
+    },
+    {
+     "titulo": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio"
     },
     {
@@ -1299,34 +1327,6 @@
     {
      "titulo": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia"
-    },
-    {
-     "titulo": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas"
-    },
-    {
-     "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda"
-    },
-    {
-     "titulo": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo"
-    },
-    {
-     "titulo": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena"
-    },
-    {
-     "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida"
-    },
-    {
-     "titulo": "Três últimas vagas para Copa Feminina 2027 serão decididas em Marrocos",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tres-ultimas-vagas-para-copa-feminina-2027-serao-decididas-em-marrocos"
-    },
-    {
-     "titulo": "Sobe para dois número de mortos em desabamento na Grande SP",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-23T21:12:45",
+     "titulo": "Indústria química com operações em Salto oferece centenas de vagas de trabalho; confira",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/industria-quimica-com-operacoes-em-salto-oferece-centenas-de-vagas-de-trabalho-confira.ghtml"
+    },
+    {
      "data": "2026-12-23T19:15:58",
      "titulo": "Homem é baleado e dirige ferido até UPA para receber atendimento médico em Itu",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/homem-e-baleado-e-dirige-ferido-ate-upa-para-receber-atendimento-medico-em-itu.ghtml"
@@ -2447,17 +2452,32 @@
      "data": "2026-12-22T12:00:07",
      "titulo": "Tombamento de carreta deixa duas pessoas feridas na SP-360 em Itatiba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/22/tombamento-de-caminhao-derrama-carga-de-sucata-e-combustivel-em-rodovia-de-sorocaba.ghtml"
-    },
-    {
-     "data": "2026-12-22T10:36:36",
-     "titulo": "Ursos transferidos para santuário em Joanópolis ganham novos nomes; soltura em recinto será nesta terça",
-     "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/22/ursos-transferidos-para-santuario-em-joanopolis-ganham-novos-nomes-soltura-em-recinto-sera-nesta-terca.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-23T18:20:00",
+     "titulo": "Trem Intercidades avança em 2026 com obras em cinco municípios para conectar Campinas à capital",
+     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/trem-intercidades-obras-2026/"
+    },
+    {
+     "data": "2026-12-23T17:41:15",
+     "titulo": "Governo de SP acelera escoamento de enchente com bombeamento e água começa a baixar em Mogi das Cruzes",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-acelera-escoamento-de-enchente-com-bombeamento-e-agua-comeca-a-baixar-em-mogi-das-cruzes/"
+    },
+    {
+     "data": "2026-12-23T17:33:35",
+     "titulo": "Fundo Social de SP e Defesa Civil realizam terceiro atendimento de ajuda humanitária a Suzano",
+     "url": "https://www.agenciasp.sp.gov.br/social/fundo-social-de-sp-e-defesa-civil-realizam-terceiro-atendimento-de-ajuda-humanitaria-a-suzano/"
+    },
+    {
+     "data": "2026-12-23T16:59:31",
+     "titulo": "Litoral paulista chega ao Natal com 121 pontos próprios para banho",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/litoral-paulista-chega-ao-natal-com-121-pontos-proprios-para-banho/"
+    },
     {
      "data": "2026-12-23T15:52:53",
      "titulo": "Governo de SP realiza Natal Solidário com distribuição de 7 mil cestas de Natal, brinquedos e força-tarefa de serviços no Jardim Pantanal",
@@ -2637,26 +2657,6 @@
      "data": "2026-12-21T10:26:36",
      "titulo": "Férias escolares: especialistas orientam sobre como cuidar da saúde física das crianças",
      "url": "https://www.agenciasp.sp.gov.br/saude/ferias-escolares-especialistas-orientam-sobre-como-cuidar-da-saude-fisica-das-criancas/"
-    },
-    {
-     "data": "2026-12-21T10:07:00",
-     "titulo": "São Paulo alcança marca histórica com mais de 6,2 mil títulos rurais entregues em quatro anos",
-     "url": "https://www.agenciasp.sp.gov.br/agro/sao-paulo-alcanca-marca-historica-com-mais-de-62-mil-titulos-rurais-entregues-em-quatro-anos/"
-    },
-    {
-     "data": "2026-12-21T08:52:26",
-     "titulo": "Ônibus SP Por Todas leva serviços de proteção às mulheres a Ilhabela durante o Pacto Verão",
-     "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/onibus-sp-por-todas-leva-servicos-de-protecao-as-mulheres-a-ilhabela-durante-o-pacto-verao/"
-    },
-    {
-     "data": "2026-12-21T08:03:00",
-     "titulo": "Governador visita barragem do Retiro e anuncia novas medidas contra enchentes em São Paulo e no Alto Tietê",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governador-visita-barragem-do-retiro-e-anuncia-novas-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete/"
-    },
-    {
-     "data": "2026-12-21T07:51:00",
-     "titulo": "Abre e fecha no Natal: confira o funcionamento dos serviços estaduais",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/abre-e-fecha-no-natal-confira-o-funcionamento-dos-servicos-estaduais-2/"
     }
    ]
   },
@@ -2672,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "Calor extremo Cabreúva entra em alerta vermelho para onda de calor e terá Natal de até 34°C",
+     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
+    },
+    {
+     "titulo": "Calor extremo Cabreúva entra em alerta vermelho para onda de calor e terá Natal de até 34°C Inmet emite aviso de grande perigo devido às altas temperaturas; calor intenso deve persistir a...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-entra-em-alerta-vermelho-para-onda-de-calor-e-tera-natal-de-ate-340c-5647"
     },
     {
@@ -2680,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-doce-segredo-de-cabreuva-que-poucos-moradores-conhecem-5723"
     },
     {
-     "titulo": "CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente Nova legislação federal, em vigor desde 16 de dezembro, prevê penas de dois a cinco anos de rec...",
+     "titulo": "6 CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-nova-lei-preve-ate-5-anos-de-prisao-por-manter-passarinho-silvestre-ilegalmente-0414"
     },
     {
@@ -2726,16 +2730,17 @@
     {
      "titulo": "Atenção Rio Tietê atinge nível de emergência e chuva deve continuar em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/rio-tiete-atinge-nivel-de-emergencia-e-chuva-deve-continuar-em-cabreuva-3030"
-    },
-    {
-     "titulo": "Natal premiado Veja quem são os cinco moradores de Cabreúva que ganharam motos no Natal Petronas",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/veja-quem-sao-os-cinco-moradores-de-cabreuva-que-ganharam-motos-no-natal-petronas-2505"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-23T16:49:34",
+     "titulo": "Traficante preso pela DISE de Jundiaí com 25 tijolos de maconha vai passar o Natal na cadeia",
+     "url": "https://poptvweb.com.br/traficante-preso-pela-dise-de-jundiai-com-25-tijolos-de-maconha-vai-passar-o-natal-na-cadeia/"
+    },
     {
      "data": "2026-12-23T08:32:33",
      "titulo": "Com a moto da mãe, irmãos tentam fugir da PM e acabam detidos com veículo sem placa e simulacro",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-15T19:37:59",
      "titulo": "Idoso é esfaqueado dentro de pensão e fica em estado grave; uma idosa também é atingida",
      "url": "https://poptvweb.com.br/idoso-e-esfaqueado-dentro-de-pensao-e-fica-em-estado-grave-uma-idosa-tambem-e-atingida/"
-    },
-    {
-     "data": "2026-12-15T15:44:09",
-     "titulo": "Itupeva registra chuva extrema: em 15 minutos volume de chuva superou a média de um mês",
-     "url": "https://poptvweb.com.br/itupeva-registra-chuva-extrema-em-15-minutos-volume-de-chuva-superou-a-media-de-um-mes/"
     }
    ]
   }
