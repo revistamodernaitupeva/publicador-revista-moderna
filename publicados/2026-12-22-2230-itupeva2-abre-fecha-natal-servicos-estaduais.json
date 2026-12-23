@@ -16,7 +16,7 @@
   "foto_credito": "Agência SP / Governo do Estado de São Paulo",
   "licenca_verificada": false,
   "horario": "2026-12-22T22:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-22T06:17:00-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-22T06:17:00-03:00",
@@ -25,5 +25,23 @@
     "texto": "Com o feriado de Natal na sexta-feira (25), o funcionamento de vários serviços do Governo de São Paulo muda ao longo da semana. Os postos do Poupatempo têm atendimento normal até quarta-feira (23). Na quinta-feira (24), véspera do feriado, funcionam até as 12h e ficam fechados na sexta (25) e no sábado (26). Durante todo o período, cerca de 3,5 mil serviços digitais continuam disponíveis no portal do Poupatempo, no aplicativo Poupatempo SP.GOV.BR e pelo WhatsApp (11) 95220-2974, como renovação da CNH, licenciamento de veículos e consulta de débitos.\n\nAs unidades do Detran-SP ficam fechadas de 24 a 27 de dezembro, e o atendimento presencial volta na segunda-feira (28), mediante agendamento. No Bom Prato, todos os restaurantes servem exclusivamente o almoço especial de Natal no dia 24, ao preço de R$ 1. No dia 25, apenas a unidade do Brás, na capital, abre.\n\nNa saúde, os hospitais estaduais mantêm o funcionamento normal de prontos-socorros, internação e centros cirúrgicos em todos os dias. Os Ambulatórios Médicos de Especialidades (AMEs) não funcionam nos dias 24 e 25. O Procon-SP não terá atendimento presencial nem pelo telefone 151 nesses dois dias, mas o atendimento virtual segue no site, 24 horas por dia. A Secretaria da Fazenda também não terá expediente presencial nos dias 24 e 25.\n\nPara quem mora em Itupeva, o Polo de Empregabilidade Inclusiva (PEI) da cidade está sem atendimento presencial de 14 de dezembro a 5 de janeiro e funciona a distância nesse período. As atividades presenciais voltam no dia 6. Em emergências, a Defesa Civil do Estado atende pelo telefone 199.\n\nFonte: Agência SP | Texto de Revista Moderna",
     "imagem": "2026-12-22-2230-itupeva2-abre-fecha-natal-servicos-estaduais-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17946333102403273",
+      "link": "https://www.instagram.com/p/DhRb2JKDCRR/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1828700229260407"
+    },
+    "site": {
+      "id": 12753,
+      "link": "https://arevistamoderna.com.br/natal-poupatempo-detran-bom-prato-e-ames-mudam-o-horario-veja-o-que-abre-e-fecha/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-23T01:21:35.213729+00:00"
 }
