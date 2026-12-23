@@ -184,3 +184,5 @@ REGRA DO DONO (22/12/2026 15:20) – REPORTAGEM ESPECIAL SEMANAL (@revistamodern
 - Se o Instagram estiver bloqueado, um post so de site usa `"plataformas": ["site"]`.
 
 REGRA DO DONO (23/12/2026 07:19): texto enviado pelo dono SEMPRE é reescrito com palavras próprias (mantendo os fatos), a não ser que ele peça expressamente para não mudar. Toda vez que montar um rascunho, MANDAR NA CONVERSA o texto completo (legenda e texto do site) para ele ver, não só a arte.
+
+FONTES EXTRAS DE PAUTA (23/12/2026, pedido do dono): além das listas do robô, incluir nas buscas de matérias os perfis do Instagram @jardimsantagertrudes.oficial e @regiaodoretiro (Jardim Santa Gertrudes e Região do Retiro, Jundiaí). O robô do GitHub não lê Instagram: conferir esses perfis pelo navegador (Claude in Chrome) a cada busca, olhar os posts das últimas 24h, escolher o que for notícia/serviço/gente e checar duplicata. Foto: só a do post se o perfil for a própria fonte e o dono autorizar, senão pedir foto ao usuário. Fonte na legenda: nome do perfil.
