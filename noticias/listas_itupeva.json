@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-23T09:43:14.367697+00:00",
+ "gerado_em": "2026-12-23T11:43:13.307274+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-23T08:14:00",
+     "titulo": "El Niño deve influenciar o verão: previsão aponta mais calor e chuva em Jundiaí e região",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/23/el-nino-deve-influenciar-o-verao-previsao-aponta-mais-calor-e-chuva-em-jundiai-e-regiao/"
+    },
+    {
+     "data": "2026-12-23T07:05:00",
+     "titulo": "Balanço 2026: Jundiaí alcança marco histórico na mobilidade com 144 novos ônibus zero quilómetro e intervenções que garantiram redução de 40% no tempo de viagem",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/23/balanco-2026-jundiai-alcanca-marco-historico-na-mobilidade-com-144-novos-onibus-zero-quilometro-e-intervencoes-que-garantiram-reducao-de-40-no-tempo-de-viagem/"
+    },
     {
      "data": "2026-12-22T16:25:00",
      "titulo": "Natal e Ano Novo: confira o que abre e fecha nos serviços públicos de Jundiaí",
@@ -194,16 +204,6 @@
      "data": "2026-12-17T07:52:00",
      "titulo": "Corte da Uva inicia entrega de convites oficiais e marca contagem regressiva para a Festa da Uva 2027",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/corte-da-uva-inicia-entrega-de-convites-oficiais-e-marca-contagem-regressiva-para-a-festa-da-uva-2027/"
-    },
-    {
-     "data": "2026-12-16T16:30:08",
-     "titulo": "Jundiaí recebe reconhecimento da OPAS e do Ministério da Saúde pelo trabalho de prevenção ao suicídio",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/jundiai-recebe-reconhecimento-da-opas-e-do-ministerio-da-saude-pelo-trabalho-de-prevencao-ao-suicidio/"
-    },
-    {
-     "data": "2026-12-16T14:41:59",
-     "titulo": "Com previsão de chuvas intensas até domingo (20), Defesa Civil de Jundiaí reforça orientações de segurança",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/16/com-previsao-de-chuvas-intensas-ate-domingo-20-defesa-civil-de-jundiai-reforca-orientacoes-de-seguranca/"
     }
    ]
   },
@@ -416,6 +416,66 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-23T08:40:23",
+     "titulo": "Natal em Jundiaí terá sensação térmica de até 36°C e possibilidade de chuva",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-natal-2026/"
+    },
+    {
+     "data": "2026-12-23T08:36:52",
+     "titulo": "Adeildo Nogueira pode voltar ao cargo? Entenda os próximos passos jurídicos após a cassação",
+     "url": "https://tribunadejundiai.com.br/politica/adeildo-nogueira-pode-voltar-ao-cargo-apos-cassacao/"
+    },
+    {
+     "data": "2026-12-23T08:19:51",
+     "titulo": "Quem é Marcelo de Araújo, vice-prefeito que deverá assumir Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/politica/quem-e-marcelo-de-araujo-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-23T08:17:29",
+     "titulo": "Quaest: Governo Lula fecha o ano aprovado por 47% e desaprovado por 45% dos brasileiros",
+     "url": "https://tribunadejundiai.com.br/politica/pesquisa-quaest-aprovacao-desaprovacao-governo-lula-dezembro-2026/"
+    },
+    {
+     "data": "2026-12-23T08:15:34",
+     "titulo": "Corinthians muda planejamento de 2027 por desgaste com elenco",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-muda-planejamento-de-2027-por-desgaste-com-elenco/"
+    },
+    {
+     "data": "2026-12-23T07:55:28",
+     "titulo": "Cassação de Adeildo Nogueira: saiba como votaram os vereadores de Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/politica/cassacao-de-adeildo-nogueira-saiba-como-votaram-os-vereadores-de-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-23T07:42:18",
+     "titulo": "Após um ano e meio de articulação, projeto de Leandro Basson para transformar Guarda em Polícia Municipal vira lei em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/politica/guarda-municipal-passa-a-se-chamar-policia-municipal-em-jundiai/"
+    },
+    {
+     "data": "2026-12-23T07:33:57",
+     "titulo": "Palmeiras viverá maratona entre janeiro e fevereiro de 2027; veja o calendário atualizado",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-vivera-maratona-entre-janeiro-e-fevereiro-de-2027-veja-o-calendario-atualizado/"
+    },
+    {
+     "data": "2026-12-23T07:27:39",
+     "titulo": "Entenda as acusações que levaram à cassação de Adeildo Nogueira",
+     "url": "https://tribunadejundiai.com.br/politica/acusacoes-cassacao-adeildo-nogueira/"
+    },
+    {
+     "data": "2026-12-23T06:51:54",
+     "titulo": "Câmara cassa mandato do prefeito Adeildo Nogueira em Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/politica/cassacao-adeildo-nogueira-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-23T06:41:56",
+     "titulo": "Salário de Gabigol vira principal entrave para permanência",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/salario-de-gabigol-vira-principal-entrave-para-permanencia/"
+    },
+    {
+     "data": "2026-12-23T06:15:11",
+     "titulo": "São Paulo e Arboleda chegam a acordo para saída, mas dívida com empresário trava",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-arboleda-chegam-a-acordo-para-saida-mas-divida-com-empresario-trava/"
+    },
+    {
      "data": "2026-12-22T21:25:59",
      "titulo": "Santos confirma local de pré-temporada e estreia do Paulistão",
      "url": "https://tribunadejundiai.com.br/mais/esportes/santos-confirma-local-de-pre-temporada-e-estreia-do-paulistao/"
@@ -554,66 +614,6 @@
      "data": "2026-12-22T11:09:15",
      "titulo": "Acidentes domésticos com crianças aumentam nas férias; Defesa Civil de Jundiaí orienta como evitá-los",
      "url": "https://tribunadejundiai.com.br/saude/acidentes-domesticos-criancas-ferias-jundiai/"
-    },
-    {
-     "data": "2026-12-22T10:49:51",
-     "titulo": "Parques de Jundiaí terão horários especiais no Natal e Ano Novo; confira",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/parques-de-jundiai-horarios-natal-ano-novo/"
-    },
-    {
-     "data": "2026-12-22T09:36:47",
-     "titulo": "Mulher morre após carro capotar na Vila Nambi, em Jundiaí; motorista é preso por embriaguez",
-     "url": "https://tribunadejundiai.com.br/policia/mulher-morre-carro-capota-vila-nambi-jundiai-motorista-preso/"
-    },
-    {
-     "data": "2026-12-22T09:19:35",
-     "titulo": "Bom Prato de Jundiaí recebe investimento de R$ 2,1 milhões para modernização",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/bom-prato-jundiai-modernizacao-investimento-obras/"
-    },
-    {
-     "data": "2026-12-22T09:17:41",
-     "titulo": "DAE Jundiaí encerra 2026 com obras que beneficiaram mais de 28 mil famílias",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/dae-jundiai-balanco-obras-saneamento-2026/"
-    },
-    {
-     "data": "2026-12-22T08:48:37",
-     "titulo": "Saúde, educação e mobilidade: O que a Prefeitura de Jundiaí promete para 2027?",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/prefeitura-jundiai-promessas-projetos-2027-saude-educacao-mobilidade/"
-    },
-    {
-     "data": "2026-12-22T08:41:57",
-     "titulo": "EDC Group abre 65 vagas de emprego em Jundiaí com salários de até R$ 7 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/edc-group-vagas-emprego-jundiai/"
-    },
-    {
-     "data": "2026-12-22T08:26:59",
-     "titulo": "Calor de 34°C e pancadas de chuva: veja como fica o tempo às vésperas do Natal em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/noticias/previsao-do-tempo-jundiai-natal-22-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-22T08:19:55",
-     "titulo": "Presidente do Corinthians quer R$ 1 bilhão por naming rights da Arena",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-corinthians-quer-r-1-bilhao-por-naming-rights-da-arena/"
-    },
-    {
-     "data": "2026-12-22T07:25:10",
-     "titulo": "Presidente eleito do Corinthians diz que Yuri Alberto foi ingrato: “Saindo pela porta dos fundos”",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-eleito-do-corinthians-diz-que-yuri-alberto-foi-ingrato-saindo-pela-porta-dos-fundos/"
-    },
-    {
-     "data": "2026-12-22T06:25:07",
-     "titulo": "Yuri Alberto prioriza ofertas da Europa para 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/yuri-alberto-prioriza-ofertas-da-europa-para-2027/"
-    },
-    {
-     "data": "2026-12-22T05:48:06",
-     "titulo": "Santos prepara proposta de empréstimo por Claudinho, que demonstra interesse",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-prepara-proposta-de-emprestimo-por-claudinho-que-demonstra-interesse/"
-    },
-    {
-     "data": "2026-12-21T21:16:33",
-     "titulo": "Corinthians anuncia novo diretor de futebol",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-anuncia-novo-diretor-de-futebol/"
     }
    ]
   },
@@ -629,12 +629,20 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "MOTOS FURTADAS PM descobre local de 'esfriamento' de motos próximo à rodoviária",
+     "url": "https://sampi.net.br/jundiai/noticias/3027188/policia/2026/12/pm-descobre-local-de-esfriamento-de-motos-proximo-a-rodoviaria"
+    },
+    {
+     "titulo": "CAMPO LIMPO PAULISTA Cassação põe fim ao governo de Adeildo após quase dois anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3027172/politica/2026/12/cassacao-poe-fim-ao-governo-de-adeildo-apos-quase-dois-anos-"
+    },
+    {
      "titulo": "FUTEBOL Técnico Mozart, do Mirassol, sofre acidente de carro no Paraná",
      "url": "https://sampi.net.br/jundiai/noticias/3027163/esporte/2026/12/tecnico-mozart-do-mirassol-sofre-acidente-de-carro-no-parana"
     },
     {
      "titulo": "LUTO Morre Clint Eastwood, lenda do cinema mundial, aos 96 anos",
-     "url": "https://sampi.net.br/jundiai/noticias/3027162/celebridades/2026/12/morre-clint-eastwood-lenda-do-cinema-mundial-aos-96-anos"
+     "url": "https://sampi.net.br/jundiai/noticias/3027162/celebs/2026/12/morre-clint-eastwood-lenda-do-cinema-mundial-aos-96-anos"
     },
     {
      "titulo": "SAÚDE Anvisa monitora gravidez durante uso de canetas emagrecedoras",
@@ -685,6 +693,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027131/brasil-e-mundo/2026/12/turista-de-sao-paulo-morre-apos-se-afogar-em-fernando-de-noronha"
     },
     {
+     "titulo": "EXTRAORDINÁRIA Câmara aprova parcelamento de dívidas em até 60 vezes",
+     "url": "https://sampi.net.br/jundiai/noticias/3027118/politica/2026/12/camara-aprova-parcelamento-de-dividas-em-ate-60-vezes"
+    },
+    {
      "titulo": "Messias Mercadante Castro Grande mal à humanidade, a ansiedade",
      "url": "https://sampi.net.br/jundiai/noticias/3027100/opinioes/2026/12/grande-mal-a-humanidade-a-ansiedade-"
     },
@@ -713,18 +725,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027083/jundiai/2026/12/bilhetes-magneticos-da-cptm-poderao-ser-usados-ate-31-de-dezembro"
     },
     {
-     "titulo": "CUIDADOS Férias escolares saiba como cuidar da saúde física das crianças",
-     "url": "https://sampi.net.br/jundiai/noticias/3027070/regiao/2026/12/ferias-escolares-saiba-como-cuidar-da-saude-fisica-das-criancas"
-    },
-    {
-     "titulo": "NATAL E ANO NOVO Bancos terão horários especiais de funcionamento no fim do ano",
-     "url": "https://sampi.net.br/jundiai/noticias/3027064/regiao/2026/12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano"
-    },
-    {
-     "titulo": "INFANTIL Veja cinco dicas para escolher brinquedos seguros neste Natal",
-     "url": "https://sampi.net.br/jundiai/noticias/3027061/regiao/2026/12/veja-cinco-dicas-para-escolher-brinquedos-seguros-neste-natal"
-    },
-    {
      "titulo": "NATAL Procon-SP orienta consumidores para evitar problemas nas compras",
      "url": "https://sampi.net.br/jundiai/noticias/3027058/jundiai/2026/12/proconsp-orienta-consumidores-para-evitar-problemas-nas-compras"
     },
@@ -743,6 +743,10 @@
     {
      "titulo": "Mulher trans morta em Jundiaí é sepultada no interior de SP",
      "url": "https://sampi.net.br/jundiai/noticias/3027046/geral/2026/12/mulher-trans-morta-em-jundiai-e-sepultada-no-interior-de-sp"
+    },
+    {
+     "titulo": "ÚLTIMA HORA Contagem regressiva para o Natal movimenta o comércio de Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027036/jundiai/2026/12/contagem-regressiva-para-o-natal-movimenta-o-comercio-de-jundiai"
     },
     {
      "titulo": "BALANÇO 2026 Fundo Social arrecada 90 toneladas de alimentos em Jundiaí",
@@ -765,11 +769,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026953/regiao/2026/12/fim-de-ano-levara-milhoes-de-veiculos-as-rodovias-da-regiao"
     },
     {
-     "titulo": "EM JUNDIAÍ Mulher morre após o amigo capotar o carro; ele estava bêbado",
-     "url": "https://sampi.net.br/jundiai/noticias/3026951/policia/2026/12/mulher-morre-apos-o-amigo-capotar-o-carro-ele-estava-bebado"
-    },
-    {
-     "titulo": "Mulher morre após o amigo capotar o carro; ele estava bêbado",
+     "titulo": "3 EM JUNDIAÍ Mulher morre após o amigo capotar o carro; ele estava bêbado",
      "url": "https://sampi.net.br/jundiai/noticias/3026951/geral/2026/12/mulher-morre-apos-o-amigo-capotar-o-carro-ele-estava-bebado"
     },
     {
@@ -777,12 +777,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3026948/jundiai/2026/12/veja-o-funcionamento-dos-parques-de-jundiai-neste-fim-de-ano"
     },
     {
-     "titulo": "EXTREMOS CLIMÁTICOS Casa da Família completa um ano de acolhimento a desabrigados",
-     "url": "https://sampi.net.br/jundiai/noticias/3026945/jundiai/2026/12/casa-da-familia-completa-um-ano-de-acolhimento-a-desabrigados"
-    },
-    {
      "titulo": "FUTEBOLNeymar renova com o Santos até o fim de 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3026885/esporte/2026/12/neymar-renova-com-o-santos-ate-o-fim-de-2027"
+    },
+    {
+     "titulo": "'MACHUCADINHO' Rafael Portugal revela câncer de pele e perda de parte da orelha",
+     "url": "https://sampi.net.br/jundiai/noticias/3026850/celebridades/2026/12/rafael-portugal-revela-cancer-de-pele-e-perda-de-parte-da-orelha"
     },
     {
      "titulo": "2 INVESTIGAÇÃO Trabalhador morre ao sofrer queda enquanto pintava prédio",
@@ -1273,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo Embaixadora Maria uiza Viiotti tem visto diplomático restaurado para trabalhar em Washington.",
+     "titulo": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo Carlos Antonio da Silva passou mal depois que os agentes municipais usaram spray de pimenta contra ele, que estaria mentalmente alterado.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo"
+    },
+    {
+     "titulo": "Morre, aos 96 anos, Clint Eastwood, ator e diretor vencedor do Oscar",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/morre-aos-96-anos-clint-eastwood-ator-e-diretor-vencedor-do-oscar"
+    },
+    {
+     "titulo": "Casa de três andares desaba na Grande São Paulo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo"
+    },
+    {
+     "titulo": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano"
+    },
+    {
+     "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo"
     },
     {
@@ -1311,22 +1327,6 @@
     {
      "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
-    },
-    {
-     "titulo": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio"
-    },
-    {
-     "titulo": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia"
-    },
-    {
-     "titulo": "Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira"
-    },
-    {
-     "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico"
     }
    ]
   },
@@ -1844,6 +1844,31 @@
    "fonte": "Tribuna de Jundiaí – Campo Limpo Paulista",
    "itens": [
     {
+     "data": "2026-12-23T08:36:52",
+     "titulo": "Adeildo Nogueira pode voltar ao cargo? Entenda os próximos passos jurídicos após a cassação",
+     "url": "https://tribunadejundiai.com.br/politica/adeildo-nogueira-pode-voltar-ao-cargo-apos-cassacao/"
+    },
+    {
+     "data": "2026-12-23T08:19:51",
+     "titulo": "Quem é Marcelo de Araújo, vice-prefeito que deverá assumir Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/politica/quem-e-marcelo-de-araujo-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-23T07:55:28",
+     "titulo": "Cassação de Adeildo Nogueira: saiba como votaram os vereadores de Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/politica/cassacao-de-adeildo-nogueira-saiba-como-votaram-os-vereadores-de-campo-limpo-paulista/"
+    },
+    {
+     "data": "2026-12-23T07:27:39",
+     "titulo": "Entenda as acusações que levaram à cassação de Adeildo Nogueira",
+     "url": "https://tribunadejundiai.com.br/politica/acusacoes-cassacao-adeildo-nogueira/"
+    },
+    {
+     "data": "2026-12-23T06:51:54",
+     "titulo": "Câmara cassa mandato do prefeito Adeildo Nogueira em Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/politica/cassacao-adeildo-nogueira-campo-limpo-paulista/"
+    },
+    {
      "data": "2026-12-17T15:50:08",
      "titulo": "Campo Limpo Paulista abre agendamento para vagas em creches de 2027 em janeiro",
      "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/campo-limpo-paulista-agendamento-vagas-creches-2027/"
@@ -2017,31 +2042,6 @@
      "data": "2025-06-04T11:16:57",
      "titulo": "Prefeitura de Campo Limpo Paulista assume gestão temporária do Hospital de Clínicas",
      "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/campo-limpo-assume-hospital-clinicas-apos-suspensao-edital/"
-    },
-    {
-     "data": "2025-05-28T05:00:00",
-     "titulo": "Edital- Assembleia Geral Ordinária de Prestação de Contas",
-     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/edital-assembleia-geral-ordinaria-de-prestacao-de-contas/"
-    },
-    {
-     "data": "2025-05-27T12:59:20",
-     "titulo": "Vendedor encontra carteira com R$ 5 mil em terminal de ônibus em Campo Limpo Paulista e entrega à polícia",
-     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/carteira-com-r-5-mil-terminal-campo-limpo/"
-    },
-    {
-     "data": "2025-05-20T16:05:55",
-     "titulo": "Um novo capítulo na história da UNIFACCAMP: a experiência de aprender nunca mais será a mesma",
-     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/um-novo-capitulo-na-historia-da-unifaccamp/"
-    },
-    {
-     "data": "2025-05-18T10:00:00",
-     "titulo": "O leave-in milagroso de R$ 133,91 que sela, protege e repara em segundos: Truss Miracle",
-     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/leave-in-truss-miracle-sela-e-repara-os-fios-em-segundos-g4/"
-    },
-    {
-     "data": "2025-04-30T16:47:32",
-     "titulo": "Pitbull é internado após ser baleado em Campo Limpo Paulista; família pede ajuda para tratamento",
-     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/pitbull-e-internado-apos-ser-baleado-em-campo-limpo-paulista-familia-pede-ajuda-para-tratamento/"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-23T11:30:10",
+     "titulo": "Prefeito de Campo Limpo Paulista tem mandato cassado; vice assume",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/prefeito-de-campo-limpo-paulista-tem-mandato-cassado-vice-assume.ghtml"
+    },
+    {
+     "data": "2026-12-23T10:26:51",
+     "titulo": "MP apura se bombeiros voluntários usam bens públicos de forma irregular em Várzea Paulista",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/mp-apura-se-bombeiros-voluntarios-usam-bens-publicos-de-forma-irregular-em-varzea-paulista.ghtml"
+    },
+    {
      "data": "2026-12-23T05:06:51",
      "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
@@ -2442,22 +2452,22 @@
      "data": "2026-12-22T05:05:57",
      "titulo": "Previsão do tempo hoje para São Roque (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-roque-sp-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml"
-    },
-    {
-     "data": "2026-12-22T05:04:53",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-22T05:04:41",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-salto-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-23T07:50:00",
+     "titulo": "1º Prêmio de Monografia vai pagar até R$ 8 mil pelo seu TCC",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/1o-premio-de-monografia-vai-pagar-ate-r-8-mil-pelo-seu-tcc/"
+    },
+    {
+     "data": "2026-12-23T07:29:32",
+     "titulo": "Operação Verão Integrada: PM apreende drogas, captura procurado e atende ocorrência de violência doméstica no Litoral Norte",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/operacao-verao-pm-apreende-drogas-captura-procurado-e-atende-ocorrencia-de-violencia-domestica-no-litoral-norte/"
+    },
     {
      "data": "2026-12-22T18:49:18",
      "titulo": "Previsão do tempo para quarta-feira (23), em SP: calor e sensação de abafamento",
@@ -2647,16 +2657,6 @@
      "data": "2026-12-20T13:51:04",
      "titulo": "Defesa Civil e Fundo Social do Estado de SP enviam novos materiais de ajuda humanitária às famílias do Jardim Pantanal",
      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-e-fundo-social-do-estado-de-sp-enviam-novos-materiais-de-ajuda-humanitaria-as-familias-do-jardim-pantanal/"
-    },
-    {
-     "data": "2026-12-20T13:43:00",
-     "titulo": "Fapesp credencia 23 incubadoras para impulsionar a geração de startups de base científica e tecnológica",
-     "url": "https://www.agenciasp.sp.gov.br/ciencia-e-tecnologia/fapesp-23-incubadoras/"
-    },
-    {
-     "data": "2026-12-20T12:37:55",
-     "titulo": "Uso de anabolizante pode ter dobrado na última década, aponta estudo",
-     "url": "https://www.agenciasp.sp.gov.br/saude/uso-de-anabolizante-dobrado/"
     }
    ]
   },
@@ -2740,6 +2740,16 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-23T08:32:33",
+     "titulo": "Com a moto da mãe, irmãos tentam fugir da PM e acabam detidos com veículo sem placa e simulacro",
+     "url": "https://poptvweb.com.br/com-a-moto-da-mae-irmaos-tentam-fugir-da-pm-e-acabam-detidos-com-veiculo-sem-placa-e-simulacro/"
+    },
+    {
+     "data": "2026-12-23T07:23:23",
+     "titulo": "Após investigação da DIG de Jundiaí, PM prende “Amapoa”, uma das suspeitas do assassinato da travesti Alice",
+     "url": "https://poptvweb.com.br/apos-investigacao-da-dig-de-jundiai-pm-prende-amapoa-uma-das-suspeitas-do-assassinato-da-travesti-alice/"
+    },
     {
      "data": "2026-12-22T20:02:23",
      "titulo": "Neta é presa após agredir o avô de 90 anos em Jundiaí",
@@ -2929,16 +2939,6 @@
      "data": "2026-12-15T15:44:09",
      "titulo": "Itupeva registra chuva extrema: em 15 minutos volume de chuva superou a média de um mês",
      "url": "https://poptvweb.com.br/itupeva-registra-chuva-extrema-em-15-minutos-volume-de-chuva-superou-a-media-de-um-mes/"
-    },
-    {
-     "data": "2026-12-15T14:32:03",
-     "titulo": "DIG de Jundiaí vai a Franco da Rocha e apreende adolescente suspeito de praticar roubos de motocicletas",
-     "url": "https://poptvweb.com.br/dig-de-jundiai-vai-a-franco-da-rocha-e-apreende-adolescente-suspeito-de-praticar-roubos-de-motocicletas/"
-    },
-    {
-     "data": "2026-12-14T21:46:39",
-     "titulo": "Menino entra na frente do pai para proteger a mãe, mas também acaba agredido",
-     "url": "https://poptvweb.com.br/menino-entra-na-frente-do-pai-para-proteger-a-mae-mas-tambem-acaba-agredido/"
     }
    ]
   }
