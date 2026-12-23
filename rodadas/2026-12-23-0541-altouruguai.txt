@@ -1,0 +1,40 @@
+RODADA ALTO URUGUAI - 23/12/2026 (rotina diária, aprovação prévia do dono)
+Início 05:41. Grade nova: 6 matérias + 2 serviços + 2 reels.
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias (listas e materias): Jornal Boa Vista, Rádio Aratiba, Jornal Bom Dia, O Alto Uruguai, Rádio Comunidade FM 105.9.
+- Serviço: releases da Prefeitura de Erechim (Comunicação PME / Secretaria de Saúde) lidos via republicação integral no Jornal Boa Vista; não achei a página própria no site pmerechim.rs.gov.br.
+- Pesquisas de previsão do tempo (INMET, MetSul, Defesa Civil RS): descartadas porque as páginas encontradas eram de 20-21/12 ou de 2025, sem previsão confirmada para o Alto Uruguai hoje.
+
+FILA (hora | tipo | fonte | matéria | pergunta final?)
+07:00 | serviço (feriados/pontos facultativos) | Prefeitura de Erechim | Ponto facultativo 24 e 31/12, o que funciona e sem coleta em 25/12 e 1/1 | não
+08:30 | matéria | Jornal Bom Dia | Empresas de Erechim dos anos 70 e 80 ainda ativas | SIM
+11:30 | matéria | O Alto Uruguai | Soldado inspirado no padrasto volta a FW (37º BPM) | não
+13:00 | REEL | Jornal Boa Vista | OCE: mais de 50 alunos de música gratuita no palco | não
+14:30 | matéria | Jornal Bom Dia | CDL Erechim: R$ 50 = número da sorte, BYD 0 km, sorteio dia 28 | SIM
+16:00 | matéria | Rádio Aratiba | Troca Consciente Aratiba: Fiat Mobi e moto 0 km, sorteio dia 30 | não
+17:30 | serviço (saúde/campanha) | Prefeitura de Erechim | Dengue: 13 casos e 25 em investigação + como evitar criadouros | não
+19:00 | matéria | Jornal Boa Vista | Comil Escola forma 47 funcionários; costureira volta a estudar após 20 anos | SIM
+20:30 | REEL | Jornal Bom Dia | Festa de Natal de Entre Rios do Sul com mais de 400 crianças | não
+22:00 | matéria | Jornal Boa Vista | Livro da família Collet-Mazzarolo, lançamento sábado (26) | não
+Teste da pergunta final: 08:30, 14:30 e 19:00 (campo "teste_pergunta_final": true no JSON).
+
+FOTOS / ARTES
+- Troca Consciente: a imagem da matéria era cartaz da campanha -> arte só com texto (arte/fundo_texto.py).
+- Natal/Ano-Novo: arte só com texto (fundo_texto.py).
+- CDL: foto de divulgação do carro com fundo desfocado estendido para caber no 4:5.
+- Títulos sem "º" (a fonte Anton mostra como "0").
+- Reels: ffmpeg disponível; 10 s, 1080x1920, quadro conferido.
+
+DESCARTADAS
+- Campinas do Sul "Cada Casa, Um Encanto": fotos só com premiados e provável autoridade, sem as casas decoradas.
+- Severiano de Almeida oficina de biscoitos: bom para reel, mas preferi Entre Rios (sem autoridade visível na foto).
+- Empresária de Erechim na NRF: release do Sebrae, muito parecido com outras pautas de empresa do dia.
+- Ventania bloqueia ERS-135: ocorrência de segunda-feira, já desatualizada.
+- Ponte da Laranja / diplomações / PDT Jaboticaba: política.
+- Acidentes em Seberi / BR-386 e tráfico em Erechim: crimes/acidentes antigos ou de pouco interesse; dia sem crime.
+- Homem desaparecido em FW: informação de 21/12 sem atualização; risco de estar desatualizada.
+- Precatórios de FW, van de Seberi, CIRAU, IEP, policiamento noturno: institucionais.
+- Arde Rock Fest (Santa Maria): fora da região.
+- Identidade digital de crianças no Gov.br: nacional; fica como opção de serviço.
+- Ypiranga x São Luiz, Atlântico renova: esporte.
