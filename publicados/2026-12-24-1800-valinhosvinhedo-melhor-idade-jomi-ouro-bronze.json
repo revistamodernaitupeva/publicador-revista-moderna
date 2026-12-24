@@ -25,7 +25,19 @@
   "conta": "valinhosvinhedo",
   "licenca_verificada": false,
   "criado_em": "2026-12-24T06:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T06:15:00-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "resultado": {
+    "instagram": {
+      "id": "18153648409605708",
+      "link": "https://www.instagram.com/p/DhWGhKkjTKd/"
+    },
+    "site": {
+      "id": 12841,
+      "link": "https://arevistamoderna.com.br/melhor-idade-de-valinhos-conquista-ouro-e-bronze-no-jomi/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T20:51:14.711883+00:00"
 }
