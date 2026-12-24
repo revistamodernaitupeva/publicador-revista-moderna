@@ -16,7 +16,7 @@
   "foto_credito": "FernandoSantos/Wikimedia Commons (CC BY-SA 3.0)",
   "licenca_verificada": false,
   "horario": "2026-12-24T10:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T06:27:19-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-24T06:27:19-03:00",
@@ -25,5 +25,23 @@
     "texto": "A véspera de Natal deve ser de muito calor em Itupeva. A previsão para esta quinta-feira (24) indica nevoeiro ao amanhecer, sol com algumas nuvens à tarde e temperatura máxima de 36 °C. A mínima prevista é de 22 °C.\n\nÀ noite, a tendência é de pancadas de chuva acompanhadas de trovoadas, no horário em que muitas famílias se reúnem para as ceias e confraternizações.\n\nPara sexta-feira (25), dia de Natal, o padrão deve se repetir: nevoeiro nas primeiras horas, sol durante o dia, aumento da nebulosidade à tarde e chuva à noite.\n\nQuem for se deslocar à noite deve redobrar a atenção no trânsito em caso de chuva forte e evitar abrigar-se debaixo de árvores durante os temporais.\n\nFonte: g1 Sorocaba e Jundiaí, com dados da Climatempo | Texto de Revista Moderna",
     "imagem": "2026-12-24-1030-itupeva2-previsao-vespera-natal-itupeva-36-graus-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17919333171665292",
+      "link": "https://www.instagram.com/p/DhVTBUaIVfr/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1830580865739010"
+    },
+    "site": {
+      "id": 12833,
+      "link": "https://arevistamoderna.com.br/vespera-de-natal-em-itupeva-tera-maxima-de-36-c-e-chuva-a-noite/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T13:21:21.168641+00:00"
 }
