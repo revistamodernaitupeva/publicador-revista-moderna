@@ -25,7 +25,19 @@
   "conta": "valinhosvinhedo",
   "licenca_verificada": false,
   "criado_em": "2026-12-24T06:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T06:15:00-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "resultado": {
+    "instagram": {
+      "id": "18120008660025530",
+      "link": "https://www.instagram.com/p/DhU-dosCcX4/"
+    },
+    "site": {
+      "id": 12827,
+      "link": "https://arevistamoderna.com.br/valinhos-tem-filhotes-de-gatos-vacinados-a-espera-de-adocao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T10:21:31.362876+00:00"
 }

@@ -16,7 +16,7 @@
   "foto_credito": "Tribuna de Jundiaí (arquivo)",
   "licenca_verificada": false,
   "horario": "2026-12-24T07:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T06:26:27-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-24T06:26:27-03:00",
@@ -25,5 +25,23 @@
     "texto": "A Viação Itupeva divulgou a operação especial das linhas municipais de ônibus para as festas de fim de ano. Nas vésperas, os veículos circulam com a tabela de sábado; nos feriados, com a tabela de domingo.\n\nNesta quinta-feira (24), véspera de Natal, vale o horário de sábado. Na sexta-feira (25), dia de Natal, os ônibus seguem o horário de domingo.\n\nO esquema se repete na virada do ano: na quinta-feira (31), véspera de Ano Novo, a operação será com horário de sábado, e na sexta-feira, 1º de janeiro, com horário de domingo.\n\nA orientação aos passageiros é planejar os deslocamentos com antecedência. Informações podem ser obtidas com a Viação Itupeva pelos telefones (11) 4591-1972 e (11) 4496-6479 ou pelo site viaitupeva.com.br.\n\nFonte: Olhar Digital Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-24-0730-itupeva2-onibus-via-itupeva-natal-ano-novo-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18136471846764427",
+      "link": "https://www.instagram.com/p/DhU-avjjyaQ/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1830396282424135"
+    },
+    "site": {
+      "id": 12825,
+      "link": "https://arevistamoderna.com.br/onibus-de-itupeva-terao-horario-especial-no-natal-e-no-ano-novo/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T10:21:18.590942+00:00"
 }
