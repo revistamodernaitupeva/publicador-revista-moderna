@@ -10,11 +10,10 @@
   "fonte": "Prefeitura de Vinhedo",
   "fonte_url": "https://www.vinhedo.sp.gov.br/portal/noticias/0/3/21922/boteco-do-babu-conquista-o-titulo-do-campeonato-de-futebol-senior-2026/",
   "foto_credito": "Prefeitura de Vinhedo",
-  "horario": "2026-12-24T21:30:00-03:00",
   "conta": "valinhosvinhedo",
   "licenca_verificada": false,
   "criado_em": "2026-12-24T06:15:00-03:00",
-  "status": "aprovado",
-  "aprovado_em": "2026-12-24T06:15:00-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "status": "rascunho",
+  "horario_sugerido": "2026-12-24T21:30:00-03:00",
+  "motivo": "retirado da fila: dono reduziu para 2 posts por dia (23/12/2026)"
 }
