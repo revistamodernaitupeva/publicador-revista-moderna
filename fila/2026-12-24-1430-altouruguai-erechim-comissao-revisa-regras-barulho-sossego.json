@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-24-1430-altouruguai-erechim-comissao-revisa-regras-barulho-sossego.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🔊 A Prefeitura de Erechim começou nesta quarta-feira (23) a montar uma comissão para revisar as leis municipais sobre fiscalização de estabelecimentos, perturbação do sossego e poluição sonora. A medida atende a uma recomendação do Ministério Público do Rio Grande do Sul.\n\nEntre os pontos que serão analisados estão os horários de funcionamento, o controle de lotação, a fiscalização de estabelecimentos com atividades noturnas, os critérios de enquadramento das atividades econômicas e o que fazer quando as irregularidades se repetem. O grupo reúne técnicos de várias secretarias e da Procuradoria-Geral do Município.\n\nO barulho à noite é um problema no seu bairro?\n\nFonte: Jornal Boa Vista, com informações da Prefeitura de Erechim. Foto: Ilustrativa.",
+  "titulo": "Barulho, horários e lotação de bares: Erechim vai revisar as regras de fiscalização e de perturbação do sossego",
+  "fonte": "Jornal Boa Vista",
+  "fonte_url": "https://jornalboavista.com.br/prefeitura-de-erechim-institui-comissao-para-revisar-legislacao-de-fiscalizacao-e-perturbacao-sonora-e-do-sossego/",
+  "foto_credito": "Ilustrativa",
+  "licenca_verificada": false,
+  "criado_em": "2026-12-24T05:53:16-03:00",
+  "horario": "2026-12-24T14:30:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-24T05:53:16-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "teste_pergunta_final": true
+}

@@ -1,0 +1,21 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-24-1600-altouruguai-erval-seco-caso-de-mpox.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🩺 Erval Seco registrou um caso de mpox, segundo a 2ª Coordenadoria Regional de Saúde. O paciente, morador do município, relatou ter tido contato com a doença em outros estados. Ele não está hospitalizado e é acompanhado pelo Serviço de Atendimento Especializado (SAE) de Frederico Westphalen. Como não houve contato com outras pessoas da comunidade, não foram necessárias ações de bloqueio.\n\nA vacina não é aplicada em massa: é indicada para grupos com critérios específicos e para quem teve contato de alto risco. A transmissão ocorre principalmente pelo contato próximo com lesões, mucosas e fluidos corporais. O RS tem 53 casos confirmados em 2026.\n\nFonte: O Alto Uruguai, com informações da 2ª Coordenadoria Regional de Saúde. Foto: Ilustrativa.",
+  "titulo": "Erval Seco registra caso de mpox; paciente teve contato com a doença fora do estado e é acompanhado em FW",
+  "fonte": "O Alto Uruguai",
+  "fonte_url": "https://www.oaltouruguai.com.br/noticia/erval-seco-registra-caso-de-mpox/",
+  "foto_credito": "Ilustrativa",
+  "licenca_verificada": false,
+  "criado_em": "2026-12-24T05:53:16-03:00",
+  "horario": "2026-12-24T16:00:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-24T05:53:16-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+}
