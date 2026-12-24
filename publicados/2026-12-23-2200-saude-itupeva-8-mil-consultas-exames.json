@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-23T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Saúde de Itupeva soma mais de 8 mil consultas e exames em 2026",
     "texto": "As ações especiais da Saúde de Itupeva somaram mais de 8 mil consultas médicas e exames diagnósticos em 2026. As iniciativas tiveram o objetivo de ampliar o acesso da população a serviços especializados e reduzir as filas de espera na rede municipal.\n\nDe acordo com a Prefeitura, o último mutirão do ano, realizado nos dias 5 e 6 de dezembro, registrou 756 atendimentos, sendo 279 consultas médicas especializadas e 477 exames de ultrassonografia. No sábado (5), foram 127 consultas em endocrinologia, cirurgia vascular, cardiologia, reumatologia, gastroenterologia e neurologia, além de 318 ultrassonografias. No domingo (6), foram 152 consultas e 159 exames.\n\nEntre os destaques do ano está o programa Saúde em Ação, realizado em julho, com 4.270 exames diagnósticos e 3.260 consultas com especialistas. Houve ainda um mutirão de oftalmologia, anunciado para atender uma fila de cerca de 1,5 mil pessoas. Somados, o Saúde em Ação e o mutirão de dezembro alcançaram 8.286 procedimentos.\n\nSegundo a secretária municipal de Saúde, Catarina Hass, a administração pretende dar continuidade às iniciativas em 2027, com foco na ampliação dos atendimentos e na redução das filas de espera.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-23-2200-saude-itupeva-8-mil-consultas-exames-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18115678832348953",
+      "link": "https://www.instagram.com/p/DhT9NbBjg7C/"
+    },
+    "facebook": {
+      "id": "464166133630381_1726830728809332"
+    },
+    "site": {
+      "id": 12817,
+      "link": "https://arevistamoderna.com.br/saude-de-itupeva-soma-mais-de-8-mil-consultas-e-exames-em-2026/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T00:51:34.463136+00:00"
 }
