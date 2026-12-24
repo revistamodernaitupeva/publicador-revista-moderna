@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-24T11:43:55.504516+00:00",
+ "gerado_em": "2026-12-24T13:43:41.016413+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-24T09:54:00",
+     "titulo": "Projeto Caminhos do Vale do Rio Jundiaí é escolhido para iniciativa de enfrentamento às mudanças climáticas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/24/projeto-caminhos-do-vale-do-rio-jundiai-e-escolhido-para-iniciativa-de-enfrentamento-as-mudancas-climaticas/"
+    },
     {
      "data": "2026-12-24T08:10:00",
      "titulo": "Balanço 2026: tecnologia da Cijun simplifica serviços e leva Jundiaí ao reconhecimento internacional",
@@ -199,11 +204,6 @@
      "data": "2026-12-17T16:10:00",
      "titulo": "Jundiaí terá vacinação em cinco unidades de saúde neste sábado (19)",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/jundiai-tera-vacinacao-em-cinco-unidades-de-saude-neste-sabado-19/"
-    },
-    {
-     "data": "2026-12-17T14:33:00",
-     "titulo": "Uniformes escolares: famílias do Geva conhecem novo modelo e destacam autonomia na compra",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/uniformes-escolares-familias-do-geva-conhecem-novo-modelo-e-destacam-autonomia-na-compra/"
     }
    ]
   },
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "LINHA 7-RUBI Balão paralisa trens da Linha 7-Rubi entre Lapa e Jaraguá",
+     "url": "https://sampi.net.br/jundiai/noticias/3027451/jundiai/2026/12/balao-paralisa-trens-da-linha-7rubi-entre-lapa-e-jaragua"
+    },
+    {
+     "titulo": "Natal Solidário Cidade Vicentina opta pelo 'Natal de Afeto'",
+     "url": "https://sampi.net.br/jundiai/noticias/3027439/jundiai/2026/12/cidade-vicentina-opta-pelo-natal-de-afeto"
+    },
+    {
      "titulo": "EM JUNDIAÍ Com os moradores viajando, ladrões vandalizam e furtam residência",
      "url": "https://sampi.net.br/jundiai/noticias/3027415/policia/2026/12/com-os-moradores-viajando-ladroes-vandalizam-e-furtam-residencia"
     },
@@ -685,8 +693,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027386/brasil-e-mundo/2026/12/rio-sanciona-lei-que-institui-taxa-de-turismo-a-partir-de-2027"
     },
     {
-     "titulo": "EM VÁRZEA PAULISTA UBSs terão atendimento em regime de plantão durante o recesso",
-     "url": "https://sampi.net.br/jundiai/noticias/3027309/regiao/2026/12/ubss-terao-atendimento-em-regime-de-plantao-durante-o-recesso"
+     "titulo": "PELA ORDEM Tarcísio chega a 65% de aprovação no fim do primeiro mandato",
+     "url": "https://sampi.net.br/jundiai/noticias/3027348/politica/2026/12/tarcisio-chega-a-65-de-aprovacao-no-fim-do-primeiro-mandato"
     },
     {
      "titulo": "JUNDIAÍ Confraternização de Natal da Abrapec é marcada por solidariedade",
@@ -701,8 +709,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027302/geral/2026/12/galo-intensifica-preparacao-para-a-serie-a3"
     },
     {
-     "titulo": "PLANTÃO À VISTA O trabalho não para os trabalhadores de serviços essenciais",
-     "url": "https://sampi.net.br/jundiai/noticias/3027296/jundiai/2026/12/o-trabalho-nao-para-os-trabalhadores-de-servicos-essenciais"
+     "titulo": "PLANTÃO À VISTA Para os plantonistas, festas de fim de ano têm outro sentido",
+     "url": "https://sampi.net.br/jundiai/noticias/3027296/jundiai/2026/12/para-os-plantonistas-festas-de-fim-de-ano-tem-outro-sentido-"
     },
     {
      "titulo": "Maria C. Castilho de Andrade O colo do Natal",
@@ -733,11 +741,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027249/jundiai/2026/12/premio-da-desenvolve-sp-paga-ate-r-8-mil-por-monografia"
     },
     {
-     "titulo": "MONITORAMENTO São Vicente une inteligência artificial e inovação para controle",
-     "url": "https://sampi.net.br/jundiai/noticias/3027234/jundiai/2026/12/sao-vicente-une-inteligencia-artificial-e-inovacao-para-controle"
-    },
-    {
-     "titulo": "3 NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
+     "titulo": "2 NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
      "url": "https://sampi.net.br/jundiai/noticias/3027225/geral/2026/12/homem-falta-ao-trabalho-dois-dias-e-e-encontrado-morto-em-casa"
     },
     {
@@ -745,7 +749,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027216/geral/2026/12/bandida-que-aplicava-o-golpe-do-falso-pix-e-presa-em-jundiai"
     },
     {
-     "titulo": "Cassação põe fim ao governo de Adeildo após quase dois anos",
+     "titulo": "3 CAMPO LIMPO PAULISTA Cassação põe fim ao governo de Adeildo após quase dois anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027172/politica/2026/12/cassacao-poe-fim-ao-governo-de-adeildo-apos-quase-dois-anos-"
     },
     {
@@ -783,10 +787,6 @@
     {
      "titulo": "Professor Fernando Bandini Aos pés da letra",
      "url": "https://sampi.net.br/jundiai/noticias/3027099/opinioes/2026/12/aos-pes-da-letra"
-    },
-    {
-     "titulo": "Rosângela Portela Um conto de Natal das estrelas",
-     "url": "https://sampi.net.br/jundiai/noticias/3027098/opinioes/2026/12/um-conto-de-natal-das-estrelas"
     }
    ]
   },
@@ -1273,7 +1273,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro Decisão reflete as condições favoráveis de geração de energia no país, que torna menos necessário o uso de termelétricas.",
+     "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina O espetáculo foi gravado em 12 de dezembro no Teatro da Caixa Cultural, em Brasília, marcando o encerramento do 17° Festival de Música da Rádio Nacional.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina"
+    },
+    {
+     "titulo": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo"
+    },
+    {
+     "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil"
+    },
+    {
+     "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro"
     },
     {
@@ -1315,18 +1327,6 @@
     {
      "titulo": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos"
-    },
-    {
-     "titulo": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia"
-    },
-    {
-     "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros"
-    },
-    {
-     "titulo": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-24T12:05:50",
+     "titulo": "Panetone de fígado e lombo com maçã: confeitaria de Sorocaba cria ceia de Natal para pets",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/24/panetone-de-figado-e-lombo-com-maca-confeitaria-de-sorocaba-cria-ceia-de-natal-para-pets.ghtml"
+    },
+    {
      "data": "2026-12-24T10:25:35",
      "titulo": "Maior colecionador de Playmobil do Brasil vive em Sorocaba e já bateu o próprio recorde com mais de 30 mil peças",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/maior-colecionador-de-playmobil-do-brasil-vive-em-sorocaba-e-ja-bateu-o-proprio-recorde-com-mais-de-30-mil-pecas.ghtml"
@@ -2447,17 +2452,22 @@
      "data": "2026-12-23T05:03:52",
      "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:03:17",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-24T10:32:00",
+     "titulo": "Última chamada: Agenda Viva SP traz roteiro cultural imperdível para final do ano",
+     "url": "https://www.agenciasp.sp.gov.br/cultura/agenda-viva-sp-cultura/"
+    },
+    {
+     "data": "2026-12-24T09:18:00",
+     "titulo": "SP aumenta rede de Praças da Cidadania em quase 4 vezes, com 15 unidades entregues em 4 anos, e prepara expansão com mais 8",
+     "url": "https://www.agenciasp.sp.gov.br/social/sp-aumenta-rede-de-pracas-da-cidadania-em-quase-4-vezes-com-15-unidades-entregues-em-4-anos-e-prepara-expansao-com-mais-8/"
+    },
     {
      "data": "2026-12-24T07:28:00",
      "titulo": "Trampolim está com 500 vagas abertas em cursos profissionalizantes gratuitos",
@@ -2647,16 +2657,6 @@
      "data": "2026-12-21T15:17:59",
      "titulo": "Defesa Civil e Fundo Social destinam mais de 15 mil litros de água e 4,2 mil itens de ajuda humanitária após as fortes chuvas",
      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-e-fundo-social-destinam-mais-de-15-mil-litros-de-agua-e-42-mil-itens-de-ajuda-humanitaria-apos-as-fortes-chuvas/"
-    },
-    {
-     "data": "2026-12-21T12:40:14",
-     "titulo": "Governo de SP monta grande operação para instalar bombas e escoar água das enchentes em Mogi das Cruzes",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi-das-cruzes/"
-    },
-    {
-     "data": "2026-12-21T11:30:07",
-     "titulo": "Governo de SP amplia bombeamento de água e define novas ações de combate às enchentes no Alto Tietê",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-amplia-bombeamento-de-agua-e-define-novas-acoes-de-combate-as-enchentes-no-alto-tiete/"
     }
    ]
   },
@@ -2672,16 +2672,16 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
+     "titulo": "Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
+    },
+    {
+     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas Na região de Campinas, mais de 3 mil detentos devem receber o benefício; retorno aos presídios...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
     },
     {
      "titulo": "Calor extremo Cabreúva entra em alerta vermelho para onda de calor e terá Natal de até 34°C Inmet emite aviso de grande perigo devido às altas temperaturas; calor intenso deve persistir a...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-entra-em-alerta-vermelho-para-onda-de-calor-e-tera-natal-de-ate-340c-5647"
-    },
-    {
-     "titulo": "Economia O doce segredo de Cabreúva que poucos moradores conhecem Atividade pouco conhecida no município reúne apicultores em diferentes bairros e registra uma p...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-doce-segredo-de-cabreuva-que-poucos-moradores-conhecem-5723"
     },
     {
      "titulo": "6 CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
@@ -2716,6 +2716,10 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-repercussao-no-portal-da-cidade-mae-reconhece-filho-e-devolve-bicicleta-furtada-0622"
     },
     {
+     "titulo": "Economia O doce segredo de Cabreúva que poucos moradores conhecem",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-doce-segredo-de-cabreuva-que-poucos-moradores-conhecem-5723"
+    },
+    {
      "titulo": "1 Luto Cabreúva se despede de Nenzinho, vítima de explosão em churrasqueira no Novo Bonfim",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-nenzinho-vitima-de-explosao-em-churrasqueira-no-novo-bonfim-1736"
     },
@@ -2726,16 +2730,22 @@
     {
      "titulo": "Solidariedade Tonico voltou a andar: os primeiros passos com as próteses que Cabreúva ajudou a comprar",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/tonico-voltou-a-andar-os-primeiros-passos-com-as-proteses-que-cabreuva-ajudou-a-comprar-1614"
-    },
-    {
-     "titulo": "Atenção Rio Tietê atinge nível de emergência e chuva deve continuar em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/rio-tiete-atinge-nivel-de-emergencia-e-chuva-deve-continuar-em-cabreuva-3030"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-24T10:12:38",
+     "titulo": "Homem bebe cachaça durante pescaria, causa acidente e acaba preso em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-bebe-cachaca-durante-pescaria-causa-acidente-e-acaba-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-24T09:12:20",
+     "titulo": "A dois dias do Natal, homem é preso em flagrante após agredir a mãe em Itupeva",
+     "url": "https://poptvweb.com.br/a-dois-dias-do-natal-homem-e-preso-em-flagrante-apos-agredir-a-mae-em-itupeva/"
+    },
     {
      "data": "2026-12-24T08:37:10",
      "titulo": "Em meio ao desespero, motociclista presta ajuda a caminhoneiro vítima de assalto na Bandeirantes em Jundiaí",
@@ -2925,16 +2935,6 @@
      "data": "2026-12-17T09:07:22",
      "titulo": "Motorista relata momentos de desespero após ter carro soterrado por deslizamento na Estrada Velha, em Jundiaí",
      "url": "https://poptvweb.com.br/motorista-relata-momentos-de-desespero-apos-ter-carro-soterrado-por-deslizamento-na-estrada-velha-em-jundiai/"
-    },
-    {
-     "data": "2026-12-17T08:26:06",
-     "titulo": "Uma pessoa morre e outras cinco ficam feridas após grave acidente na Rodovia Anhanguera",
-     "url": "https://poptvweb.com.br/uma-pessoa-morre-e-outras-cinco-ficam-feridas-apos-grave-acidente-na-rodovia-anhanguera/"
-    },
-    {
-     "data": "2026-12-17T07:14:10",
-     "titulo": "Homem morre após explosão de fogo em tacho durante almoço de família; outras 8 pessoas ficam feridas",
-     "url": "https://poptvweb.com.br/homem-morre-apos-explosao-de-fogo-em-tacho-durante-almoco-de-familia-outras-8-pessoas-ficam-feridas/"
     }
    ]
   }
