@@ -10,8 +10,15 @@
   "horario": "2026-12-24T20:30:00-03:00",
   "origem": "2026-12-24-1930-itupeva2-princesas-hospital-sao-vicente-124-anos.json",
   "titulo": "Princesas visitam o Hospital São Vicente à noite e levam carinho a pacientes no aniversário de 124 anos",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T19:31:03.117148-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18121102208121727",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4059536604250677611"
+    }
+  },
+  "movido_em": "2026-12-24T23:21:44.615356+00:00"
 }
