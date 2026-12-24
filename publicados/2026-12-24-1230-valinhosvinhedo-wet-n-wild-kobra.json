@@ -14,7 +14,15 @@
   "conta": "valinhosvinhedo",
   "licenca_verificada": false,
   "criado_em": "2026-12-24T06:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T06:15:00-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "resultado": {
+    "instagram": {
+      "id": "18029831786958070",
+      "link": "https://www.instagram.com/reel/DhVgyuVA_9G/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2026-12-24T15:21:51.704432+00:00"
 }
