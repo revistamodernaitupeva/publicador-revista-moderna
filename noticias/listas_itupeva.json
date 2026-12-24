@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T17:43:06.194576+00:00",
+ "gerado_em": "2026-12-24T19:43:07.719699+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-24T16:26:07",
+     "titulo": "Corinthians convida destaque da base para integrar comissão de Seedorf",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/"
+    },
+    {
+     "data": "2026-12-24T16:24:44",
+     "titulo": "Grupo vem de trem de São Paulo e é detido por suspeita de furtos em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/grupo-trem-sp-furtos-em-jundia/"
+    },
+    {
+     "data": "2026-12-24T15:49:18",
+     "titulo": "São Paulo fecha empréstimo de lateral para time da Série A",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-emprestimo-de-lateral-para-time-da-serie-a/"
+    },
+    {
+     "data": "2026-12-24T14:56:16",
+     "titulo": "Vini Jr.: Arsenal pretende enviar ofertas na janela de janeiro",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/vini-jr-arsenal-pretende-enviar-ofertas-na-janela-de-janeiro/"
+    },
+    {
      "data": "2026-12-24T14:40:14",
      "titulo": "Cajamar registra 12,9 mil contratações em três meses e lidera ranking de admissões",
      "url": "https://tribunadejundiai.com.br/cidades/cajamar/empregos-em-cajamar-contratacoes-2026/"
@@ -594,26 +614,6 @@
      "data": "2026-12-23T21:26:57",
      "titulo": "Corinthians desliga trio do departamento de futebol",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-desliga-trio-do-departamento-de-futebol/"
-    },
-    {
-     "data": "2026-12-23T19:38:07",
-     "titulo": "Santos assina renovação com Arthur até o fim de 2028",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-assina-renovacao-com-arthur-ate-o-fim-de-2028/"
-    },
-    {
-     "data": "2026-12-23T19:05:51",
-     "titulo": "Palmeiras contrata 2º reforço para próxima temporada",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-contrata-2o-reforco-para-proxima-temporada/"
-    },
-    {
-     "data": "2026-12-23T18:23:58",
-     "titulo": "São Paulo na Copinha 2027: Veja os inscritos",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-na-copinha-2027-veja-os-inscritos/"
-    },
-    {
-     "data": "2026-12-23T17:40:29",
-     "titulo": "Santos sofre 2 condenações e pode sofrer mais transfer bans",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-sofre-2-condenacoes-e-pode-sofrer-mais-transfer-bans/"
     }
    ]
   },
@@ -661,6 +661,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027448/policia/2026/12/pai-impede-filha-de-15-anos-de-divulgar-fotos-intimas-em-jundiai"
     },
     {
+     "titulo": "Pai impede filha de 15 anos de divulgar fotos íntimas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027448/geral/2026/12/pai-impede-filha-de-15-anos-de-divulgar-fotos-intimas-em-jundiai"
+    },
+    {
      "titulo": "Natal Solidário Cidade Vicentina opta pelo 'Natal de Afeto'",
      "url": "https://sampi.net.br/jundiai/noticias/3027439/jundiai/2026/12/cidade-vicentina-opta-pelo-natal-de-afeto"
     },
@@ -701,10 +705,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027405/brasil-e-mundo/2026/12/arvore-de-natal-combina-festa-paga-com-costumes-cristaos-europeus"
     },
     {
-     "titulo": "CAMPO LIMPO PAULISTA Cassação de Adeildo abre nova fase política em Campo Limpo Pta.",
-     "url": "https://sampi.net.br/jundiai/noticias/3027346/politica/2026/12/cassacao-de-adeildo-abre-nova-fase-politica-em-campo-limpo-pta"
-    },
-    {
      "titulo": "JUNDIAÍ Confraternização de Natal da Abrapec é marcada por solidariedade",
      "url": "https://sampi.net.br/jundiai/noticias/3027306/jundiai/2026/12/confraternizacao-de-natal-da-abrapec-e-marcada-por-solidariedade"
     },
@@ -714,7 +714,7 @@
     },
     {
      "titulo": "REFORÇOS EM CAMPO Galo intensifica preparação para a Série A3",
-     "url": "https://sampi.net.br/jundiai/noticias/3027302/geral/2026/12/galo-intensifica-preparacao-para-a-serie-a3"
+     "url": "https://sampi.net.br/jundiai/noticias/3027302/esporte/2026/12/galo-intensifica-preparacao-para-a-serie-a3"
     },
     {
      "titulo": "PLANTÃO À VISTA Para os plantonistas, festas de fim de ano têm outro sentido",
@@ -741,15 +741,15 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027269/jundiai/2026/12/transporte-publico-tera-horarios-especiais-durante-o-fim-de-ano"
     },
     {
-     "titulo": "2 NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
+     "titulo": "1 NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
      "url": "https://sampi.net.br/jundiai/noticias/3027225/geral/2026/12/homem-falta-ao-trabalho-dois-dias-e-e-encontrado-morto-em-casa"
     },
     {
-     "titulo": "3 GOLPISTA Bandida que aplicava o golpe do falso Pix é presa em Jundiaí",
+     "titulo": "2 GOLPISTA Bandida que aplicava o golpe do falso Pix é presa em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027216/geral/2026/12/bandida-que-aplicava-o-golpe-do-falso-pix-e-presa-em-jundiai"
     },
     {
-     "titulo": "Cassação põe fim ao governo de Adeildo após quase dois anos",
+     "titulo": "3 CAMPO LIMPO PAULISTA Cassação põe fim ao governo de Adeildo após quase dois anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027172/politica/2026/12/cassacao-poe-fim-ao-governo-de-adeildo-apos-quase-dois-anos-"
     },
     {
@@ -1273,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026 Embarcações levaram serviços previdenciários a 105 municípios brasileiros e movimentaram R$ 160 milhões na economia das localidades atendidas.",
+     "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora Pesquisadora diz que estudo identificou 50 mil mortes associadas a ondas de calor em 20 anos nas 14 principais e mais populosas regiões metropolitanas do país.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora"
+    },
+    {
+     "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo"
+    },
+    {
+     "titulo": "Cuba fica em alerta em meio a rumores de ação militar dos EUA",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-fica-em-alerta-em-meio-rumores-de-acao-militar-dos-eua"
+    },
+    {
+     "titulo": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada"
+    },
+    {
+     "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026"
     },
     {
@@ -1311,22 +1327,6 @@
     {
      "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina"
-    },
-    {
-     "titulo": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo"
-    },
-    {
-     "titulo": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil"
-    },
-    {
-     "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro"
-    },
-    {
-     "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-24T18:22:25",
+     "titulo": "Grupo vai de SP a Jundiaí de trem para furtar comércios e acaba detido após testemunha acompanhar fuga e acionar a GM",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/grupo-vai-de-sp-a-jundiai-de-trem-para-furtar-comercios-e-acaba-detido.ghtml"
+    },
+    {
      "data": "2026-12-24T16:06:05",
      "titulo": "Dois corpos são encontrados em cidades na região de Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/dois-corpos-sao-encontrados-em-cidades-na-regiao-de-jundiai.ghtml"
@@ -2447,17 +2452,22 @@
      "data": "2026-12-23T05:05:47",
      "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:04:20",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-24T16:25:21",
+     "titulo": "Polícia de SP prende dois suspeitos de roubar aliança de repórter no Morumbi",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-de-sp-prende-dois-suspeitos-de-roubar-alianca-de-reporter-no-morumbi/"
+    },
+    {
+     "data": "2026-12-24T15:35:29",
+     "titulo": "Fundo Social de SP realiza ação de Natal com 210 organizações parceiras da capital e Grande São Paulo",
+     "url": "https://www.agenciasp.sp.gov.br/social/fundo-social-de-sp-realiza-acao-de-natal-com-210-organizacoes-parceiras-da-capital-e-grande-sao-paulo/"
+    },
     {
      "data": "2026-12-24T13:10:26",
      "titulo": "Onda de calor em SP: Defesa Civil alerta para temperaturas altas nos próximos dias; saiba como se proteger",
@@ -2647,16 +2657,6 @@
      "data": "2026-12-21T17:22:42",
      "titulo": "Governo de SP vai ampliar controle de cheias no rio Tietê com sistema de bombas na Barragem do Retiro",
      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-vai-ampliar-controle-de-cheias-no-rio-tiete-com-sistema-de-bombas-na-barragem-do-retiro/"
-    },
-    {
-     "data": "2026-12-21T16:55:22",
-     "titulo": "Previsão do tempo para terça-feira (22), em SP: formação de áreas de instabilidade",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-terca-feira-22-em-sp-formacao-de-areas-de-instabilidade/"
-    },
-    {
-     "data": "2026-12-21T16:47:50",
-     "titulo": "Prontos Pro Mundo seleciona 2.500 estudantes para intercâmbio no exterior",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/prontos-pro-mundo-2-500/"
     }
    ]
   },
@@ -2672,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão",
+     "titulo": "6 Tradição Casa em Cabreúva vira atração natalina e encanta crianças e adultos",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/casa-em-cabreuva-vira-atracao-natalina-e-encanta-criancas-e-adultos-4411"
+    },
+    {
+     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão Desentendimento entre primos no bairro Vale Verde terminou com a Polícia Militar sendo acionada...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
     },
     {
@@ -2680,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
     },
     {
-     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas Na região de Campinas, mais de 3 mil detentos devem receber o benefício; retorno aos presídios...",
+     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
     },
     {
@@ -2688,7 +2692,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-entra-em-alerta-vermelho-para-onda-de-calor-e-tera-natal-de-ate-340c-5647"
     },
     {
-     "titulo": "6 CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
+     "titulo": "CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-nova-lei-preve-ate-5-anos-de-prisao-por-manter-passarinho-silvestre-ilegalmente-0414"
     },
     {
@@ -2726,10 +2730,6 @@
     {
      "titulo": "Luto Cabreúva se despede de Nenzinho, vítima de explosão em churrasqueira no Novo Bonfim",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-nenzinho-vitima-de-explosao-em-churrasqueira-no-novo-bonfim-1736"
-    },
-    {
-     "titulo": "TRÁFICO Haja fôlego! Mulher tenta fugir com 391 porções de drogas e é presa no bairro Vilarejo",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/haja-folego-mulher-tenta-fugir-com-391-porcoes-de-drogas-e-e-presa-em-cabreuva-2831"
     }
    ]
   },
