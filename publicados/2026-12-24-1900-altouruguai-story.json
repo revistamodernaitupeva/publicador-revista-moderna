@@ -10,8 +10,15 @@
   "horario": "2026-12-24T19:00:00-03:00",
   "origem": "2026-12-24-1730-altouruguai-servico-erechim-ager-consulta-publica-agua-esgoto-ate-8-janeiro.json",
   "titulo": "Morador de Erechim pode opinar até 8 de janeiro sobre o plano da AGER para água e esgoto nos próximos dois anos",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T18:01:06.613922-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18117985313241231",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4059491051273566176"
+    }
+  },
+  "movido_em": "2026-12-24T21:51:18.505320+00:00"
 }

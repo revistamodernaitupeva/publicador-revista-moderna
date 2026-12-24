@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-24T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva participa do Circuito das Frutas, que avaliou 54 vinhos de 14 vinícolas e certificou produtores da região",
     "texto": "O Circuito das Frutas divulgou os resultados da avaliação de vinhos da região e certificou os produtores participantes. O encontro foi realizado na sexta-feira (18), e Itupeva esteve representada por integrantes da Prefeitura e do Conselho Municipal de Turismo.\n\nForam analisados 54 rótulos de 14 vinícolas. Do total, 91% das amostras foram classificadas como corretas ou excepcionais, resultado que representa evolução em relação a 2025.\n\nA participação fortalece a integração de Itupeva às iniciativas regionais de valorização da produção de vinhos e do enoturismo, apresentadas como forma de diversificar as experiências turísticas e ampliar oportunidades econômicas no Circuito das Frutas.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-24-1900-circuito-das-frutas-vinhos-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18106481585066060",
+      "link": "https://www.instagram.com/p/DhWNbY6ica6/"
+    },
+    "facebook": {
+      "id": "464166133630381_1727760828716322"
+    },
+    "site": {
+      "id": 12843,
+      "link": "https://arevistamoderna.com.br/itupeva-participa-do-circuito-das-frutas-que-avaliou-54-vinhos-de-14-vinicolas-e-certificou-produtores-da-regiao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T21:51:43.990048+00:00"
 }
