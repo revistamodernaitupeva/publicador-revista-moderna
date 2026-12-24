@@ -16,7 +16,7 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-24T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T06:27:20-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-24T06:27:20-03:00",
@@ -25,5 +25,23 @@
     "texto": "Um grupo caracterizado de princesas realizou uma visita noturna ao Hospital de Caridade São Vicente de Paulo, em Jundiaí, levando momentos de alegria e acolhimento a pacientes e colaboradores. O hospital é referência para moradores de toda a região, incluindo Itupeva.\n\nA iniciativa também marcou os 124 anos da instituição, completados no domingo (20). Durante a visita, as princesas passaram pelos setores de psiquiatria, cuidados paliativos e radioterapia, enfeitaram ambientes e compartilharam abraços e conversas.\n\nOs profissionais de saúde participaram da ação, principalmente no setor de radioterapia, onde houve um momento de celebração. \"À noite, quando o hospital silencia, o amor fala mais alto\", destacou o grupo ao relatar a visita.\n\nO Hospital São Vicente desenvolve o programa São Vicente Voluntariado, que promove projetos sociais voltados ao acolhimento e ao apoio de pacientes e familiares. A visita das princesas foi uma homenagem à trajetória da instituição e um exemplo de como gestos simples podem tornar a rotina hospitalar mais leve.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-24-1930-itupeva2-princesas-hospital-sao-vicente-124-anos-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18000006033119957",
+      "link": "https://www.instagram.com/p/DhWQ19YDPM3/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1831098432353920"
+    },
+    "site": {
+      "id": 12845,
+      "link": "https://arevistamoderna.com.br/princesas-fazem-visita-noturna-ao-hospital-sao-vicente-nos-124-anos-da-instituicao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T22:21:41.775755+00:00"
 }
