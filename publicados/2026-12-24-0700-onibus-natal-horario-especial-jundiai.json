@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-24T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Ônibus de Jundiaí encerram a operação às 21h na véspera de Natal e circulam com horário de domingo no dia 25",
     "texto": "Quem pretende usar o transporte público de Jundiaí nas festas de fim de ano deve ficar atento às mudanças. A Secretaria de Mobilidade e Transporte divulgou a programação especial para o Natal e o Ano Novo, com alterações em horários e na circulação de algumas linhas.\n\nO principal alerta é para os dias 24 e 31 de dezembro, quando os ônibus encerram as atividades às 21h. Na véspera de Natal, a frota circula com horários de sábado até esse limite, e os passageiros devem se programar para não perder o último horário.\n\nNo dia 25 de dezembro e em 1º de janeiro, o transporte funciona com horários de domingos e feriados. Algumas linhas têm programação especial: 500, 504, 505, 508, 512, 514, 523, 524, 526, 527, 556, 562, 563, 565, 566, 568, 571, 705, 715, 720, 721, 738, 913, 951, 953, 961 e 968.\n\nAs linhas 310, 503 e 555 não circulam nesses dois feriados. Os passageiros dos bairros Roseira e Toca, atendidos pela 555, devem usar a linha 556, que fará a substituição exclusivamente dessa linha.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-24-0700-onibus-natal-horario-especial-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18139363306831386",
+      "link": "https://www.instagram.com/p/DhU7BBJiVJw/"
+    },
+    "facebook": {
+      "id": "464166133630381_1727193628773042"
+    },
+    "site": {
+      "id": 12823,
+      "link": "https://arevistamoderna.com.br/onibus-de-jundiai-encerram-a-operacao-as-21h-na-vespera-de-natal-e-circulam-com-horario-de-domingo-no-dia-25/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T09:51:40.561830+00:00"
 }
