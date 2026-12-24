@@ -16,7 +16,7 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-24T16:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T06:27:19-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-24T06:27:19-03:00",
@@ -25,5 +25,23 @@
     "texto": "Taxistas e motoristas de aplicativo que trabalham em Jundiaí vão ganhar uma estrutura exclusiva de apoio, com áreas para descanso, alimentação e higiene. O espaço será instalado na Avenida Jundiaí, em frente ao Parque Comendador Antônio Carbonari, o Parque da Uva, e segue o modelo do Espaço Motoboy, que completou um ano de funcionamento em dezembro.\n\nO local terá sofá, Wi-Fi gratuito, tomadas, mesas e cadeiras para refeições e copa com geladeira, micro-ondas e filtro de água. A estrutura também contará com duas estações de coworking, sanitários adaptados, paisagismo e uma televisão para comunicados de interesse da categoria.\n\nHaverá vagas em frente ao espaço para paradas rápidas de até 15 minutos; quem precisar ficar mais tempo poderá usar o bolsão de estacionamento do Parque da Uva. O acesso será controlado e monitorado por câmeras: os profissionais terão de fazer um cadastro gratuito e receberão um QR Code individual.\n\nO projeto será viabilizado por parceria com a iniciativa privada, sem transferência de recursos públicos. A empresa selecionada por chamamento público ficará responsável pela reforma e pela instalação dos equipamentos. Motoristas de Itupeva e de outras cidades da região que fazem corridas em Jundiaí também poderão usar a estrutura.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-24-1600-itupeva2-espaco-motoristas-aplicativo-taxistas-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18026373431966511",
+      "link": "https://www.instagram.com/p/DhV40-qF0l-/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1830927562371007"
+    },
+    "site": {
+      "id": 12839,
+      "link": "https://arevistamoderna.com.br/jundiai-tera-espaco-de-apoio-para-taxistas-e-motoristas-de-aplicativo/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-24T18:51:42.783105+00:00"
 }
