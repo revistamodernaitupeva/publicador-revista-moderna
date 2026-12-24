@@ -10,7 +10,14 @@
   "horario": "2026-12-24T21:00:00-03:00",
   "origem": "2026-12-24-1900-circuito-das-frutas-vinhos-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T20:01:05.372187-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17952334629368333",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4059551532181206244"
+    }
+  },
+  "movido_em": "2026-12-24T23:51:26.526661+00:00"
 }
