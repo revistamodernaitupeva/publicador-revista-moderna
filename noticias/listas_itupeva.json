@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-24T09:43:43.432276+00:00",
+ "gerado_em": "2026-12-24T11:43:55.504516+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-24T08:10:00",
+     "titulo": "Balanço 2026: tecnologia da Cijun simplifica serviços e leva Jundiaí ao reconhecimento internacional",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/24/balanco-2026-tecnologia-da-cijun-simplifica-servicos-e-leva-jundiai-ao-reconhecimento-internacional/"
+    },
     {
      "data": "2026-12-23T18:34:49",
      "titulo": "DDM inicia funcionamento 24 horas em Jundiaí e fortalece atuação integrada de proteção às mulheres",
@@ -199,11 +204,6 @@
      "data": "2026-12-17T14:33:00",
      "titulo": "Uniformes escolares: famílias do Geva conhecem novo modelo e destacam autonomia na compra",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/uniformes-escolares-familias-do-geva-conhecem-novo-modelo-e-destacam-autonomia-na-compra/"
-    },
-    {
-     "data": "2026-12-17T12:44:56",
-     "titulo": "Acelera Saúde: Jundiaí mobiliza rede municipal para realizar 1.450 consultas e exames especializados em um único dia",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/acelera-saude-jundiai-mobiliza-rede-municipal-para-realizar-1-450-consultas-e-exames-especializados-em-um-unico-dia/"
     }
    ]
   },
@@ -416,6 +416,36 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-24T08:33:22",
+     "titulo": "Datafolha: Lula iniciará quarto mandato com pessimismo recorde entre presidentes eleitos",
+     "url": "https://tribunadejundiai.com.br/politica/datafolha-lula-iniciara-quarto-mandato-com-pessimismo-recorde-entre-presidentes-eleitos/"
+    },
+    {
+     "data": "2026-12-24T08:26:44",
+     "titulo": "Lateral do São Paulo parte para o futebol da Ucrânia",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/lateral-do-sao-paulo-parte-para-o-futebol-da-ucrania/"
+    },
+    {
+     "data": "2026-12-24T07:50:16",
+     "titulo": "Volante do Santos entra na mira de 2 times para 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/volante-do-santos-entra-na-mira-de-2-times-para-2027/"
+    },
+    {
+     "data": "2026-12-24T07:03:10",
+     "titulo": "Jundiaí tem alerta vermelho de calor na véspera de Natal, com máxima de 35°C",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-do-tempo-jundiai-natal-24-dezembro-2026/"
+    },
+    {
+     "data": "2026-12-24T06:59:17",
+     "titulo": "Danilo no Palmeiras? Rivais fazem propostas com valores superiores",
+     "url": "https://tribunadejundiai.com.br/noticias/danilo-no-palmeiras-rivais-fazem-propostas-com-valores-superiores/"
+    },
+    {
+     "data": "2026-12-24T06:40:13",
+     "titulo": "São Paulo trabalha na contratação de Kanu",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-trabalha-na-contratacao-de-kanu/"
+    },
+    {
      "data": "2026-12-24T05:41:53",
      "titulo": "Corinthians tem transfer bans retirados na Fifa e confirma permanência na Série A em 2027",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-tem-transfer-bans-retirados-na-fifa-e-confirma-permanencia-na-serie-a-em-2027/"
@@ -584,36 +614,6 @@
      "data": "2026-12-23T08:40:23",
      "titulo": "Natal em Jundiaí terá sensação térmica de até 36°C e possibilidade de chuva",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-natal-2026/"
-    },
-    {
-     "data": "2026-12-23T08:36:52",
-     "titulo": "Adeildo Nogueira pode voltar ao cargo? Entenda os próximos passos jurídicos após a cassação",
-     "url": "https://tribunadejundiai.com.br/politica/adeildo-nogueira-pode-voltar-ao-cargo-apos-cassacao/"
-    },
-    {
-     "data": "2026-12-23T08:19:51",
-     "titulo": "Quem é Marcelo de Araújo, vice-prefeito que deverá assumir Campo Limpo Paulista",
-     "url": "https://tribunadejundiai.com.br/politica/quem-e-marcelo-de-araujo-campo-limpo-paulista/"
-    },
-    {
-     "data": "2026-12-23T08:17:29",
-     "titulo": "Quaest: Governo Lula fecha o ano aprovado por 47% e desaprovado por 45% dos brasileiros",
-     "url": "https://tribunadejundiai.com.br/politica/pesquisa-quaest-aprovacao-desaprovacao-governo-lula-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-23T08:15:34",
-     "titulo": "Corinthians muda planejamento de 2027 por desgaste com elenco",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-muda-planejamento-de-2027-por-desgaste-com-elenco/"
-    },
-    {
-     "data": "2026-12-23T07:55:28",
-     "titulo": "Cassação de Adeildo Nogueira: saiba como votaram os vereadores de Campo Limpo Paulista",
-     "url": "https://tribunadejundiai.com.br/politica/cassacao-de-adeildo-nogueira-saiba-como-votaram-os-vereadores-de-campo-limpo-paulista/"
-    },
-    {
-     "data": "2026-12-23T07:42:18",
-     "titulo": "Após um ano e meio de articulação, projeto de Leandro Basson para transformar Guarda em Polícia Municipal vira lei em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/politica/guarda-municipal-passa-a-se-chamar-policia-municipal-em-jundiai/"
     }
    ]
   },
@@ -628,6 +628,22 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "EM JUNDIAÍ Com os moradores viajando, ladrões vandalizam e furtam residência",
+     "url": "https://sampi.net.br/jundiai/noticias/3027415/policia/2026/12/com-os-moradores-viajando-ladroes-vandalizam-e-furtam-residencia"
+    },
+    {
+     "titulo": "FLAGRANTE Mulher é presa com meio quilo de drogas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027414/policia/2026/12/mulher-e-presa-com-meio-quilo-de-drogas-em-jundiai"
+    },
+    {
+     "titulo": "POLÍCIA MILITAR 'Patrão' é pego trabalhando na biqueira por falta de funcionário",
+     "url": "https://sampi.net.br/jundiai/noticias/3027412/policia/2026/12/patrao-e-pego-trabalhando-na-biqueira-por-falta-de-funcionario"
+    },
+    {
+     "titulo": "TEMPO Rio registra nível 5 de calor, o mais alto na escala, pela 1ª vez",
+     "url": "https://sampi.net.br/jundiai/noticias/3027410/brasil-e-mundo/2026/12/rio-registra-nivel-5-de-calor-o-mais-alto-na-escala-pela-1-vez"
+    },
     {
      "titulo": "TÊNIS Duelo Brasil x Holanda pela Copa Davis será em Florianópolis",
      "url": "https://sampi.net.br/jundiai/noticias/3027409/esporte/2026/12/duelo-brasil-x-holanda-pela-copa-davis-sera-em-florianopolis"
@@ -645,16 +661,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027406/esporte/2026/12/lazio-conquista-supercopa-da-italia-e-encerra-jejum-de-7-anos"
     },
     {
+     "titulo": "TRADIÇÃO Árvore de Natal combina festa pagã com costumes cristãos europeus",
+     "url": "https://sampi.net.br/jundiai/noticias/3027405/brasil-e-mundo/2026/12/arvore-de-natal-combina-festa-paga-com-costumes-cristaos-europeus"
+    },
+    {
      "titulo": "MEDIDAS ELEITOREIRAS TSE aceita abrir investigação contra Lula após pedido de Flávio",
      "url": "https://sampi.net.br/jundiai/noticias/3027404/brasil-e-mundo/2026/12/tse-aceita-abrir-investigacao-contra-lula-apos-pedido-de-flavio"
-    },
-    {
-     "titulo": "POLÍTICA Câmaras pequenas custam até 74 vezes mais que as grandes",
-     "url": "https://sampi.net.br/jundiai/noticias/3027394/brasil-e-mundo/2026/12/camaras-pequenas-custam-ate-74-vezes-mais-que-as-grandes"
-    },
-    {
-     "titulo": "SAÚDE Com alta procura, falta vacina contra mpox nos serviços de SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3027393/brasil-e-mundo/2026/12/com-alta-procura-falta-vacina-contra-mpox-nos-servicos-de-sp"
     },
     {
      "titulo": "SEM REFRESCO Chafariz no Anhangabaú fica desligado em dia de calor recorde",
@@ -673,10 +685,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027386/brasil-e-mundo/2026/12/rio-sanciona-lei-que-institui-taxa-de-turismo-a-partir-de-2027"
     },
     {
-     "titulo": "2027 Lula confirma ministros para o quarto mandato",
-     "url": "https://sampi.net.br/jundiai/noticias/3027334/politica/2026/12/lula-confirma-ministros-para-o-quarto-mandato"
-    },
-    {
      "titulo": "EM VÁRZEA PAULISTA UBSs terão atendimento em regime de plantão durante o recesso",
      "url": "https://sampi.net.br/jundiai/noticias/3027309/regiao/2026/12/ubss-terao-atendimento-em-regime-de-plantao-durante-o-recesso"
     },
@@ -690,7 +698,11 @@
     },
     {
      "titulo": "REFORÇOS EM CAMPO Galo intensifica preparação para a Série A3",
-     "url": "https://sampi.net.br/jundiai/noticias/3027302/esporte/2026/12/galo-intensifica-preparacao-para-a-serie-a3"
+     "url": "https://sampi.net.br/jundiai/noticias/3027302/geral/2026/12/galo-intensifica-preparacao-para-a-serie-a3"
+    },
+    {
+     "titulo": "PLANTÃO À VISTA O trabalho não para os trabalhadores de serviços essenciais",
+     "url": "https://sampi.net.br/jundiai/noticias/3027296/jundiai/2026/12/o-trabalho-nao-para-os-trabalhadores-de-servicos-essenciais"
     },
     {
      "titulo": "Maria C. Castilho de Andrade O colo do Natal",
@@ -713,10 +725,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027269/jundiai/2026/12/transporte-publico-tera-horarios-especiais-durante-o-fim-de-ano"
     },
     {
-     "titulo": "ARTICULAÇÃO Polícia desmantela grupo que planejava ataques na posse de Lula",
-     "url": "https://sampi.net.br/jundiai/noticias/3027263/brasil-e-mundo/2026/12/policia-desmantela-grupo-que-planejava-ataques-na-posse-de-lula"
-    },
-    {
      "titulo": "SEGURANÇA JURÍDICA Sincomercio avalia positivamente adiamento da Reforma Tributária",
      "url": "https://sampi.net.br/jundiai/noticias/3027252/jundiai/2026/12/sincomercio-avalia-positivamente-adiamento-da-reforma-tributaria"
     },
@@ -725,24 +733,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027249/jundiai/2026/12/premio-da-desenvolve-sp-paga-ate-r-8-mil-por-monografia"
     },
     {
-     "titulo": "INSTITUCIONAL Farma Conde lança novo site e aplicativo no mercado digital",
-     "url": "https://sampi.net.br/jundiai/noticias/3027244/brasil-e-mundo/2026/12/farma-conde-lanca-novo-site-e-aplicativo-no-mercado-digital"
-    },
-    {
-     "titulo": "EM JUNDIAÍ Adolescente quase incendeia o apê após ser repreendido pela mãe",
-     "url": "https://sampi.net.br/jundiai/noticias/3027243/policia/2026/12/adolescente-quase-incendeia-o-ape-apos-ser-repreendido-pela-mae"
-    },
-    {
      "titulo": "MONITORAMENTO São Vicente une inteligência artificial e inovação para controle",
      "url": "https://sampi.net.br/jundiai/noticias/3027234/jundiai/2026/12/sao-vicente-une-inteligencia-artificial-e-inovacao-para-controle"
     },
     {
      "titulo": "3 NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
      "url": "https://sampi.net.br/jundiai/noticias/3027225/geral/2026/12/homem-falta-ao-trabalho-dois-dias-e-e-encontrado-morto-em-casa"
-    },
-    {
-     "titulo": "TEMPO Defesa Civil alerta para onda de calor no Natal em SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3027222/jundiai/2026/12/defesa-civil-alerta-para-onda-de-calor-no-natal-em-sp"
     },
     {
      "titulo": "Bandida que aplicava o golpe do falso Pix é presa em Jundiaí",
@@ -787,6 +783,10 @@
     {
      "titulo": "Professor Fernando Bandini Aos pés da letra",
      "url": "https://sampi.net.br/jundiai/noticias/3027099/opinioes/2026/12/aos-pes-da-letra"
+    },
+    {
+     "titulo": "Rosângela Portela Um conto de Natal das estrelas",
+     "url": "https://sampi.net.br/jundiai/noticias/3027098/opinioes/2026/12/um-conto-de-natal-das-estrelas"
     }
    ]
   },
@@ -2254,13 +2254,18 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-24T10:25:35",
+     "titulo": "Maior colecionador de Playmobil do Brasil vive em Sorocaba e já bateu o próprio recorde com mais de 30 mil peças",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/maior-colecionador-de-playmobil-do-brasil-vive-em-sorocaba-e-ja-bateu-o-proprio-recorde-com-mais-de-30-mil-pecas.ghtml"
+    },
+    {
      "data": "2026-12-24T05:06:17",
      "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
      "data": "2026-12-24T05:05:39",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
@@ -2270,7 +2275,7 @@
     },
     {
      "data": "2026-12-24T05:05:09",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml"
     },
     {
@@ -2280,12 +2285,12 @@
     },
     {
      "data": "2026-12-24T05:03:45",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
      "data": "2026-12-24T05:03:05",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml"
     },
     {
@@ -2447,17 +2452,17 @@
      "data": "2026-12-23T05:03:17",
      "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:01:12",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-24T07:28:00",
+     "titulo": "Trampolim está com 500 vagas abertas em cursos profissionalizantes gratuitos",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/trampolim-esta-com-500-vagas-abertas-em-cursos-profissionalizantes-gratuitos/"
+    },
     {
      "data": "2026-12-23T18:20:00",
      "titulo": "Trem Intercidades avança em 2026 com obras em cinco municípios para conectar Campinas à capital",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-21T11:30:07",
      "titulo": "Governo de SP amplia bombeamento de água e define novas ações de combate às enchentes no Alto Tietê",
      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-amplia-bombeamento-de-agua-e-define-novas-acoes-de-combate-as-enchentes-no-alto-tiete/"
-    },
-    {
-     "data": "2026-12-21T10:26:36",
-     "titulo": "Férias escolares: especialistas orientam sobre como cuidar da saúde física das crianças",
-     "url": "https://www.agenciasp.sp.gov.br/saude/ferias-escolares-especialistas-orientam-sobre-como-cuidar-da-saude-fisica-das-criancas/"
     }
    ]
   },
@@ -2736,6 +2736,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-24T08:37:10",
+     "titulo": "Em meio ao desespero, motociclista presta ajuda a caminhoneiro vítima de assalto na Bandeirantes em Jundiaí",
+     "url": "https://poptvweb.com.br/em-meio-ao-desespero-motociclista-presta-ajuda-a-caminhoneiro-vitima-de-assalto-na-bandeirantes-em-jundiai/"
+    },
     {
      "data": "2026-12-23T19:54:15",
      "titulo": "Boa noite da PM! PM vai conferir se presos da “saidinha” estão em casa durante a noite",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-17T07:14:10",
      "titulo": "Homem morre após explosão de fogo em tacho durante almoço de família; outras 8 pessoas ficam feridas",
      "url": "https://poptvweb.com.br/homem-morre-apos-explosao-de-fogo-em-tacho-durante-almoco-de-familia-outras-8-pessoas-ficam-feridas/"
-    },
-    {
-     "data": "2026-12-16T14:40:32",
-     "titulo": "Idosa de 67 anos morre após passar mal e cair na rua em Várzea Paulista",
-     "url": "https://poptvweb.com.br/idosa-de-67-anos-morre-apos-passar-mal-e-cair-na-rua-em-varzea-paulista/"
     }
    ]
   }
