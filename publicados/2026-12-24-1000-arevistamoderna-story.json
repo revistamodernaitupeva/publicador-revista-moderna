@@ -10,7 +10,14 @@
   "horario": "2026-12-24T10:00:00-03:00",
   "origem": "2026-12-24-0900-itupeva2-conheca-steffany-ingrid-mechas-itupeva.json",
   "titulo": "Conheça Steffany Ingrid, especialista em mechas de Itupeva que já passa dos 15 mil seguidores",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T09:01:07.109420-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18113272094342703",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4059219210729970723"
+    }
+  },
+  "movido_em": "2026-12-24T12:51:06.464950+00:00"
 }
