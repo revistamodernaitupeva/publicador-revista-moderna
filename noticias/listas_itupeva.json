@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T13:43:41.016413+00:00",
+ "gerado_em": "2026-12-24T15:44:10.691827+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,106 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-24T12:19:12",
+     "titulo": "Campeonato Paulista 2027: Qual o limite de estrangeiros?",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/campeonato-paulista-2027-qual-o-limite-de-estrangeiros/"
+    },
+    {
+     "data": "2026-12-24T12:15:35",
+     "titulo": "Segundo tomógrafo de Cajamar realiza mais de 1,8 mil exames em menos de seis meses",
+     "url": "https://tribunadejundiai.com.br/cidades/tomografo-cajamar-exames-saude/"
+    },
+    {
+     "data": "2026-12-24T11:48:39",
+     "titulo": "Vale do Rio Jundiaí: projeto que busca combater enchentes e calor extremo ganha destaque nacional",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/vale-do-rio-jundiai-mudancas-climaticas/"
+    },
+    {
+     "data": "2026-12-24T11:42:39",
+     "titulo": "Santos precisa pagar R$ 34 milhões para voltar a contratar; clube segue ativo no mercado",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-precisa-pagar-r-34-milhoes-para-voltar-a-contratar-clube-segue-ativo-no-mercado/"
+    },
+    {
+     "data": "2026-12-24T11:18:39",
+     "titulo": "Cijun reduz faltas na saúde e amplia serviços digitais em Jundiaí em 2026",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/cijun-servicos-digitais-jundiai-balanco-2026/"
+    },
+    {
+     "data": "2026-12-24T10:55:17",
+     "titulo": "Quanto o Corinthians precisa pagar para acabar com os transfer bans?",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/quanto-o-corinthians-precisa-pagar-para-acabar-com-os-transfer-bans/"
+    },
+    {
+     "data": "2026-12-24T10:32:55",
+     "titulo": "Hospital São Vicente terá horário reduzido para entrega de exames no Natal e Ano-Novo",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/hospital-sao-vicente-horario-exames-fim-de-ano/"
+    },
+    {
+     "data": "2026-12-24T10:01:53",
+     "titulo": "Queda de balão provoca incêndio e afeta circulação da Linha 7-Rubi na véspera de Natal",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/linha-7-rubi-queda-balao-incendio-natal/"
+    },
+    {
+     "data": "2026-12-24T09:32:25",
+     "titulo": "Santos prepara oferta ao Cruzeiro por Gabigol",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-prepara-oferta-ao-cruzeiro-por-gabigol/"
+    },
+    {
+     "data": "2026-12-24T09:30:25",
+     "titulo": "Resultados das loterias de quarta-feira (23/12/2026): Lotofácil tem nove ganhadores e +Milionária acumula em R$ 130 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-23-12-2026/"
+    },
+    {
+     "data": "2026-12-24T09:24:46",
+     "titulo": "Onde está o Papai Noel? Veja como acompanhar sua viagem pelo mundo ao vivo neste Natal",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/onde-esta-o-papai-noel-ao-vivo-natal-2026/"
+    },
+    {
+     "data": "2026-12-24T09:24:24",
+     "titulo": "Resultado da Dupla Sena 3048: ninguém acerta as seis dezenas nos dois sorteios",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dupla-sena-concurso-3048/"
+    },
+    {
+     "data": "2026-12-24T09:22:43",
+     "titulo": "Resultado do Dia de Sorte 1380: prêmio acumula pela sétima vez e chega a R$ 1,7 milhão",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1380/"
+    },
+    {
+     "data": "2026-12-24T09:21:09",
+     "titulo": "Resultado do Super Sete 938: duas primeiras faixas ficam sem ganhadores e prêmio chega a R$ 2 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-super-sete-concurso-938/"
+    },
+    {
+     "data": "2026-12-24T09:19:30",
+     "titulo": "Resultado da Loteria Federal 6128: bilhetes das duas séries do primeiro prêmio saem em Adamantina (SP)",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-loteria-federal-concurso-6128/"
+    },
+    {
+     "data": "2026-12-24T09:17:10",
+     "titulo": "Resultado da Quina 7194: prêmio acumula e próximo sorteio terá R$ 5,6 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7194/"
+    },
+    {
+     "data": "2026-12-24T09:15:25",
+     "titulo": "Resultado da Lotomania 3015: prêmio acumula pela nona vez consecutiva e chega a R$ 8 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotomania-concurso-3015/"
+    },
+    {
+     "data": "2026-12-24T09:13:26",
+     "titulo": "Resultado da +Milionária 418: prêmio acumula e chega a R$ 130 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-mais-milionaria-concurso-418/"
+    },
+    {
+     "data": "2026-12-24T09:11:20",
+     "titulo": "Resultado da Lotofácil 3862: nove apostas dividem prêmio de R$ 3,7 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3862/"
+    },
+    {
+     "data": "2026-12-24T08:59:45",
+     "titulo": "Operação ‘Boa Noite’: PM vai conferir se presos da saidinha estão em casa durante a noite",
+     "url": "https://tribunadejundiai.com.br/policia/saidinha-de-natal-pm-fiscalizacao-noturna-sp/"
+    },
+    {
      "data": "2026-12-24T08:33:22",
      "titulo": "Datafolha: Lula iniciará quarto mandato com pessimismo recorde entre presidentes eleitos",
      "url": "https://tribunadejundiai.com.br/politica/datafolha-lula-iniciara-quarto-mandato-com-pessimismo-recorde-entre-presidentes-eleitos/"
@@ -514,106 +614,6 @@
      "data": "2026-12-23T14:59:22",
      "titulo": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia a partir de 2027",
      "url": "https://tribunadejundiai.com.br/politica/lula-confirma-rui-costa-ministerio-minas-energia-2027/"
-    },
-    {
-     "data": "2026-12-23T14:54:23",
-     "titulo": "Hospital São Vicente prepara centro de comando com inteligência artificial para gerenciar leitos e fluxo de pacientes em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/hospital-sao-vicente-centro-de-controle-inteligencia-artificial/"
-    },
-    {
-     "data": "2026-12-23T14:52:21",
-     "titulo": "Gustavo Gómez é eleito melhor jogador do Paraguai em 2026",
-     "url": "https://tribunadejundiai.com.br/mais/gustavo-gomez-e-eleito-melhor-jogador-do-paraguai-em-2026/"
-    },
-    {
-     "data": "2026-12-23T14:35:52",
-     "titulo": "Superlua de Natal será a maior desde 2019; saiba como observar nesta quarta-feira (23)",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/superlua-de-natal-2026-como-observar/"
-    },
-    {
-     "data": "2026-12-23T14:20:29",
-     "titulo": "Operação Seca Barril transforma vésperas de Natal e Ano-Novo em confraternização cervejeira",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/operacao-seca-barril-ahtrio-jundiai-natal-ano-novo-2026/"
-    },
-    {
-     "data": "2026-12-23T14:07:43",
-     "titulo": "Murcia abre vagas de emprego em Jundiaí com salários de até R$ 3,1 mil",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/vagas-de-emprego-jundiai-murcia-pinturas-tecnicas/"
-    },
-    {
-     "data": "2026-12-23T14:07:29",
-     "titulo": "Yuri Alberto é sondado por times brasileiros",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/yuri-alberto-e-sondado-por-times-brasileiros/"
-    },
-    {
-     "data": "2026-12-23T13:31:48",
-     "titulo": "Santos se prepara para jogar em 3 estádios diferentes no Paulistão",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-se-prepara-para-jogar-em-3-estadios-diferentes-no-paulistao/"
-    },
-    {
-     "data": "2026-12-23T13:23:07",
-     "titulo": "Transporte coletivo e trânsito: O que deve mudar para passageiros e motoristas de Jundiaí em 2027",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/mobilidade-jundiai-planos-2027/"
-    },
-    {
-     "data": "2026-12-23T12:27:36",
-     "titulo": "Jundiaí ganha espaço de descanso para motoristas de aplicativo e taxistas",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-espaco-descanso-motoristas-aplicativo-taxistas/"
-    },
-    {
-     "data": "2026-12-23T12:12:26",
-     "titulo": "Atenção, passageiros: ônibus de Jundiaí vão parar mais cedo nos dias 24 e 31",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/onibus-jundiai-param-mais-cedo-natal-ano-novo-2026/"
-    },
-    {
-     "data": "2026-12-23T11:54:08",
-     "titulo": "Corinthians recebe nova oferta de empréstimo por Gui Negão",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-recebe-nova-oferta-de-emprestimo-por-gui-negao/"
-    },
-    {
-     "data": "2026-12-23T11:01:53",
-     "titulo": "Ainda dá tempo: 7 coisas que você pode fazer antes da virada para não começar 2027 no vermelho",
-     "url": "https://tribunadejundiai.com.br/economia/o-quie-fazer-antes-da-virada-para-nao-comecar-2027-no-vermelho/"
-    },
-    {
-     "data": "2026-12-23T10:43:34",
-     "titulo": "Abrigo prepara café da manhã natalino para cães e gatos resgatados",
-     "url": "https://tribunadejundiai.com.br/mais/mundo-pet/natal-animais-resgatados-abrigo/"
-    },
-    {
-     "data": "2026-12-23T10:10:17",
-     "titulo": "Natal de calor intenso: onda de calor abre verão que deve ser mais quente e chuvoso em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/natal-de-calor-intenso-onda-de-calor-abre-verao-que-deve-ser-mais-quente-e-chuvoso-em-jundiai/"
-    },
-    {
-     "data": "2026-12-23T09:45:16",
-     "titulo": "Anhanguera e Bandeirantes devem receber quase 2,5 milhões de veículos no Natal; veja horários de pico",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/anhanguera-bandeirantes-transito-natal-2026/"
-    },
-    {
-     "data": "2026-12-23T09:37:52",
-     "titulo": "DAE informa expediente durante os feriados de Natal e Ano Novo",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/dae-jundiai-expediente-feriados-natal-ano-novo-2026/"
-    },
-    {
-     "data": "2026-12-23T09:29:40",
-     "titulo": "Linha 7-Rubi terá mudanças na circulação dos trens entre 25 e 27 de dezembro",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/linha-7-rubi-mudancas-circulacao-natal-2026/"
-    },
-    {
-     "data": "2026-12-23T09:10:44",
-     "titulo": "Jovens atletas de Jundiaí conquistam pódio no Campeonato Paulista de Roller Freestyle",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/atletas-jundiai-podio-campeonato-paulista-roller-freestyle/"
-    },
-    {
-     "data": "2026-12-23T09:00:39",
-     "titulo": "Clint Eastwood morre aos 96 anos e deixa legado de quatro Oscars no cinema",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/clint-eastwood-morre-aos-96-anos/"
-    },
-    {
-     "data": "2026-12-23T08:40:23",
-     "titulo": "Natal em Jundiaí terá sensação térmica de até 36°C e possibilidade de chuva",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-natal-2026/"
     }
    ]
   },
@@ -629,8 +629,32 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "ECONOMIA Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+     "url": "https://sampi.net.br/jundiai/noticias/3027479/brasil-e-mundo/2026/12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+    },
+    {
+     "titulo": "SEGURANÇA Uma pessoa sem cinto morre a cada 12h em rodovias federais",
+     "url": "https://sampi.net.br/jundiai/noticias/3027478/brasil-e-mundo/2026/12/uma-pessoa-sem-cinto-morre-a-cada-12h-em-rodovias-federais"
+    },
+    {
+     "titulo": "PREVISÃO Massa de ar quente reduz chuvas e eleva calor no estado de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3027472/brasil-e-mundo/2026/12/massa-de-ar-quente-reduz-chuvas-e-eleva-calor-no-estado-de-sp"
+    },
+    {
+     "titulo": "TRAGÉDIA Bombeiros encontram 3º corpo após desabamento em Franco da Rocha",
+     "url": "https://sampi.net.br/jundiai/noticias/3027466/brasil-e-mundo/2026/12/bombeiros-encontram-3-corpo-apos-desabamento-em-franco-da-rocha"
+    },
+    {
+     "titulo": "VIAGEM Veja melhores horários para pegar estrada no Natal e no Ano-Novo",
+     "url": "https://sampi.net.br/jundiai/noticias/3027461/brasil-e-mundo/2026/12/veja-melhores-horarios-para-pegar-estrada-no-natal-e-no-anonovo"
+    },
+    {
      "titulo": "LINHA 7-RUBI Balão paralisa trens da Linha 7-Rubi entre Lapa e Jaraguá",
      "url": "https://sampi.net.br/jundiai/noticias/3027451/jundiai/2026/12/balao-paralisa-trens-da-linha-7rubi-entre-lapa-e-jaragua"
+    },
+    {
+     "titulo": "VIAS DE FATO Pai impede filha de 15 anos de divulgar fotos íntimas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027448/policia/2026/12/pai-impede-filha-de-15-anos-de-divulgar-fotos-intimas-em-jundiai"
     },
     {
      "titulo": "Natal Solidário Cidade Vicentina opta pelo 'Natal de Afeto'",
@@ -673,28 +697,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027405/brasil-e-mundo/2026/12/arvore-de-natal-combina-festa-paga-com-costumes-cristaos-europeus"
     },
     {
-     "titulo": "MEDIDAS ELEITOREIRAS TSE aceita abrir investigação contra Lula após pedido de Flávio",
-     "url": "https://sampi.net.br/jundiai/noticias/3027404/brasil-e-mundo/2026/12/tse-aceita-abrir-investigacao-contra-lula-apos-pedido-de-flavio"
-    },
-    {
-     "titulo": "SEM REFRESCO Chafariz no Anhangabaú fica desligado em dia de calor recorde",
-     "url": "https://sampi.net.br/jundiai/noticias/3027392/brasil-e-mundo/2026/12/chafariz-no-anhangabau-fica-desligado-em-dia-de-calor-recorde"
-    },
-    {
-     "titulo": "BALNEABILIDADE São Paulo usará imagens de satélite e IA para monitorar praias",
-     "url": "https://sampi.net.br/jundiai/noticias/3027391/brasil-e-mundo/2026/12/sao-paulo-usara-imagens-de-satelite-e-ia-para-monitorar-praias"
-    },
-    {
-     "titulo": "POLÍCIA SP troca comando do Denarc em meio a caso de desvio de drogas",
-     "url": "https://sampi.net.br/jundiai/noticias/3027389/brasil-e-mundo/2026/12/sp-troca-comando-do-denarc-em-meio-a-caso-de-desvio-de-drogas"
-    },
-    {
-     "titulo": "VEJA QUANTO Rio sanciona lei que institui taxa de turismo a partir de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3027386/brasil-e-mundo/2026/12/rio-sanciona-lei-que-institui-taxa-de-turismo-a-partir-de-2027"
-    },
-    {
-     "titulo": "PELA ORDEM Tarcísio chega a 65% de aprovação no fim do primeiro mandato",
-     "url": "https://sampi.net.br/jundiai/noticias/3027348/politica/2026/12/tarcisio-chega-a-65-de-aprovacao-no-fim-do-primeiro-mandato"
+     "titulo": "CAMPO LIMPO PAULISTA Cassação de Adeildo abre nova fase política em Campo Limpo Pta.",
+     "url": "https://sampi.net.br/jundiai/noticias/3027346/politica/2026/12/cassacao-de-adeildo-abre-nova-fase-politica-em-campo-limpo-pta"
     },
     {
      "titulo": "JUNDIAÍ Confraternização de Natal da Abrapec é marcada por solidariedade",
@@ -733,10 +737,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027269/jundiai/2026/12/transporte-publico-tera-horarios-especiais-durante-o-fim-de-ano"
     },
     {
-     "titulo": "SEGURANÇA JURÍDICA Sincomercio avalia positivamente adiamento da Reforma Tributária",
-     "url": "https://sampi.net.br/jundiai/noticias/3027252/jundiai/2026/12/sincomercio-avalia-positivamente-adiamento-da-reforma-tributaria"
-    },
-    {
      "titulo": "EDUCAÇÃO Prêmio da Desenvolve SP paga até R$ 8 mil por monografia",
      "url": "https://sampi.net.br/jundiai/noticias/3027249/jundiai/2026/12/premio-da-desenvolve-sp-paga-ate-r-8-mil-por-monografia"
     },
@@ -745,11 +745,11 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027225/geral/2026/12/homem-falta-ao-trabalho-dois-dias-e-e-encontrado-morto-em-casa"
     },
     {
-     "titulo": "Bandida que aplicava o golpe do falso Pix é presa em Jundiaí",
+     "titulo": "3 GOLPISTA Bandida que aplicava o golpe do falso Pix é presa em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027216/geral/2026/12/bandida-que-aplicava-o-golpe-do-falso-pix-e-presa-em-jundiai"
     },
     {
-     "titulo": "3 CAMPO LIMPO PAULISTA Cassação põe fim ao governo de Adeildo após quase dois anos",
+     "titulo": "Cassação põe fim ao governo de Adeildo após quase dois anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027172/politica/2026/12/cassacao-poe-fim-ao-governo-de-adeildo-apos-quase-dois-anos-"
     },
     {
@@ -800,64 +800,7 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": [
-    {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
-     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
-    },
-    {
-     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
-     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
-    },
-    {
-     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
-     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
-    },
-    {
-     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
-    }
-   ]
+   "itens": []
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1273,7 +1216,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina O espetáculo foi gravado em 12 de dezembro no Teatro da Caixa Cultural, em Brasília, marcando o encerramento do 17° Festival de Música da Rádio Nacional.",
+     "titulo": "Defeso do caranguejo-uçá já está em vigor em dez estados A proibição da captura no período de reprodução foi estabelecida em portaria dos ministérios da Pesca e Aquicultura e do Meio Ambiente.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0"
+    },
+    {
+     "titulo": "Governo brasileiro repudia declarações dos EUA contra Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba"
+    },
+    {
+     "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+    },
+    {
+     "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio"
+    },
+    {
+     "titulo": "Onda de calor predomina em grande parte do país neste Natal",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais"
+    },
+    {
+     "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp"
+    },
+    {
+     "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina"
     },
     {
@@ -1303,30 +1270,6 @@
     {
      "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica"
-    },
-    {
-     "titulo": "Wellington Dias deixará ministério para ser líder do governo no Senado",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado"
-    },
-    {
-     "titulo": "Rio registra 41°C nesta quarta e aciona nível Calor 5 pela 1ª vez",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez"
-    },
-    {
-     "titulo": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia"
-    },
-    {
-     "titulo": "BNDES seleciona instituições para o Restaura Rio Doce",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce"
-    },
-    {
-     "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio"
-    },
-    {
-     "titulo": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos"
     }
    ]
   },
@@ -2254,6 +2197,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-24T13:56:16",
+     "titulo": "Homem é preso suspeito de dar socos e tentar enforcar mulher grávida em Iperó",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/homem-e-preso-suspeito-de-dar-socos-e-tentar-enforcar-mulher-gravida-em-ipero.ghtml"
+    },
+    {
      "data": "2026-12-24T12:05:50",
      "titulo": "Panetone de fígado e lombo com maçã: confeitaria de Sorocaba cria ceia de Natal para pets",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/24/panetone-de-figado-e-lombo-com-maca-confeitaria-de-sorocaba-cria-ceia-de-natal-para-pets.ghtml"
@@ -2447,17 +2395,22 @@
      "data": "2026-12-23T05:04:18",
      "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:03:52",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-24T12:01:25",
+     "titulo": "Corpo de Bombeiros de SP encerra buscas após desabamento em Franco da Rocha",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/corpo-de-bombeiros-de-sp-encerra-buscas-apos-desabamento-em-franco-da-rocha/"
+    },
+    {
+     "data": "2026-12-24T10:51:00",
+     "titulo": "Com 9 mil leitos reabertos em 4 anos, SP amplia atendimento equivalente a 45 novos hospitais; 70% estão no interior e litoral",
+     "url": "https://www.agenciasp.sp.gov.br/saude/com-9-mil-leitos-reabertos-em-4-anos-sp-amplia-atendimento-equivalente-a-45-novos-hospitais-70-estao-no-interior-e-litoral/"
+    },
     {
      "data": "2026-12-24T10:32:00",
      "titulo": "Última chamada: Agenda Viva SP traz roteiro cultural imperdível para final do ano",
@@ -2647,16 +2600,6 @@
      "data": "2026-12-21T15:36:03",
      "titulo": "Poupatempo Móvel atende moradores atingidos pelas chuvas no Jardim Pantanal",
      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/poupatempo-jardim-pantanal/"
-    },
-    {
-     "data": "2026-12-21T15:23:52",
-     "titulo": "Governo de SP reúne secretarias e órgãos públicos para reforçar ajuda a moradores do Jardim Pantanal",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-reune-secretarias-e-orgaos-para-reforcar-ajuda-aos-moradores-do-jardim-pantanal-atingidos-pelas-enchentes/"
-    },
-    {
-     "data": "2026-12-21T15:17:59",
-     "titulo": "Defesa Civil e Fundo Social destinam mais de 15 mil litros de água e 4,2 mil itens de ajuda humanitária após as fortes chuvas",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-e-fundo-social-destinam-mais-de-15-mil-litros-de-agua-e-42-mil-itens-de-ajuda-humanitaria-apos-as-fortes-chuvas/"
     }
    ]
   },
@@ -2672,7 +2615,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
+     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
+    },
+    {
+     "titulo": "Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva Homem tentou fugir e jogou uma sacola com entorpecentes sobre um telhado, mas foi capturado pel...",
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
     },
     {
@@ -2680,7 +2627,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
     },
     {
-     "titulo": "Calor extremo Cabreúva entra em alerta vermelho para onda de calor e terá Natal de até 34°C Inmet emite aviso de grande perigo devido às altas temperaturas; calor intenso deve persistir a...",
+     "titulo": "Calor extremo Cabreúva entra em alerta vermelho para onda de calor e terá Natal de até 34°C",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-entra-em-alerta-vermelho-para-onda-de-calor-e-tera-natal-de-ate-340c-5647"
     },
     {
@@ -2726,10 +2673,6 @@
     {
      "titulo": "TRÁFICO Haja fôlego! Mulher tenta fugir com 391 porções de drogas e é presa no bairro Vilarejo",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/haja-folego-mulher-tenta-fugir-com-391-porcoes-de-drogas-e-e-presa-em-cabreuva-2831"
-    },
-    {
-     "titulo": "Solidariedade Tonico voltou a andar: os primeiros passos com as próteses que Cabreúva ajudou a comprar",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/tonico-voltou-a-andar-os-primeiros-passos-com-as-proteses-que-cabreuva-ajudou-a-comprar-1614"
     }
    ]
   },
