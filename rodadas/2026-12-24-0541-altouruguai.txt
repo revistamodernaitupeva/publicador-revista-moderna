@@ -1,0 +1,44 @@
+RODADA ALTO URUGUAI - 24/12/2026 (rotina diária, aprovação prévia do dono)
+Início 05:41. Grade: 6 matérias + 2 serviços + 2 reels. Sem PAUSA, sem atrasados com erro 2207051. Último post de ontem: Jornal Boa Vista (22:00).
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias (listas 08:43 UTC e materias): Jornal Boa Vista, Rádio Aratiba, O Alto Uruguai, Rádio Comunidade (só matérias antigas).
+- Jornal Bom Dia: workflow retornou 0 itens; home lida via WebFetch só tinha pautas de 22-23/12 de Sananduva/Cacique Doble (fora do foco/institucionais). Não usado hoje.
+- Serviço: gov.br (MGI, notícia de 21/12 sobre o Govinho) e release da Prefeitura de Erechim/AGER (republicado no Jornal Boa Vista, 23/12).
+- Previsão do tempo (INMET, Defesa Civil RS, MetSul via imprensa): descartada; os boletins de 22-23/12 não traziam previsão específica para o Alto Uruguai (alertas concentrados na Campanha, Sul e Centro).
+- Concursos/vagas: seletivos de Erechim encontrados já encerrados (ex.: edital 321/2026, inscrições até 16/12); página FGTAS/Sine sem lista atual. Descartado.
+
+FILA (hora | tipo | fonte | matéria | pergunta final?)
+07:00 | serviço (documentos/benefícios) | MGI / gov.br | CIN digital de crianças até 6 anos no Govinho | não
+08:30 | matéria | O Alto Uruguai | Livro com histórias de idosos do Regenere (Seberi), lançamento dia 28 | SIM
+11:30 | matéria | Jornal Boa Vista | 4 moradores de Erechim premiados no Nota Fiscal Gaúcha (R$ 11 mil) | não
+13:00 | REEL | O Alto Uruguai | Kassiane Silva (FW) vence o Canta Ametista, 700 pessoas | não
+14:30 | matéria | Jornal Boa Vista | Erechim cria comissão para revisar regras de barulho, horários e lotação | SIM
+16:00 | matéria | O Alto Uruguai | Erval Seco registra caso de mpox (2ª CRS) | não
+17:30 | serviço (prazo/participação, água e esgoto) | AGER / Prefeitura de Erechim | Consulta pública da Agenda Regulatória até 8/1 | não
+19:00 | matéria | Jornal Boa Vista | Cresol paga R$ 344 milhões em juros sobre cota capital | SIM
+20:30 | REEL | O Alto Uruguai | Presépio Vivo e O Baú Mágico na Catedral de FW | não
+22:00 | matéria | Rádio Aratiba | Ponte de 34 m sobre o Rio Paloma, Barra do Rio Azul | não
+Teste da pergunta final: 08:30, 14:30 e 19:00 (campo "teste_pergunta_final": true no JSON).
+
+FOTOS / ARTES
+- Nota Fiscal Gaúcha: foto tinha a secretária da Fazenda (autoridade) -> arte só com texto (fundo_texto.py).
+- Comissão do sossego: foto de reunião com secretários -> arte só com texto.
+- Mpox: imagem da fonte mostrava lesões na pele -> arte só com texto (tentativa de foto livre do Wikimedia falhou no acesso).
+- Serviços (Govinho e AGER): arte só com texto.
+- Livro: recorte só na capa do livro (cartaz de divulgação).
+- Ponte: foto aérea da obra, sem autoridades. Cresol: foto de divulgação.
+- Reels: ffmpeg disponível; 10 s, 1080x1920, quadro conferido.
+- Removidas de fotos/ só as fotos desta rodada (as demais pertencem a outras contas).
+
+DESCARTADAS
+- Humaniza Erechim (orientação aos moradores, obras em 5/1): assunto já postado em 19/12.
+- FW amplia 51% investimentos em saúde especializada: institucional e foto do secretário; ficou fora por grade.
+- Clube do Comércio Simplifica (1.100 pessoas): evento passado, parecido com pauta de festa.
+- CAPSad chocotones, CAPS infantojuvenil, Jovem Aprendiz Senac, Lei Geral 20 anos, CIRAU, 28ª RT: institucionais.
+- Mercado Popular revitalizado: institucional, com emenda de vereadora.
+- Semeadura da soja RS: estadual, pouco local.
+- Tráfico em Erechim/Seberi, corpo de homem localizado em FW: crime/morte sem necessidade no dia de Natal; nenhum crime hoje.
+- Zucco/exonerações, Câmara de Mariano Moro, prefeito de Ametista na Famurs: política.
+- Bispo/mensagem de Natal, receitas e saúde genérica da Rádio Aratiba: sem notícia.
+- Expofred 2027: notícia de agosto.
