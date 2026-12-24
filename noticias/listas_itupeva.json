@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T09:07:14.384731+00:00",
+ "gerado_em": "2026-12-24T09:43:43.432276+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -749,10 +749,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027216/geral/2026/12/bandida-que-aplicava-o-golpe-do-falso-pix-e-presa-em-jundiai"
     },
     {
-     "titulo": "APÓS SERVIÇO Circulação da Linha 7-Rubi é retomada de forma integral",
-     "url": "https://sampi.net.br/jundiai/noticias/3027213/jundiai/2026/12/circulacao-da-linha-7rubi-e-retomada-de-forma-integral"
-    },
-    {
      "titulo": "Cassação põe fim ao governo de Adeildo após quase dois anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027172/politica/2026/12/cassacao-poe-fim-ao-governo-de-adeildo-apos-quase-dois-anos-"
     },
@@ -787,6 +783,10 @@
     {
      "titulo": "Messias Mercadante Castro Grande mal à humanidade, a ansiedade",
      "url": "https://sampi.net.br/jundiai/noticias/3027100/opinioes/2026/12/grande-mal-a-humanidade-a-ansiedade-"
+    },
+    {
+     "titulo": "Professor Fernando Bandini Aos pés da letra",
+     "url": "https://sampi.net.br/jundiai/noticias/3027099/opinioes/2026/12/aos-pes-da-letra"
     }
    ]
   },
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
