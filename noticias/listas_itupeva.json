@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T19:43:07.719699+00:00",
+ "gerado_em": "2026-12-24T21:43:00.494980+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "PREVIDÊNCIA INSS abre pedidos de salário-paternidade em janeiro",
+     "url": "https://sampi.net.br/jundiai/noticias/3027523/jundiai/2026/12/inss-abre-pedidos-de-salariopaternidade-em-janeiro"
+    },
+    {
+     "titulo": "SAÚDE Projeto de cultivo de cannabis medicinal avança na Alesp",
+     "url": "https://sampi.net.br/jundiai/noticias/3027517/politica/2026/12/projeto-de-cultivo-de-cannabis-medicinal-avanca-na-alesp"
+    },
+    {
      "titulo": "ECONOMIA Decreto que fixa salário mínimo em R$ 1.743 é publicado",
      "url": "https://sampi.net.br/jundiai/noticias/3027479/brasil-e-mundo/2026/12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
     },
@@ -731,14 +739,6 @@
     {
      "titulo": "FRANCO DA ROCHA Bombeiros resgatam adolescente com vida e localizam dois corpos",
      "url": "https://sampi.net.br/jundiai/noticias/3027286/jundiai/2026/12/bombeiros-resgatam-adolescente-com-vida-e-localizam-dois-corpos"
-    },
-    {
-     "titulo": "MOBILIDADE Jundiaí terá ponto de apoio para taxistas e motoristas de app",
-     "url": "https://sampi.net.br/jundiai/noticias/3027271/jundiai/2026/12/jundiai-tera-ponto-de-apoio-para-taxistas-e-motoristas-de-app"
-    },
-    {
-     "titulo": "VIAGENS REDUZIDAS Transporte público terá horários especiais durante o fim de ano",
-     "url": "https://sampi.net.br/jundiai/noticias/3027269/jundiai/2026/12/transporte-publico-tera-horarios-especiais-durante-o-fim-de-ano"
     },
     {
      "titulo": "1 NÃO FOI TRABALHAR Homem falta ao trabalho dois dias e é encontrado morto em casa",
@@ -1273,7 +1273,39 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora Pesquisadora diz que estudo identificou 50 mil mortes associadas a ondas de calor em 20 anos nas 14 principais e mais populosas regiões metropolitanas do país.",
+     "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos Gol e Latam, as duas companhias com maior número de voos no aeroporto, informaram que cancelamentos foram causados por condições meteorológicas adversas.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos"
+    },
+    {
+     "titulo": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c"
+    },
+    {
+     "titulo": "PGR pede que Fachin reassuma relatoria do caso Master",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master"
+    },
+    {
+     "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
+    },
+    {
+     "titulo": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida"
+    },
+    {
+     "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
+    },
+    {
+     "titulo": "Santarém volta a registrar fumaça e baixa qualidade do ar",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar"
+    },
+    {
+     "titulo": "EUA e China estendem trégua comercial por seis meses",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-e-china-estendem-tregua-comercial-por-seis-meses"
+    },
+    {
+     "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora"
     },
     {
@@ -1295,38 +1327,6 @@
     {
      "titulo": "Justiça decreta prisão de responsável por obra ao lado de desabamento",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento"
-    },
-    {
-     "titulo": "Governo publica decreto que regulamenta salário-paternidade",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade"
-    },
-    {
-     "titulo": "Defeso do caranguejo-uçá já está em vigor em dez estados",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0"
-    },
-    {
-     "titulo": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba"
-    },
-    {
-     "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
-    },
-    {
-     "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio"
-    },
-    {
-     "titulo": "Onda de calor predomina em grande parte do país neste Natal",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais"
-    },
-    {
-     "titulo": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp"
-    },
-    {
-     "titulo": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina"
     }
    ]
   },
@@ -2254,9 +2254,29 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-24T21:30:29",
+     "titulo": "Rogério Mecânico, vereador de Mairinque, morre aos 50 anos",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/rogerio-mecanico-vereador-de-mairinque-morre-aos-50-anos.ghtml"
+    },
+    {
+     "data": "2026-12-24T20:29:25",
+     "titulo": "Homem morre após ser agredido perto de hospital em Pilar do Sul",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/24/homem-morre-apos-ser-agredido-perto-de-hospital-em-pilar-do-sul.ghtml"
+    },
+    {
+     "data": "2026-12-24T19:50:57",
+     "titulo": "Confira os horários das missas de Natal em Sorocaba, São Roque e Itu",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/confira-os-horarios-das-missas-de-natal-em-sorocaba-sao-roque-e-itu.ghtml"
+    },
+    {
      "data": "2026-12-24T18:22:25",
      "titulo": "Grupo vai de SP a Jundiaí de trem para furtar comércios e acaba detido após testemunha acompanhar fuga e acionar a GM",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/grupo-vai-de-sp-a-jundiai-de-trem-para-furtar-comercios-e-acaba-detido.ghtml"
+    },
+    {
+     "data": "2026-12-24T16:18:03",
+     "titulo": "Com temperaturas acima de 36 °C, Itapetininga e Sorocaba registram dia mais quente do ano na véspera de Natal",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/24/com-temperatura-acima-de-36-c-itapetininga-registra-dia-mais-quente-do-ano-na-vespera-de-natal.ghtml"
     },
     {
      "data": "2026-12-24T16:06:05",
@@ -2432,26 +2452,6 @@
      "data": "2026-12-23T10:26:51",
      "titulo": "MP apura se bombeiros voluntários usam bens públicos de forma irregular em Várzea Paulista",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/23/mp-apura-se-bombeiros-voluntarios-usam-bens-publicos-de-forma-irregular-em-varzea-paulista.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:06:51",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:06:44",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:05:51",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-23T05:05:47",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     }
    ]
   },
@@ -2460,7 +2460,7 @@
    "itens": [
     {
      "data": "2026-12-24T16:25:21",
-     "titulo": "Polícia de SP prende dois suspeitos de roubar aliança de repórter no Morumbi",
+     "titulo": "Polícia de SP prende dois suspeitos de roubo de aliança no Morumbi",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-de-sp-prende-dois-suspeitos-de-roubar-alianca-de-reporter-no-morumbi/"
     },
     {
@@ -2672,7 +2672,7 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "6 Tradição Casa em Cabreúva vira atração natalina e encanta crianças e adultos",
+     "titulo": "4 Tradição Casa em Cabreúva vira atração natalina e encanta crianças e adultos",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/casa-em-cabreuva-vira-atracao-natalina-e-encanta-criancas-e-adultos-4411"
     },
     {
@@ -2720,7 +2720,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
     },
     {
-     "titulo": "4 Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
+     "titulo": "5 Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-repercussao-no-portal-da-cidade-mae-reconhece-filho-e-devolve-bicicleta-furtada-0622"
     },
     {
