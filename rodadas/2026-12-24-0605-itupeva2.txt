@@ -1,0 +1,43 @@
+Rodada @revistamodernaitupeva (itupeva2) - 24/12/2026, inicio 06:05 BRT (quinta-feira, vespera de Natal; sem reportagem especial: a da semana saiu em 22/12)
+
+FONTES (busca "listas" grupo itupeva, gerado 09:07 UTC)
+- J Prefeitura de Jundiai: ok (40)
+- TI Tribuna-Itupeva: ok, mas nada novo depois de 20/12
+- T Tribuna geral: ok
+- P Prefeitura de Itupeva: 403 no robo; WebFetch ok, ultima noticia 19/12 (nada novo)
+- JJ Jornal de Jundiai: ok
+- CB Cabreuva: 403
+- LV Louveira: 0 itens
+- G Agencia Brasil: ok
+- TE Tribuna-Empreenda: ok, ultimo perfil 20/11 (nada novo)
+- TV Tribuna-Vagas: nao veio na lista
+- TLV/TVP/TCL/TJA: ok (TCL so cassacao em Campo Limpo - politica, descartado)
+- G1: ok (so texto usado)
+- SP Agencia SP: ok
+- PC Portal da Cidade Cabreuva: ok (policial/luto, descartado)
+- PT Pop TV: ok (so policial, descartado)
+- WebSearch/WebFetch: Olhar Digital Itupeva ok; ianoticias ok; Tribuna de Itupeva lista ok (sem datas; paginas internas nao abriram); itupeva.sp.gov.br ok
+- Busca "materias": ok (2 rodadas) + commons (texto sem licenca)
+
+NA FILA (instagram, facebook, site - conforme config.json > contas > revistamodernaitupeva > plataformas)
+- 07:30 Itupeva - Onibus da Via Itupeva com horario especial no Natal e Ano Novo (Olhar Digital Itupeva, 23/12). Foto: Tribuna de Jundiai (arquivo, onibus Via Itupeva), placas borradas.
+- 10:30 Itupeva - Previsao: vespera de Natal com 36 C e chuva a noite (g1/Climatempo, so texto). Foto: Itupeva - panoramio (844), FernandoSantos/Wikimedia Commons (CC BY-SA 3.0) - licenca nao confirmada pelo robo (licenca_verificada false).
+- 16:00 Regiao - Espaco de apoio a taxistas e motoristas de aplicativo em Jundiai (Prefeitura de Jundiai, 23/12). Foto da materia, recortada sem o carro/placa.
+- 19:30 Gente - Princesas visitam o Hospital Sao Vicente nos 124 anos (Tribuna de Jundiai, 23/12). Foto da materia (voluntarias e profissionais, sem pacientes).
+- 13:00 e 22:30: vazios (sem materia nova e boa de Itupeva; ja ha posts da conta as 08:30 e da @arevistamoderna as 12:30, 19:00 e 22:00).
+
+DESCARTES
+- Gestao Itupeva IEG-M (14/12) e nova sede Infraestrutura/Turismo (15/12): ja publicados pela conta.
+- Itupeva Previdencia fechada ate 4/1 (18/12): fora da janela de 3 dias.
+- Comercio de Itupeva horario especial / Papai Noel: periodo ja terminou (ate 23/12).
+- Recesso Prefeitura de Itupeva: noticia de 2025 e ja publicada em 13/12.
+- Atletas do PEPT nas Paralimpiadas Escolares: sem data clara (competicao em novembro) e foto fora dos dominios.
+- Trem Intercidades: valinhosvinhedo publicou obras do trem em 23/12 no mesmo site.
+- El Nino/verao: sobreposto a previsao das 10:30 e ao alerta de calor da @arevistamoderna de 23/12.
+- Litoral 121 pontos proprios para banho, premio de monografia, remedio de cancer no SUS: baixa relacao com Itupeva (manteria menos da metade de posts de Itupeva).
+- Abrapec confraternizacao: texto institucional.
+- UBSs de Varzea Paulista em plantao (28 a 30/12): candidato reserva.
+- DDM 24h, policiais Pop TV, saidinha, cassacao Campo Limpo: temas proibidos/politicos.
+- Ja na fila da @arevistamoderna hoje: onibus de Jundiai, Nucleo VIVA, Circuito das Frutas, bandeira verde (nao usados).
+
+FOTOS BAIXADAS (apagadas apos uso): it2-onibus-itupeva, it2-onibus-frota, it2-terminal-itupeva, it2-viacao-itupeva, it2-princesas-hsv, it2-espaco-motoristas, it2-itupeva-panorama, it2-el-nino
