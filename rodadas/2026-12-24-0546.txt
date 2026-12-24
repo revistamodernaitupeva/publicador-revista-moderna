@@ -1,0 +1,6 @@
+Rodada 24/12/2026 05:46 (rotina diaria Itupeva, direto na fila)
+Robo (Buscar noticias, grupo itupeva): listas ok (J, TI, T, JJ, TE, TLV, TVP, TCL, TJA, G, SP, PC, G1 ok; P Prefeitura de Itupeva 403 -> WebFetch ok; LV/CB/PT vazios). Materias ok (9 URLs). Foto: 3 de 4 baixadas (Agencia Brasil falhou).
+Itupeva quase sem novidade: tudo de 20-23/12 ja publicado. Usadas materias de 11-18/12 ainda uteis.
+Considerados/descartados: IEG-M TCE Itupeva (14/12, institucional); Corrida Encantada (evento passado); Espaco dos Motoristas Jundiai (nao e Itupeva); El Nino verao (calor ja publicado 23/12); Hospital Sao Vicente 124 anos (Jundiai, sem gancho); Varzea MMA (15/12, antigo); mel Cabreuva (ilustracao); politica Campo Limpo/TSE (proibido); falecimentos (proibido).
+Gente e conquistas do dia: ja ha na fila 09:00 (Steffany Ingrid, Itupeva) e 14:00.
+Enfileirado: 07:00 onibus Natal (Prefeitura de Jundiai, foto da fonte); 12:30 Nucleo V.I.V.A. (Tribuna, arte sem foto: foto com autoridades/PcD); 19:00 Circuito das Frutas vinhos (Prefeitura de Itupeva, arte sem foto: foto pequena/grupo); 22:00 bandeira verde (Agencia Brasil, arte sem foto: download falhou).
