@@ -10,8 +10,15 @@
   "horario": "2026-12-24T09:00:00-03:00",
   "origem": "2026-12-24-0730-itupeva2-onibus-via-itupeva-natal-ano-novo.json",
   "titulo": "Ônibus municipais de Itupeva rodam com horário de sábado nas vésperas e de domingo no Natal e no Ano Novo",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-24T08:01:03.844359-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18028527899929547",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4059189392954037470"
+    }
+  },
+  "movido_em": "2026-12-24T11:51:52.144515+00:00"
 }
