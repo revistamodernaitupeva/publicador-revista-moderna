@@ -31,5 +31,19 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17918976228588595",
+      "link": "https://www.instagram.com/p/DhX9mnTpcH3/",
+      "colaboracao": {
+        "danielybiano": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1728491441976594"
+    }
+  },
+  "tentativas": 1
 }
