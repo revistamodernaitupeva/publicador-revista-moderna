@@ -10,8 +10,15 @@
   "horario": "2026-12-25T14:00:00-03:00",
   "origem": "2026-12-25-1300-itupeva2-itupeva-previdencia-recesso-volta-dia-4.json",
   "titulo": "Itupeva Previdência está fechada no fim de ano e volta a atender em 4 de janeiro, a partir das 8h",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T13:01:10.325437-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18136709875693213",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4060065228204614729"
+    }
+  },
+  "movido_em": "2026-12-25T16:52:06.115609+00:00"
 }
