@@ -1,0 +1,35 @@
+Rodada itupeva2 – 25/12/2026 (Natal), iniciada 06:04 BRT. Grade do dia: 07:30, 10:30, 13:00, 16:00, 19:30 e 22:30. Nenhum post da conta já estava na fila para hoje. Sexta-feira: sem reportagem especial (a da semana saiu em 22/12).
+
+FONTES (robô, listas_itupeva gerado 09:06 UTC)
+- ok: J, T, JJ, LV, G, TVP, TCL, G1, SP, PC, PT, TI, TE, TL, J2, TLV, TJA
+- TI: só matérias de até 20/12, todas já publicadas (escolas Desperdício Zero, castrações, merenda, acolhimento etc.)
+- TE: nenhuma matéria nova (a mais recente é de 20/11)
+- TV: 0 itens
+- P (Prefeitura de Itupeva) e CB: erro 403 (esperado). WebFetch na Prefeitura: a última notícia é de 19/12, e todas já foram usadas
+- WebSearch/WebFetch: Tribuna de Itupeva (sem datas, temas políticos), IA Notícias (Previdência, BYD), Olhar Itupeva e Comando Notícia (só policial/óbitos), A Voz da Região
+- Instagram @jardimsantagertrudes.oficial / @regiaodoretiro: o robô não lê o Instagram; o WebSearch não achou nada novo dos bairros (o último é de nov/2026)
+- materias_itupeva: 3 pedidos; ianoticias.jor.br fora de dominios_noticias
+
+ESCOLHIDAS
+07:30 Bolsa Família 2027, pagamentos em 4 dias (Agência Brasil 24/12 + Exame para as datas) – Brasil – foto Lyon Santos/MDS via Agência Brasil
+10:30 Plantonistas no Natal em Jundiaí (JJ 24/12) – gente – foto JJ. Omitida a perda familiar citada por uma entrevistada
+13:00 Itupeva Previdência fechada até 4/1 (IA Notícias 18/12) – Itupeva – foto Commons FernandoSantos, CC BY-SA 3.0, ilustrativa (licença não conferida na página do Commons, licenca_verificada false)
+16:00 UBSs de Várzea Paulista de plantão nos dias 28 a 30 (Tribuna 24/12) – região – foto Tribuna
+19:30 Cidade Vicentina e o "Natal de afeto" (JJ 24/12) – gente/região – foto JJ
+22:30 VAZIO: não sobrou matéria boa, nova e com foto
+
+DESCARTES
+- Onda de calor/alerta vermelho (JJ, Cabreúva): assunto já publicado pela @arevistamoderna (23/12) e pela conta (24/12)
+- Caminhos do Vale / ampliação do Parque Capivari: a @arevistamoderna publica Caminhos do Vale hoje às 12:30
+- Salário mínimo, Trampolim, casa natalina de Cabreúva: na fila da @arevistamoderna hoje
+- Trem Intercidades: valinhosvinhedo publicou no site em 23/12
+- Salário-paternidade: limite de 1 post de Brasil (ficou o Bolsa Família)
+- Paralimpíadas Escolares, ouros do PEPT de Itupeva (IA Notícias): competição de novembro; foto em domínio não autorizado
+- BYD mantém Itupeva como base de peças (IA Notícias/AutoData 15/12): antiga; foto da AutoData/BYD fora dos domínios
+- USF Rio das Pedras: matéria de fevereiro/2026
+- Lei das aves silvestres (Cabreúva, 21/12): sem foto própria; Brasil já preenchido
+- DDM 24h, Cijun, 144 ônibus, Praças da Cidadania, P-79, Anvisa, litoral: pouco interesse ou fora do foco
+- Política (Campo Limpo, Lula), policial, esportes de clubes: temas proibidos ou fora da linha
+
+FOTOS baixadas e apagadas após uso: it2-bolsa-familia (a URL original falhou; usada a do imagens.ebc), it2-plantonistas, it2-vicentina, it2-itupeva-vista, it2-ubs-varzea
+Simulação: os 5 posts aceitos (instagram, facebook e site, conforme config.json > plataformas)
