@@ -1,10 +1,35 @@
 {
- "gerado_em": "2026-12-24T08:43:44.404187+00:00",
+ "gerado_em": "2026-12-25T08:43:31.135975+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-24T14:29:51",
+     "titulo": "Além de criar o salário-paternidade, nova lei amplia licença dos pais",
+     "url": "https://jornalboavista.com.br/alem-de-criar-o-salario-paternidade-nova-lei-amplia-licenca-dos-pais/"
+    },
+    {
+     "data": "2026-12-24T12:31:01",
+     "titulo": "Fogos com estampido são proibidos em Erechim e podem gerar multas de até R$ 40 mil",
+     "url": "https://jornalboavista.com.br/fogos-com-estampido-sao-proibidos-em-erechim-e-podem-gerar-multas-de-ate-r-40-mil/"
+    },
+    {
+     "data": "2026-12-24T12:00:12",
+     "titulo": "Salário mínimo de R$ 1,743 para 2027 é oficializado no Diário Oficial da União",
+     "url": "https://jornalboavista.com.br/salario-minimo-de-r-1743-para-2027-e-oficializado-no-diario-oficial-da-uniao/"
+    },
+    {
+     "data": "2026-12-24T09:47:14",
+     "titulo": "Com corte de R$ 1 bilhão nas rodovias gaúchas, a Transbrasiliana ainda tem chance de sair do papel?",
+     "url": "https://jornalboavista.com.br/com-corte-de-r-1-bilhao-nas-rodovias-gauchas-a-transbrasiliana-ainda-tem-chance-de-sair-do-papel/"
+    },
+    {
+     "data": "2026-12-24T07:04:23",
+     "titulo": "Ypiranga empata com o São Luiz em primeiro amistoso entre as equipes",
+     "url": "https://jornalboavista.com.br/ypiranga-empata-com-o-sao-luiz-em-primeiro-amistoso-entre-as-equipes/"
+    },
     {
      "data": "2026-12-23T21:03:35",
      "titulo": "Mais um homem é preso por tráfico de drogas em Erechim",
@@ -179,37 +204,17 @@
      "data": "2026-12-21T16:42:13",
      "titulo": "Coleta Seletiva de Lixo terá alteração de dias a partir desta semana",
      "url": "https://jornalboavista.com.br/coleta-seletiva-de-lixo-tera-alteracao-de-dias-a-partir-desta-semana/"
-    },
-    {
-     "data": "2026-12-21T16:40:03",
-     "titulo": "Mercado Popular de Erechim recebe entrega de obras de revitalização com investimento de mais de R$ 417 mil",
-     "url": "https://jornalboavista.com.br/mercado-popular-de-erechim-recebe-entrega-de-obras-de-revitalizacao-com-investimento-de-mais-de-r-417-mil/"
-    },
-    {
-     "data": "2026-12-21T16:38:15",
-     "titulo": "Campeonato Municipal de Futebol Sete de Erechim encerra edição com 53 equipes e participação feminina",
-     "url": "https://jornalboavista.com.br/campeonato-municipal-de-futebol-sete-de-erechim-encerra-edicao-com-53-equipes-e-participacao-feminina/"
-    },
-    {
-     "data": "2026-12-21T16:35:50",
-     "titulo": "CIT encerra atividades do ano com Sunset e apresentação de pitches de startups",
-     "url": "https://jornalboavista.com.br/cit-encerra-atividades-do-ano-com-sunset-e-apresentacao-de-pitches-de-startups/"
-    },
-    {
-     "data": "2026-12-21T16:32:53",
-     "titulo": "IEP Erechim conquista classificação A pelo sexto ano consecutivo no Índice de Situação Previdenciária",
-     "url": "https://jornalboavista.com.br/iep-erechim-conquista-classificacao-a-pelo-sexto-ano-consecutivo-no-indice-de-situacao-previdenciaria/"
-    },
-    {
-     "data": "2026-12-21T11:18:45",
-     "titulo": "Ação Social Natal Solidário leva alegria a crianças de Viadutos e Gaurama",
-     "url": "https://jornalboavista.com.br/acao-social-natal-solidario-leva-alegria-a-criancas-de-viadutos-e-gaurama/"
     }
    ]
   },
   "A": {
    "fonte": "Rádio Aratiba",
    "itens": [
+    {
+     "data": "2026-12-24T08:22:03",
+     "titulo": "Óleo de canola é realmente mais saudável?",
+     "url": "https://www.radioaratiba.com.br/oleo-de-canola-e-realmente-mais-saudavel/"
+    },
     {
      "data": "2026-12-23T15:55:24",
      "titulo": "Bispo diocesano orienta famílias a viver o Natal com fé, diálogo e fraternidade",
@@ -404,11 +409,6 @@
      "data": "2026-12-11T08:46:17",
      "titulo": "Mariano Moro prepara tradicional Réveillon na Praça para receber 2027",
      "url": "https://www.radioaratiba.com.br/mariano-moro-prepara-tradicional-reveillon-na-praca-para-receber-2027/"
-    },
-    {
-     "data": "2026-12-11T08:22:44",
-     "titulo": "Evite tentações e mantenha o peso com ajuda da reprogramação mental",
-     "url": "https://www.radioaratiba.com.br/evite-tentacoes-e-mantenha-o-peso-com-ajuda-da-reprogramacao-mental/"
     }
    ]
   },
@@ -420,16 +420,8 @@
    "fonte": "O Alto Uruguai",
    "itens": [
     {
-     "titulo": "Segurança Pública Corpo de homem que estava desaparecido é localizado em Frederico Westphalen 23/12/2026",
+     "titulo": "Corpo de homem que estava desaparecido é localizado em Frederico Westphalen 23/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/corpo-de-homem-que-estava-desaparecido-e-localizado-em-frederico-westphalen/"
-    },
-    {
-     "titulo": "Egresso do IFFar-FW conquista bolsa de cerca de R$ 2 milhões para estudar nos Estados Unidos",
-     "url": "https://www.oaltouruguai.com.br/noticia/estudante-do-iffar-fw-conquista-bolsa-de-cerca-de-r-2-milhoes-para-estudar-nos-estados-unidos/"
-    },
-    {
-     "titulo": "Morre motorista envolvido em colisão na BR-386 em Seberi",
-     "url": "https://www.oaltouruguai.com.br/noticia/morre-motorista-envolvido-em-colisao-na-br-386-em-seberi/"
     },
     {
      "titulo": "Colisão entre carro e moto deixa um ferido na BR-386 em Frederico Westphalen",
@@ -440,28 +432,52 @@
      "url": "https://www.oaltouruguai.com.br/noticia/familia-procura-por-homem-de-63-anos-desaparecido-em-frederico-westphalen/"
     },
     {
-     "titulo": "Segurança Pública Homem é preso por tráfico de drogas durante operação policial em Seberi 23/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/homem-e-preso-por-trafico-de-drogas-durante-operacao-policial-em-seberi/"
+     "titulo": "Inspirado no padrasto, soldado retorna a Frederico Westphalen para integrar o 37º BPM",
+     "url": "https://www.oaltouruguai.com.br/noticia/inspirado-no-padrasto-soldado-retorna-a-frederico-westphalen-para-integrar-o-37o-bpm/"
     },
     {
-     "titulo": "Conexão/Set Dança, teatro e emoção marcam os espetáculos “O Baú Mágico” e “O Presépio Vivo” 23/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/danca-teatro-e-emocao-marcam-os-espetaculos-o-bau-magico-e-o-presepio-vivo/"
+     "titulo": "Esporotricose preocupa moradores de Frederico Westphalen",
+     "url": "https://www.oaltouruguai.com.br/noticia/esporotricose-preocupa-moradores-de-frederico-westphalen/"
     },
     {
-     "titulo": "Conexão/Set 28ª Região Tradicionalista empossa a coordenadoria em Frederico Westphalen 23/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/28a-regiao-tradicionalista-empossa-diretoria-em-frederico-westphalen/"
+     "titulo": "Geral Novo radar meteorológico do RS amplia monitoramento de temporais 24/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/novo-radar-meteorologico-do-rs-amplia-monitoramento-de-temporais/"
     },
     {
-     "titulo": "Geral Frederico Westphalen amplia em 51% os investimentos em atendimentos especializados de saúde 23/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-amplia-em-51-os-investimentos-em-atendimentos-especializados-de-saude/"
+     "titulo": "Segurança Pública Carroceria de caminhão pega fogo na BR-386 entre Frederico Westphalen e Iraí 24/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/carroceria-de-caminhao-pega-fogo-na-br-386-entre-frederico-westphalen-e-irai/"
     },
     {
-     "titulo": "DEZ 24 Hoje FW - Feira do Produtor Frederico Westphalen",
+     "titulo": "Segurança Pública Polícia Civil investiga possível queda acidental na morte de homem em Frederico Westphalen 24/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-investiga-possivel-queda-acidental-na-morte-de-homem-em-frederico-westphalen/"
+    },
+    {
+     "titulo": "Geral Natal terá calor intenso e chuva deve retornar à região antes do Réveillon 24/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/natal-tera-calor-intenso-e-chuva-deve-retornar-a-regiao-antes-do-reveillon/"
+    },
+    {
+     "titulo": "Região Presidente da Câmara assume interinamente a Prefeitura de Iraí 24/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/presidente-da-camara-assume-interinamente-a-prefeitura-de-irai/"
+    },
+    {
+     "titulo": "DEZ 31 FW - Feira do Produtor Frederico Westphalen",
      "url": "https://www.oaltouruguai.com.br/noticia/feira-do-produtor-de-fw-tera-atendimento-nas-vesperas-de-natal-e-ano-novo/"
     },
     {
      "titulo": "NOV 11 — NOV 15 Expofred 2027 Frederico Westphalen",
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
+    },
+    {
+     "titulo": "23/12/2026 Dança, teatro e emoção marcam os espetáculos “O Baú Mágico” e “O Presépio Vivo”",
+     "url": "https://www.oaltouruguai.com.br/noticia/danca-teatro-e-emocao-marcam-os-espetaculos-o-bau-magico-e-o-presepio-vivo/"
+    },
+    {
+     "titulo": "28ª Região Tradicionalista empossa a coordenadoria em Frederico Westphalen 23/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/28a-regiao-tradicionalista-empossa-diretoria-em-frederico-westphalen/"
+    },
+    {
+     "titulo": "Homem é preso por tráfico de drogas durante operação policial em Seberi 23/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/homem-e-preso-por-trafico-de-drogas-durante-operacao-policial-em-seberi/"
     },
     {
      "titulo": "23/12/2026 Livro reúne histórias de vida e auxiliará na aquisição de equipamento para lar de idosos",
@@ -476,6 +492,10 @@
      "url": "https://www.oaltouruguai.com.br/noticia/seberi-realiza-segunda-edicao-da-acao-poste-limpo/"
     },
     {
+     "titulo": "Brigada Militar reforça policiamento em Iraí e Ametista do Sul durante o verão 24/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-reforca-policiamento-em-irai-e-ametista-do-sul-durante-o-verao/"
+    },
+    {
      "titulo": "Brigada Militar entrega donativos ao Lar dos Idosos de Iraí 22/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-entrega-donativos-ao-lar-dos-idosos-de-irai/"
     },
@@ -486,10 +506,6 @@
     {
      "titulo": "Dois homens são presos por tráfico em Iraí 12/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/dois-homens-sao-presos-por-trafico-em-irai/"
-    },
-    {
-     "titulo": "Igor Kurek é reeleito presidente do Esporte Clube Iraí 11/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/igor-kurek-e-reeleito-presidente-do-esporte-clube-irai/"
     },
     {
      "titulo": "Brigada Militar apreende arma em Planalto 20/12/2026",
@@ -540,7 +556,7 @@
      "url": "https://www.oaltouruguai.com.br/noticia/rompimento-de-adutora-afeta-abastecimento-em-fw-e-caicara/"
     },
     {
-     "titulo": "Prefeito de Ametista do Sul é escolhido pelo PDT para presidir a Famurs 21/12/2026",
+     "titulo": "Prefeito de Ametista do Sul é escolhido pelo PDT para presidir a … 21/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-e-escolhido-pelo-pdt-para-presidir-a-famurs/"
     },
     {
@@ -550,10 +566,6 @@
     {
      "titulo": "Natal em Ametista do Sul tem apresentações neste domingo 13/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/natal-em-ametista-do-sul-tem-apresentacoes-neste-domingo/"
-    },
-    {
-     "titulo": "Capra reassume mandato na Câmara de Ametista do Sul 10/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/capra-reassume-mandato-na-camara-de-ametista-do-sul/"
     },
     {
      "titulo": "Erval Seco registra caso de mpox 23/12/2026",
@@ -566,18 +578,6 @@
     {
      "titulo": "Corsan monitora condições da água no Lajeado Lambedor para retomar serviço em … 14/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/corsan-monitora-condicoes-da-agua-no-rio-fortaleza-para-retomar-servico-em-erval-seco/"
-    },
-    {
-     "titulo": "Chuvas atingem 20 residências e deixam 11 pessoas fora de casa em … 14/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/chuvas-atingem-20-residencias-e-deixam-11-pessoas-fora-de-casa-em-erval-seco/"
-    },
-    {
-     "titulo": "23/12/2026 2027 será um ano de renovação e equilíbrio sob a força de Iemanjá",
-     "url": "https://www.oaltouruguai.com.br/noticia/2027-sera-um-ano-de-renovacao-e-equilibrio-sob-a-forca-de-iemanja/"
-    },
-    {
-     "titulo": "Natal Filmes para assistir no Natal: 8 indicações para entrar no clima da data 18/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/filmes-para-assistir-no-natal-8-indicacoes-para-entrar-no-clima-da-data/"
     }
    ]
   },
