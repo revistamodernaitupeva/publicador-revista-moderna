@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T17:43:10.870669+00:00",
+ "gerado_em": "2026-12-25T19:43:02.717670+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,18 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "COMÉRCIO Dia da Troca pode levar consumidores de volta às lojas",
+     "url": "https://sampi.net.br/jundiai/noticias/3027622/jundiai/2026/12/dia-da-troca-pode-levar-consumidores-de-volta-as-lojas"
+    },
+    {
+     "titulo": "FRANCO DA ROCHA Justiça manda prender ex-vereador após desabamento com 3 mortos",
+     "url": "https://sampi.net.br/jundiai/noticias/3027608/brasil-e-mundo/2026/12/justica-manda-prender-exvereador-apos-desabamento-com-3-mortos"
+    },
+    {
+     "titulo": "DATAFOLHA Avaliação negativa do Congresso sobe de 26% para 32%",
+     "url": "https://sampi.net.br/jundiai/noticias/3027607/brasil-e-mundo/2026/12/avaliacao-negativa-do-congresso-sobe-de-26-para-32"
+    },
+    {
      "titulo": "DIREITOS HUMANOS Brincar com crianças pode ser o melhor presente, diz pesquisador",
      "url": "https://sampi.net.br/jundiai/noticias/3027604/brasil-e-mundo/2026/12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisador"
     },
@@ -673,10 +685,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027534/brasil-e-mundo/2026/12/turista-morre-apos-ser-espancado-por-grupo-na-orla-de-guaruja"
     },
     {
-     "titulo": "TEMPO Vento derruba galpão sobre trilhos e paralisa trens para Cumbica",
-     "url": "https://sampi.net.br/jundiai/noticias/3027532/brasil-e-mundo/2026/12/vento-derruba-galpao-sobre-trilhos-e-paralisa-trens-para-cumbica"
-    },
-    {
      "titulo": "FUTEBOL FEMININO São Paulo e Inter decidem Supercopa Feminina em dois jogos",
      "url": "https://sampi.net.br/jundiai/noticias/3027525/esporte/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
     },
@@ -685,12 +693,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027523/jundiai/2026/12/inss-abre-pedidos-de-salariopaternidade-em-janeiro"
     },
     {
-     "titulo": "PODCAST JJ Neurocientista explica por que trabalho sem sentido adoece",
-     "url": "https://sampi.net.br/jundiai/noticias/3027495/jundiai/2026/12/-neurocientista-explica-por-que-trabalho-sem-sentido-adoece-"
+     "titulo": "SAÚDE Projeto de cultivo de cannabis medicinal avança na Alesp",
+     "url": "https://sampi.net.br/jundiai/noticias/3027517/politica/2026/12/projeto-de-cultivo-de-cannabis-medicinal-avanca-na-alesp"
     },
     {
-     "titulo": "ECONOMIA Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-     "url": "https://sampi.net.br/jundiai/noticias/3027479/brasil-e-mundo/2026/12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+     "titulo": "PODCAST JJ Neurocientista explica por que trabalho sem sentido adoece",
+     "url": "https://sampi.net.br/jundiai/noticias/3027495/jundiai/2026/12/-neurocientista-explica-por-que-trabalho-sem-sentido-adoece-"
     },
     {
      "titulo": "ONDA DE CALOR Natal e fim de semana em Jundiaí terão onda de calor e até 35°C",
@@ -737,10 +745,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027406/esporte/2026/12/lazio-conquista-supercopa-da-italia-e-encerra-jejum-de-7-anos"
     },
     {
-     "titulo": "JUNDIAÍ Confraternização de Natal da Abrapec é marcada por solidariedade",
-     "url": "https://sampi.net.br/jundiai/noticias/3027306/jundiai/2026/12/confraternizacao-de-natal-da-abrapec-e-marcada-por-solidariedade"
-    },
-    {
      "titulo": "REFORÇOS EM CAMPO Galo intensifica preparação para a Série A3",
      "url": "https://sampi.net.br/jundiai/noticias/3027302/geral/2026/12/galo-intensifica-preparacao-para-a-serie-a3"
     },
@@ -783,10 +787,6 @@
     {
      "titulo": "PREMIER LEAGUEAlysson ofusca Estêvão, e Aston Villa vence Chelsea com 1 a menos",
      "url": "https://sampi.net.br/jundiai/noticias/3027142/esporte/2026/12/alysson-ofusca-estevao-e-aston-villa-vence-chelsea-com-1-a-menos"
-    },
-    {
-     "titulo": "Messias Mercadante Castro Grande mal à humanidade, a ansiedade",
-     "url": "https://sampi.net.br/jundiai/noticias/3027100/opinioes/2026/12/grande-mal-a-humanidade-a-ansiedade-"
     }
    ]
   },
@@ -1273,7 +1273,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira Serviço deve alcançar aproximadamente 150 mil mulheres e meninas da região.",
+     "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C Estudo revela que bairros com alta cobertura de copas já provam que é possível resfriar o ambiente e diminuir bastante a exposição da população.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc"
+    },
+    {
+     "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo"
+    },
+    {
+     "titulo": "Coreia do Sul diz que ataque com IA expôs dados de 860 mil viajantes",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/coreia-do-sul-diz-que-ataque-com-ia-expos-dados-de-860-mil-viajantes"
+    },
+    {
+     "titulo": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas"
+    },
+    {
+     "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais"
+    },
+    {
+     "titulo": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira"
     },
     {
@@ -1307,26 +1327,6 @@
     {
      "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos"
-    },
-    {
-     "titulo": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c"
-    },
-    {
-     "titulo": "PGR pede que Fachin reassuma relatoria do caso Master",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master"
-    },
-    {
-     "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
-    },
-    {
-     "titulo": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida"
-    },
-    {
-     "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
     }
    ]
   },
@@ -2664,78 +2664,18 @@
    "fonte": "Portal da Cidade Cabreúva",
    "itens": [
     {
-     "titulo": "História de Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/historia-de-cabre%C3%BAva-sp"
-    },
-    {
-     "titulo": "Fotos de Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
-    },
-    {
-     "titulo": "2 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
-    },
-    {
-     "titulo": "Tradição Casa em Cabreúva vira atração natalina e encanta crianças e adultos No bairro Colina 2, família transforma a fachada de casa em um cenário especial com o propósito...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/casa-em-cabreuva-vira-atracao-natalina-e-encanta-criancas-e-adultos-4411"
-    },
-    {
-     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão Desentendimento entre primos no bairro Vale Verde terminou com a Polícia Militar sendo acionada...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
-    },
-    {
-     "titulo": "6 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
-    },
-    {
-     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
-    },
-    {
-     "titulo": "Calor extremo Cabreúva entra em alerta vermelho para onda de calor e terá Natal de até 34°C",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-entra-em-alerta-vermelho-para-onda-de-calor-e-tera-natal-de-ate-340c-5647"
-    },
-    {
-     "titulo": "CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-nova-lei-preve-ate-5-anos-de-prisao-por-manter-passarinho-silvestre-ilegalmente-0414"
-    },
-    {
-     "titulo": "ESPORTE Guardas da ROMU de Cabreúva sobem ao pódio no powerlifting e no fisiculturismo",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/guardas-da-romu-de-cabreuva-sobem-ao-podio-no-powerlifting-e-no-fisiculturismo-4907"
-    },
-    {
-     "titulo": "Autoestima Cabelo afinando e entradas aumentando? Hudson apresenta novidade em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabelo-afinando-e-entradas-aumentando-hudson-apresenta-novidade-em-cabreuva-5317"
-    },
-    {
-     "titulo": "Paixão sobre rodas Cabreúva tem 782 Fuscas registrados, e Luiz da Adélia preserva um deles",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-tem-782-fuscas-registrados-e-luiz-da-adelia-preserva-um-deles-1218"
-    },
-    {
-     "titulo": "3 DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
-    },
-    {
-     "titulo": "5 POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
-    },
-    {
-     "titulo": "1 LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
-    },
-    {
-     "titulo": "Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-repercussao-no-portal-da-cidade-mae-reconhece-filho-e-devolve-bicicleta-furtada-0622"
-    },
-    {
-     "titulo": "Economia O doce segredo de Cabreúva que poucos moradores conhecem",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-doce-segredo-de-cabreuva-que-poucos-moradores-conhecem-5723"
+     "erro": "HTTP Error 403: Forbidden"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-25T15:44:48",
+     "titulo": "Encontro marcado pelo Instagram termina em denúncia de estupro em Itatiba",
+     "url": "https://poptvweb.com.br/encontro-marcado-pelo-instagram-termina-em-denuncia-de-estupro-em-itatiba/"
+    },
     {
      "data": "2026-12-25T11:43:05",
      "titulo": "Homem é preso após agredir companheira enquanto ela preparava a ceia de Natal em Jundiaí",
@@ -2930,11 +2870,6 @@
      "data": "2026-12-17T19:47:49",
      "titulo": "Homem sente ciúmes de conversa da namorada com amiga, parte para agressão e acaba preso",
      "url": "https://poptvweb.com.br/homem-sente-ciumes-de-conversa-da-namorada-com-amiga-parte-para-agressao-e-acaba-preso/"
-    },
-    {
-     "data": "2026-12-17T19:14:47",
-     "titulo": "Polícia Militar prende homem após importunação sexual contra passageira no transporte público de Jundiaí",
-     "url": "https://poptvweb.com.br/policia-militar-prende-homem-apos-importunacao-sexual-contra-passageira-no-transporte-publico-de-jundiai/"
     }
    ]
   }
