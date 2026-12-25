@@ -16,7 +16,7 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-25T16:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T06:28:39-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-25T06:28:39-03:00",
@@ -25,5 +25,23 @@
     "texto": "Moradores de Várzea Paulista que precisam fazer curativos ou receber medicamentos injetáveis durante o recesso de fim de ano terão duas Unidades Básicas de Saúde (UBSs) funcionando em regime de plantão nos dias 28, 29 e 30 de dezembro, de segunda a quarta-feira, das 7h às 16h. Segundo a Prefeitura, a medida busca garantir a continuidade dos tratamentos e evitar a sobrecarga da Unidade de Pronto Atendimento (UPA) durante as festas.\n\nA UBS Cruz Alta, na Rua Guaxupé, 93, no Jardim Cruz Alta, fará procedimentos de enfermagem e terá atendimento da farmácia. A UBS Cidade Nova II, na Rua Deolinda Caresatto Sutti, 200, no Jardim América I, fará exclusivamente procedimentos de enfermagem.\n\nO atendimento é destinado principalmente a pacientes que precisam de curativos periódicos, diários ou semanais, e a quem precisa receber medicação por via intramuscular ou intravenosa. Para os curativos, é obrigatório apresentar a prescrição.\n\nA UPA de Várzea Paulista também poderá fazer curativos e aplicar medicamentos das 7h às 10h e das 16h às 18h. O expediente das repartições municipais foi encerrado em 23 de dezembro e volta na segunda-feira, 4 de janeiro de 2027; a UPA e os serviços de emergência funcionam normalmente durante o recesso.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-25-1600-itupeva2-varzea-paulista-ubs-plantao-28-29-30-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18494600104115201",
+      "link": "https://www.instagram.com/p/DhYdozID1Uh/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1832320565565040"
+    },
+    "site": {
+      "id": 12863,
+      "link": "https://arevistamoderna.com.br/varzea-paulista-tera-duas-ubss-de-plantao-nos-dias-28-29-e-30-de-dezembro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-25T18:51:52.817634+00:00"
 }
