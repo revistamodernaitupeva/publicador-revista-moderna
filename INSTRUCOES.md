@@ -189,3 +189,5 @@ REGRA DO DONO (23/12/2026 07:19): texto enviado pelo dono SEMPRE é reescrito co
 FONTES EXTRAS DE PAUTA (23/12/2026, pedido do dono): além das listas do robô, incluir nas buscas de matérias os perfis do Instagram @jardimsantagertrudes.oficial e @regiaodoretiro (Jardim Santa Gertrudes e Região do Retiro, Jundiaí). O robô do GitHub não lê Instagram: conferir esses perfis pelo navegador (Claude in Chrome) a cada busca, olhar os posts das últimas 24h, escolher o que for notícia/serviço/gente e checar duplicata. Foto: só a do post se o perfil for a própria fonte e o dono autorizar, senão pedir foto ao usuário. Fonte na legenda: nome do perfil.
 
 - 23/12 21:30: a linha "Siga:" da legenda é SEMPRE @arevistamoderna, mesmo nos posts que saem pela conta @revistamodernaitupeva.
+
+- 25/12 15:14: enquete do colunista virtual 'Moderno (IA)': o rosto vencedor foi o número 1, o ROBÔ (roxo e branco, antena laranja). É o rosto oficial da coluna.
