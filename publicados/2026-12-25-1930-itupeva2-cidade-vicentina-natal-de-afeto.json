@@ -16,7 +16,7 @@
   "foto_credito": "Jornal de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-25T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T06:28:39-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-25T06:28:39-03:00",
@@ -25,5 +25,20 @@
     "texto": "Na Cidade Vicentina Frederico Ozanam, em Jundiaí, o Natal é preparado para acolher as emoções que a data desperta em quem já acumulou décadas de histórias. Para muitos dos mais de 80 moradores, falar sobre o período traz lembranças de mesas fartas, encontros e pessoas queridas, e a equipe optou por celebrar sem forçar comemorações, oferecendo presença, escuta e novos motivos para sorrir.\n\n\"Sabemos que essa época do ano desperta muitas emoções nas pessoas idosas\", explicou a coordenadora da instituição, Noeli de Sá, ao Jornal de Jundiaí. Para ela, o simbolismo é ainda maior porque muitos residentes passaram a vida preparando o Natal para suas famílias, e agora é a equipe que prepara a festa para eles.\n\nComo cada morador tem uma história e uma realidade familiar diferente, a programação buscou equilibrar alegria e respeito ao tempo de cada um. Em dezembro, a instituição promoveu passeio ao shopping para ver a decoração, coral natalino, rodas de conversa e recebeu visitas de familiares, empresas e parceiros, como a Associação Comercial Empresarial (ACE) Jundiaí, que entregou presentes.\n\nO ponto alto foi o tradicional Almoço de Natal, na quarta-feira, 23 de dezembro, depois de uma missa celebrada pelo padre Bruno. Para a coordenação, o que os idosos mais esperam da data vai além dos presentes: receber carinho, rever pessoas queridas, compartilhar lembranças e se sentir amados e lembrados.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-25-1930-itupeva2-cidade-vicentina-natal-de-afeto-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18251010382315567",
+      "link": "https://www.instagram.com/p/DhY1nsIpTtS/"
+    },
+    "facebook": {
+      "id": "1048345461884189_1832486952215068"
+    },
+    "site": {
+      "id": 12867,
+      "link": "https://arevistamoderna.com.br/cidade-vicentina-de-jundiai-celebra-um-natal-de-afeto-com-seus-moradores-idosos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-25T22:21:25.835889+00:00"
 }
