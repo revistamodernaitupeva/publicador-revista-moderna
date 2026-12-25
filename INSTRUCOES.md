@@ -202,3 +202,9 @@ FONTES EXTRAS DE PAUTA (23/12/2026, pedido do dono): além das listas do robô, 
 - Mascote: estrela amarela de óculos escuros (arte/colunistas/pop-estrela.jpg). Arte: montar_arte_colunista.py colunistas/pop-estrela.jpg SAIDA "Pop (IA)" "Título" rosto=0.45.
 - Frequência: a de 26/12 11:30 está mantida; as próximas toda SEXTA às 18:30 (post extra, rotina, sem aprovação, a partir de 01/01/2027).
 - Tema: famosos com ligação com Itupeva, Jundiaí e vizinhas (shows, estreias, prêmios), só fatos confirmados em fonte oficial/veículo. Sem fofoca, relacionamento, saúde, processo, polêmica; sem foto de famoso copiada da web; aviso de IA na legenda. Primeira coluna: sábado 26/12 11:30 (Atitude 67 no Réveillon do Wet'n Wild).
+
+## Segunda das Vagas (autorizada pelo dono em 25/12/2026, sem aprovação)
+- Toda SEGUNDA-FEIRA às 07:30 (substitui o post normal desse horário), conta revistamodernaitupeva, Instagram + site, colab @arevistamoderna. Primeira edição: 28/12/2026.
+- Formato: carrossel de 4 a 6 telas feito com fundo_texto.py (tema verde) + montar_arte.py (tarja em todas as telas): capa "SEGUNDA DAS VAGAS" com o total de vagas; telas por área (comércio, indústria, serviços, administração) com empresa, função, nº de vagas e salário quando divulgado; última tela "como se candidatar" com prazos.
+- Fontes: Prefeitura de Jundiaí (Jundiaí Empreendedora, negocios.jundiai.sp.gov.br), PAT Jundiaí/Cabreúva/Louveira/Itupeva, Tribuna de Jundiaí (seção Empregos), Jundiaí Online, concursos e inscrições da Prefeitura de Itupeva e do CIEE. Priorizar vagas de Itupeva; depois vizinhas. Só vaga confirmada, com prazo ainda válido no dia; nada de vaga que cobre dinheiro do candidato nem esquema suspeito.
+- Modelo: rascunhos/2026-12-28-0730-itupeva2-segunda-das-vagas-modelo (dados de 21/12; a rotina de 28/12 refaz com dados novos).
