@@ -197,3 +197,7 @@ FONTES EXTRAS DE PAUTA (23/12/2026, pedido do dono): além das listas do robô, 
 - Rosto oficial: robô, arquivo arte/colunistas/moderno-robo.jpg. Arte: `cd arte; python3 -I montar_arte_colunista.py colunistas/moderno-robo.jpg /tmp/NOME.jpg "Moderno (IA)" "Título da coluna" rosto=0.30` (deixar o espaço roxo vazio embaixo para o adesivo de enquete) e foto_site.py/imagem simples para o site.
 - Modelo: rascunho publicado em 25/12/2026 (itupeva2-colunista-moderno-itupeva-cresceu...). Texto em 1ª pessoa do Moderno, assume ser IA, dados checados em fontes públicas, opinião leve sobre tema positivo/útil de Itupeva, pergunta aberta no fim. Sem política partidária.
 - Legenda: "Siga: @arevistamoderna", aviso "Coluna escrita por inteligência artificial, com dados checados pela redação.", 5 hashtags (última #RevistaModerna).
+
+## Coluna do Pop (IA) – colunista virtual de famosos (aprovada pelo dono em 25/12/2026)
+- Mascote: estrela amarela de óculos escuros (arte/colunistas/pop-estrela.jpg). Arte: montar_arte_colunista.py colunistas/pop-estrela.jpg SAIDA "Pop (IA)" "Título" rosto=0.45.
+- Tema: famosos com ligação com Itupeva, Jundiaí e vizinhas (shows, estreias, prêmios), só fatos confirmados em fonte oficial/veículo. Sem fofoca, relacionamento, saúde, processo, polêmica; sem foto de famoso copiada da web; aviso de IA na legenda. Primeira coluna: sábado 26/12 11:30 (Atitude 67 no Réveillon do Wet'n Wild).
