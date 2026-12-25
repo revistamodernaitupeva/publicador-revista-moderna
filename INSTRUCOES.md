@@ -191,3 +191,9 @@ FONTES EXTRAS DE PAUTA (23/12/2026, pedido do dono): além das listas do robô, 
 - 23/12 21:30: a linha "Siga:" da legenda é SEMPRE @arevistamoderna, mesmo nos posts que saem pela conta @revistamodernaitupeva.
 
 - 25/12 15:14: enquete do colunista virtual 'Moderno (IA)': o rosto vencedor foi o número 1, o ROBÔ (roxo e branco, antena laranja). É o rosto oficial da coluna.
+
+## Coluna semanal do Moderno (IA) (autorizada pelo dono em 25/12/2026, sem aprovação)
+- Toda QUINTA-FEIRA às 19:30, conta revistamodernaitupeva, Instagram + site, colab @arevistamoderna, vai direto para a fila.
+- Rosto oficial: robô, arquivo arte/colunistas/moderno-robo.jpg. Arte: `cd arte; python3 -I montar_arte_colunista.py colunistas/moderno-robo.jpg /tmp/NOME.jpg "Moderno (IA)" "Título da coluna" rosto=0.30` (deixar o espaço roxo vazio embaixo para o adesivo de enquete) e foto_site.py/imagem simples para o site.
+- Modelo: rascunho publicado em 25/12/2026 (itupeva2-colunista-moderno-itupeva-cresceu...). Texto em 1ª pessoa do Moderno, assume ser IA, dados checados em fontes públicas, opinião leve sobre tema positivo/útil de Itupeva, pergunta aberta no fim. Sem política partidária.
+- Legenda: "Siga: @arevistamoderna", aviso "Coluna escrita por inteligência artificial, com dados checados pela redação.", 5 hashtags (última #RevistaModerna).
