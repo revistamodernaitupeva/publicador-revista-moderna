@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-24T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Aneel mantém bandeira verde em janeiro e a conta de luz não terá cobrança extra pelo quarto mês seguido",
     "texto": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido.\n\nSegundo a agência, a decisão reflete as condições favoráveis de geração de energia no país, que tornam menos necessário o uso de usinas termelétricas, mais caras. O volume atual de chuvas e os níveis dos reservatórios das hidrelétricas permitem que a bandeira verde, em vigor desde outubro, permaneça acionada em janeiro.\n\nCriado em 2015, o sistema de bandeiras tarifárias reflete os custos variáveis da geração de energia no Sistema Interligado Nacional. As cores são definidas a partir da previsão de variação do custo em cada mês.\n\nCom a bandeira verde, não há nenhum acréscimo na conta. Quando são aplicadas as bandeiras amarela ou vermelha, a conta sofre acréscimos de acordo com o consumo de cada cliente.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
     "imagem": "2026-12-24-2200-bandeira-verde-janeiro-conta-de-luz-brasil-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18125543603071782",
+      "link": "https://www.instagram.com/p/DhWh_2AmK_v/"
+    },
+    "facebook": {
+      "id": "464166133630381_1727871748705230"
+    },
+    "site": {
+      "id": 12847,
+      "link": "https://arevistamoderna.com.br/aneel-mantem-bandeira-verde-em-janeiro-e-a-conta-de-luz-nao-tera-cobranca-extra-pelo-quarto-mes-seguido/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-25T00:51:21.240318+00:00"
 }
