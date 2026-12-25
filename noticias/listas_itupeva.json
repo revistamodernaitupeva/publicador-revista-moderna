@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T19:43:02.717670+00:00",
+ "gerado_em": "2026-12-25T21:42:58.240927+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,36 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-25T18:23:57",
+     "titulo": "Cliente se recusa a pagar combustível, esfaqueia e arrasta frentista em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/frentista-esfaqueado-arrastado-jundiai/"
+    },
+    {
+     "data": "2026-12-25T17:49:43",
+     "titulo": "Neymar apoia 78 famílias e doa R$ 10 milhões para vítimas de enchentes",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/neymar-apoia-78-familias-e-doa-r-10-milhoes-para-vitimas-de-enchentes/"
+    },
+    {
+     "data": "2026-12-25T17:26:10",
+     "titulo": "Santos: 5 times procuram informações sobre Moisés",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-5-times-procuram-informacoes-sobre-moises/"
+    },
+    {
+     "data": "2026-12-25T16:55:39",
+     "titulo": "Com 38,6°C, Jundiaí registra o Natal mais quente em 33 anos",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-natal-mais-quente-33-anos/"
+    },
+    {
+     "data": "2026-12-25T16:34:24",
+     "titulo": "Jornal elege os 100 melhores jogadores do mundo em 2026; veja as posições dos brasileiros",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/melhores-jogadores-do-mundo-2026-ranking/"
+    },
+    {
+     "data": "2026-12-25T15:01:46",
+     "titulo": "Covid-19: nova variante avança pelo Brasil e já circula em todas as regiões",
+     "url": "https://tribunadejundiai.com.br/saude/saude-publica/covid-19-nova-variante-pj21-brasil/"
+    },
+    {
      "data": "2026-12-25T14:36:35",
      "titulo": "Papai Noel dos Correios: 250 mil cartinhas de Natal foram adotadas em 2026",
      "url": "https://tribunadejundiai.com.br/mais/brasil/papai-noel-dos-correios/"
@@ -584,36 +614,6 @@
      "data": "2026-12-24T15:49:18",
      "titulo": "São Paulo fecha empréstimo de lateral para time da Série A",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-emprestimo-de-lateral-para-time-da-serie-a/"
-    },
-    {
-     "data": "2026-12-24T14:56:16",
-     "titulo": "Vini Jr.: Arsenal pretende enviar ofertas na janela de janeiro",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/vini-jr-arsenal-pretende-enviar-ofertas-na-janela-de-janeiro/"
-    },
-    {
-     "data": "2026-12-24T14:40:14",
-     "titulo": "Cajamar registra 12,9 mil contratações em três meses e lidera ranking de admissões",
-     "url": "https://tribunadejundiai.com.br/cidades/cajamar/empregos-em-cajamar-contratacoes-2026/"
-    },
-    {
-     "data": "2026-12-24T14:07:32",
-     "titulo": "Corinthians recebe R$ 40 milhões e paga pendências parcialmente",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-recebe-r-40-milhoes-e-paga-pendencias-parcialmente/"
-    },
-    {
-     "data": "2026-12-24T13:46:55",
-     "titulo": "UBSs de Várzea Paulista terão plantão no fim de ano; veja horários",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/ubs-varzea-paulista-plantao-fim-de-ano/"
-    },
-    {
-     "data": "2026-12-24T13:22:21",
-     "titulo": "São Paulo desiste de tentar manter Artur para 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-desiste-de-tentar-manter-artur-para-2027/"
-    },
-    {
-     "data": "2026-12-24T13:04:26",
-     "titulo": "Santos no Paulistão: FPF confirma jogo em São José",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-no-paulistao-fpf-confirma-jogo-em-sao-jose/"
     }
    ]
   },
@@ -628,6 +628,18 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "TEMPO São Paulo registra 36,6°C e tem Natal mais quente desde 1943",
+     "url": "https://sampi.net.br/jundiai/noticias/3027633/brasil-e-mundo/2026/12/sao-paulo-registra-366c-e-tem-natal-mais-quente-desde-1943"
+    },
+    {
+     "titulo": "TEMPO Formação de nuvem prateleira espanta banhistas de praia no RS",
+     "url": "https://sampi.net.br/jundiai/noticias/3027631/brasil-e-mundo/2026/12/formacao-de-nuvem-prateleira-espanta-banhistas-de-praia-no-rs"
+    },
+    {
+     "titulo": "TEMPO Sábado terá calor de até 36°C e chuva à noite em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027625/jundiai/2026/12/sabado-tera-calor-de-ate-36c-e-chuva-a-noite-em-jundiai"
+    },
     {
      "titulo": "COMÉRCIO Dia da Troca pode levar consumidores de volta às lojas",
      "url": "https://sampi.net.br/jundiai/noticias/3027622/jundiai/2026/12/dia-da-troca-pode-levar-consumidores-de-volta-as-lojas"
@@ -657,10 +669,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027601/esporte/2026/12/argentino-cai-de-cabeca-e-sofre-concussao-em-jogo-da-euroliga"
     },
     {
-     "titulo": "ONDA DE CALOR Até 40,5°C: ao menos 21 cidades de SP registram recorde de calor",
-     "url": "https://sampi.net.br/jundiai/noticias/3027599/brasil-e-mundo/2026/12/ate-405c-ao-menos-21-cidades-de-sp-registram-recorde-de-calor"
-    },
-    {
      "titulo": "ACIDENTE FATAL Motociclista morre após acidente na Avenida dos Imigrantes",
      "url": "https://sampi.net.br/jundiai/noticias/3027581/jundiai/2026/12/motociclista-morre-apos-acidente-na-avenida-dos-imigrantes"
     },
@@ -679,10 +687,6 @@
     {
      "titulo": "MUDANÇAS CLIMÁTICAS Projeto Caminhos do Vale é escolhido para ação climática regional",
      "url": "https://sampi.net.br/jundiai/noticias/3027542/jundiai/2026/12/projeto-caminhos-do-vale-e-escolhido-para-acao-climatica-regional"
-    },
-    {
-     "titulo": "VIOLÊNCIA Turista morre após ser espancado por grupo na orla de Guarujá",
-     "url": "https://sampi.net.br/jundiai/noticias/3027534/brasil-e-mundo/2026/12/turista-morre-apos-ser-espancado-por-grupo-na-orla-de-guaruja"
     },
     {
      "titulo": "FUTEBOL FEMININO São Paulo e Inter decidem Supercopa Feminina em dois jogos",
@@ -759,10 +763,6 @@
     {
      "titulo": "Guaraci Alvarenga Neste Natal, gratidão",
      "url": "https://sampi.net.br/jundiai/noticias/3027298/opinioes/2026/12/neste-natal-gratidao-"
-    },
-    {
-     "titulo": "PLANTÃO À VISTA Para os plantonistas, festas de fim de ano têm outro sentido",
-     "url": "https://sampi.net.br/jundiai/noticias/3027296/jundiai/2026/12/para-os-plantonistas-festas-de-fim-de-ano-tem-outro-sentido-"
     },
     {
      "titulo": "Maria C. Castilho de Andrade O colo do Natal",
@@ -1273,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C Estudo revela que bairros com alta cobertura de copas já provam que é possível resfriar o ambiente e diminuir bastante a exposição da população.",
+     "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão Visitas podem ser feitas até 27 de agosto de 2027, de terça a sexta-feira, das 10h às 18h. Sábados, domingos e feriados, das 11h às 17h. A entrada é gratuita",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao"
+    },
+    {
+     "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+    },
+    {
+     "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc"
     },
     {
@@ -1319,14 +1327,6 @@
     {
      "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas"
-    },
-    {
-     "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets"
-    },
-    {
-     "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos"
     }
    ]
   },
@@ -2254,6 +2254,21 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-25T21:07:30",
+     "titulo": "Farofa, azeitonas e carnes: preços de produtos da ceia de Natal e de Ano Novo variam até 157% em supermercados, aponta Procon",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/farofa-azeitonas-e-carnes-precos-de-produtos-da-ceia-de-natal-variam-ate-157percent-em-supermercados-do-interior-de-sp-aponta-procon.ghtml"
+    },
+    {
+     "data": "2026-12-25T21:01:43",
+     "titulo": "Homem é preso após furtar moto elétrica em Sorocaba; câmera flagra ação",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/homem-e-preso-apos-furtar-moto-eletrica-em-sorocaba-camera-flagra-acao.ghtml"
+    },
+    {
+     "data": "2026-12-25T20:13:59",
+     "titulo": "VÍDEO: morador flagra grupo de quatis preso em caçamba de lixo e improvisa 'escada' para ajudar na fuga",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/video-morador-flagra-grupo-de-quatis-preso-em-cacamba-de-lixo-e-improvisa-escada-para-ajudar-na-fuga.ghtml"
+    },
+    {
      "data": "2026-12-25T17:22:26",
      "titulo": "Piloto morre ao ter moto atingida por carro e ser arremessado contra o para-brisa na Rodovia Anhanguera",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/piloto-morre-ao-ter-moto-atingida-por-carro-e-ser-arremessado-contra-o-para-brisa-na-rodovia-anhanguera.ghtml"
@@ -2437,27 +2452,17 @@
      "data": "2026-12-24T13:56:16",
      "titulo": "Homem é preso suspeito de dar socos e tentar enforcar mulher grávida em Iperó",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/homem-e-preso-suspeito-de-dar-socos-e-tentar-enforcar-mulher-gravida-em-ipero.ghtml"
-    },
-    {
-     "data": "2026-12-24T12:05:50",
-     "titulo": "Panetone de fígado e lombo com maçã: confeitaria de Sorocaba cria ceia de Natal para pets",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/24/panetone-de-figado-e-lombo-com-maca-confeitaria-de-sorocaba-cria-ceia-de-natal-para-pets.ghtml"
-    },
-    {
-     "data": "2026-12-24T10:25:35",
-     "titulo": "Maior colecionador de Playmobil do Brasil vive em Sorocaba e já bateu o próprio recorde com mais de 30 mil peças",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/maior-colecionador-de-playmobil-do-brasil-vive-em-sorocaba-e-ja-bateu-o-proprio-recorde-com-mais-de-30-mil-pecas.ghtml"
-    },
-    {
-     "data": "2026-12-24T05:06:17",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-25T18:33:22",
+     "titulo": "Arsesp fiscaliza falta de água em municípios e determina medidas para normalizar o abastecimento",
+     "url": "https://www.agenciasp.sp.gov.br/infraestrutura/arsesp-fiscaliza-falta-de-agua-em-municipios-e-determina-medidas-para-normalizar-o-abastecimento/"
+    },
     {
      "data": "2026-12-25T14:37:20",
      "titulo": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-22T08:40:00",
      "titulo": "Pela 1ª vez, auxílio-aluguel do Estado abre caminho para recomeço a mais de 11,3 mil mulheres vítimas de violência",
      "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/auxilio-aluguel-do-estado-abre-caminho-para-recomeco-a-mais-de-11-mil-mulheres-vitimas-de-violencia/"
-    },
-    {
-     "data": "2026-12-22T08:30:26",
-     "titulo": "Polícia Civil e MP fazem operação contra o tráfico de drogas e lavagem de dinheiro em SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-e-mp-fazem-operacao-contra-o-trafico-de-drogas-e-lavagem-de-dinheiro/"
     }
    ]
   },
@@ -2664,13 +2664,88 @@
    "fonte": "Portal da Cidade Cabreúva",
    "itens": [
     {
-     "erro": "HTTP Error 403: Forbidden"
+     "titulo": "História de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/historia-de-cabre%C3%BAva-sp"
+    },
+    {
+     "titulo": "Fotos de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
+    },
+    {
+     "titulo": "2 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
+    },
+    {
+     "titulo": "Tradição Casa em Cabreúva vira atração natalina e encanta crianças e adultos No bairro Colina 2, família transforma a fachada de casa em um cenário especial com o propósito...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/casa-em-cabreuva-vira-atracao-natalina-e-encanta-criancas-e-adultos-4411"
+    },
+    {
+     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão Desentendimento entre primos no bairro Vale Verde terminou com a Polícia Militar sendo acionada...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
+    },
+    {
+     "titulo": "6 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
+    },
+    {
+     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
+    },
+    {
+     "titulo": "Calor extremo Cabreúva entra em alerta vermelho para onda de calor e terá Natal de até 34°C",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-entra-em-alerta-vermelho-para-onda-de-calor-e-tera-natal-de-ate-340c-5647"
+    },
+    {
+     "titulo": "CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-nova-lei-preve-ate-5-anos-de-prisao-por-manter-passarinho-silvestre-ilegalmente-0414"
+    },
+    {
+     "titulo": "ESPORTE Guardas da ROMU de Cabreúva sobem ao pódio no powerlifting e no fisiculturismo",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/guardas-da-romu-de-cabreuva-sobem-ao-podio-no-powerlifting-e-no-fisiculturismo-4907"
+    },
+    {
+     "titulo": "Autoestima Cabelo afinando e entradas aumentando? Hudson apresenta novidade em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabelo-afinando-e-entradas-aumentando-hudson-apresenta-novidade-em-cabreuva-5317"
+    },
+    {
+     "titulo": "Paixão sobre rodas Cabreúva tem 782 Fuscas registrados, e Luiz da Adélia preserva um deles",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-tem-782-fuscas-registrados-e-luiz-da-adelia-preserva-um-deles-1218"
+    },
+    {
+     "titulo": "3 DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
+    },
+    {
+     "titulo": "5 POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
+    },
+    {
+     "titulo": "1 LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
+    },
+    {
+     "titulo": "Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-repercussao-no-portal-da-cidade-mae-reconhece-filho-e-devolve-bicicleta-furtada-0622"
+    },
+    {
+     "titulo": "Economia O doce segredo de Cabreúva que poucos moradores conhecem",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-doce-segredo-de-cabreuva-que-poucos-moradores-conhecem-5723"
     }
    ]
   },
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-25T17:54:56",
+     "titulo": "Frentista é esfaqueado após cliente se recusar a pagar abastecimento no bairro Agapeama, em Jundiaí",
+     "url": "https://poptvweb.com.br/frentista-e-esfaqueado-apos-cliente-se-recusar-a-pagar-abastecimento-no-bairro-agapeama-em-jundiai/"
+    },
+    {
+     "data": "2026-12-25T17:13:53",
+     "titulo": "Menino de 9 anos foge de casa em São Paulo e é encontrado sozinho na Estação Ferroviária de Jundiaí",
+     "url": "https://poptvweb.com.br/menino-de-9-anos-foge-de-casa-em-sao-paulo-e-e-encontrado-sozinho-na-estacao-ferroviaria-de-jundiai/"
+    },
     {
      "data": "2026-12-25T15:44:48",
      "titulo": "Encontro marcado pelo Instagram termina em denúncia de estupro em Itatiba",
@@ -2860,16 +2935,6 @@
      "data": "2026-12-17T20:19:46",
      "titulo": "Chuvas preocupam: Ministério Público recomenda ações emergenciais para proteger moradores de Jundiaí",
      "url": "https://poptvweb.com.br/chuvas-preocupam-ministerio-publico-recomenda-acoes-emergenciais-para-proteger-moradores-de-jundiai/"
-    },
-    {
-     "data": "2026-12-17T19:58:45",
-     "titulo": "Seis pessoas vão parar na cadeia em um único dia em ações do 49º BPM/I",
-     "url": "https://poptvweb.com.br/seis-pessoas-vao-parar-na-cadeia-em-um-unico-dia-em-acoes-do-49o-bpm-i/"
-    },
-    {
-     "data": "2026-12-17T19:47:49",
-     "titulo": "Homem sente ciúmes de conversa da namorada com amiga, parte para agressão e acaba preso",
-     "url": "https://poptvweb.com.br/homem-sente-ciumes-de-conversa-da-namorada-com-amiga-parte-para-agressao-e-acaba-preso/"
     }
    ]
   }
