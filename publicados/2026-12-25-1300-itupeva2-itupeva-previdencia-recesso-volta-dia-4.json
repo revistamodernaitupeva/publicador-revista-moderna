@@ -16,7 +16,7 @@
   "foto_credito": "FernandoSantos / Wikimedia Commons (CC BY-SA 3.0), imagem ilustrativa",
   "licenca_verificada": false,
   "horario": "2026-12-25T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T06:28:39-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-25T06:28:39-03:00",
@@ -25,5 +25,23 @@
     "texto": "O Itupeva Previdência, instituto responsável pela previdência dos servidores municipais, está sem expediente durante as festas de fim de ano. A pausa segue o calendário de feriados e pontos facultativos do período.\n\nNão há atendimento nos dias 21, 22, 23, 24, 25, 28, 29, 30 e 31 de dezembro de 2026, nem em 1º de janeiro de 2027, feriado da Confraternização Universal.\n\nO atendimento ao público será retomado na segunda-feira, 4 de janeiro de 2027, a partir das 8h. A recomendação é que aposentados, pensionistas e servidores que precisam de algum serviço agendem o atendimento para a primeira semana de janeiro.\n\nO comunicado oficial sobre o recesso foi publicado no site do instituto, previdencia.itupeva.sp.gov.br.\n\nImagem: FernandoSantos/Wikimedia Commons (CC BY-SA 3.0), ilustrativa.\n\nFonte: IA Notícias, com informações do Itupeva Previdência | Texto de Revista Moderna",
     "imagem": "2026-12-25-1300-itupeva2-itupeva-previdencia-recesso-volta-dia-4-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18121325840583825",
+      "link": "https://www.instagram.com/p/DhYJDAEjISH/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1832117115585385"
+    },
+    "site": {
+      "id": 12859,
+      "link": "https://arevistamoderna.com.br/itupeva-previdencia-fica-sem-atendimento-no-fim-de-ano-e-reabre-em-4-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-25T15:51:54.243403+00:00"
 }

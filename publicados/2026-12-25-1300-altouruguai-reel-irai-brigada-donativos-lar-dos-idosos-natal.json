@@ -13,9 +13,17 @@
   "foto_credito": "Divulgação/Brigada Militar",
   "licenca_verificada": false,
   "horario": "2026-12-25T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T05:55:21-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-25T05:55:21-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18093156053292207",
+      "link": "https://www.instagram.com/reel/DhYI_fWTK8x/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2026-12-25T15:51:30.841680+00:00"
 }
