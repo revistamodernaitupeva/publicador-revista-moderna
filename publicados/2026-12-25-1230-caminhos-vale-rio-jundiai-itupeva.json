@@ -13,7 +13,7 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-25T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Caminhos do Vale do Rio Jundiaí, que reúne Itupeva e mais seis cidades, é escolhido para programa climático",
     "texto": "O projeto Caminhos do Vale do Rio Jundiaí, que reúne os sete municípios da Região Metropolitana de Jundiaí, entre eles Itupeva, foi selecionado entre 14 propostas brasileiras para participar do CITinova II, programa de cooperação que apoia soluções para cidades mais sustentáveis e preparadas para os desafios climáticos.\n\nDesenvolvido pelo Governo do Estado de São Paulo, por meio da Secretaria de Desenvolvimento Urbano e Habitação, em parceria com a região metropolitana, o projeto considera a bacia do Rio Jundiaí como ponto de integração entre as cidades. A proposta reúne planejamento urbano, preservação ambiental e melhoria da qualidade de vida, com foco na prevenção e na redução dos impactos de eventos extremos, como enchentes e períodos de calor intenso.\n\nEstão previstas a recuperação de áreas verdes, a criação de parques e corredores ecológicos, melhorias na drenagem urbana, incentivo à mobilidade ativa e iniciativas de turismo sustentável.\n\nA seleção ocorreu em Brasília, em 10 de dezembro, durante o evento Desenvolvimento de Projetos Bancáveis Climáticos Urbanos, diante de uma banca formada por instituições como BNDES, Caixa Econômica Federal, CAF e Fonplata. Com a escolha, o projeto poderá receber apoio técnico e orientação para preparar propostas de financiamento.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
@@ -29,7 +29,11 @@
       "id": 12857,
       "link": "https://arevistamoderna.com.br/caminhos-do-vale-do-rio-jundiai-que-reune-itupeva-e-mais-seis-cidades-e-escolhido-para-programa-climatico/",
       "status": "publish"
+    },
+    "facebook": {
+      "id": "464166133630381_1728558838636521"
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-25T15:26:02.775646+00:00"
 }
