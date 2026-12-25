@@ -10,7 +10,14 @@
   "horario": "2026-12-25T21:00:00-03:00",
   "origem": "2026-12-25-1900-casa-natalina-cabreuva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T20:01:36.290000-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17955830220124488",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4060276146164837849"
+    }
+  },
+  "movido_em": "2026-12-25T23:51:07.315372+00:00"
 }
