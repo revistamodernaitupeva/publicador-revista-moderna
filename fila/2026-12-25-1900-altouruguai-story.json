@@ -1,0 +1,17 @@
+{
+  "tipo": "story",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-25-1900-altouruguai-story.jpg"
+  ],
+  "legenda": "",
+  "horario": "2026-12-25T19:00:00-03:00",
+  "origem": "2026-12-25-1730-altouruguai-servico-alertas-defesa-civil-sms-40199-temporais.json",
+  "titulo": "Época de temporais: cadastre seu CEP no SMS 40199 e receba de graça os alertas da Defesa Civil no celular",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-25T18:01:09.848344-03:00",
+  "criado_por": "stories_auto",
+  "conta": "altouruguai"
+}
