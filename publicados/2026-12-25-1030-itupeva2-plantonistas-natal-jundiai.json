@@ -16,7 +16,7 @@
   "foto_credito": "Jornal de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-25T10:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T06:28:39-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-25T06:28:39-03:00",
@@ -25,5 +25,23 @@
     "texto": "Enquanto famílias se reúnem para celebrar o Natal e a chegada do Ano-Novo, profissionais de saúde, segurança, mobilidade e comunicação seguem trabalhando para manter serviços essenciais em funcionamento na região de Jundiaí. Em reportagem do Jornal de Jundiaí, alguns deles contaram como é passar as festas longe de casa.\n\nA enfermeira veterinária Nickolly Cristina, que trabalha em um hospital para animais, vai passar as festas no plantão. Ela diz sentir falta de momentos especiais com a família, mas destaca a importância do trabalho nesta época, quando muitos animais sofrem com os fogos de artifício.\n\nNa segurança pública, o guarda municipal Edson Silva estará de plantão no Ano-Novo e conta que a família já se acostumou. Segundo ele, as datas exigem mediar muitos conflitos, e as equipes costumam fazer uma arrecadação voluntária para uma ceia entre os colegas.\n\nNas rodovias, o operador de tráfego Leonardo Silva, há 11 anos na Motiva Autoban, afirma que ajudar quem viaja nessas datas é gratificante, apesar da preocupação com o aumento do fluxo de veículos. O supervisor Marcos Roberto diz que a família costuma antecipar as comemorações e que, na base, a equipe faz confraternização para que ninguém passe a data sozinho.\n\nMesmo longe de casa, esses trabalhadores encontram nos colegas uma forma de tornar o período mais especial, enquanto garantem que outras pessoas possam aproveitar as festas com segurança.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-25-1030-itupeva2-plantonistas-natal-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18083444675414003",
+      "link": "https://www.instagram.com/p/DhX31jmHvm0/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1831951755601921"
+    },
+    "site": {
+      "id": 12853,
+      "link": "https://arevistamoderna.com.br/profissionais-de-jundiai-contam-como-e-passar-o-natal-e-o-ano-novo-de-plantao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-25T13:21:45.991097+00:00"
 }
