@@ -16,7 +16,7 @@
   "foto_credito": "Lyon Santos/MDS (via Agência Brasil)",
   "licenca_verificada": false,
   "horario": "2026-12-25T07:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T06:28:14-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-25T06:28:14-03:00",
@@ -25,5 +25,23 @@
     "texto": "O calendário de pagamentos do Bolsa Família vai mudar em 2027. Os depósitos, que em 2026 eram feitos ao longo de dez dias úteis, passarão a ser concentrados em apenas quatro dias úteis, sempre a partir da terceira semana de cada mês. A mudança foi definida por portaria do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), publicada em edição extra do Diário Oficial da União na quarta-feira (23).\n\nJaneiro e fevereiro funcionarão como período de transição. Em janeiro, beneficiários com NIS de final 1 recebem no dia 18; final 2, no dia 19; final 3, no dia 20; e finais de 4 a 0, no dia 21. Em fevereiro, os pagamentos ocorrem nos dias 15 (final 1), 16 (final 2), 17 (final 3) e 18 (finais de 4 a 0).\n\nA partir de março, o novo formato passa a valer de forma definitiva: no primeiro dia recebem os NIS de finais 1 e 2; no segundo, os finais 3, 4 e 5; no terceiro, os finais 6, 7 e 8; e no quarto, os finais 9 e 0. Em março, os depósitos estão previstos de 16 a 19.\n\nDe acordo com o MDS, a concentração tem como objetivo agilizar a liberação dos recursos, para que as famílias tenham acesso ao benefício em um intervalo menor de tempo. As datas continuam vinculadas ao Número de Identificação Social (NIS) do responsável familiar.\n\nFonte: Agência Brasil e Exame | Texto de Revista Moderna",
     "imagem": "2026-12-25-0730-itupeva2-bolsa-familia-calendario-2027-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18510474520108814",
+      "link": "https://www.instagram.com/p/DhXjOtnnTL_/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1831748795622217"
+    },
+    "site": {
+      "id": 12851,
+      "link": "https://arevistamoderna.com.br/bolsa-familia-tera-pagamentos-concentrados-em-quatro-dias-uteis-a-partir-de-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-25T10:21:32.099694+00:00"
 }
