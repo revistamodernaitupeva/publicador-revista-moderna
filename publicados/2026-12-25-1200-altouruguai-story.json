@@ -10,8 +10,15 @@
   "horario": "2026-12-25T12:00:00-03:00",
   "origem": "2026-12-25-0830-altouruguai-fw-natal-calor-35-graus-temporais-a-partir-de-sabado.json",
   "titulo": "Natal com máximas perto de 35°C e volta da chuva com risco de temporais a partir de sábado em FW e região",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T11:01:09.656930-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "17994647019093359",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4060004530921953832"
+    }
+  },
+  "movido_em": "2026-12-25T14:51:29.121295+00:00"
 }
