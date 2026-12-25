@@ -10,7 +10,14 @@
   "horario": "2026-12-25T15:00:00-03:00",
   "origem": "2026-12-25-1230-caminhos-vale-rio-jundiai-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T14:01:09.002557-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18117620939128808",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4060095019735145859"
+    }
+  },
+  "movido_em": "2026-12-25T17:51:17.152441+00:00"
 }
