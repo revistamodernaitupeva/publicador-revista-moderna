@@ -1,0 +1,47 @@
+RODADA ALTO URUGUAI - 25/12/2026 (rotina diária, aprovação prévia do dono)
+Início 05:41. Grade: 6 matérias + 2 serviços + 2 reels. Sem PAUSA, sem atrasados com erro 2207051. Último post de ontem: Rádio Aratiba (22:00) -> primeira matéria de hoje: O Alto Uruguai.
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias (listas 08:43 UTC e materias 08:45 UTC): Jornal Boa Vista, Rádio Aratiba, O Alto Uruguai, Rádio Comunidade.
+- Jornal Bom Dia: workflow retornou 0 itens de novo. Não usado.
+- Rádio Aratiba: só conteúdo genérico (receitas, saúde, mensagem do bispo) e pautas já postadas. Não usada.
+- Serviço IPVA: Governo do RS / Receita Estadual (notícia oficial do início do pagamento do IPVA 2027, lida hoje).
+- Serviço alertas: Defesa Civil do RS (página oficial do Governo do RS com SMS 40199, 199 e 193 e orientações).
+- Previsão do tempo como serviço: descartada; MetSul e Defesa Civil não traziam previsão oficial específica para o Alto Uruguai/Erechim, e a lista de alerta laranja do Inmet para 25-26/12 lida hoje não inclui Erechim nem FW. O assunto entrou como matéria (O Alto Uruguai, com Climatempo e Inmet), em tom de "risco de temporais".
+- Vagas/concursos: nenhum seletivo aberto confirmado em fonte oficial. Descartado.
+- Observação: tipo "prazo" do IPVA é parecido com o da consulta da AGER de ontem (participação pública); escolhido por mexer direto no bolso e por ser a última semana do desconto máximo.
+
+FILA (hora | tipo | fonte | matéria | pergunta final?)
+07:00 | serviço (impostos/prazo) | Receita Estadual RS | IPVA 2027: até 26,21% de desconto em cota única até 30/12 | não
+08:30 | matéria | O Alto Uruguai | Natal com ~35°C e risco de temporais a partir de sábado em FW e região | SIM
+11:30 | matéria | Jornal Boa Vista | Fogos com estampido proibidos em Erechim, multa até R$ 40 mil | não
+13:00 | REEL | O Alto Uruguai | Brigada leva donativos ao Lar dos Idosos de Iraí | não
+14:30 | matéria | Jornal Boa Vista | Licença-paternidade de 10 dias em 1º/1 e salário-paternidade | SIM
+16:00 | matéria | O Alto Uruguai | Esporotricose: ~20 gatos atendidos em FW em 2026 e 2 casos humanos | não
+17:30 | serviço (segurança/alertas) | Defesa Civil RS | SMS 40199 para alertas de temporais + 199/193 | não
+19:00 | matéria | Rádio Comunidade | Banda Kruerz, de Erechim, vence o Arde Rock Fest | SIM
+20:30 | REEL | Jornal Boa Vista | Empresária da Debby Moda (Erechim) volta à NRF em 2027 | não
+22:00 | matéria | O Alto Uruguai | Brigada reforça policiamento em Iraí e Ametista no verão | não
+Teste da pergunta final: 08:30, 14:30 e 19:00 (campo "teste_pergunta_final": true no JSON).
+
+FOTOS / ARTES
+- Fogos: foto da fonte era cartaz da campanha (cheio de texto) -> foto livre do Wikimedia Commons (Fireworks5_amk.jpg, AngMoKio, CC BY-SA 2.5).
+- Esporotricose: foto da fonte mostrava gato com lesões graves -> arte só com texto (fundo_texto.py).
+- Serviços (IPVA e alertas): arte só com texto.
+- Kruerz: só havia o logotipo do festival -> arte com o logo.
+- Lar dos Idosos: foto de grupo recortada (adultos, sem autoridades em destaque). NRF: recorte na foto das empresárias.
+- Licença-paternidade: imagem ilustrativa da fonte. Tempo: foto de arquivo de rua com chuva. Verão: viatura e policiais em frente à igreja.
+- Reels: ffmpeg disponível; 10 s, 1080x1920, quadro conferido.
+- Removidas de fotos/ só as fotos desta rodada (au-*); as demais são de outras contas.
+
+DESCARTADAS
+- Salário mínimo R$ 1.743 oficializado: já postado em 21/12 (aprovação).
+- Ponte da Laranja: texto centrado em articulação de deputados e partidos (política).
+- Transbrasiliana / corte nas rodovias: política e sem efeito imediato.
+- Novo radar meteorológico em Alegrete: institucional e ficaria repetido com o serviço de alertas.
+- Seberi recebe van, pesquisa da erva-mate em Machadinho, Lei Geral 20 anos, CAPS, Jovem Aprendiz, CIRAU: institucionais.
+- Mpox RS 53 casos: Erval Seco já postado ontem. HIV diagnóstico tardio: genérico.
+- Corpo localizado em FW, queda acidental, tráfico em Erechim e Seberi, caminhão pegando fogo na BR-386: crime/morte/acidente sem necessidade no Natal.
+- Humaniza Erechim, comissão do sossego, AGER, Cresol, Comil, livro Collet-Mazzarolo, Sinfonia de Talentos, Presépio Vivo, Canta Ametista: já postados.
+- Ypiranga amistoso: resultado esportivo. Câmara de Mariano Moro, Iraí prefeito interino, Zucco: política.
+- Óleo de canola e outros da Rádio Aratiba: conteúdo genérico, sem notícia.
