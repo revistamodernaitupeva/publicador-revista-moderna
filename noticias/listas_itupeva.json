@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T15:43:03.299964+00:00",
+ "gerado_em": "2026-12-25T17:43:10.870669+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,11 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-25T14:36:35",
+     "titulo": "Papai Noel dos Correios: 250 mil cartinhas de Natal foram adotadas em 2026",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/papai-noel-dos-correios/"
+    },
+    {
      "data": "2026-12-25T12:06:57",
      "titulo": "Um em cada cinco passageiros do banco traseiro viaja sem cinto de segurança nas rodovias paulistas",
      "url": "https://tribunadejundiai.com.br/mais/brasil/passageiros-sem-cinto-de-seguranca-rodovias-paulistas/"
@@ -609,11 +614,6 @@
      "data": "2026-12-24T13:04:26",
      "titulo": "Santos no Paulistão: FPF confirma jogo em São José",
      "url": "https://tribunadejundiai.com.br/mais/esportes/santos-no-paulistao-fpf-confirma-jogo-em-sao-jose/"
-    },
-    {
-     "data": "2026-12-24T12:56:13",
-     "titulo": "Quem trabalha enquanto Jundiaí celebra o Natal? Conheça as histórias de quem mantém a cidade funcionando",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/quem-trabalha-enquanto-jundiai-celebra-o-natal/"
     }
    ]
   },
@@ -628,6 +628,26 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "DIREITOS HUMANOS Brincar com crianças pode ser o melhor presente, diz pesquisador",
+     "url": "https://sampi.net.br/jundiai/noticias/3027604/brasil-e-mundo/2026/12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisador"
+    },
+    {
+     "titulo": "SAÚDE Covid-19: nova variante já se espalhou para todas regiões do BR",
+     "url": "https://sampi.net.br/jundiai/noticias/3027603/brasil-e-mundo/2026/12/covid19-nova-variante-ja-se-espalhou-para-todas-regioes-do-br"
+    },
+    {
+     "titulo": "O QUE FAZER? Devo ficar constrangido por receber um presente e não retribuir?",
+     "url": "https://sampi.net.br/jundiai/noticias/3027602/brasil-e-mundo/2026/12/devo-ficar-constrangido-por-receber-um-presente-e-nao-retribuir"
+    },
+    {
+     "titulo": "BASQUETE Argentino cai de cabeça e sofre concussão em jogo da Euroliga",
+     "url": "https://sampi.net.br/jundiai/noticias/3027601/esporte/2026/12/argentino-cai-de-cabeca-e-sofre-concussao-em-jogo-da-euroliga"
+    },
+    {
+     "titulo": "ONDA DE CALOR Até 40,5°C: ao menos 21 cidades de SP registram recorde de calor",
+     "url": "https://sampi.net.br/jundiai/noticias/3027599/brasil-e-mundo/2026/12/ate-405c-ao-menos-21-cidades-de-sp-registram-recorde-de-calor"
+    },
     {
      "titulo": "ACIDENTE FATAL Motociclista morre após acidente na Avenida dos Imigrantes",
      "url": "https://sampi.net.br/jundiai/noticias/3027581/jundiai/2026/12/motociclista-morre-apos-acidente-na-avenida-dos-imigrantes"
@@ -673,20 +693,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027479/brasil-e-mundo/2026/12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
     },
     {
-     "titulo": "SEGURANÇA Uma pessoa sem cinto morre a cada 12h em rodovias federais",
-     "url": "https://sampi.net.br/jundiai/noticias/3027478/brasil-e-mundo/2026/12/uma-pessoa-sem-cinto-morre-a-cada-12h-em-rodovias-federais"
-    },
-    {
-     "titulo": "PREVISÃO Massa de ar quente reduz chuvas e eleva calor no estado de SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3027472/brasil-e-mundo/2026/12/massa-de-ar-quente-reduz-chuvas-e-eleva-calor-no-estado-de-sp"
-    },
-    {
      "titulo": "ONDA DE CALOR Natal e fim de semana em Jundiaí terão onda de calor e até 35°C",
      "url": "https://sampi.net.br/jundiai/noticias/3027469/jundiai/2026/12/natal-e-fim-de-semana-em-jundiai-terao-onda-de-calor-e-ate-35c"
-    },
-    {
-     "titulo": "TRAGÉDIA Bombeiros encontram 3º corpo após desabamento em Franco da Rocha",
-     "url": "https://sampi.net.br/jundiai/noticias/3027466/brasil-e-mundo/2026/12/bombeiros-encontram-3-corpo-apos-desabamento-em-franco-da-rocha"
     },
     {
      "titulo": "LINHA 7-RUBI Balão paralisa trens da Linha 7-Rubi entre Lapa e Jaraguá",
@@ -725,12 +733,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027407/esporte/2026/12/antartida-vai-receber-triatlo-de-100-km-em-meio-a-frio-extremo"
     },
     {
-     "titulo": "FUTEBOL Lazio conquista Supercopa da Itália e encerra jejum de 7 anos",
+     "titulo": "FUTEBOLLazio conquista Supercopa da Itália e encerra jejum de 7 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027406/esporte/2026/12/lazio-conquista-supercopa-da-italia-e-encerra-jejum-de-7-anos"
-    },
-    {
-     "titulo": "TRADIÇÃO Árvore de Natal combina festa pagã com costumes cristãos europeus",
-     "url": "https://sampi.net.br/jundiai/noticias/3027405/brasil-e-mundo/2026/12/arvore-de-natal-combina-festa-paga-com-costumes-cristaos-europeus"
     },
     {
      "titulo": "JUNDIAÍ Confraternização de Natal da Abrapec é marcada por solidariedade",
@@ -763,10 +767,6 @@
     {
      "titulo": "José Renato Nalini Lágrimas natalinas",
      "url": "https://sampi.net.br/jundiai/noticias/3027288/opinioes/2026/12/lagrimas-natalinas"
-    },
-    {
-     "titulo": "Bombeiros resgatam adolescente com vida e localizam dois corpos",
-     "url": "https://sampi.net.br/jundiai/noticias/3027286/jundiai/2026/12/bombeiros-resgatam-adolescente-com-vida-e-localizam-dois-corpos"
     },
     {
      "titulo": "FUTEBOLTécnico Mozart, do Mirassol, sofre acidente de carro no Paraná",
@@ -1273,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida Confusão ocorreu na cidade de Calabar durante o Natal; polícia interroga senador que já organizou doações semelhantes em anos anteriores.",
+     "titulo": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira Serviço deve alcançar aproximadamente 150 mil mulheres e meninas da região.",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira"
+    },
+    {
+     "titulo": "Papa Leão XIV faz apelo de alerta natalino sobre IA e guerras globais",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-14-faz-apelo-de-alerta-natalino-sobre-ia-e-guerras-globais"
+    },
+    {
+     "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida"
     },
     {
@@ -1319,14 +1327,6 @@
     {
      "titulo": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
-    },
-    {
-     "titulo": "Santarém volta a registrar fumaça e baixa qualidade do ar",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar"
-    },
-    {
-     "titulo": "EUA e China estendem trégua comercial por seis meses",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-e-china-estendem-tregua-comercial-por-seis-meses"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-25T17:22:26",
+     "titulo": "Piloto morre ao ter moto atingida por carro e ser arremessado contra o para-brisa na Rodovia Anhanguera",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/piloto-morre-ao-ter-moto-atingida-por-carro-e-ser-arremessado-contra-o-para-brisa-na-rodovia-anhanguera.ghtml"
+    },
+    {
+     "data": "2026-12-25T16:27:04",
+     "titulo": "Tiros e som alto: vídeos mostram aglomeração e baderna durante pancadão no Natal em bairro de Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/tiros-e-som-alto-em-pancadao-em-bairro-de-sorocaba-no-natal.ghtml"
+    },
+    {
      "data": "2026-12-25T15:06:26",
      "titulo": "Morre jornalista que foi baleado em emboscada ao parar carro no semáforo em Itu",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/morre-jornalista-que-foi-baleado-em-itu.ghtml"
@@ -2442,22 +2452,22 @@
      "data": "2026-12-24T05:06:17",
      "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-24T05:05:39",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-24T05:05:19",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-25T14:37:20",
+     "titulo": "Onda de calor: Defesa Civil de SP alerta para temperaturas elevadas até sábado e janeiro mais quente que a média",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-defesa-civil-de-sp-alerta-para-temperaturas-elevadas-ate-sabado-e-janeiro-mais-quente-que-a-media/"
+    },
+    {
+     "data": "2026-12-25T12:38:00",
+     "titulo": "Operação Verão Integrada: Governo de SP intensifica vistorias no litoral e vai monitorar praias com satélite e IA",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/operacao-verao-integrada-governo-de-sp-intensifica-vistorias-no-litoral-e-vai-monitorar-praias-com-satelite-e-ia/"
+    },
     {
      "data": "2026-12-25T10:00:00",
      "titulo": "SP orienta sobre prevenção de acidentes com crianças durante as férias e as festas de fim de ano",
@@ -2647,16 +2657,6 @@
      "data": "2026-12-22T08:30:26",
      "titulo": "Polícia Civil e MP fazem operação contra o tráfico de drogas e lavagem de dinheiro em SP",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-e-mp-fazem-operacao-contra-o-trafico-de-drogas-e-lavagem-de-dinheiro/"
-    },
-    {
-     "data": "2026-12-22T08:29:00",
-     "titulo": "Contribuintes têm até 31 de dezembro para regularizar pendências no Cadin e manter isenção do IPVA 2027",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/contribuintes-tem-ate-31-de-dezembro-para-regularizar-pendencias-no-cadin-e-manter-isencao-do-ipva-2027/"
-    },
-    {
-     "data": "2026-12-22T07:10:22",
-     "titulo": "Defesa Civil alerta para temperaturas elevadas e possibilidade de temporais nos primeiros dias do verão em São Paulo",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-temperaturas-elevadas-e-possibilidade-de-temporais-nos-primeiros-dias-do-verao-em-sao-paulo/"
     }
    ]
   },
@@ -2672,7 +2672,7 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "3 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
+     "titulo": "2 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
     },
     {
@@ -2712,7 +2712,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-tem-782-fuscas-registrados-e-luiz-da-adelia-preserva-um-deles-1218"
     },
     {
-     "titulo": "2 DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
+     "titulo": "3 DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
     },
     {
