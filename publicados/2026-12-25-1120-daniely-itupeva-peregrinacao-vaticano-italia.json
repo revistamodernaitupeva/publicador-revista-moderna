@@ -21,7 +21,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-25T11:20:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar agora)",
   "site": {
     "titulo": "Moradora de Itupeva realiza o sonho de viajar à Itália e faz uma peregrinação de fé",
@@ -43,7 +43,13 @@
     },
     "facebook": {
       "id": "464166133630381_1728491441976594"
+    },
+    "site": {
+      "id": 12855,
+      "link": "https://arevistamoderna.com.br/moradora-de-itupeva-realiza-o-sonho-de-viajar-a-italia-e-faz-uma-peregrinacao-de-fe/",
+      "status": "publish"
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-25T14:16:16.357230+00:00"
 }
