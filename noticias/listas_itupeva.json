@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T13:43:27.790758+00:00",
+ "gerado_em": "2026-12-25T15:43:03.299964+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,31 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-25T12:06:57",
+     "titulo": "Um em cada cinco passageiros do banco traseiro viaja sem cinto de segurança nas rodovias paulistas",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/passageiros-sem-cinto-de-seguranca-rodovias-paulistas/"
+    },
+    {
+     "data": "2026-12-25T11:33:38",
+     "titulo": "São Paulo voltará a jogar em Diadema após 5 anos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-voltara-a-jogar-em-diadema-apos-5-anos/"
+    },
+    {
+     "data": "2026-12-25T11:33:23",
+     "titulo": "Câmara de Jundiaí homenageia profissionais do SAMU e do SAEC",
+     "url": "https://tribunadejundiai.com.br/politica/camara-de-jundiai-homenageia-profissionais-do-samu-e-do-saec/"
+    },
+    {
+     "data": "2026-12-25T11:13:55",
+     "titulo": "Santos aposta em necessidade do Cruzeiro para manter Gabigol",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-aposta-em-necessidade-do-cruzeiro-para-manter-gabigol/"
+    },
+    {
+     "data": "2026-12-25T10:52:25",
+     "titulo": "Janela de transferências 2027: Quando abre? Veja as datas e detalhes",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/janela-de-transferencias-2027-quando-abre-veja-as-datas-e-detalhes/"
+    },
+    {
      "data": "2026-12-25T10:29:34",
      "titulo": "São Paulo vive otimismo para contratar Kanu; entenda os detalhes da negociação",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-vive-otimismo-para-contratar-kanu-entenda-os-detalhes-da-negociacao/"
@@ -589,31 +614,6 @@
      "data": "2026-12-24T12:56:13",
      "titulo": "Quem trabalha enquanto Jundiaí celebra o Natal? Conheça as histórias de quem mantém a cidade funcionando",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/quem-trabalha-enquanto-jundiai-celebra-o-natal/"
-    },
-    {
-     "data": "2026-12-24T12:19:12",
-     "titulo": "Campeonato Paulista 2027: Qual o limite de estrangeiros?",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/campeonato-paulista-2027-qual-o-limite-de-estrangeiros/"
-    },
-    {
-     "data": "2026-12-24T12:15:35",
-     "titulo": "Segundo tomógrafo de Cajamar realiza mais de 1,8 mil exames em menos de seis meses",
-     "url": "https://tribunadejundiai.com.br/cidades/tomografo-cajamar-exames-saude/"
-    },
-    {
-     "data": "2026-12-24T11:48:39",
-     "titulo": "Vale do Rio Jundiaí: projeto que busca combater enchentes e calor extremo ganha destaque nacional",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/vale-do-rio-jundiai-mudancas-climaticas/"
-    },
-    {
-     "data": "2026-12-24T11:42:39",
-     "titulo": "Santos precisa pagar R$ 34 milhões para voltar a contratar; clube segue ativo no mercado",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-precisa-pagar-r-34-milhoes-para-voltar-a-contratar-clube-segue-ativo-no-mercado/"
-    },
-    {
-     "data": "2026-12-24T11:18:39",
-     "titulo": "Cijun reduz faltas na saúde e amplia serviços digitais em Jundiaí em 2026",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/cijun-servicos-digitais-jundiai-balanco-2026/"
     }
    ]
   },
@@ -628,6 +628,18 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "ACIDENTE FATAL Motociclista morre após acidente na Avenida dos Imigrantes",
+     "url": "https://sampi.net.br/jundiai/noticias/3027581/jundiai/2026/12/motociclista-morre-apos-acidente-na-avenida-dos-imigrantes"
+    },
+    {
+     "titulo": "k-9 Farejadora acha 1 kg de drogas em caçamba de lixo em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027572/policia/2026/12/farejadora-acha-1-kg-de-drogas-em-cacamba-de-lixo-em-jundiai"
+    },
+    {
+     "titulo": "NEGÓCIOS À PARTE Homem é esfaqueado ao cobrar uma aposta de futebol",
+     "url": "https://sampi.net.br/jundiai/noticias/3027551/policia/2026/12/homem-e-esfaqueado-ao-cobrar-uma-aposta-de-futebol"
+    },
     {
      "titulo": "TECNOLOGIA Cijun moderniza serviços e projeta Jundiaí no exterior",
      "url": "https://sampi.net.br/jundiai/noticias/3027546/jundiai/2026/12/cijun-moderniza-servicos-e-projeta-jundiai-no-exterior"
@@ -646,15 +658,11 @@
     },
     {
      "titulo": "FUTEBOL FEMININO São Paulo e Inter decidem Supercopa Feminina em dois jogos",
-     "url": "https://sampi.net.br/jundiai/noticias/3027525/geral/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
+     "url": "https://sampi.net.br/jundiai/noticias/3027525/esporte/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
     },
     {
      "titulo": "PREVIDÊNCIA INSS abre pedidos de salário-paternidade em janeiro",
      "url": "https://sampi.net.br/jundiai/noticias/3027523/jundiai/2026/12/inss-abre-pedidos-de-salariopaternidade-em-janeiro"
-    },
-    {
-     "titulo": "SAÚDE Projeto de cultivo de cannabis medicinal avança na Alesp",
-     "url": "https://sampi.net.br/jundiai/noticias/3027517/politica/2026/12/projeto-de-cultivo-de-cannabis-medicinal-avanca-na-alesp"
     },
     {
      "titulo": "PODCAST JJ Neurocientista explica por que trabalho sem sentido adoece",
@@ -685,10 +693,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027451/jundiai/2026/12/balao-paralisa-trens-da-linha-7rubi-entre-lapa-e-jaragua"
     },
     {
-     "titulo": "VIAS DE FATO Pai impede filha de 15 anos de divulgar fotos íntimas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027448/policia/2026/12/pai-impede-filha-de-15-anos-de-divulgar-fotos-intimas-em-jundiai"
-    },
-    {
      "titulo": "1 VIAS DE FATO Pai impede filha de 15 anos de divulgar fotos íntimas em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027448/geral/2026/12/pai-impede-filha-de-15-anos-de-divulgar-fotos-intimas-em-jundiai"
     },
@@ -697,20 +701,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027439/jundiai/2026/12/cidade-vicentina-opta-pelo-natal-de-afeto"
     },
     {
-     "titulo": "POR NOVE ANOS Ex-aluno é suspeito de perseguir professora de Direito em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027426/policia/2026/12/exaluno-e-suspeito-de-perseguir-professora-de-direito-em-jundiai"
-    },
-    {
      "titulo": "2 POR NOVE ANOS Ex-aluno é suspeito de perseguir professora de Direito em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027426/geral/2026/12/exaluno-e-suspeito-de-perseguir-professora-de-direito-em-jundiai"
     },
     {
      "titulo": "Com os moradores viajando, ladrões vandalizam e furtam residência",
      "url": "https://sampi.net.br/jundiai/noticias/3027415/geral/2026/12/com-os-moradores-viajando-ladroes-vandalizam-e-furtam-residencia"
-    },
-    {
-     "titulo": "POLÍCIA MILITAR 'Patrão' é pego trabalhando na biqueira por falta de funcionário",
-     "url": "https://sampi.net.br/jundiai/noticias/3027412/policia/2026/12/patrao-e-pego-trabalhando-na-biqueira-por-falta-de-funcionario"
     },
     {
      "titulo": "3 POLÍCIA MILITAR 'Patrão' é pego trabalhando na biqueira por falta de funcionário",
@@ -787,6 +783,10 @@
     {
      "titulo": "PREMIER LEAGUEAlysson ofusca Estêvão, e Aston Villa vence Chelsea com 1 a menos",
      "url": "https://sampi.net.br/jundiai/noticias/3027142/esporte/2026/12/alysson-ofusca-estevao-e-aston-villa-vence-chelsea-com-1-a-menos"
+    },
+    {
+     "titulo": "Messias Mercadante Castro Grande mal à humanidade, a ansiedade",
+     "url": "https://sampi.net.br/jundiai/noticias/3027100/opinioes/2026/12/grande-mal-a-humanidade-a-ansiedade-"
     }
    ]
   },
@@ -1273,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam conforme o motivo da devolução e o local da compra.",
+     "titulo": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida Confusão ocorreu na cidade de Calabar durante o Natal; polícia interroga senador que já organizou doações semelhantes em anos anteriores.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida"
+    },
+    {
+     "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil"
+    },
+    {
+     "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb"
+    },
+    {
+     "titulo": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora"
+    },
+    {
+     "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas"
     },
     {
@@ -1311,22 +1327,6 @@
     {
      "titulo": "EUA e China estendem trégua comercial por seis meses",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-e-china-estendem-tregua-comercial-por-seis-meses"
-    },
-    {
-     "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora"
-    },
-    {
-     "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo"
-    },
-    {
-     "titulo": "Cuba fica em alerta em meio a rumores de ação militar dos EUA",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-fica-em-alerta-em-meio-rumores-de-acao-militar-dos-eua"
-    },
-    {
-     "titulo": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-25T15:06:26",
+     "titulo": "Morre jornalista que foi baleado em emboscada ao parar carro no semáforo em Itu",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/morre-jornalista-que-foi-baleado-em-itu.ghtml"
+    },
+    {
+     "data": "2026-12-25T14:12:29",
+     "titulo": "Dois acidentes na madrugada de Natal deixam três mortos e 13 feridos em rodovias de Itu",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/acidentes-na-madrugada-de-natal-deixam-mortos-e-feridos-em-rodovias-de-itu.ghtml"
+    },
+    {
      "data": "2026-12-25T12:41:41",
      "titulo": "Tombamento de moto mata uma pessoa e deixa outra ferida na Rodovia Raposo Tavares em Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/tombamento-de-moto-mata-uma-pessoa-e-deixa-outra-ferida-na-rodovia-raposo-tavares-em-sorocaba.ghtml"
@@ -2442,16 +2452,6 @@
      "data": "2026-12-24T05:05:19",
      "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-24T05:05:09",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml"
-    },
-    {
-     "data": "2026-12-24T05:04:04",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     }
    ]
   },
@@ -2672,7 +2672,7 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
+     "titulo": "3 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
     },
     {
@@ -2684,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
     },
     {
-     "titulo": "5 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
+     "titulo": "6 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
     },
     {
@@ -2716,7 +2716,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
     },
     {
-     "titulo": "4 POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva",
+     "titulo": "5 POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
     },
     {
@@ -2724,7 +2724,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
     },
     {
-     "titulo": "6 Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
+     "titulo": "Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-repercussao-no-portal-da-cidade-mae-reconhece-filho-e-devolve-bicicleta-furtada-0622"
     },
     {
@@ -2736,6 +2736,16 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-25T11:43:05",
+     "titulo": "Homem é preso após agredir companheira enquanto ela preparava a ceia de Natal em Jundiaí",
+     "url": "https://poptvweb.com.br/homem-e-preso-apos-agredir-companheira-enquanto-ela-preparava-a-ceia-de-natal-em-jundiai/"
+    },
+    {
+     "data": "2026-12-25T11:10:04",
+     "titulo": "Motociclista perde a vida após acidente na Avenida dos Imigrantes, em Jundiaí",
+     "url": "https://poptvweb.com.br/motociclista-perde-a-vida-apos-acidente-na-avenida-dos-imigrantes-em-jundiai/"
+    },
     {
      "data": "2026-12-24T19:26:09",
      "titulo": "Adeildo tenta voltar à Prefeitura, mas Justiça mantém Marcelo de Araújo no cargo",
@@ -2925,16 +2935,6 @@
      "data": "2026-12-17T19:14:47",
      "titulo": "Polícia Militar prende homem após importunação sexual contra passageira no transporte público de Jundiaí",
      "url": "https://poptvweb.com.br/policia-militar-prende-homem-apos-importunacao-sexual-contra-passageira-no-transporte-publico-de-jundiai/"
-    },
-    {
-     "data": "2026-12-17T18:54:43",
-     "titulo": "Quadrilha armada rouba carga de medicamentos avaliada em mais de R$ 1,6 milhão em Jundiaí",
-     "url": "https://poptvweb.com.br/quadrilha-armada-rouba-carga-de-medicamentos-avaliada-em-mais-de-r-16-milhao-em-jundiai/"
-    },
-    {
-     "data": "2026-12-17T10:46:52",
-     "titulo": "Casal briga após mulher encontrar vídeos pornôs no celular do marido; ele acaba preso por agressão",
-     "url": "https://poptvweb.com.br/casal-briga-apos-mulher-encontrar-videos-pornos-no-celular-do-marido-ele-acaba-preso-por-agressao/"
     }
    ]
   }
