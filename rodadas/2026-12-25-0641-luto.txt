@@ -1,0 +1,7 @@
+Rodada luto 2026-12-25 06:41 (America/Sao_Paulo)
+Fontes (robô listas_itupeva, gerado 09:43 UTC): J, TI, T, P, JJ, CB, LV, TL, J2, G, TE, TLV, TVP, TCL, TJA, G1, SP, PC, PT = ok. WebSearch (Prefeitura de Itupeva, Velório Municipal/Tribuna, Cabreúva/Louveira) = só resultados antigos.
+Última lista TL (Velório Municipal): 21/12 (já publicada). Nenhuma lista de 22 a 25/12.
+Notas de falecimento já existentes hoje (limite 3): 0.
+Notas novas achadas: nenhuma. Enfileirado/rascunhado: nada. Arte: não usada.
+Descartes: vereador de Mairinque (G1) e homem agredido em Pilar do Sul fora das 4 cidades.
+Obs.: clone local estava divergente; resetado para origin/main (backup em branch backup-local-*).
