@@ -10,7 +10,14 @@
   "horario": "2026-12-25T10:00:00-03:00",
   "origem": "2026-12-25-0700-salario-minimo-1743-brasil.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-25T09:01:12.179164-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17920456440663703",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4059944008223641653"
+    }
+  },
+  "movido_em": "2026-12-25T12:51:09.663902+00:00"
 }
