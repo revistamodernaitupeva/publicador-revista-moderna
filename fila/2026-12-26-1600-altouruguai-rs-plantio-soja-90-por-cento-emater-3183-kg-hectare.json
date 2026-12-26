@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-26-1600-altouruguai-rs-plantio-soja-90-por-cento-emater-3183-kg-hectare.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🌱 A semeadura da soja já alcançou 90% da área projetada para o Rio Grande do Sul na safra 2026/2027, de 6.645.384 hectares. Na região de Passo Fundo e nos Campos de Cima da Serra, o plantio já terminou. A maior parte das lavouras (94%) está nas fases de germinação, emergência e desenvolvimento, e as plantadas mais cedo já começam a florescer.\n\nA Emater/RS-Ascar estima produtividade de 3.183 quilos por hectare. As lavouras se desenvolvem bem onde a chuva foi regular, mas a distribuição irregular das precipitações e o calor causaram situações diferentes pelo Estado, com falta de água na Campanha e no Sul e problemas por excesso de chuva em outras áreas.\n\nFonte: Jornal Boa Vista, com informações da Emater/RS-Ascar. Foto: Divulgação.",
+  "titulo": "Plantio da soja chega a 90% da área no RS e Emater estima colheita de 3.183 quilos por hectare na safra",
+  "fonte": "Jornal Boa Vista",
+  "fonte_url": "https://jornalboavista.com.br/semeadura-da-soja-se-encaminha-para-o-final-no-rs/",
+  "foto_credito": "Divulgação",
+  "licenca_verificada": false,
+  "horario": "2026-12-26T16:00:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-26T05:59:53-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2026-12-26T05:59:53-03:00",
+  "teste_pergunta_final": false
+}

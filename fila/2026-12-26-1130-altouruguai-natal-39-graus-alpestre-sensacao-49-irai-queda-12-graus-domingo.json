@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-26-1130-altouruguai-natal-39-graus-alpestre-sensacao-49-irai-queda-12-graus-domingo.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🌡️ O dia de Natal, sexta-feira (25), foi de calor extremo na região. Alpestre registrou 39,7°C, a maior temperatura do levantamento, e em Iraí a sensação térmica estimada chegou a 48,9°C às 16h, na estação junto ao Rio do Mel. O índice também chegou a 47°C em outro ponto de Iraí, 46°C em Rodeio Bonito e 43°C em Frederico Westphalen.\n\nO alívio deve vir com a chuva. Segundo a MetSul, a máxima em FW pode chegar a 38°C neste sábado (26) e não passar de 26°C no domingo (27), uma queda de até 12°C em um dia. O Inmet emitiu alerta laranja de tempestades para este sábado, com previsão de 50 a 100 mm de chuva por dia, rajadas de 60 a 100 km/h e possibilidade de granizo.\n\nFonte: O Alto Uruguai, com informações do Inmet, da MetSul e da Defesa Civil do RS. Foto: Arquivo/O Alto Uruguai.",
+  "titulo": "Natal teve 39,7°C em Alpestre e sensação de quase 49°C em Iraí; máxima pode cair até 12°C neste domingo",
+  "fonte": "O Alto Uruguai",
+  "fonte_url": "https://www.oaltouruguai.com.br/noticia/natal-tem-maxima-de-397c-em-alpestre-e-sensacao-termica-de-quase-49c-em-irai/",
+  "foto_credito": "Arquivo/O Alto Uruguai",
+  "licenca_verificada": false,
+  "horario": "2026-12-26T11:30:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-26T05:59:53-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2026-12-26T05:59:53-03:00",
+  "teste_pergunta_final": false
+}
