@@ -10,8 +10,15 @@
   "horario": "2026-12-26T12:00:00-03:00",
   "origem": "2026-12-26-0830-altouruguai-machadinho-reveillon-adriano-rodh-trilha-do-lago-janeiro.json",
   "titulo": "Machadinho terá show nacional de Adriano Rodh no Réveillon e 21ª Trilha do Lago de 8 a 10 de janeiro",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T11:01:13.617419-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "17925941337497992",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4060729206518538183"
+    }
+  },
+  "movido_em": "2026-12-26T14:51:12.464230+00:00"
 }
