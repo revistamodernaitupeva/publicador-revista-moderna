@@ -10,7 +10,14 @@
   "horario": "2026-12-26T10:00:00-03:00",
   "origem": "2026-12-26-0700-recesso-fim-de-ano-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T09:01:15.696916-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18100636844148992",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4060668820595663240"
+    }
+  },
+  "movido_em": "2026-12-26T12:51:14.059913+00:00"
 }
