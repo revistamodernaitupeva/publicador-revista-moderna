@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-26T11:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Jorge Darci de Carvalho Neto, de 71 anos",
     "texto": "Jorge Darci de Carvalho Neto, de 71 anos, viúvo, morador do bairro Vila Nambi, em Jundiaí, faleceu em 24 de dezembro. O sepultamento foi realizado no cemitério Memorial Parque da Paz, em 25 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-26-1115-falecimento-jorge-darci-de-carvalho-neto-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18135792262859675",
+      "link": "https://www.instagram.com/p/Dhahxewmkno/"
+    },
+    "facebook": {
+      "id": "464166133630381_1729530835205988"
+    },
+    "site": {
+      "id": 12879,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-jorge-darci-de-carvalho-neto-de-71-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-26T14:06:25.599640+00:00"
 }
