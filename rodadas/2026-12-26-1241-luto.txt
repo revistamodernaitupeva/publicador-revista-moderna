@@ -1,0 +1,6 @@
+Rodada luto 2026-12-26 12:41
+Fontes: listas_itupeva (TL, TI, J, JJ, PC, PT, G1 etc.) ok; materias_itupeva (lista TL 25/12) ok; WebSearch (Itupeva, Cabreuva, Louveira) ok, sem nota oficial recente de prefeitura/camara; WebFetch da Tribuna negado (usado texto ja salvo em materias_itupeva.json).
+Notas de falecimento ja existentes hoje: 1 (11:15, limite 3); ultimo horario 11:15.
+Achados: lista TL 25/12 (Velorio Municipal): Jorge Darci (ja postado), Maria Jose Vendrame Nogueira, Jose Pereira Luiz, Maria de Fatima Macedo. Lista de 26/12 ainda nao publicada. Portal da Cidade Cabreuva: Rita Maria Pereira e Ana Paula Rodrigues (fonte nao oficial, sem dados).
+Enfileirado: Maria Jose Vendrame Nogueira, 87, Vianelo/Bonfiglioli, Jundiai (Velorio Municipal), horario 13:15. Imagem de luto 2 (luto2-fita-branco). Sem foto do falecido.
+Citados e nao publicados (limite 1 por execucao): Jose Pereira Luiz, Maria de Fatima Macedo. Descartes: acidentes/crimes sem fonte oficial (jornalista Itu, piloto Anhanguera), listas antigas (24/12 e anteriores).
