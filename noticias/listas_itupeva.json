@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T15:43:21.221649+00:00",
+ "gerado_em": "2026-12-26T17:43:43.537709+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-26T14:43:14",
+     "titulo": "Formandos do ITA escolhem Lito Sousa como patrono e homenageiam seu legado na aviação",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/formandos-do-ita-escolhem-lito-sousa-como-patrono/"
+    },
+    {
+     "data": "2026-12-26T14:38:37",
+     "titulo": "São Paulo tenta a contratação de Jemmes",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-tenta-a-contratacao-de-jemmes/"
+    },
+    {
+     "data": "2026-12-26T14:08:10",
+     "titulo": "São Paulo encerra 2026 com mais de R$ 100 milhões em novos empréstimos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-encerra-2026-com-mais-de-r-100-milhoes-em-novos-emprestimos/"
+    },
+    {
+     "data": "2026-12-26T13:05:07",
+     "titulo": "Corinthians planeja testar 4 jovens da base no Paulistão",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-planeja-testar-4-jovens-da-base-no-paulistao/"
+    },
+    {
      "data": "2026-12-26T12:11:50",
      "titulo": "São Paulo e Lucas não chegam a acordo e jogador deve entrar em 2027 livre no mercado",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-lucas-nao-chegam-a-acordo-e-jogador-deve-entrar-em-2027-livre-no-mercado/"
@@ -594,26 +614,6 @@
      "data": "2026-12-25T08:00:27",
      "titulo": "Loterias no Natal e Ano-Novo: Caixa altera calendário de sorteios; confira as datas e horários",
      "url": "https://tribunadejundiai.com.br/loterias/calendario-loterias-natal-ano-novo-2026/"
-    },
-    {
-     "data": "2026-12-25T07:56:42",
-     "titulo": "Salário de Yuri Alberto assusta interessados e dificulta saída do Corinthians",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/salario-de-yuri-alberto-assusta-interessados-e-dificulta-saida-do-corinthians/"
-    },
-    {
-     "data": "2026-12-25T07:51:40",
-     "titulo": "Resultados das loterias de quinta-feira (24/12/2026): Lotofácil tem ganhador milionário e três modalidades acumulam",
-     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-24-12-2026/"
-    },
-    {
-     "data": "2026-12-25T07:47:24",
-     "titulo": "Resultado do Dia de Sorte 1381: prêmio acumula pela oitava vez e chega a R$ 2 milhões",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1381/"
-    },
-    {
-     "data": "2026-12-25T07:44:23",
-     "titulo": "Resultado da Timemania 2485: prêmio acumula pela quarta vez e chega a R$ 1,4 milhão",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-timemania-concurso-2485/"
     }
    ]
   },
@@ -628,6 +628,22 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "NOVOS MINISTROS Lula adia anúncio completo, mas confirma Kassab e Fátima Bezerra",
+     "url": "https://sampi.net.br/jundiai/noticias/3027733/brasil-e-mundo/2026/12/lula-adia-anuncio-completo-mas-confirma-kassab-e-fatima-bezerra"
+    },
+    {
+     "titulo": "SAÚDE Mal-estar após beber: é ressaca, intolerância ou alergia?",
+     "url": "https://sampi.net.br/jundiai/noticias/3027731/jundiai/2026/12/malestar-apos-beber-e-ressaca-intolerancia-ou-alergia"
+    },
+    {
+     "titulo": "SEGURANÇA DIGITAL Golpes com sites '.com' disparam e miram compras online via Pix",
+     "url": "https://sampi.net.br/jundiai/noticias/3027727/jundiai/2026/12/golpes-com-sites-com-disparam-e-miram-compras-online-via-pix"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Idoso é preso após família chamar a PM; mas pagou fiança e saiu",
+     "url": "https://sampi.net.br/jundiai/noticias/3027724/policia/2026/12/idoso-e-preso-apos-familia-chamar-a-pm-mas-pagou-fianca-e-saiu"
+    },
     {
      "titulo": "ECONOMIA DE ÁGUA Defesa Civil pede economia de água durante onda de calor intenso",
      "url": "https://sampi.net.br/jundiai/noticias/3027710/jundiai/2026/12/defesa-civil-pede-economia-de-agua-durante-onda-de-calor-intenso"
@@ -649,16 +665,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027696/policia/2026/12/homem-leva-sete-facadas-em-ataque-no-centro-de-jundiai"
     },
     {
-     "titulo": "Homem leva sete facadas em ataque no Centro de Jundiaí",
+     "titulo": "2 ESFAQUEAMENTO Homem leva sete facadas em ataque no Centro de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027696/geral/2026/12/homem-leva-sete-facadas-em-ataque-no-centro-de-jundiai"
     },
     {
      "titulo": "BALANÇO 2026 Esporte de Jundiaí atende 10 mil pessoas em 26 modalidades",
      "url": "https://sampi.net.br/jundiai/noticias/3027694/jundiai/2026/12/esporte-de-jundiai-atende-10-mil-pessoas-em-26-modalidades"
-    },
-    {
-     "titulo": "FAMÍLIA AMEAÇADA Homem arma fuzuê e queima o carro do primo; sobrou até para a mãe",
-     "url": "https://sampi.net.br/jundiai/noticias/3027692/policia/2026/12/homem-arma-fuzue-e-queima-o-carro-do-primo-sobrou-ate-para-a-mae"
     },
     {
      "titulo": "Liciana Rossi O Ano Novo acontece todos os dias!",
@@ -667,10 +679,6 @@
     {
      "titulo": "Mário Maurici de Lima Moraes Dezembro é o mês da proteção animal",
      "url": "https://sampi.net.br/jundiai/noticias/3027676/opinioes/2026/12/dezembro-e-o-mes-da-protecao-animal"
-    },
-    {
-     "titulo": "ELA CHAMOU A POLÍCIA Homem dorme na casa da irmã e acorda preso pela PM",
-     "url": "https://sampi.net.br/jundiai/noticias/3027671/policia/2026/12/homem-dorme-na-casa-da-irma-e-acorda-preso-pela-pm"
     },
     {
      "titulo": "SAÚDE Covid-19 tem nova variante espalhada por todo o Brasil",
@@ -705,10 +713,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027640/esporte/2026/12/corinthians-vai-de-titulo-e-sonho-da-libertadores-a-crise"
     },
     {
-     "titulo": "VIOLÊNCIA Homem é suspeito de matar ex-companheira na véspera de Natal",
-     "url": "https://sampi.net.br/jundiai/noticias/3027638/brasil-e-mundo/2026/12/homem-e-suspeito-de-matar-excompanheira-na-vespera-de-natal"
-    },
-    {
      "titulo": "SURFE Com cinco ouros, Brasil termina 2026 com 15 medalhas em Mundiais",
      "url": "https://sampi.net.br/jundiai/noticias/3027635/esporte/2026/12/com-cinco-ouros-brasil-termina-2026-com-15-medalhas-em-mundiais"
     },
@@ -729,6 +733,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027581/jundiai/2026/12/motociclista-morre-apos-acidente-na-avenida-dos-imigrantes"
     },
     {
+     "titulo": "Farejadora acha 1 kg de drogas em caçamba de lixo em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027572/geral/2026/12/farejadora-acha-1-kg-de-drogas-em-cacamba-de-lixo-em-jundiai"
+    },
+    {
      "titulo": "3 NEGÓCIOS À PARTE Homem é esfaqueado ao cobrar uma aposta de futebol",
      "url": "https://sampi.net.br/jundiai/noticias/3027551/geral/2026/12/homem-e-esfaqueado-ao-cobrar-uma-aposta-de-futebol"
     },
@@ -737,20 +745,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027546/jundiai/2026/12/cijun-moderniza-servicos-e-projeta-jundiai-no-exterior"
     },
     {
-     "titulo": "MUDANÇAS CLIMÁTICAS Projeto Caminhos do Vale é escolhido para ação climática regional",
-     "url": "https://sampi.net.br/jundiai/noticias/3027542/jundiai/2026/12/projeto-caminhos-do-vale-e-escolhido-para-acao-climatica-regional"
-    },
-    {
      "titulo": "FUTEBOL FEMININO São Paulo e Inter decidem Supercopa Feminina em dois jogos",
      "url": "https://sampi.net.br/jundiai/noticias/3027525/geral/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
     },
     {
      "titulo": "PODCAST JJ Neurocientista explica por que trabalho sem sentido adoece",
      "url": "https://sampi.net.br/jundiai/noticias/3027495/jundiai/2026/12/-neurocientista-explica-por-que-trabalho-sem-sentido-adoece-"
-    },
-    {
-     "titulo": "2 POR NOVE ANOS Ex-aluno é suspeito de perseguir professora de Direito em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027426/geral/2026/12/exaluno-e-suspeito-de-perseguir-professora-de-direito-em-jundiai"
     },
     {
      "titulo": "TÊNIS Duelo Brasil x Holanda pela Copa Davis será em Florianópolis",
@@ -1273,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5 Diante deste panorama, a Prefeitura do Rio recomenda redobrar a atenção com idosos, crianças e pets, além de aumentar a ingestão de água e sucos de frutas naturais.",
+     "titulo": "Milícia do Iraque diz que atacou base dos EUA no Kuwait Kataib Hezbollah é a milícia mais poderosa do Iraque e conta com apoio do Irã.",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/milicia-do-iraque-diz-que-atacou-base-dos-eua-no-kuwait"
+    },
+    {
+     "titulo": "Rússia bombardeia Kiev com mísseis logo após trégua de Natal",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/russia-bombardeia-kiev-com-misseis-logo-apos-tregua-de-natal"
+    },
+    {
+     "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao"
+    },
+    {
+     "titulo": "Mobilidade urbana é questão de desigualdade social, diz especialista",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista"
+    },
+    {
+     "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5"
     },
     {
@@ -1311,22 +1327,6 @@
     {
      "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo"
-    },
-    {
-     "titulo": "Coreia do Sul diz que ataque com IA expôs dados de 860 mil viajantes",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/coreia-do-sul-diz-que-ataque-com-ia-expos-dados-de-860-mil-viajantes"
-    },
-    {
-     "titulo": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas"
-    },
-    {
-     "titulo": "Síndrome Respiratória Aguda Grave mantém aumento no país",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais"
-    },
-    {
-     "titulo": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-26T15:49:50",
+     "titulo": "Projeto em Salto oferece acompanhamento e ensaio fotográfico gratuito para gestantes",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/projeto-em-salto-oferece-acompanhamento-e-ensaio-fotografico-gratuito-para-gestantes.ghtml"
+    },
+    {
      "data": "2026-12-26T13:25:17",
      "titulo": "VÍDEO: apartamento pega fogo e causa evacuação em prédio de Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/video-apartamento-pega-fogo-e-causa-evacuacao-em-predio-de-sorocaba.ghtml"
@@ -2300,72 +2305,72 @@
     },
     {
      "data": "2026-12-26T05:02:58",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde e à noite chove",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-piedade-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-e-a-noite-chove.ghtml"
     },
     {
      "data": "2026-12-26T05:01:11",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml"
     },
     {
      "data": "2026-12-26T05:00:48",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com algumas nuvens; não chove",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
     },
     {
      "data": "2026-12-26T05:00:48",
-     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-jundiai-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
      "data": "2026-12-26T05:00:40",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itupeva-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
      "data": "2026-12-26T05:00:37",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com algumas nuvens; não chove",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
     },
     {
      "data": "2026-12-26T05:00:17",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itu-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
     },
     {
      "data": "2026-12-26T04:59:55",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-ipero-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
      "data": "2026-12-26T04:57:57",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
      "data": "2026-12-26T04:57:48",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
      "data": "2026-12-26T04:57:43",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-cabreuva-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
      "data": "2026-12-26T04:56:42",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
      "data": "2026-12-26T04:56:24",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-aracariguama-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
      "data": "2026-12-26T04:55:57",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2447,17 +2452,17 @@
      "data": "2026-12-25T05:04:49",
      "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:04:48",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-26T14:06:58",
+     "titulo": "Arsesp intensifica fiscalização e monitora operação da Sabesp durante todo o final de ano",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/arsesp-intensifica-fiscalizacao-e-monitora-operacao-da-sabesp-durante-todo-o-final-de-ano/"
+    },
     {
      "data": "2026-12-26T11:06:30",
      "titulo": "Defesa Civil registra rajadas de vento de 117 km/h e quedas de árvores provocadas por temporais em municípios paulistas",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-22T12:11:52",
      "titulo": "Tarcísio de Freitas anuncia mudanças na Prodesp e no Detran-SP e mantém dirigentes do Metrô, CDHU, Butantan e FDE",
      "url": "https://www.agenciasp.sp.gov.br/governo/tarcisio-de-freitas-anuncia-mudancas-na-prodesp-e-no-detran-sp-e-mantem-dirigentes-do-metro-cdhu-butantan-e-fde/"
-    },
-    {
-     "data": "2026-12-22T11:48:17",
-     "titulo": "Veja como será a operação do Metrô no Natal e Ano Novo",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/metro-natal-ano-novo/"
     }
    ]
   },
@@ -2736,6 +2736,16 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-26T14:14:01",
+     "titulo": "Mulher descobre conversa do namorado com outra e discussão termina em agressões",
+     "url": "https://poptvweb.com.br/mulher-descobre-conversa-do-namorado-com-outra-e-discussao-termina-em-agressoes/"
+    },
+    {
+     "data": "2026-12-26T13:42:33",
+     "titulo": "Stevan Grosseli Felippe morre após 161 dias de luta pela vida",
+     "url": "https://poptvweb.com.br/stevan-grosseli-felippe-morre-apos-161-dias-de-luta-pela-vida/"
+    },
     {
      "data": "2026-12-26T10:41:45",
      "titulo": "Aposentado briga com genro, filha chama a polícia e ele acaba preso em Jundiaí",
@@ -2925,16 +2935,6 @@
      "data": "2026-12-18T23:24:45",
      "titulo": "Após confusão em adega, motorista retorna de carro e atropela cinco pessoas em Várzea Paulista",
      "url": "https://poptvweb.com.br/apos-confusao-em-adega-motorista-retorna-de-carro-e-atropela-cinco-pessoas-em-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-18T21:51:27",
-     "titulo": "Criminosos rendem motorista e levam carga de eletrônicos avaliada em mais de R$ 130 mil em Jundiaí",
-     "url": "https://poptvweb.com.br/criminosos-rendem-motorista-e-levam-carga-de-eletronicos-avaliada-em-mais-de-r-130-mil-em-jundiai/"
-    },
-    {
-     "data": "2026-12-18T17:36:21",
-     "titulo": "Intoxicação alimentar e desidratação exigem atenção durante as festas de fim de ano",
-     "url": "https://poptvweb.com.br/intoxicacao-alimentar-e-desidratacao-exigem-atencao-durante-as-festas-de-fim-de-ano/"
     }
    ]
   }
