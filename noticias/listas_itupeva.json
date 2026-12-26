@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T23:43:11.480583+00:00",
+ "gerado_em": "2026-12-26T08:48:24.423820+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,22 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "SAÚDE Atendimentos médicos aumentam 31% no Rio durante onda de calor",
+     "url": "https://sampi.net.br/jundiai/noticias/3027652/brasil-e-mundo/2026/12/atendimentos-medicos-aumentam-31-no-rio-durante-onda-de-calor"
+    },
+    {
+     "titulo": "TRAGÉDIA NO NATAL Incêndio em lar de idosos deixa 14 mortos na noite de Natal",
+     "url": "https://sampi.net.br/jundiai/noticias/3027651/brasil-e-mundo/2026/12/incendio-em-lar-de-idosos-deixa-14-mortos-na-noite-de-natal"
+    },
+    {
+     "titulo": "VIOLÊNCIA Jornalista morre após ser baleado em carro no interior de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3027650/brasil-e-mundo/2026/12/jornalista-morre-apos-ser-baleado-em-carro-no-interior-de-sp"
+    },
+    {
+     "titulo": "ORDEM Justiça manda Sabesp normalizar abastecimento de água em Botucatu",
+     "url": "https://sampi.net.br/jundiai/noticias/3027649/brasil-e-mundo/2026/12/justica-manda-sabesp-normalizar-abastecimento-de-agua-em-botucatu"
+    },
+    {
      "titulo": "SAÚDE Síndrome Respiratória Aguda Grave mantém aumento no país",
      "url": "https://sampi.net.br/jundiai/noticias/3027642/brasil-e-mundo/2026/12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais"
     },
@@ -641,28 +657,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027640/esporte/2026/12/corinthians-vai-de-titulo-e-sonho-da-libertadores-a-crise"
     },
     {
-     "titulo": "VIOLÊNCIA Homem é suspeito de matar ex-companheira a tiros na véspera de Na",
-     "url": "https://sampi.net.br/jundiai/noticias/3027638/brasil-e-mundo/2026/12/homem-e-suspeito-de-matar-excompanheira-a-tiros-na-vespera-de-na"
-    },
-    {
-     "titulo": "POLÍCIA Suspeito de feminicídio morre após passar mal em prisão",
-     "url": "https://sampi.net.br/jundiai/noticias/3027637/brasil-e-mundo/2026/12/suspeito-de-feminicidio-morre-apos-passar-mal-em-prisao"
+     "titulo": "VIOLÊNCIA Homem é suspeito de matar ex-companheira na véspera de Natal",
+     "url": "https://sampi.net.br/jundiai/noticias/3027638/brasil-e-mundo/2026/12/homem-e-suspeito-de-matar-excompanheira-na-vespera-de-natal"
     },
     {
      "titulo": "SURFE Com cinco ouros, Brasil termina 2026 com 15 medalhas em Mundiais",
      "url": "https://sampi.net.br/jundiai/noticias/3027635/esporte/2026/12/com-cinco-ouros-brasil-termina-2026-com-15-medalhas-em-mundiais"
-    },
-    {
-     "titulo": "TRÁFICO Polícia descobre entrega de drogas com drones em presídio",
-     "url": "https://sampi.net.br/jundiai/noticias/3027634/brasil-e-mundo/2026/12/policia-descobre-entrega-de-drogas-com-drones-em-presidio"
-    },
-    {
-     "titulo": "TEMPO São Paulo registra 36,6°C e tem Natal mais quente desde 1943",
-     "url": "https://sampi.net.br/jundiai/noticias/3027633/brasil-e-mundo/2026/12/sao-paulo-registra-366c-e-tem-natal-mais-quente-desde-1943"
-    },
-    {
-     "titulo": "TEMPO Formação de nuvem prateleira espanta banhistas de praia no RS",
-     "url": "https://sampi.net.br/jundiai/noticias/3027631/brasil-e-mundo/2026/12/formacao-de-nuvem-prateleira-espanta-banhistas-de-praia-no-rs"
     },
     {
      "titulo": "TEMPO Sábado terá calor de até 36°C e chuva à noite em Jundiaí",
@@ -2254,6 +2254,111 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-26T05:06:44",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens; não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:06:14",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-varzea-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:05:44",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens; não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:05:11",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-roque-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:04:34",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salto-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:04:14",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:03:14",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com algumas nuvens; não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:02:58",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde e à noite chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-piedade-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-e-a-noite-chove.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:01:11",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:00:48",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com algumas nuvens; não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:00:48",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-jundiai-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:00:40",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itupeva-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:00:37",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com algumas nuvens; não chove",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
+    },
+    {
+     "data": "2026-12-26T05:00:17",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itu-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
+    },
+    {
+     "data": "2026-12-26T04:59:55",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-ipero-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-26T04:57:57",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-26T04:57:48",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
+    },
+    {
+     "data": "2026-12-26T04:57:43",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-cabreuva-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
+    },
+    {
+     "data": "2026-12-26T04:56:42",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-26T04:56:24",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-aracariguama-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
+    },
+    {
+     "data": "2026-12-26T04:55:57",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
+    },
+    {
      "data": "2026-12-25T23:03:44",
      "titulo": "Terceira suspeita de envolvimento na morte de travesti esquartejada é presa; quarta investigada segue foragida",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/terceira-suspeita-de-envolvimento-na-morte-de-travesti-e-presa.ghtml"
@@ -2347,111 +2452,6 @@
      "data": "2026-12-25T05:03:00",
      "titulo": "Previsão do tempo hoje para Piedade (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:01:07",
-     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-jundiai-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:01:04",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:01:03",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-itatiba-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:00:49",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-jarinu-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:00:43",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-itu-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:00:22",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-itupeva-sp-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml"
-    },
-    {
-     "data": "2026-12-25T04:59:48",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-ipero-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-25T04:57:53",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-25T04:57:48",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-cabreuva-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T04:57:35",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T04:56:40",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T04:56:36",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-25T04:56:21",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-24T22:53:05",
-     "titulo": "Falta de água no interior de SP afeta 10 cidades na véspera de Natal",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/falta-de-agua-no-interior-de-sp-afeta-10-cidades-na-vespera-de-natal.ghtml"
-    },
-    {
-     "data": "2026-12-24T21:55:16",
-     "titulo": "Polícia prende segunda suspeita da morte de mulher trans que teve corpo encontrado em malas no interior de SP",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/policia-prende-segunda-suspeita-da-morte-de-mulher-trans-que-teve-corpo-encontrado-em-malas-no-interior-de-sp.ghtml"
-    },
-    {
-     "data": "2026-12-24T21:30:29",
-     "titulo": "Rogério Mecânico, vereador de Mairinque, morre aos 50 anos",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/rogerio-mecanico-vereador-de-mairinque-morre-aos-50-anos.ghtml"
-    },
-    {
-     "data": "2026-12-24T20:29:25",
-     "titulo": "Homem morre após ser agredido perto de hospital em Pilar do Sul",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/24/homem-morre-apos-ser-agredido-perto-de-hospital-em-pilar-do-sul.ghtml"
-    },
-    {
-     "data": "2026-12-24T19:50:57",
-     "titulo": "Confira os horários das missas de Natal em Sorocaba, São Roque e Itu",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/confira-os-horarios-das-missas-de-natal-em-sorocaba-sao-roque-e-itu.ghtml"
-    },
-    {
-     "data": "2026-12-24T18:22:25",
-     "titulo": "Grupo vai de SP a Jundiaí de trem para furtar comércios e acaba detido após testemunha acompanhar fuga e acionar a GM",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/grupo-vai-de-sp-a-jundiai-de-trem-para-furtar-comercios-e-acaba-detido.ghtml"
-    },
-    {
-     "data": "2026-12-24T16:18:03",
-     "titulo": "Com temperaturas acima de 36 °C, Itapetininga e Sorocaba registram dia mais quente do ano na véspera de Natal",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/24/com-temperatura-acima-de-36-c-itapetininga-registra-dia-mais-quente-do-ano-na-vespera-de-natal.ghtml"
-    },
-    {
-     "data": "2026-12-24T16:06:05",
-     "titulo": "Dois corpos são encontrados em cidades na região de Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/24/dois-corpos-sao-encontrados-em-cidades-na-regiao-de-jundiai.ghtml"
     }
    ]
   },
