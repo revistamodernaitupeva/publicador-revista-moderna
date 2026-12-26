@@ -10,8 +10,15 @@
   "horario": "2026-12-26T19:00:00-03:00",
   "origem": "2026-12-26-1730-altouruguai-servico-prf-rodovida-fiscalizacao-ferias-virada-infracoes.json",
   "titulo": "Vai pegar a estrada na virada? PRF reforça fiscalização até fevereiro; excesso de velocidade lidera infrações",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T18:01:07.173769-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "17923419018535746",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4060940877815579250"
+    }
+  },
+  "movido_em": "2026-12-26T21:51:50.698366+00:00"
 }

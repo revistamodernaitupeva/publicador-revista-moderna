@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-26T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Jundiaí tem o Natal mais quente em 33 anos, com 38,6°C, e alerta vermelho de calor vai até segunda (28)",
     "texto": "Jundiaí viveu o Natal mais quente desde o início da série histórica do Centro Integrado de Informações Agrometeorológicas (Ciiagro), em 1993. Na sexta-feira (25), a estação Jundiaí–ETEC registrou 38,6°C às 15h20, superando em 2,4°C o recorde anterior, de 36,2°C, em 2025. A véspera de Natal também bateu recorde, com 36,6°C.\n\nFoi o quinto dia consecutivo acima de 35°C, e a temperatura ficou 6,6°C acima da máxima de 32°C prevista pela Defesa Civil de Jundiaí. Ao longo do dia, o termômetro subiu 13°C em pouco mais de oito horas, enquanto a umidade do ar caiu de 79,7% para 38,5%.\n\nO Instituto Nacional de Meteorologia emitiu alerta vermelho de onda de calor, que inclui Jundiaí e outras regiões do país, com validade até as 18h de segunda-feira (28).\n\nA Defesa Civil recomenda beber água regularmente, evitar exposição prolongada ao sol e atividade física intensa nas horas mais quentes, usar roupas leves, ficar em ambientes ventilados e manter os animais com sombra e água fresca. Tontura, dor de cabeça, fraqueza e náusea merecem atenção, e casos intensos devem procurar atendimento de saúde.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-26-1900-natal-mais-quente-calor-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18054253496823718",
+      "link": "https://www.instagram.com/p/DhbXFH-j4Nd/"
+    },
+    "facebook": {
+      "id": "464166133630381_1729880898504315"
+    },
+    "site": {
+      "id": 12897,
+      "link": "https://arevistamoderna.com.br/jundiai-tem-o-natal-mais-quente-em-33-anos-com-386c-e-alerta-vermelho-de-calor-vai-ate-segunda-28/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-26T21:52:17.682701+00:00"
 }
