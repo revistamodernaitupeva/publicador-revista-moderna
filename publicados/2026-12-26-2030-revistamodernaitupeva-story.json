@@ -10,8 +10,15 @@
   "horario": "2026-12-26T20:30:00-03:00",
   "origem": "2026-12-26-1930-itupeva2-samu-saec-jundiai-homenagem.json",
   "titulo": "Profissionais do SAMU e do SAEC de Jundiaí são homenageados pela dedicação no atendimento de urgência à população",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T19:31:12.154352-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18119827604125794",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4060986161611697027"
+    }
+  },
+  "movido_em": "2026-12-26T23:21:43.865496+00:00"
 }
