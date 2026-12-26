@@ -1,0 +1,42 @@
+RODADA ALTO URUGUAI - 26/12/2026 (rotina diária, aprovação prévia do dono)
+Início 05:41. Grade: 6 matérias + 2 serviços + 2 reels. Sem PAUSA, sem atrasados de 25-26/12 (nenhum erro 2207051). Último post de ontem: O Alto Uruguai (22:00) -> primeira matéria de hoje: Jornal Bom Dia.
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias: listas 08:42 UTC; materias 08:44 UTC (Bom Dia voltou vazio) e nova tentativa só do Bom Dia 08:45 UTC (ok).
+- Jornal Boa Vista: poucas novidades no feriado (última matéria 25/12). Usada 1 (soja/Emater).
+- Rádio Aratiba e Rádio Comunidade: só conteúdo genérico ou pautas já postadas. Não usadas.
+- Serviço bancos: Febraban (portal.febraban.org.br/noticia/4540, 11/12/2026), lido hoje.
+- Serviço rodovias: PRF (gov.br/prf, Operação Rodovida, 11/12/2026), lido hoje.
+- Previsão do tempo como serviço: descartada; não consegui ler aviso oficial do Inmet nem boletim da Defesa Civil de hoje (página do Inmet exige JavaScript; último boletim da Defesa Civil é de 20/12). O calor/temporais entrou como matéria do O Alto Uruguai (com Inmet e MetSul).
+- Vagas/concursos: nenhum processo seletivo aberto confirmado em fonte oficial. Bolsa Família jan/2027: calendário oficial ainda não publicado. Descartados.
+
+FILA (hora | tipo | fonte | matéria | pergunta final?)
+07:00 | serviço (horários/rotina) | Febraban | Bancos fechados em 31/12 e 1º/1; último dia nas agências 30/12; Pix e apps funcionam | não
+08:30 | matéria | Jornal Bom Dia | Machadinho: Réveillon com Adriano Rodh e Trilha do Lago 8 a 10/1 | SIM
+11:30 | matéria | O Alto Uruguai | Natal com 39,7°C em Alpestre e sensação de 49°C em Iraí; queda de até 12°C no domingo e alerta de temporais | não
+13:00 | REEL | Jornal Bom Dia | Esplanada, de Erechim, 61 anos de futebol e amizade | não
+14:30 | matéria | Jornal Bom Dia | Bombeiros de Erechim: reforço, 29 militares e primeira mulher erechinense na corporação | SIM
+16:00 | matéria | Jornal Boa Vista | Plantio da soja chega a 90% no RS; Emater estima 3.183 kg/ha | não
+17:30 | serviço (regras/trânsito) | PRF | Operação Rodovida até fevereiro e infrações mais flagradas | não
+19:00 | matéria | Jornal Bom Dia | 33 amigos de Erechim dos anos 70 e 80 no 8º encontro | SIM
+20:30 | REEL | O Alto Uruguai | Treinão de Natal com Papai Noel corredor em Palmitinho | não
+22:00 | matéria | O Alto Uruguai | Pinheirinho do Vale: dia de campo com 30 variedades de milho; 15 milhões de litros de leite/ano | não
+Teste da pergunta final: 08:30, 14:30 e 19:00 (campo "teste_pergunta_final": true no JSON).
+
+FOTOS / ARTES
+- Serviços (bancos e PRF): arte só com texto (fundo_texto.py).
+- Calor: foto de arquivo do O Alto Uruguai (rio/quiosque); a foto com termômetro era de banco de imagens e não foi usada.
+- Machadinho: foto da parada natalina (crianças em apresentação, contexto positivo).
+- Bombeiros: fachada do quartel (sem pessoas). Demais: fotos de grupo da fonte, recortadas.
+- Natal em Caiçara: descartado porque a única foto era um close de duas pessoas (possível menor/pessoa com deficiência em destaque); preferi outra matéria.
+- Reels: ffmpeg 6.1.1 disponível; 10 s, 1080x1920, quadro do segundo 5 conferido.
+- Removidas de fotos/ só as fotos desta rodada (au-*); as demais são de outras contas.
+
+DESCARTADAS
+- Briga com cinco feridos em Erechim (véspera de Natal) e 135 kg de maconha em Rio dos Índios: crime; preferi não usar no fim de semana de festas e sem informação oficial completa.
+- Fundo Social Sicredi (R$ 204 mil) e Barra do Rio Azul (34 prêmios): institucional / lista de ganhadores; sobrou sem horário pela alternância de fontes.
+- Faxinalzinho Grupo Conviver, Vista Alegre veículo, Atlântico (diretoria e reforços): institucionais/esportivos.
+- Perigos para os olhos nas festas, ressaca, textos de Natal: conteúdo genérico/opinião.
+- Clube do Comércio Simplifica (20/12): evento já passado, sem gente em destaque.
+- Transbrasiliana, Ponte da Laranja, Polis/AMAU, Câmara de Aratiba: política.
+- Fogos, licença-paternidade, salário mínimo, NRF, AGER, Cresol, Humaniza, comissão do sossego, mpox: já postados.
