@@ -10,8 +10,15 @@
   "horario": "2026-12-26T09:00:00-03:00",
   "origem": "2026-12-26-0730-itupeva2-sabado-calor-36-graus-chuva-noite.json",
   "titulo": "Sábado pós-Natal tem sol, calor de até 36 °C na região de Itupeva e Jundiaí e chuva com trovoadas à noite",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T08:01:09.391247-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18345480040275375",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4060638698294552695"
+    }
+  },
+  "movido_em": "2026-12-26T11:51:23.703188+00:00"
 }
