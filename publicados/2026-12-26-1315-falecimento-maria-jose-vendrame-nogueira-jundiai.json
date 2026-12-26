@@ -1,0 +1,38 @@
+{
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-26-1315-falecimento-maria-jose-vendrame-nogueira-jundiai.jpg"
+  ],
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\nNota de falecimento 🕊️\n\nMaria José Vendrame Nogueira, de 87 anos, viúva, moradora do bairro Vianelo/Bonfiglioli, em Jundiaí, faleceu em 24 de dezembro. O sepultamento foi realizado no cemitério Parque dos Ipês, em 25 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\n#NotaDePesar #Jundiaí #Falecimento #Luto #RevistaModerna\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+  "fonte": "Velório Municipal de Jundiaí",
+  "foto_credito": "",
+  "licenca_verificada": false,
+  "horario": "2026-12-26T13:15:00-03:00",
+  "status": "publicado",
+  "site": {
+    "titulo": "Nota de falecimento: Maria José Vendrame Nogueira, de 87 anos",
+    "texto": "Maria José Vendrame Nogueira, de 87 anos, viúva, moradora do bairro Vianelo/Bonfiglioli, em Jundiaí, faleceu em 24 de dezembro. O sepultamento foi realizado no cemitério Parque dos Ipês, em 25 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-26-1315-falecimento-maria-jose-vendrame-nogueira-jundiai-site.jpg",
+    "status": "publish"
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17956393728219354",
+      "link": "https://www.instagram.com/p/DhaviPCHhIU/"
+    },
+    "facebook": {
+      "id": "464166133630381_1729640721861666"
+    },
+    "site": {
+      "id": 12887,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-maria-jose-vendrame-nogueira-de-87-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-26T16:06:46.129722+00:00"
+}
