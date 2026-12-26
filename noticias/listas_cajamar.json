@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T08:38:51.119568+00:00",
+ "gerado_em": "2026-12-26T08:38:42.945594+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
@@ -211,6 +211,11 @@
    "fonte": "Destaque Regional",
    "itens": [
     {
+     "data": "2026-12-25T11:27:52",
+     "titulo": "BYD anúncia centro de distribuição de 54 mil m² em Cajamar",
+     "url": "https://destaqueregional.com.br/byd-anuncia-centro-de-distribuicao-de-54-mil-m%c2%b2-em-cajamar/"
+    },
+    {
      "data": "2026-12-24T17:23:43",
      "titulo": "Cajamar: Kauãn anuncia programa e garante alimentos a 18 mil alunos nas férias",
      "url": "https://destaqueregional.com.br/cajamar-kauan-anuncia-programa-e-garante-alimentos-a-18-mil-alunos-nas-ferias/"
@@ -404,17 +409,20 @@
      "data": "2026-12-10T08:09:00",
      "titulo": "Operação Cavalo de Aço realiza fiscalizações e apreensão de veículos em Barueri",
      "url": "https://destaqueregional.com.br/operacao-cavalo-de-aco-realiza-fiscalizacoes-e-apreensao-de-veiculos-em-barueri/"
-    },
-    {
-     "data": "2026-12-10T07:47:00",
-     "titulo": "Semana segue abafada em SP e com risco de chuva forte e ventania",
-     "url": "https://destaqueregional.com.br/semana-segue-abafada-em-sp-e-com-risco-de-chuva-forte-e-ventania/"
     }
    ]
   },
   "MR": {
    "fonte": "Metrópole Regional",
    "itens": [
+    {
+     "titulo": "Perseguições, quedas e apreensões marcam madrugada de Natal em Cajamar durante operações da GCM",
+     "url": "https://www.metropoleregional.com.br/noticia/1152/cajamar/policia/perseguicoes-quedas-e-apreensoes-marcam-madrugada-de-natal-em-cajamar-durante-operacoes-da-gcm.html"
+    },
+    {
+     "titulo": "Desabamento de sobrado acende alerta sobre condições do solo no loteamento Sol Nascente, na zona norte de SP",
+     "url": "https://www.metropoleregional.com.br/noticia/1151/cajamar/noticias/desabamento-de-sobrado-acende-alerta-sobre-condicoes-do-solo-no-loteamento-sol-nascente-na-zona-norte-de-sp.html"
+    },
     {
      "titulo": "Prefeito Kauãn acompanha operação da GCM contra motos barulhentas na véspera de Natal em Cajamar",
      "url": "https://www.metropoleregional.com.br/noticia/1150/cajamar/policia/prefeito-kauan-acompanha-operacao-da-gcm-contra-motos-barulhentas-na-vespera-de-natal-em-cajamar.html"
@@ -446,14 +454,6 @@
     {
      "titulo": "Mais de 4,5 milhões de veículos devem circular pelas rodovias Anhanguera e Bandeirantes durante os feriados de Natal e Ano Novo",
      "url": "https://www.metropoleregional.com.br/noticia/1142/cajamar/noticias/mais-de-4-5-milhoes-de-veiculos-devem-circular-pelas-rodovias-anhanguera-e-bandeirantes-durante-os-feriados-de-natal-e-ano-novo.html"
-    },
-    {
-     "titulo": "Moradores de diversos bairros de Cajamar enfrentam falta de água às vésperas do Natal e cobram providências da Sabesp",
-     "url": "https://www.metropoleregional.com.br/noticia/1141/cajamar/noticias/moradores-de-diversos-bairros-de-cajamar-enfrentam-falta-de-agua-as-vesperas-do-natal-e-cobram-providencias-da-sabesp.html"
-    },
-    {
-     "titulo": "Véspera de Natal será de muito sol e calor em Cajamar, com máxima de 35°C",
-     "url": "https://www.metropoleregional.com.br/noticia/1140/cajamar/noticias/vespera-de-natal-sera-de-muito-sol-e-calor-em-cajamar-com-maxima-de-35-deg-c.html"
     }
    ]
   },
@@ -461,7 +461,11 @@
    "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
    "itens": [
     {
-     "titulo": "Geral 🏡 2027 É O ANO DE CONQUISTAR SUA CASA PRÓPRIA! Chegou a hora de tirar seus planos do papel e dar um passo decisivo rumo à conquista do seu imóvel! Com o Consórcio Ademicon, você conta com condiçõ... 24/12/2026, 20:55",
+     "titulo": "Geral GCM prende “baderneiros” e apreende motos em Cajamar Mesmo avisando previamente que haveria fiscalização mais efetiva, a GCM teve trabalho na noite Natalina em Cajamar. Baderneiros usando motos “adulter... 25/12/2026, 10:10",
+     "url": "https://www.cajamargerais.com.br/news/gcm-prende-baderneiros-e-apreende-motos-em-cajamar"
+    },
+    {
+     "titulo": "Geral 🏡 2027 É O ANO DE CONQUISTAR SUA CASA PRÓPRIA! 24/12/2026, 20:55",
      "url": "https://www.cajamargerais.com.br/news/2027-e-o-ano-de-conquistar-sua-casa-propria"
     },
     {
@@ -615,10 +619,6 @@
     {
      "titulo": "Geral 🚨 GCM DE CAJAMAR RECUPERA VEÍCULO PRODUTO DE ROUBO DO ESTADO DE PERNAMBUCO 08/12/2026, 12:54",
      "url": "https://www.cajamargerais.com.br/news/gcm-de-cajamar-recupera-veiculo-produto-de-roubo-do-estado-de-pernambuco"
-    },
-    {
-     "titulo": "Geral NOTA DE FALECIMENTO: José Roberto (Zé do Ginásio) 07/12/2026, 20:48",
-     "url": "https://www.cajamargerais.com.br/news/nota-de-falecimento-jose-roberto-ze-do-ginasio"
     }
    ]
   },
