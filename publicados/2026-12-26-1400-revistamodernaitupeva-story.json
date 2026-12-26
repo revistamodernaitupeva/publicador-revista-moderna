@@ -10,8 +10,15 @@
   "horario": "2026-12-26T14:00:00-03:00",
   "origem": "2026-12-26-1300-itupeva2-mega-da-virada-1-janeiro-calendario-loterias.json",
   "titulo": "Mega da Virada de R$ 1 bilhão será sorteada na manhã de 1º de janeiro, às 11h; veja o calendário das loterias",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T13:01:07.942719-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18443435824145815",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4060790343331849498"
+    }
+  },
+  "movido_em": "2026-12-26T16:52:46.335667+00:00"
 }
