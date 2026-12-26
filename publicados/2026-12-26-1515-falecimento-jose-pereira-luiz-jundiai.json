@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-26T15:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: José Pereira Luiz, de 60 anos",
     "texto": "José Pereira Luiz, de 60 anos, divorciado, morador do bairro Parque Centenário, em Jundiaí, faleceu em 24 de dezembro. O sepultamento foi realizado no cemitério municipal Nossa Senhora do Montenegro, em 25 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-26-1515-falecimento-jose-pereira-luiz-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18187952287434635",
+      "link": "https://www.instagram.com/p/Dha9PNBlzaZ/"
+    },
+    "facebook": {
+      "id": "464166133630381_1729736165185455"
+    },
+    "site": {
+      "id": 12891,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-jose-pereira-luiz-de-60-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-26T18:06:20.769381+00:00"
 }
