@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T09:43:18.197583+00:00",
+ "gerado_em": "2026-12-26T11:43:30.449925+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,16 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-26T07:21:05",
+     "titulo": "Jundiaí segue sob alerta vermelho de calor e amarelo de tempestade neste sábado",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-26-dezembro-2026/"
+    },
+    {
+     "data": "2026-12-26T07:16:25",
+     "titulo": "Corinthians: Ricardinho ganha protagonismo na reorganização interna",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-ricardinho-ganha-protagonismo-na-reorganizacao-interna/"
+    },
+    {
      "data": "2026-12-25T18:23:57",
      "titulo": "Cliente se recusa a pagar combustível, esfaqueia e arrasta frentista em Jundiaí",
      "url": "https://tribunadejundiai.com.br/policia/frentista-esfaqueado-arrastado-jundiai/"
@@ -604,16 +614,6 @@
      "data": "2026-12-24T16:26:07",
      "titulo": "Corinthians convida destaque da base para integrar comissão de Seedorf",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-convida-destaque-da-base-bara-integrar-comissao-de-seedorf/"
-    },
-    {
-     "data": "2026-12-24T16:24:44",
-     "titulo": "Grupo vem de trem de São Paulo e é detido por suspeita de furtos em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/policia/grupo-trem-sp-furtos-em-jundia/"
-    },
-    {
-     "data": "2026-12-24T15:49:18",
-     "titulo": "São Paulo fecha empréstimo de lateral para time da Série A",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-emprestimo-de-lateral-para-time-da-serie-a/"
     }
    ]
   },
@@ -661,6 +661,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027638/brasil-e-mundo/2026/12/homem-e-suspeito-de-matar-excompanheira-na-vespera-de-natal"
     },
     {
+     "titulo": "POLÍCIA Suspeito de feminicídio morre após passar mal em prisão",
+     "url": "https://sampi.net.br/jundiai/noticias/3027637/brasil-e-mundo/2026/12/suspeito-de-feminicidio-morre-apos-passar-mal-em-prisao"
+    },
+    {
      "titulo": "SURFE Com cinco ouros, Brasil termina 2026 com 15 medalhas em Mundiais",
      "url": "https://sampi.net.br/jundiai/noticias/3027635/esporte/2026/12/com-cinco-ouros-brasil-termina-2026-com-15-medalhas-em-mundiais"
     },
@@ -689,6 +693,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027551/policia/2026/12/homem-e-esfaqueado-ao-cobrar-uma-aposta-de-futebol"
     },
     {
+     "titulo": "Homem é esfaqueado ao cobrar uma aposta de futebol",
+     "url": "https://sampi.net.br/jundiai/noticias/3027551/geral/2026/12/homem-e-esfaqueado-ao-cobrar-uma-aposta-de-futebol"
+    },
+    {
      "titulo": "TECNOLOGIA Cijun moderniza serviços e projeta Jundiaí no exterior",
      "url": "https://sampi.net.br/jundiai/noticias/3027546/jundiai/2026/12/cijun-moderniza-servicos-e-projeta-jundiai-no-exterior"
     },
@@ -698,7 +706,7 @@
     },
     {
      "titulo": "FUTEBOL FEMININO São Paulo e Inter decidem Supercopa Feminina em dois jogos",
-     "url": "https://sampi.net.br/jundiai/noticias/3027525/esporte/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
+     "url": "https://sampi.net.br/jundiai/noticias/3027525/geral/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
     },
     {
      "titulo": "PREVIDÊNCIA INSS abre pedidos de salário-paternidade em janeiro",
@@ -731,10 +739,6 @@
     {
      "titulo": "3 POR NOVE ANOS Ex-aluno é suspeito de perseguir professora de Direito em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027426/geral/2026/12/exaluno-e-suspeito-de-perseguir-professora-de-direito-em-jundiai"
-    },
-    {
-     "titulo": "Com os moradores viajando, ladrões vandalizam e furtam residência",
-     "url": "https://sampi.net.br/jundiai/noticias/3027415/geral/2026/12/com-os-moradores-viajando-ladroes-vandalizam-e-furtam-residencia"
     },
     {
      "titulo": "TÊNIS Duelo Brasil x Holanda pela Copa Davis será em Florianópolis",
@@ -783,10 +787,6 @@
     {
      "titulo": "FUTEBOLMorte de Maradona: Justiça condena seis profissionais de saúde",
      "url": "https://sampi.net.br/jundiai/noticias/3027156/esporte/2026/12/morte-de-maradona-justica-condena-seis-profissionais-de-saude"
-    },
-    {
-     "titulo": "FUTEBOLVeja datas, horários e onde assistir aos jogos do Paulistão",
-     "url": "https://sampi.net.br/jundiai/noticias/3027152/esporte/2026/12/veja-datas-horarios-e-onde-assistir-aos-jogos-do-paulistao"
     }
    ]
   },
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -2197,33 +2254,38 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-26T11:00:00",
+     "titulo": "Estudante de medicina de Jundiaí é escolhida para apresentar pesquisa em congresso nos EUA",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/estudante-de-medicina-de-jundiai-e-escolhida-para-apresentar-pesquisa-em-congresso-nos-eua.ghtml"
+    },
+    {
      "data": "2026-12-26T05:06:44",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens; não chove",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
     },
     {
      "data": "2026-12-26T05:06:14",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-varzea-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
      "data": "2026-12-26T05:05:44",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens; não chove",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
     },
     {
      "data": "2026-12-26T05:05:11",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite",
+     "titulo": "Previsão do tempo hoje para São Roque (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-roque-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml"
     },
     {
      "data": "2026-12-26T05:04:34",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salto-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
     },
     {
      "data": "2026-12-26T05:04:14",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2390,11 +2452,6 @@
      "data": "2026-12-25T05:03:49",
      "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-porto-feliz-sp-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:03:00",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     }
    ]
   },
