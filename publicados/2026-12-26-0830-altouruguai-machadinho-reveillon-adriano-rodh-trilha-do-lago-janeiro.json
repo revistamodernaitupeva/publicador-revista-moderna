@@ -14,9 +14,16 @@
   "foto_credito": "Divulgação/Prefeitura de Machadinho",
   "licenca_verificada": false,
   "horario": "2026-12-26T08:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T05:59:53-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-26T05:59:53-03:00",
-  "teste_pergunta_final": true
+  "teste_pergunta_final": true,
+  "resultado": {
+    "instagram": {
+      "id": "17971749369203971",
+      "link": "https://www.instagram.com/p/DhaO9WkJaUy/"
+    }
+  },
+  "movido_em": "2026-12-26T11:21:56.147207+00:00"
 }
