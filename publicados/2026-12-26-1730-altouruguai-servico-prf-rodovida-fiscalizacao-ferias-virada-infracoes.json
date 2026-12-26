@@ -14,9 +14,16 @@
   "foto_credito": "Ilustrativa",
   "licenca_verificada": true,
   "horario": "2026-12-26T17:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T05:59:53-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-26T05:59:53-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18135783583852356",
+      "link": "https://www.instagram.com/p/DhbMr8Vo46Z/"
+    }
+  },
+  "movido_em": "2026-12-26T20:21:12.191702+00:00"
 }
