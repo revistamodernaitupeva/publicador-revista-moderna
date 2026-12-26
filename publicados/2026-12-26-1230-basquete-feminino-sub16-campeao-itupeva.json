@@ -13,11 +13,26 @@
   "foto_credito": "Arte sem foto",
   "licenca_verificada": false,
   "horario": "2026-12-26T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Basquete feminino Sub-16 de Itupeva é campeão invicto da Associação Regional",
     "texto": "O basquete feminino de Itupeva ganhou mais um título em 2026. A equipe Sub-16 foi campeã invicta da Associação Regional de Basquete e venceu Casa Branca por 58 a 37 na final.\n\nAlém da conquista, Itupeva levou os prêmios de melhor jogadora e de melhor técnico do campeonato, e uma atleta da cidade foi escolhida para a seleção da competição.\n\nA equipe também terminou entre as quatro melhores do Estado de São Paulo na 13ª Copa de Basquetebol do Estado de São Paulo, disputada em Tanabi, onde ficou com o quarto lugar na fase final.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-26-1230-basquete-feminino-sub16-campeao-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17976260754197022",
+      "link": "https://www.instagram.com/p/DhaqXAFCe9Q/"
+    },
+    "facebook": {
+      "id": "464166133630381_1729598518532553"
+    },
+    "site": {
+      "id": 12883,
+      "link": "https://arevistamoderna.com.br/basquete-feminino-sub-16-de-itupeva-e-campeao-invicto-da-associacao-regional/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-26T15:21:28.602545+00:00"
 }
