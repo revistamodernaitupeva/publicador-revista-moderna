@@ -10,7 +10,14 @@
   "horario": "2026-12-26T15:00:00-03:00",
   "origem": "2026-12-26-1400-itupeva2-conheca-nathaly-guimaraes-criadora-conteudo.json",
   "titulo": "Conheça Nathaly Guimarães, a criadora de conteúdo que usa a internet para gerar oportunidades",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T14:01:10.278882-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18107595449651668",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4060819780835798116"
+    }
+  },
+  "movido_em": "2026-12-26T17:51:10.524554+00:00"
 }
