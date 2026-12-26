@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-26T11:43:30.449925+00:00",
+ "gerado_em": "2026-12-26T13:43:09.929168+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-26T10:00:00",
+     "titulo": "Balanço 2026: Do futebol à bocha, Esporte de Jundiaí atende 10 mil pessoas em 26 diferentes modalidades",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/26/balanco-2026-do-futebol-a-bocha-esporte-de-jundiai-atende-10-mil-pessoas-em-26-diferentes-modalidades/"
+    },
     {
      "data": "2026-12-24T09:54:00",
      "titulo": "Projeto Caminhos do Vale do Rio Jundiaí é escolhido para iniciativa de enfrentamento às mudanças climáticas",
@@ -199,11 +204,6 @@
      "data": "2026-12-17T16:48:00",
      "titulo": "Sua marca na 9ª FENS: feira abre oportunidades de patrocínio para empresas",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/sua-marca-na-9a-fens-feira-abre-oportunidades-de-patrocinio-para-empresas/"
-    },
-    {
-     "data": "2026-12-17T16:10:00",
-     "titulo": "Jundiaí terá vacinação em cinco unidades de saúde neste sábado (19)",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/jundiai-tera-vacinacao-em-cinco-unidades-de-saude-neste-sabado-19/"
     }
    ]
   },
@@ -629,6 +629,42 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "CULTURA 🎶 Rockabilly Day e Segunda Sem Desculpa agitam Jundiaí com música",
+     "url": "https://sampi.net.br/jundiai/noticias/3027701/jundiai/2026/12/rockabilly-day-e-segunda-sem-desculpa-agitam-jundiai-com-musica"
+    },
+    {
+     "titulo": "MÚSICA Roupa Nova anuncia despedida dos palcos após quase 50 anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3027697/celebs/2026/12/roupa-nova-anuncia-despedida-dos-palcos-apos-quase-50-anos"
+    },
+    {
+     "titulo": "ESFAQUEAMENTO Homem leva sete facadas em ataque no Centro de Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027696/policia/2026/12/homem-leva-sete-facadas-em-ataque-no-centro-de-jundiai"
+    },
+    {
+     "titulo": "BALANÇO 2026 Esporte de Jundiaí atende 10 mil pessoas em 26 modalidades",
+     "url": "https://sampi.net.br/jundiai/noticias/3027694/jundiai/2026/12/esporte-de-jundiai-atende-10-mil-pessoas-em-26-modalidades"
+    },
+    {
+     "titulo": "FAMÍLIA AMEAÇADA Homem arma fuzuê e queima o carro do primo; sobrou até para a mãe",
+     "url": "https://sampi.net.br/jundiai/noticias/3027692/policia/2026/12/homem-arma-fuzue-e-queima-o-carro-do-primo-sobrou-ate-para-a-mae"
+    },
+    {
+     "titulo": "Liciana Rossi O Ano Novo acontece todos os dias!",
+     "url": "https://sampi.net.br/jundiai/noticias/3027677/opinioes/2026/12/o-ano-novo-acontece-todos-os-dias-"
+    },
+    {
+     "titulo": "Mário Maurici de Lima Moraes Dezembro é o mês da proteção animal",
+     "url": "https://sampi.net.br/jundiai/noticias/3027676/opinioes/2026/12/dezembro-e-o-mes-da-protecao-animal"
+    },
+    {
+     "titulo": "ELA CHAMOU A POLÍCIA Homem dorme na casa da irmã e acorda preso pela PM",
+     "url": "https://sampi.net.br/jundiai/noticias/3027671/policia/2026/12/homem-dorme-na-casa-da-irma-e-acorda-preso-pela-pm"
+    },
+    {
+     "titulo": "SAÚDE Covid-19 tem nova variante espalhada por todo o Brasil",
+     "url": "https://sampi.net.br/jundiai/noticias/3027668/jundiai/2026/12/covid19-tem-nova-variante-espalhada-por-todo-o-brasil"
+    },
+    {
      "titulo": "SAÚDE Atendimentos médicos aumentam 31% no Rio durante onda de calor",
      "url": "https://sampi.net.br/jundiai/noticias/3027652/brasil-e-mundo/2026/12/atendimentos-medicos-aumentam-31-no-rio-durante-onda-de-calor"
     },
@@ -681,19 +717,15 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027601/esporte/2026/12/argentino-cai-de-cabeca-e-sofre-concussao-em-jogo-da-euroliga"
     },
     {
-     "titulo": "2 ACIDENTE FATAL Motociclista morre após acidente na Avenida dos Imigrantes",
+     "titulo": "1 ACIDENTE FATAL Motociclista morre após acidente na Avenida dos Imigrantes",
      "url": "https://sampi.net.br/jundiai/noticias/3027581/jundiai/2026/12/motociclista-morre-apos-acidente-na-avenida-dos-imigrantes"
     },
     {
-     "titulo": "k-9 Farejadora acha 1 kg de drogas em caçamba de lixo em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027572/policia/2026/12/farejadora-acha-1-kg-de-drogas-em-cacamba-de-lixo-em-jundiai"
+     "titulo": "Farejadora acha 1 kg de drogas em caçamba de lixo em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027572/geral/2026/12/farejadora-acha-1-kg-de-drogas-em-cacamba-de-lixo-em-jundiai"
     },
     {
-     "titulo": "NEGÓCIOS À PARTE Homem é esfaqueado ao cobrar uma aposta de futebol",
-     "url": "https://sampi.net.br/jundiai/noticias/3027551/policia/2026/12/homem-e-esfaqueado-ao-cobrar-uma-aposta-de-futebol"
-    },
-    {
-     "titulo": "Homem é esfaqueado ao cobrar uma aposta de futebol",
+     "titulo": "3 NEGÓCIOS À PARTE Homem é esfaqueado ao cobrar uma aposta de futebol",
      "url": "https://sampi.net.br/jundiai/noticias/3027551/geral/2026/12/homem-e-esfaqueado-ao-cobrar-uma-aposta-de-futebol"
     },
     {
@@ -709,35 +741,11 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027525/geral/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
     },
     {
-     "titulo": "PREVIDÊNCIA INSS abre pedidos de salário-paternidade em janeiro",
-     "url": "https://sampi.net.br/jundiai/noticias/3027523/jundiai/2026/12/inss-abre-pedidos-de-salariopaternidade-em-janeiro"
-    },
-    {
-     "titulo": "SAÚDE Projeto de cultivo de cannabis medicinal avança na Alesp",
-     "url": "https://sampi.net.br/jundiai/noticias/3027517/politica/2026/12/projeto-de-cultivo-de-cannabis-medicinal-avanca-na-alesp"
-    },
-    {
      "titulo": "PODCAST JJ Neurocientista explica por que trabalho sem sentido adoece",
      "url": "https://sampi.net.br/jundiai/noticias/3027495/jundiai/2026/12/-neurocientista-explica-por-que-trabalho-sem-sentido-adoece-"
     },
     {
-     "titulo": "ONDA DE CALOR Natal e fim de semana em Jundiaí terão onda de calor e até 35°C",
-     "url": "https://sampi.net.br/jundiai/noticias/3027469/jundiai/2026/12/natal-e-fim-de-semana-em-jundiai-terao-onda-de-calor-e-ate-35c"
-    },
-    {
-     "titulo": "LINHA 7-RUBI Balão paralisa trens da Linha 7-Rubi entre Lapa e Jaraguá",
-     "url": "https://sampi.net.br/jundiai/noticias/3027451/jundiai/2026/12/balao-paralisa-trens-da-linha-7rubi-entre-lapa-e-jaragua"
-    },
-    {
-     "titulo": "1 VIAS DE FATO Pai impede filha de 15 anos de divulgar fotos íntimas em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027448/geral/2026/12/pai-impede-filha-de-15-anos-de-divulgar-fotos-intimas-em-jundiai"
-    },
-    {
-     "titulo": "Natal Solidário Cidade Vicentina opta pelo 'Natal de Afeto'",
-     "url": "https://sampi.net.br/jundiai/noticias/3027439/jundiai/2026/12/cidade-vicentina-opta-pelo-natal-de-afeto"
-    },
-    {
-     "titulo": "3 POR NOVE ANOS Ex-aluno é suspeito de perseguir professora de Direito em Jundiaí",
+     "titulo": "2 POR NOVE ANOS Ex-aluno é suspeito de perseguir professora de Direito em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027426/geral/2026/12/exaluno-e-suspeito-de-perseguir-professora-de-direito-em-jundiai"
     },
     {
@@ -779,14 +787,6 @@
     {
      "titulo": "José Renato Nalini Lágrimas natalinas",
      "url": "https://sampi.net.br/jundiai/noticias/3027288/opinioes/2026/12/lagrimas-natalinas"
-    },
-    {
-     "titulo": "FUTEBOLTécnico Mozart, do Mirassol, sofre acidente de carro no Paraná",
-     "url": "https://sampi.net.br/jundiai/noticias/3027163/esporte/2026/12/tecnico-mozart-do-mirassol-sofre-acidente-de-carro-no-parana"
-    },
-    {
-     "titulo": "FUTEBOLMorte de Maradona: Justiça condena seis profissionais de saúde",
-     "url": "https://sampi.net.br/jundiai/noticias/3027156/esporte/2026/12/morte-de-maradona-justica-condena-seis-profissionais-de-saude"
     }
    ]
   },
@@ -802,66 +802,28 @@
    "fonte": "Prefeitura de Louveira",
    "itens": [
     {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
-     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
-    },
-    {
-     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
-     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
-    },
-    {
-     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
-     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
-    },
-    {
-     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+     "erro": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     }
    ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
    "itens": [
+    {
+     "data": "2026-12-25T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (25)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-25-dez-26/"
+    },
+    {
+     "data": "2026-12-24T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (24)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-24-dez-26/"
+    },
+    {
+     "data": "2026-12-23T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta quarta-feira (23)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-23-dez-26-2/"
+    },
     {
      "data": "2026-12-21T18:00:00",
      "titulo": "Falecimentos em Jundiaí nesta segunda-feira (21)",
@@ -1046,21 +1008,6 @@
      "data": "2026-11-14T18:00:00",
      "titulo": "Falecimentos em Jundiaí neste sábado (14)",
      "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-14-nov-26/"
-    },
-    {
-     "data": "2026-11-13T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (13)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-13-nov-26/"
-    },
-    {
-     "data": "2026-11-12T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta quinta-feira (12)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-12-nov-26/"
-    },
-    {
-     "data": "2026-11-10T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta terça-feira (10)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-10-nov-26/"
     }
    ]
   },
@@ -1273,7 +1220,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão Visitas podem ser feitas até 27 de agosto de 2027, de terça a sexta-feira, das 10h às 18h. Sábados, domingos e feriados, das 11h às 17h. A entrada é gratuita",
+     "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) Fogo se alastrou de forma extremamente rápida. Telhado era de madeira, forro de PVC e havia cilindros de oxigênio no local.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc"
+    },
+    {
+     "titulo": "Justiça manda restabelecer energia a consumidores no Rio",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio"
+    },
+    {
+     "titulo": "Capital paulista tem Natal mais quente desde 1943",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943"
+    },
+    {
+     "titulo": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao"
     },
     {
@@ -1315,18 +1274,6 @@
     {
      "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil"
-    },
-    {
-     "titulo": "GDF cria estatal para administrar reestruturação do BRB",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb"
-    },
-    {
-     "titulo": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora"
-    },
-    {
-     "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas"
     }
    ]
   },
@@ -2254,6 +2201,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-26T13:25:17",
+     "titulo": "VÍDEO: apartamento pega fogo e causa evacuação em prédio de Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/video-apartamento-pega-fogo-e-causa-evacuacao-em-predio-de-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-26T11:00:00",
      "titulo": "Estudante de medicina de Jundiaí é escolhida para apresentar pesquisa em congresso nos EUA",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/26/estudante-de-medicina-de-jundiai-e-escolhida-para-apresentar-pesquisa-em-congresso-nos-eua.ghtml"
@@ -2447,17 +2399,27 @@
      "data": "2026-12-25T05:04:48",
      "titulo": "Previsão do tempo hoje para Salto (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-25T05:03:49",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-porto-feliz-sp-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-26T10:41:00",
+     "titulo": "Cirurgias para tratar câncer de pele sobem 61,8% em três anos",
+     "url": "https://www.agenciasp.sp.gov.br/saude/cirurgias-cancer-pele-sobem/"
+    },
+    {
+     "data": "2026-12-26T09:33:30",
+     "titulo": "Praias de SP ganham bandeiras bilíngues que indicam qualidade da água; saiba como consultar",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/praias-de-sp-ganham-bandeiras-bilingues-que-indicam-qualidade-da-agua-saiba-como-consultar/"
+    },
+    {
+     "data": "2026-12-26T08:44:54",
+     "titulo": "Defesa Civil de SP orienta população a evitar desperdício de água durante período de calor intenso",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-orienta-populacao-a-evitar-desperdicio-de-agua-durante-periodo-de-calor-intenso/"
+    },
     {
      "data": "2026-12-25T18:55:51",
      "titulo": "Defesa Civil registra Natal mais quente em 83 anos na estação do Mirante de Santana, na capital paulista",
@@ -2642,21 +2604,6 @@
      "data": "2026-12-22T11:11:08",
      "titulo": "SP deposita mais de R$ 610 milhões em ICMS na conta dos municípios paulistas nesta terça-feira (22)",
      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/sp-610-mi-icms-terca-22/"
-    },
-    {
-     "data": "2026-12-22T10:08:00",
-     "titulo": "Uma obra a cada 4 horas: SP investe cerca de R$ 4 bilhões e entrega seis obras por dia em escolas e creches",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/uma-obra-a-cada-4-horas-sp-investe-cerca-de-r-4-bilhoes-e-entrega-seis-obras-por-dia-em-escolas-e-creches/"
-    },
-    {
-     "data": "2026-12-22T09:59:30",
-     "titulo": "Polícia de SP prende 21 pessoas em operação contra o crime organizado na região de Franca",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-e-mp-de-sp-prendem-21-pessoas-em-operacao-contra-o-crime-organizado-na-regiao-de-franca/"
-    },
-    {
-     "data": "2026-12-22T09:35:45",
-     "titulo": "Mpox: tire suas dúvidas sobre vacinação, sintomas e prevenção",
-     "url": "https://www.agenciasp.sp.gov.br/saude/mpox-tire-suas-duvidas-sobre-vacinacao-sintomas-e-prevencao/"
     }
    ]
   },
@@ -2737,9 +2684,24 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
-     "data": "2026-12-25T17:54:56",
-     "titulo": "Frentista é esfaqueado após cliente se recusar a pagar abastecimento no bairro Agapeama, em Jundiaí",
-     "url": "https://poptvweb.com.br/frentista-e-esfaqueado-apos-cliente-se-recusar-a-pagar-abastecimento-no-bairro-agapeama-em-jundiai/"
+     "data": "2026-12-26T10:41:45",
+     "titulo": "Aposentado briga com genro, filha chama a polícia e ele acaba preso em Jundiaí",
+     "url": "https://poptvweb.com.br/aposentado-briga-com-genro-filha-chama-a-policia-e-ele-acaba-preso-em-jundiai/"
+    },
+    {
+     "data": "2026-12-26T10:28:47",
+     "titulo": "Irmão pula muro, invade residência e ameaça matar a própria irmã em Várzea Paulista",
+     "url": "https://poptvweb.com.br/irmao-pula-muro-invade-residencia-e-ameaca-matar-a-propria-irma-em-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-26T10:10:23",
+     "titulo": "Karaokê na festa de Natal vira motivo de briga; homem acaba preso por agredir companheira no Varjão.",
+     "url": "https://poptvweb.com.br/karaoke-na-festa-de-natal-vira-motivo-de-briga-homem-acaba-preso-por-agredir-companheira-no-varjao/"
+    },
+    {
+     "data": "2026-12-26T09:21:16",
+     "titulo": "Homem de 39 anos é esfaqueado com sete facadas no Centro de Jundiaí",
+     "url": "https://poptvweb.com.br/homem-de-39-anos-e-esfaqueado-com-sete-facadas-no-centro-de-jundiai/"
     },
     {
      "data": "2026-12-25T17:13:53",
@@ -2920,21 +2882,6 @@
      "data": "2026-12-18T17:36:21",
      "titulo": "Intoxicação alimentar e desidratação exigem atenção durante as festas de fim de ano",
      "url": "https://poptvweb.com.br/intoxicacao-alimentar-e-desidratacao-exigem-atencao-durante-as-festas-de-fim-de-ano/"
-    },
-    {
-     "data": "2026-12-18T07:52:35",
-     "titulo": "Homem é preso após agredir companheira com lata de cerveja e soco no rosto em Jundiaí",
-     "url": "https://poptvweb.com.br/homem-e-preso-apos-agredir-companheira-com-lata-de-cerveja-e-soco-no-rosto-em-jundiai/"
-    },
-    {
-     "data": "2026-12-18T07:12:28",
-     "titulo": "Motorista embriagado é preso após ser flagrado dirigindo na contramão da Rodovia dos Bandeirantes",
-     "url": "https://poptvweb.com.br/motorista-embriagado-e-preso-apos-ser-flagrado-dirigindo-na-contramao-da-rodovia-dos-bandeirantes/"
-    },
-    {
-     "data": "2026-12-17T20:19:46",
-     "titulo": "Chuvas preocupam: Ministério Público recomenda ações emergenciais para proteger moradores de Jundiaí",
-     "url": "https://poptvweb.com.br/chuvas-preocupam-ministerio-publico-recomenda-acoes-emergenciais-para-proteger-moradores-de-jundiai/"
     }
    ]
   }
