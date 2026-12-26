@@ -16,7 +16,7 @@
   "foto_credito": "Fernando Frazão/Agência Brasil",
   "licenca_verificada": false,
   "horario": "2026-12-26T10:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-26T06:25:16-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-26T06:25:16-03:00",
@@ -38,7 +38,11 @@
       "id": 12877,
       "link": "https://arevistamoderna.com.br/dia-da-troca-veja-as-regras-para-trocar-ou-devolver-presentes-de-natal/",
       "status": "publish"
+    },
+    "facebook": {
+      "id": "1048345461884189_1833201932143570"
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-26T13:26:36.826761+00:00"
 }
