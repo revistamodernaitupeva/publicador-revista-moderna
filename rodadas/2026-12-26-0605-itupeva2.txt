@@ -1,0 +1,32 @@
+Rodada itupeva2 – 26/12/2026 (sábado), iniciada 06:04 BRT. Grade: 07:30, 10:30, 13:00, 16:00, 19:30 e 22:30. Na fila já havia da conta só a coluna do Pop (11:30). Sábado: sem quadro fixo. Plataformas conforme config.json (instagram, facebook, site).
+
+FONTES (robô, listas_itupeva gerado 09:06 UTC; materias_itupeva 09:18 UTC)
+- ok: J, T, JJ, LV, G, TVP, TCL, G1, SP, PC, PT, TI, TE, TL, J2, TLV, TJA
+- TI: nada depois de 20/12 (tudo já publicado). TE: nada novo (último 20/11). TV: ausente.
+- P (Prefeitura de Itupeva) e CB: 403 (esperado). WebFetch itupeva.sp.gov.br/noticias: última notícia de 19/12, já usada.
+- WebSearch: Tribuna de Itupeva (sem datas; quase tudo político), IA Notícias (recesso, Previdência, concurso: já publicados), Olhar Itupeva (calor). Nada novo de Itupeva.
+- Perfis @jardimsantagertrudes.oficial / @regiaodoretiro: robô não lê Instagram; nada novo no WebSearch.
+- Observado: a rotina da @arevistamoderna pediu às 05:55 as matérias "Natal mais quente em 33 anos", "Perdão de dívidas do MEI", Drogaria SP, Alfafrio, Alambique JP, Agiliza, Selo Bronze e audiência das leis urbanísticas: evitados para não duplicar.
+
+ESCOLHIDAS
+07:30 Sábado com calor de até 36 °C e chuva à noite (JJ 25/12 + g1 previsão Itupeva, só texto) – Itupeva/região – foto Prefeitura de Jundiaí (arquivo, Serra do Japi)
+10:30 Dia da Troca: regras para trocar presentes (JJ 25/12 + Agência Brasil 25/12) – região/bolso – foto Fernando Frazão/Agência Brasil
+13:00 Mega da Virada em 1º/1 às 11h e calendário das loterias (Tribuna 25/12; data e horário conferidos em outros veículos) – Brasil – foto Tribuna. Evitada a frase "pela primeira vez" (a edição anterior também foi em 1º/1)
+16:00 1 em cada 5 passageiros do banco de trás sem cinto (Tribuna 25/12, Motiva AutoBAn) – região – foto Tribuna
+19:30 Homenagem aos profissionais do SAMU e SAEC de Jundiaí (Tribuna 25/12) – gente e conquistas – foto Prefeitura de Jundiaí (arquivo, ambulâncias do SAMU, placas borradas, pessoas recortadas); evitada a foto do evento por poder incluir vereadores
+22:30 VAZIO: não sobrou matéria boa, nova e com foto
+
+DESCARTES
+- Fim de Ano Especial Louveira: programação foi de 18 a 20/12 (vencida)
+- Confraternização da Melhor Idade de Louveira (17/12): antiga e foto com prefeito
+- Papai Noel dos Correios: imagem da Tribuna feita com IA e com reprodução proibida; Brasil já preenchido
+- Arborização reduz calor (Agência Brasil): foco no Rio; Brasil já preenchido
+- Fotos do JJ (calor e Dia da Troca): parecem geradas por IA, não usadas
+- Natal mais quente, MEI: pedidos pela rotina da @arevistamoderna hoje
+- Policial (frentista, violência doméstica, acidente), política (Campo Limpo, Lula), futebol de clubes: temas proibidos ou fora da linha
+- Cijun, Caminhos do Vale, DDM, 144 ônibus, Hospital São Vicente 124 anos: já publicados ou pouco interesse
+
+FOTOS baixadas e apagadas após uso: it2-troca-presentes-b (a URL original da Agência Brasil não baixou; usada a do imagens.ebc, 1170x700), it2-samu-saec, it2-cinto, it2-loterias, it2-dia-da-troca-jj, it2-sabado-calor-jj, it2-itupeva-843, it2-itupeva-845 (sem autor/licença confirmados). Reaproveitadas da pasta fotos/: it2-tempo-natal-jundiai e it2-ambulancia-eletrica-1 (Prefeitura de Jundiaí).
+Pop (IA) das 11:30: conferido o Réveillon do Wet'n Wild nas buscas; nada mudou.
+Simulação: os 5 posts aceitos (instagram, facebook e site).
+Ontem (25/12): 5 posts da rotina + Moderno publicados no Instagram, Facebook e site, sem erros; nada em atrasados/.
