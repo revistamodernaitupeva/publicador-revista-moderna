@@ -14,9 +14,16 @@
   "foto_credito": "Divulgação/Sicredi UniEstados",
   "licenca_verificada": false,
   "horario": "2026-12-27T16:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-27T06:15:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18037272911917497",
+      "link": "https://www.instagram.com/p/DhdnMVkoy5a/"
+    }
+  },
+  "movido_em": "2026-12-27T18:51:23.569329+00:00"
 }
