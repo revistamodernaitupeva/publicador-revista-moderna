@@ -1,0 +1,44 @@
+RODADA ALTO URUGUAI - 27/12/2026 (rotina diária, aprovação prévia do dono)
+Início 05:41. Grade: 6 matérias + 2 serviços + 2 reels. Sem PAUSA, sem atrasados de 26-27/12 (nenhum erro 2207051). Último post de ontem: O Alto Uruguai (22:00) -> primeira matéria de hoje: Jornal Boa Vista.
+(Obs.: a mensagem do 2º commit diz "5 matérias"; o correto é 6 matérias + 1 serviço + 2 reels.)
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias: listas 08:42 UTC; materias 08:44 UTC (ok, inclusive Bom Dia).
+- Jornal Boa Vista, Jornal Bom Dia, O Alto Uruguai: usados.
+- Rádio Aratiba (só conteúdo genérico: óleo de canola) e Rádio Comunidade (nada novo desde 22/12): não usados.
+- Serviço abono: Ministério do Trabalho e Emprego (gov.br, notícia de dez/2026 sobre o Abono 2027 e o prazo do abono 2026 até 30/12), lido hoje.
+- Serviço Bolsa Família: MDS (gov.br, 23/12/2026, Portaria 1.243), lido hoje.
+- Previsão do tempo: descartada (sem boletim oficial do dia para o norte do RS; artigos MetSul/Inmet encontrados eram de ontem ou genéricos).
+- Vagas/concursos: nenhum processo seletivo aberto confirmado em fonte oficial lida hoje.
+- Salário mínimo R$ 1.743 (Decreto 13.219): confirmado no Planalto, mas descartado por repetir o assunto já postado em 21/12.
+
+FILA (hora | tipo | fonte | matéria | pergunta final?)
+07:00 | serviço (prazo/benefício) | Ministério do Trabalho | Abono 2026 só até quarta (30); calendário do abono 2027 | não
+08:30 | matéria | Jornal Boa Vista | Senac Erechim: técnicos em Inteligência Artificial e Agronegócio em 2027 | SIM ("Você faria um curso técnico em Inteligência Artificial?")
+11:30 | matéria | Jornal Bom Dia | Três mulheres morrem em colisão na ERS-135, em Getúlio Vargas | não
+13:00 | REEL | O Alto Uruguai | Taquaruçu do Sul lidera o Idese da região (32º no RS) | não
+14:30 | matéria | O Alto Uruguai | Adutora rompida em Palmitinho afeta água em 4 cidades | SIM ("A água já voltou ao normal aí na sua casa?")
+16:00 | matéria | Jornal Bom Dia | Fundo Social Sicredi: R$ 204 mil a 15 entidades de Erechim, R$ 135 mil ao Hospital Santa Terezinha | não
+17:30 | serviço (o que muda) | MDS | Bolsa Família em 4 dias úteis a partir de março de 2027 | não
+19:00 | matéria | O Alto Uruguai | Bertoletti (FW): 10 vales de R$ 1 mil no último sorteio dos 52 anos | SIM ("Você já ganhou algum prêmio em promoção do comércio da sua cidade?")
+20:30 | REEL | Jornal Bom Dia | Grupo Conviver de Faxinalzinho: passagem das faixas da Melhor Idade | não
+22:00 | matéria | Jornal Bom Dia | Barra do Rio Azul: moto e 33 vales; retirada a partir de segunda (28) | não
+Teste da pergunta final: 08:30, 14:30 e 19:00 (campo "teste_pergunta_final": true no JSON).
+
+FOTOS / ARTES
+- Serviços e Senac: arte só com texto (fundo_texto.py). A imagem do Senac era um anúncio com texto e baixa resolução.
+- Acidente: foto de viatura do Comando Rodoviário (arquivo do Bom Dia); a foto do Boa Vista mostrava os veículos destruídos e não foi usada.
+- Barra do Rio Azul: recorte só dos cupons, sem rostos (possíveis autoridades no palco).
+- Faxinalzinho: recorte nas três idosas com faixas, sem os demais (possíveis autoridades).
+- Reels: ffmpeg 6.1.1; 10 s, 1080x1920; quadro do segundo 5 conferido.
+- Removidas de fotos/ as fotos desta rodada (au-*).
+
+DESCARTADAS
+- Natal em Caiçara (reel): a única foto é um close de uma pessoa com deficiência abraçando o Papai Noel; preferi não usar (mesmo critério de ontem).
+- Jovem desaparecido no Rio Uruguai (Goio-ên), jovem morto em incêndio em Planalto, briga com feridos em Erechim, 135 kg de maconha: limite de 1 crime/acidente por dia (ficou o da ERS-135).
+- Nova regra da LRF (Boa Vista): tema fiscal/administrativo, pouco apelo.
+- Onda de calor/frente fria (Boa Vista): genérico, calor já postado ontem.
+- Barra do Rio Azul encerra Natal: mesmo evento do sorteio (usado no feed das 22:00).
+- Expofred (notícia de agosto), Perotti (atleta, 16/12), Miniempresa (14/12): antigos ou foto de pessoa pública.
+- CAPS, Famurs/Fundeb, CIRAU, Amunor, Polis/AMAU, Câmara de Aratiba, Transbrasiliana, Ponte da Laranja: institucionais ou política.
+- Senac Itália e CCAA: propaganda.
