@@ -1,0 +1,37 @@
+Rodada itupeva2 – domingo 27/12/2026 (início 06:04 BRT)
+
+Repositório: main local estava divergente (50 commits do robô de outra história); realinhado com origin/main antes de começar.
+config.json > contas > revistamodernaitupeva: instagram_id 17841402372000934; plataformas = instagram, facebook, site (o Facebook já estava ligado no config; posts de 26/12 saíram no Facebook). Usado exatamente o que está no config.
+Domingo: sem quadro fixo.
+
+BUSCA (robô "Buscar noticias", grupo itupeva)
+- listas_itupeva.json gerado 05:47 BRT (já estava fresco); materias_itupeva.json pedido às 06:1x, ok (16 URLs).
+- J ok | TI ok (última matéria de Itupeva 20/12) | T ok | JJ ok | LV ok | G ok | TE ok (nada novo) | TLV/TVP/TCL/TJA ok (nada útil recente) | G1 ok (só texto) | SP ok | PC ok | PT ok (quase só policial)
+- P Prefeitura de Itupeva e CB: sem lista pelo robô (403). WebFetch itupeva.sp.gov.br/noticias: última notícia 19/12 (recesso). Tribuna de Itupeva, Jornal da Região, IA Notícias: nada novo e positivo de Itupeva.
+- @arevistamoderna hoje na fila: concurso de Itupeva último dia (07:00), onda de calor (12:30), SBRI campeã futsal feminino (19:00), golpes com sites .com/Pix (22:00) -> assuntos evitados.
+
+DESCARTES
+- Concurso 005 de Itupeva último dia: assunto já publicado por esta conta em 23/12 e na fila da @arevistamoderna hoje.
+- Onda de calor/economia de água/golpes Pix/Arsesp: pedidos pela rotina da @arevistamoderna.
+- Wet'n Wild aberto no fim de semana (IA Notícias): fraco, sem horários/preços; Hopi Hari gratuidade: matérias antigas (2023/2025).
+- Doce segredo de Cabreúva: de 18/12 (mais de 3 dias), foto ilustração.
+- Janeiro com contas (JJ, hoje): foto de banco de imagens e assunto muito de Jundiaí (DAE); sem foto livre a tempo -> 22:30 vazio.
+- Policiais/violência (PT, T, JJ, G1), cassação em Campo Limpo (política), Covid nova variante (alarmista), Roupa Nova (sem ligação com a região), futebol de clubes.
+- Foto Wikimedia (Praia da Enseada, Guarujá, CC BY-SA 4.0) baixada mas descartada: dia nublado, não combinava.
+
+FOTOS (todas apagadas de fotos/ depois do uso)
+- it2-rockabilly-jj (Edu Rocker Trio/Divulgação via JJ) -> 07:30
+- it2-bolsa-atleta (Prefeitura de Jundiaí via Tribuna) -> 10:30
+- it2-cancer-pele (Agência SP) -> 13:00
+- it2-praias-bandeiras (Agência SP, 800x533) -> 16:00
+- it2-fmj-pesquisa (FMJ/Divulgação via Tribuna) -> 19:30
+- não usadas: it2-rockabilly-ahtrio (cartaz com texto), it2-esporte-balanco, it2-janeiro-contas (banco de imagens), it2-praia-guaruja-commons
+
+FILA (Instagram + Facebook + site, colab padrão @arevistamoderna)
+07:30 Rockabilly Day gratuito na Ahtrio, Jundiaí (JJ/Tribuna) – região/evento gratuito
+10:30 Bolsa Atleta de R$ 1 milhão em Jundiaí em 2027 (Tribuna/Prefeitura de Jundiaí) – região
+13:00 Cirurgias de câncer de pele no SUS +61,8% e proteção no verão (Agência SP) – Brasil/saúde
+16:00 Bandeiras de balneabilidade da Cetesb para o Réveillon (Agência SP) – estado de SP/serviço
+19:30 Vitória Farias, estudante da FMJ, pesquisa em congresso nos EUA (g1 texto + Tribuna foto) – gente e conquistas
+22:30 vazio (sem matéria boa e nova com foto; nenhuma notícia nova de Itupeva)
+Simulação: todos "publicaria no instagram/facebook/site" com horário forçado.
