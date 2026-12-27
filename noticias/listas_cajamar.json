@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T08:38:42.945594+00:00",
+ "gerado_em": "2026-12-27T08:39:14.914953+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
@@ -211,6 +211,11 @@
    "fonte": "Destaque Regional",
    "itens": [
     {
+     "data": "2026-12-26T09:19:26",
+     "titulo": "Prefeito Kauãn participa da noite de Natal com famílias em ceia solidária",
+     "url": "https://destaqueregional.com.br/prefeito-kauan-participa-da-noite-de-natal-com-familias-em-ceia-solidaria/"
+    },
+    {
      "data": "2026-12-25T11:27:52",
      "titulo": "BYD anúncia centro de distribuição de 54 mil m² em Cajamar",
      "url": "https://destaqueregional.com.br/byd-anuncia-centro-de-distribuicao-de-54-mil-m%c2%b2-em-cajamar/"
@@ -404,11 +409,6 @@
      "data": "2026-12-10T08:35:30",
      "titulo": "PM localiza moto furtada e detém dois suspeitos em Cajamar",
      "url": "https://destaqueregional.com.br/pm-localiza-moto-furtada-e-detem-dois-suspeitos-em-cajamar/"
-    },
-    {
-     "data": "2026-12-10T08:09:00",
-     "titulo": "Operação Cavalo de Aço realiza fiscalizações e apreensão de veículos em Barueri",
-     "url": "https://destaqueregional.com.br/operacao-cavalo-de-aco-realiza-fiscalizacoes-e-apreensao-de-veiculos-em-barueri/"
     }
    ]
   },
@@ -461,7 +461,11 @@
    "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
    "itens": [
     {
-     "titulo": "Geral GCM prende “baderneiros” e apreende motos em Cajamar Mesmo avisando previamente que haveria fiscalização mais efetiva, a GCM teve trabalho na noite Natalina em Cajamar. Baderneiros usando motos “adulter... 25/12/2026, 10:10",
+     "titulo": "Geral Janones confessa “rachadinha” e pede arquivamento do caso André Janones admitiu, em acordo com a PGR, irregularidades relacionadas ao uso de cartão de crédito de um assessor para despesas pessoais. O acordo... 26/12/2026, 15:55",
+     "url": "https://www.cajamargerais.com.br/news/janones-confessa-rachadinha-e-pede-arquivamento-do-caso"
+    },
+    {
+     "titulo": "Geral GCM prende “baderneiros” e apreende motos em Cajamar 25/12/2026, 10:10",
      "url": "https://www.cajamargerais.com.br/news/gcm-prende-baderneiros-e-apreende-motos-em-cajamar"
     },
     {
@@ -615,10 +619,6 @@
     {
      "titulo": "Geral 🚧 Estrada do Ponunduva tem tráfego prejudicado nesta terça-feira em razão de deslizamento de terra 08/12/2026, 14:01",
      "url": "https://www.cajamargerais.com.br/news/estrada-do-ponunduva-tem-trafego-prejudicado-nesta-terca-feira-em-razao-de-desl"
-    },
-    {
-     "titulo": "Geral 🚨 GCM DE CAJAMAR RECUPERA VEÍCULO PRODUTO DE ROUBO DO ESTADO DE PERNAMBUCO 08/12/2026, 12:54",
-     "url": "https://www.cajamargerais.com.br/news/gcm-de-cajamar-recupera-veiculo-produto-de-roubo-do-estado-de-pernambuco"
     }
    ]
   },
@@ -1351,6 +1351,11 @@
    "fonte": "Jornal Digital da Região Oeste (reserva; repete a Prefeitura)",
    "itens": [
     {
+     "data": "2026-12-26T08:04:26",
+     "titulo": "Megaoperação contra motos barulhentas recolhe cinco guinchos lotados na noite de Natal em Cajamar",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/megaoperacao-contra-motos-barulhentas-recolhe-cinco-guinchos-lotados-na-noite-de-natal-em-cajamar/"
+    },
+    {
      "data": "2026-12-24T12:57:15",
      "titulo": "Kauãn anuncia programa que vai garantir alimentos a 18 mil alunos durante as férias em Cajamar",
      "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-anuncia-programa-que-vai-garantir-alimentos-a-18-mil-alunos-durante-as-ferias-em-cajamar/"
@@ -1544,11 +1549,6 @@
      "data": "2026-11-12T19:15:39",
      "titulo": "Rodrigo França apresenta o solo “Eu Sou Um Hamlet” em Cajamar (SP), no dia 21 de novembro",
      "url": "https://jornaldigitaldaregiaooeste.com.br/rodrigo-franca-apresenta-o-solo-eu-sou-um-hamlet-em-cajamar-sp-no-dia-21-de-novembro/"
-    },
-    {
-     "data": "2026-11-11T08:08:51",
-     "titulo": "Barueri e municípios da Região Oeste registram queda nos índices de criminalidade",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/barueri-e-municipios-da-regiao-oeste-registram-queda-nos-indices-de-criminalidade/"
     }
    ]
   },
