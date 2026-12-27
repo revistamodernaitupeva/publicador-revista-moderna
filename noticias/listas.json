@@ -1,10 +1,35 @@
 {
- "gerado_em": "2026-12-26T08:42:43.540441+00:00",
+ "gerado_em": "2026-12-27T08:42:51.660186+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-26T22:48:50",
+     "titulo": "Grave acidente de trânsito deixa vítimas fatais e bloqueia totalmente a ERS-135 em Getúlio Vargas",
+     "url": "https://jornalboavista.com.br/grave-acidente-de-transito-deixa-vitimas-fatais-e-bloqueia-totalmente-a-ers-135-em-getulio-vargas/"
+    },
+    {
+     "data": "2026-12-26T13:14:10",
+     "titulo": "Nova regra da LRF pode restringir benefícios e gastos públicos a partir de 2027",
+     "url": "https://jornalboavista.com.br/nova-regra-da-lrf-pode-restringir-beneficios-e-gastos-publicos-a-partir-de-2027/"
+    },
+    {
+     "data": "2026-12-26T12:54:10",
+     "titulo": "Onda de calor continua, mas frente fria traz temporais ao Sul",
+     "url": "https://jornalboavista.com.br/onda-de-calor-continua-mas-frente-fria-traz-temporais-ao-sul/"
+    },
+    {
+     "data": "2026-12-26T10:05:38",
+     "titulo": "Tecnologia e agronegócio: Senac Erechim prepara duas novas formações técnicas para 2027",
+     "url": "https://jornalboavista.com.br/tecnologia-e-agronegocio-senac-erechim-prepara-duas-novas-formacoes-tecnicas-para-2027/"
+    },
+    {
+     "data": "2026-12-26T10:00:26",
+     "titulo": "Bombeiros seguem nas buscas por jovem que desapareceu nas águas do Rio Uruguai no Goio-ên",
+     "url": "https://jornalboavista.com.br/bombeiros-seguem-nas-buscas-por-jovem-que-desapareceu-nas-aguas-do-rio-uruguai-no-goio-en/"
+    },
     {
      "data": "2026-12-25T07:01:39",
      "titulo": "Natal: muito além dos presentes, uma oportunidade de renovar o amor, a paz e a solidariedade",
@@ -179,31 +204,6 @@
      "data": "2026-12-22T09:09:37",
      "titulo": "Comil Escola forma 47 funcionários na educação básica",
      "url": "https://jornalboavista.com.br/comil-escola-forma-47-funcionarios-na-educacao-basica/"
-    },
-    {
-     "data": "2026-12-22T08:20:36",
-     "titulo": "Transmissão de cargo marca mudança temporária no comando da Prefeitura de Erechim",
-     "url": "https://jornalboavista.com.br/transmissao-de-cargo-marca-mudanca-temporaria-no-comando-da-prefeitura-de-erechim/"
-    },
-    {
-     "data": "2026-12-22T07:25:40",
-     "titulo": "Ypiranga enfrenta o São Luiz em amistoso nesta quarta-feira, em Ijuí",
-     "url": "https://jornalboavista.com.br/ypiranga-enfrenta-o-sao-luiz-em-amistoso-nesta-quarta-feira-em-ijui/"
-    },
-    {
-     "data": "2026-12-21T22:18:29",
-     "titulo": "Homem é preso e adolescente apreendido por tráfico de drogas em Erechim",
-     "url": "https://jornalboavista.com.br/homem-e-preso-e-adolescente-apreendido-por-trafico-de-drogas-em-erechim-2/"
-    },
-    {
-     "data": "2026-12-21T22:14:46",
-     "titulo": "Mais de 2 milhões de crianças já têm a identidade digital disponível no Gov.br",
-     "url": "https://jornalboavista.com.br/mais-de-2-milhoes-de-criancas-ja-tem-a-identidade-digital-disponivel-no-gov-br/"
-    },
-    {
-     "data": "2026-12-21T16:49:16",
-     "titulo": "Verão exige atenção redobrada com a exposição solar e os cuidados com a pele",
-     "url": "https://jornalboavista.com.br/verao-exige-atencao-redobrada-com-a-exposicao-solar-e-os-cuidados-com-a-pele/"
     }
    ]
   },
@@ -416,6 +416,10 @@
    "fonte": "Jornal Bom Dia",
    "itens": [
     {
+     "titulo": "Colisão provoca três mortes na ERS-135, em Getúlio Vargas",
+     "url": "https://www.jornalbomdia.com.br/noticia/94550/colisao-provoca-tres-mortes-na-ers135-em-getulio-vargas"
+    },
+    {
      "titulo": "Briga deixa cinco feridos nesta véspera de Natal, em Erechim",
      "url": "https://www.jornalbomdia.com.br/noticia/94549/briga-deixa-cinco-feridos-nesta-vespera-de-natal-em-erechim"
     },
@@ -466,10 +470,6 @@
     {
      "titulo": "Tempo dos reencontros e da esperança",
      "url": "https://www.jornalbomdia.com.br/noticia/94537/tempo-dos-reencontros-e-da-esperanca"
-    },
-    {
-     "titulo": "Fica conosco Senhor, para além das luzes",
-     "url": "https://www.jornalbomdia.com.br/noticia/94536/fica-conosco-senhor-para-alem-das-luzes"
     },
     {
      "titulo": "Ressaca pode durar até 24 horas e provocar sintomas físicos e mentais",
@@ -589,6 +589,10 @@
      "url": "https://www.oaltouruguai.com.br/noticia/familia-procura-por-homem-de-63-anos-desaparecido-em-frederico-westphalen/"
     },
     {
+     "titulo": "Geral Calor extremo tem data para perder força no Rio Grande do Sul 25/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/calor-extremo-tem-data-para-perder-forca-no-rio-grande-do-sul/"
+    },
+    {
      "titulo": "Carroceria de caminhão pega fogo na BR-386 entre Frederico Westphalen e Iraí",
      "url": "https://www.oaltouruguai.com.br/noticia/carroceria-de-caminhao-pega-fogo-na-br-386-entre-frederico-westphalen-e-irai/"
     },
@@ -597,28 +601,24 @@
      "url": "https://www.oaltouruguai.com.br/noticia/inspirado-no-padrasto-soldado-retorna-a-frederico-westphalen-para-integrar-o-37o-bpm/"
     },
     {
-     "titulo": "Saúde Erval Seco registra caso de mpox 23/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/erval-seco-registra-caso-de-mpox/"
+     "titulo": "Geral Rompimento de adutora afeta abastecimento de água em quatro municípios da região 26/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/rompimento-de-adutora-afeta-abastecimento-de-agua-em-quatro-municipios-da-regiao/"
+    },
+    {
+     "titulo": "Geral Supermercado Bertoletti encerra campanha de 52 anos com R$ 40 mil em premiações 26/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/supermercado-bertoletti-encerra-campanha-de-52-anos-com-r-40-mil-em-premiacoes/"
+    },
+    {
+     "titulo": "Segurança Pública Jovem de 21 anos morre em incêndio que destruiu residência em Planalto 26/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/jovem-de-21-anos-morre-em-incendio-que-destruiu-residencia-em-planalto/"
+    },
+    {
+     "titulo": "Região Taquaruçu do Sul lidera ranking de desenvolvimento socioeconômico da região 26/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/taquarucu-do-sul-lidera-ranking-de-desenvolvimento-socioeconomico-da-regiao/"
     },
     {
      "titulo": "Geral Natal tem máxima de 39,7°C em Alpestre e sensação térmica de quase 49°C em Iraí 25/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/natal-tem-maxima-de-397c-em-alpestre-e-sensacao-termica-de-quase-49c-em-irai/"
-    },
-    {
-     "titulo": "Geral Dia de Campo apresenta mais de 30 cultivares de milho em Pinheirinho do Vale 25/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/dia-de-campo-apresenta-mais-de-30-cultivares-de-milho-em-pinheirinho-do-vale/"
-    },
-    {
-     "titulo": "Esporte Treinão de Natal reúne mais de 150 pessoas em Palmitinho 25/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/treinao-de-natal-reune-mais-de-150-pessoas-em-palmitinho/"
-    },
-    {
-     "titulo": "Geral Calor extremo tem data para perder força no Rio Grande do Sul 25/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/calor-extremo-tem-data-para-perder-forca-no-rio-grande-do-sul/"
-    },
-    {
-     "titulo": "Região Vista Alegre recebe novo veículo para fortalecer a assistência social 25/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/vista-alegre-recebe-novo-veiculo-para-fortalecer-a-assistencia-social/"
     },
     {
      "titulo": "DEZ 31 FW - Feira do Produtor Frederico Westphalen",
@@ -629,16 +629,12 @@
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
     },
     {
-     "titulo": "Polícia Civil investiga possível queda acidental na morte de homem em Frederico Westphalen 24/12/2026",
+     "titulo": "Polícia Civil investiga possível queda acidental na morte de homem em Frederico … 24/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/policia-civil-investiga-possivel-queda-acidental-na-morte-de-homem-em-frederico-westphalen/"
     },
     {
      "titulo": "23/12/2026 Dança, teatro e emoção marcam os espetáculos “O Baú Mágico” e “O Presépio Vivo”",
      "url": "https://www.oaltouruguai.com.br/noticia/danca-teatro-e-emocao-marcam-os-espetaculos-o-bau-magico-e-o-presepio-vivo/"
-    },
-    {
-     "titulo": "28ª Região Tradicionalista empossa a coordenadoria em Frederico Westphalen 23/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/28a-regiao-tradicionalista-empossa-diretoria-em-frederico-westphalen/"
     },
     {
      "titulo": "Homem é preso por tráfico de drogas durante operação policial em Seberi 23/12/2026",
@@ -685,10 +681,6 @@
      "url": "https://www.oaltouruguai.com.br/noticia/corsan-trabalha-no-conserto-de-tubulacao-de-grande-porte-para-normalizar-abastecimento-de-agua/"
     },
     {
-     "titulo": "Corsan realiza buscas por possível rompimento em tubulação no município de Alpestre 16/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/corsan-realiza-buscas-por-possivel-rompimento-em-tubulacao-no-municipio-de-alpestre/"
-    },
-    {
      "titulo": "Rodeio Bonito receberá área para Parque de Máquinas 18/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/rodeio-bonito-recebera-area-para-parque-de-maquinas/"
     },
@@ -705,7 +697,7 @@
      "url": "https://www.oaltouruguai.com.br/noticia/miniempresa-forma-jovens-de-rodeio-bonito-e-cristal-do-sul/"
     },
     {
-     "titulo": "Natal em Caiçara reúne milhares de pessoas na Praça Graulino Vernier 25/12/2026",
+     "titulo": "Região Natal em Caiçara reúne milhares de pessoas na Praça Graulino Vernier 25/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/natal-em-caicara-reune-milhares-de-pessoas-na-praca-graulino-vernier/"
     },
     {
@@ -733,12 +725,20 @@
      "url": "https://www.oaltouruguai.com.br/noticia/natal-em-ametista-do-sul-tem-apresentacoes-neste-domingo/"
     },
     {
+     "titulo": "Saúde Erval Seco registra caso de mpox 23/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/erval-seco-registra-caso-de-mpox/"
+    },
+    {
      "titulo": "CPI de Erval Seco conclui investigação e defesa do prefeito contesta responsabilização 16/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/cpi-de-erval-seco-conclui-investigacao-e-defesa-do-prefeito-contesta-responsabilizacao/"
     },
     {
      "titulo": "Corsan monitora condições da água no Lajeado Lambedor para retomar serviço em … 14/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/corsan-monitora-condicoes-da-agua-no-rio-fortaleza-para-retomar-servico-em-erval-seco/"
+    },
+    {
+     "titulo": "Chuvas atingem 20 residências e deixam 11 pessoas fora de casa em … 14/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/chuvas-atingem-20-residencias-e-deixam-11-pessoas-fora-de-casa-em-erval-seco/"
     }
    ]
   },
