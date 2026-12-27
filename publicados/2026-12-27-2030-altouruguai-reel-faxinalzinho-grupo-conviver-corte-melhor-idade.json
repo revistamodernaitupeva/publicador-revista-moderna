@@ -13,9 +13,17 @@
   "foto_credito": "Divulgação/Prefeitura de Faxinalzinho",
   "licenca_verificada": false,
   "horario": "2026-12-27T20:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-27T06:15:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18362752417173324",
+      "link": "https://www.instagram.com/reel/DheGG71AAWz/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2026-12-27T23:21:49.582975+00:00"
 }

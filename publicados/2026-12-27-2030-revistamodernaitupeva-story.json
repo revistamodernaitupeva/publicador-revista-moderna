@@ -10,8 +10,15 @@
   "horario": "2026-12-27T20:30:00-03:00",
   "origem": "2026-12-27-1930-itupeva2-vitoria-farias-fmj-pesquisa-congresso-eua.json",
   "titulo": "Estudante de medicina de Jundiaí que trocou o balé pela faculdade vai apresentar pesquisa em congresso nos EUA",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T19:30:41.736763-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18004189815048834",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4061711053364254373"
+    }
+  },
+  "movido_em": "2026-12-27T23:22:02.814224+00:00"
 }
