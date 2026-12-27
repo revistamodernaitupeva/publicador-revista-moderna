@@ -10,8 +10,15 @@
   "horario": "2026-12-27T09:00:00-03:00",
   "origem": "2026-12-27-0730-itupeva2-rockabilly-day-ahtrio-jundiai.json",
   "titulo": "Rockabilly Day tem show, DJ e aula de dança gratuitos neste domingo em cervejaria premiada de Jundiaí",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T08:00:58.407301-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18135597805870227",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4061363162171528529"
+    }
+  },
+  "movido_em": "2026-12-27T11:50:49.302786+00:00"
 }
