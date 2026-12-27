@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-27T17:43:35.133396+00:00",
+ "gerado_em": "2026-12-27T19:43:09.978586+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-27T16:08:39",
+     "titulo": "Operação conjunta intensifica ações de segurança viária e preservação na Serra do Japi",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/27/operacao-conjunta-intensifica-acoes-de-seguranca-viaria-e-preservacao-na-serra-do-japi/"
+    },
     {
      "data": "2026-12-27T11:16:00",
      "titulo": "Balanço 2026: Do agro ao turismo, a Terra da Uva fomenta bons negócios e valoriza a produção local",
@@ -199,11 +204,6 @@
      "data": "2026-12-18T09:55:00",
      "titulo": "Escola da Gente: EMEB Flórida Mestag conquista três pódios em torneio regional de robótica e garante vaga na etapa nacional",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/18/escola-da-gente-emeb-florida-mestag-conquista-tres-podios-em-torneio-regional-de-robotica-e-garante-vaga-na-etapa-nacional/"
-    },
-    {
-     "data": "2026-12-17T18:33:54",
-     "titulo": "Ação integrada das Forças de Segurança garante Operação Natal Seguro em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/acao-integrada-das-forcas-de-seguranca-garante-operacao-natal-seguro-em-jundiai/"
     }
    ]
   },
@@ -629,8 +629,28 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "ESTRADAS Volta do Natal tem pico previsto até 22h nas rodovias",
+     "url": "https://sampi.net.br/jundiai/noticias/3027862/jundiai/2026/12/volta-do-natal-tem-pico-previsto-ate-22h-nas-rodovias"
+    },
+    {
+     "titulo": "TEMPO Calor passa dos 34°C e há previsão de tempestades em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027857/jundiai/2026/12/calor-passa-dos-34c-e-ha-previsao-de-tempestades-em-jundiai"
+    },
+    {
+     "titulo": "RESGATE 13 jovens se perdem na Serra do Japi e são resgatados pela GM",
+     "url": "https://sampi.net.br/jundiai/noticias/3027856/jundiai/2026/12/13-jovens-se-perdem-na-serra-do-japi-e-sao-resgatados-pela-gm"
+    },
+    {
+     "titulo": "Desaparecida Gatinha de 8 meses desaparece no Jardim das Tulipas, em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027855/jundiai/2026/12/gatinha-de-8-meses-desaparece-no-jardim-das-tulipas-em-jundiai"
+    },
+    {
+     "titulo": "BALEADO Homem vai comprar drogas e leva tiro nas nádegas",
+     "url": "https://sampi.net.br/jundiai/noticias/3027845/policia/2026/12/homem-vai-comprar-drogas-e-leva-tiro-nas-nadegas"
+    },
+    {
      "titulo": "MÚSICA Governo confirma mais 31 atrações musicais para a posse de Lula",
-     "url": "https://sampi.net.br/jundiai/noticias/3027841/celebridades/2026/12/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula"
+     "url": "https://sampi.net.br/jundiai/noticias/3027841/celebs/2026/12/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula"
     },
     {
      "titulo": "JUSTIÇA PF prende advogado investigado por incitar atentado contra Lula",
@@ -661,6 +681,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027832/brasil-e-mundo/2026/12/crianca-e-adolescente-morrem-afogados-em-barragem-de-cubatao"
     },
     {
+     "titulo": "ONDA DE CALOR Três cidades de SP enfrentam problemas no abastecimento de água",
+     "url": "https://sampi.net.br/jundiai/noticias/3027829/brasil-e-mundo/2026/12/tres-cidades-de-sp-enfrentam-problemas-no-abastecimento-de-agua"
+    },
+    {
      "titulo": "ACIDENTE 🚛 Carreta perde freios e atinge casa no Jardim do Lago em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027817/jundiai/2026/12/carreta-perde-freios-e-atinge-casa-no-jardim-do-lago-em-jundiai"
     },
@@ -669,16 +693,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027807/receitas-da-sonia/2026/12/pudim-de-panetone"
     },
     {
-     "titulo": "ROUBO E AMEAÇA Ladrão é preso pela PM no boteco",
-     "url": "https://sampi.net.br/jundiai/noticias/3027791/policia/2026/12/ladrao-e-preso-pela-pm-no-boteco"
-    },
-    {
      "titulo": "REI DA AMÉRICA Flaco López e Gómez, do Palmeiras, disputam prêmio com Messi",
      "url": "https://sampi.net.br/jundiai/noticias/3027770/esporte/2026/12/flaco-lopez-e-gomez-do-palmeiras-disputam-premio-com-messi"
     },
     {
      "titulo": "SÃO SILVESTRE São Silvestre começa a entregar kits e espera 55 mil participante",
-     "url": "https://sampi.net.br/jundiai/noticias/3027763/esporte/2026/12/sao-silvestre-comeca-a-entregar-kits-e-espera-55-mil-participante"
+     "url": "https://sampi.net.br/jundiai/noticias/3027763/geral/2026/12/sao-silvestre-comeca-a-entregar-kits-e-espera-55-mil-participante"
     },
     {
      "titulo": "TRANSPORTE Linha 7-Rubi terá intervalos de 24 minutos entre Jundiaí e Morato",
@@ -701,28 +721,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027724/geral/2026/12/idoso-e-preso-apos-familia-chamar-a-pm-mas-pagou-fianca-e-saiu"
     },
     {
-     "titulo": "ECONOMIA DE ÁGUA Defesa Civil pede economia de água durante onda de calor intenso",
-     "url": "https://sampi.net.br/jundiai/noticias/3027710/jundiai/2026/12/defesa-civil-pede-economia-de-agua-durante-onda-de-calor-intenso"
-    },
-    {
-     "titulo": "VOCÊ VIU? Cão Pretinho desaparece no Jardim Guanabara e família pede ajuda",
-     "url": "https://sampi.net.br/jundiai/noticias/3027704/jundiai/2026/12/cao-pretinho-desaparece-no-jardim-guanabara-e-familia-pede-ajuda-"
-    },
-    {
-     "titulo": "CULTURA 🎶 Rockabilly Day e Segunda Sem Desculpa agitam Jundiaí com música",
-     "url": "https://sampi.net.br/jundiai/noticias/3027701/jundiai/2026/12/rockabilly-day-e-segunda-sem-desculpa-agitam-jundiai-com-musica"
-    },
-    {
      "titulo": "MÚSICA Roupa Nova anuncia despedida dos palcos após quase 50 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027697/celebridades/2026/12/roupa-nova-anuncia-despedida-dos-palcos-apos-quase-50-anos"
     },
     {
      "titulo": "1 ESFAQUEAMENTO Homem leva sete facadas em ataque no Centro de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027696/geral/2026/12/homem-leva-sete-facadas-em-ataque-no-centro-de-jundiai"
-    },
-    {
-     "titulo": "BALANÇO 2026 Esporte de Jundiaí atende 10 mil pessoas em 26 modalidades",
-     "url": "https://sampi.net.br/jundiai/noticias/3027694/jundiai/2026/12/esporte-de-jundiai-atende-10-mil-pessoas-em-26-modalidades"
     },
     {
      "titulo": "José Renato Nalini As cartas morreram",
@@ -743,10 +747,6 @@
     {
      "titulo": "Mário Maurici de Lima Moraes Dezembro é o mês da proteção animal",
      "url": "https://sampi.net.br/jundiai/noticias/3027676/opinioes/2026/12/dezembro-e-o-mes-da-protecao-animal"
-    },
-    {
-     "titulo": "ELA CHAMOU A POLÍCIA Homem dorme na casa da irmã e acorda preso pela PM",
-     "url": "https://sampi.net.br/jundiai/noticias/3027671/policia/2026/12/homem-dorme-na-casa-da-irma-e-acorda-preso-pela-pm"
     },
     {
      "titulo": "2 ELA CHAMOU A POLÍCIA Homem dorme na casa da irmã e acorda preso pela PM",
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1216,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "EBC esclarece atuação na cobertura da posse Empresa é responsável pelo pool da cerimônia oficial e avalia exibição do festival cultural na TV Brasil",
+     "titulo": "Ao menos 21 pessoas morrem esmagadas em entrada de show em Camarões O gabinete do primeiro-ministro afirmou em comunicado divulgado neste domingo (27) que 31 pessoas também ficaram feridas, embora nenhuma em estado grave",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ao-menos-21-pessoas-morrem-esmagadas-em-entrada-de-show-em-camaroes"
+    },
+    {
+     "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp"
+    },
+    {
+     "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia"
+    },
+    {
+     "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
+    },
+    {
+     "titulo": "Economia Circular vai integrar currículos da Educação Profissional",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional"
+    },
+    {
+     "titulo": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos"
+    },
+    {
+     "titulo": "EBC esclarece atuação na cobertura da posse",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse"
     },
     {
@@ -1246,30 +1327,6 @@
     {
      "titulo": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio"
-    },
-    {
-     "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc"
-    },
-    {
-     "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus"
-    },
-    {
-     "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes"
-    },
-    {
-     "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr"
-    },
-    {
-     "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres"
-    },
-    {
-     "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio"
     }
    ]
   },
@@ -2197,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-27T19:07:09",
+     "titulo": "Bombeiro de folga é investigado por acidente que matou casal e feriu bebê em rodovia de Itu",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/bombeiro-e-investigado-por-acidente-que-matou-casal-e-feriu-bebe-em-rodovia-de-itu.ghtml"
+    },
+    {
      "data": "2026-12-27T16:57:44",
      "titulo": "Homem é esfaqueado após briga por pagamento de programa sexual em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/homem-e-esfaqueado-apos-briga-por-pagamento-de-programa-em-jundiai.ghtml"
@@ -2390,17 +2452,17 @@
      "data": "2026-12-26T05:05:44",
      "titulo": "Previsão do tempo hoje para Sorocaba (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
-    },
-    {
-     "data": "2026-12-26T05:05:11",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-roque-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-27T15:41:09",
+     "titulo": "Defesa Civil alerta para riscos de banhos em reservatórios, córregos, piscinões e outras estruturas urbanas",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-riscos-de-banhos-em-reservatorios-corregos-piscinoes-e-outras-estruturas-urbanas/"
+    },
     {
      "data": "2026-12-27T13:47:00",
      "titulo": "Em apenas um ano, Fundo Social do Estado equipa todos os Fundos Sociais Municipais com veículos 0 km",
@@ -2595,11 +2657,6 @@
      "data": "2026-12-22T18:20:57",
      "titulo": "Governo de São Paulo entrega Espaço Prevenir a Mogi Mirim",
      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/governo-de-sao-paulo-entrega-espaco-prevenir-a-mogi-mirim/"
-    },
-    {
-     "data": "2026-12-22T17:18:40",
-     "titulo": "Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-onda-de-calor-no-natal-apos-capital-bater-recorde-do-ano-com-355-c/"
     }
    ]
   },
