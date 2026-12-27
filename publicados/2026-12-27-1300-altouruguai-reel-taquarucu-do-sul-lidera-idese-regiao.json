@@ -13,9 +13,17 @@
   "foto_credito": "Jornal O Alto Uruguai",
   "licenca_verificada": false,
   "horario": "2026-12-27T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-27T06:15:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18218388277366306",
+      "link": "https://www.instagram.com/reel/DhdSlSdCjiH/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2026-12-27T15:51:39.898266+00:00"
 }
