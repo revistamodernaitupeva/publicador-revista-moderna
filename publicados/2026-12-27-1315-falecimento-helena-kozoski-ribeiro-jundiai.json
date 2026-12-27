@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-27T13:15:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Nota de falecimento: Helena Kozoski Ribeiro, de 85 anos",
     "texto": "Helena Kozoski Ribeiro, de 85 anos, viúva, moradora do bairro Jardim São Camilo, em Jundiaí, faleceu em 26 de dezembro. O sepultamento será no cemitério municipal Nossa Senhora do Montenegro, em 27 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-27-1315-falecimento-helena-kozoski-ribeiro-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18137103295745791",
+      "link": "https://www.instagram.com/p/DhdUUkXkTry/"
+    },
+    "facebook": {
+      "id": "464166133630381_1730663985092673"
+    },
+    "site": {
+      "id": 12915,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-helena-kozoski-ribeiro-de-85-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-27T16:06:31.456594+00:00"
 }
