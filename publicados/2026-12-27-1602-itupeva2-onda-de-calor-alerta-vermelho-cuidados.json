@@ -18,7 +18,7 @@
     "arevistamoderna"
   ],
   "criado_em": "2026-12-27T14:46:05-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Onda de calor: alerta vermelho é prorrogado até terça e Itupeva segue em atenção",
     "texto": "O Instituto Nacional de Meteorologia (Inmet) prorrogou o alerta vermelho de onda de calor, classificado como \"grande perigo\", até as 23h59 de terça-feira (29). Itupeva já estava na lista de cidades sob o aviso, que indica temperaturas até 5 °C acima da média e risco à saúde.\n\nPara a região de Jundiaí, a previsão da Climatempo aponta máximas entre 33 °C e 34 °C até o Réveillon. Também há possibilidade de pancadas de chuva, com alerta amarelo de tempestade em vigor neste domingo (27), mas a passagem da chuva não deve trazer queda expressiva nas temperaturas.\n\nA orientação das autoridades é manter a hidratação ao longo do dia, mesmo sem sede, evitar a exposição prolongada ao sol nos horários mais quentes e reduzir atividades físicas intensas. Roupas leves e protetor solar ajudam a prevenir desidratação e queimaduras. Crianças, idosos e pessoas com doenças crônicas merecem atenção redobrada, e animais de estimação precisam de água fresca e sombra. Crianças e pets nunca devem ficar dentro de carros.\n\nDurante as pancadas de chuva, a recomendação é não se abrigar debaixo de árvores e desligar aparelhos da tomada em caso de temporal. Em emergências, é possível acionar a Defesa Civil pelo 199 e o Corpo de Bombeiros pelo 193.\n\nFonte: Tribuna de Jundiaí, Inmet e Defesa Civil | Texto de Revista Moderna",
@@ -27,5 +27,20 @@
   },
   "horario": "2026-12-27T16:02:43-03:00",
   "aprovado_em": "2026-12-27T15:56:43-03:00",
-  "aprovacao": "dono: postar agora, 27/12/2026"
+  "aprovacao": "dono: postar agora, 27/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "18667686796052211",
+      "link": "https://www.instagram.com/p/DhdoZbNj-9D/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "site": {
+      "id": 12919,
+      "link": "https://arevistamoderna.com.br/onda-de-calor-alerta-vermelho-e-prorrogado-ate-terca-e-itupeva-segue-em-atencao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-27T19:01:54.346160+00:00"
 }
