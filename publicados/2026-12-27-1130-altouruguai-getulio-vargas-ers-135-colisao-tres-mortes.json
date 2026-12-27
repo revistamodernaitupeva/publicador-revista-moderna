@@ -14,9 +14,16 @@
   "foto_credito": "Arquivo/Jornal Bom Dia",
   "licenca_verificada": false,
   "horario": "2026-12-27T11:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-27T06:15:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18396949180233524",
+      "link": "https://www.instagram.com/p/DhdIR-AH0YI/"
+    }
+  },
+  "movido_em": "2026-12-27T14:21:12.628835+00:00"
 }
