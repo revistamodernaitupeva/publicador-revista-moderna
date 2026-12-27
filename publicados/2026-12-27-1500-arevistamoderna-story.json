@@ -10,7 +10,14 @@
   "horario": "2026-12-27T15:00:00-03:00",
   "origem": "2026-12-27-1315-falecimento-helena-kozoski-ribeiro-jundiai.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T14:00:46.048774-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18106520405654522",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4061544374374092738"
+    }
+  },
+  "movido_em": "2026-12-27T17:50:51.952489+00:00"
 }
