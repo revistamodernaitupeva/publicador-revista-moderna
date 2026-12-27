@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T15:42:51.045147+00:00",
+ "gerado_em": "2026-12-27T17:43:35.133396+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,21 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-27T14:07:39",
+     "titulo": "São Paulo chega a acordo com Vasco e fecha com Adson",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-chega-a-acordo-com-vasco-e-fecha-com-adson/"
+    },
+    {
+     "data": "2026-12-27T13:25:14",
+     "titulo": "São Paulo fecha contratação de Kanu; contrato será até 2028",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-kanu-contrato-sera-ate-2028/"
+    },
+    {
+     "data": "2026-12-27T12:59:17",
+     "titulo": "Supercopa 2027: Veja os detalhes da venda de ingressos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/supercopa-2027-veja-os-detalhes-da-venda-de-ingressos/"
+    },
+    {
      "data": "2026-12-27T12:16:09",
      "titulo": "Danilo faz jogo duro e prioriza Palmeiras",
      "url": "https://tribunadejundiai.com.br/mais/esportes/danilo-faz-jogo-duro-e-prioriza-palmeiras/"
@@ -599,21 +614,6 @@
      "data": "2026-12-26T12:11:50",
      "titulo": "São Paulo e Lucas não chegam a acordo e jogador deve entrar em 2027 livre no mercado",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-lucas-nao-chegam-a-acordo-e-jogador-deve-entrar-em-2027-livre-no-mercado/"
-    },
-    {
-     "data": "2026-12-26T11:08:06",
-     "titulo": "Caso Alice: terceira suspeita de envolvimento na morte de mulher trans é presa; entenda o caso",
-     "url": "https://tribunadejundiai.com.br/policia/morte-mulher-trans-terceira-suspeita-presa/"
-    },
-    {
-     "data": "2026-12-26T11:05:55",
-     "titulo": "Rei da América 2026: Relembre todos os vencedores",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/rei-da-america-2026-relembre-todos-os-vencedores/"
-    },
-    {
-     "data": "2026-12-26T10:44:58",
-     "titulo": "Ahtrio encerra 2026 com rockabilly, dança e cerveja artesanal em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/entretenimento/ahtrio-encerra-2026-com-rockabilly-danca-e-cerveja-artesanal-em-jundiai/"
     }
    ]
   },
@@ -629,8 +629,12 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
-     "titulo": "FOGO Incêndio em casa de repouso deixa cinco feridos em São Paulo",
-     "url": "https://sampi.net.br/jundiai/noticias/3027839/brasil-e-mundo/2026/12/incendio-em-casa-de-repouso-deixa-cinco-feridos-em-sao-paulo"
+     "titulo": "MÚSICA Governo confirma mais 31 atrações musicais para a posse de Lula",
+     "url": "https://sampi.net.br/jundiai/noticias/3027841/celebridades/2026/12/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula"
+    },
+    {
+     "titulo": "JUSTIÇA PF prende advogado investigado por incitar atentado contra Lula",
+     "url": "https://sampi.net.br/jundiai/noticias/3027840/brasil-e-mundo/2026/12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula"
     },
     {
      "titulo": "DATAFOLHA Satisfação em viver no Brasil cai a 52%, pior marca desde 2018",
@@ -783,10 +787,6 @@
     {
      "titulo": "BASQUETERodada de Natal da NBA terá Lakers x Sixers; veja todos os duelos",
      "url": "https://sampi.net.br/jundiai/noticias/3027408/esporte/2026/12/rodada-de-natal-da-nba-tera-lakers-x-sixers-veja-todos-os-duelos"
-    },
-    {
-     "titulo": "ATLETISMOAntártida vai receber triatlo de 100 km em meio a frio extremo",
-     "url": "https://sampi.net.br/jundiai/noticias/3027407/esporte/2026/12/antartida-vai-receber-triatlo-de-100-km-em-meio-a-frio-extremo"
     }
    ]
   },
@@ -800,64 +800,7 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": [
-    {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
-     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
-    },
-    {
-     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
-     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
-    },
-    {
-     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
-     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
-    },
-    {
-     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
-    }
-   ]
+   "itens": []
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1273,7 +1216,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia Defensoria Pública destaca que a falta de energia elétrica compromete a refrigeração dos ambientes, a conservação de alimentos e medicamentos, o abastecimento de água e o funcionamento de equipamentos médicos essenciais à manutenção da vida.",
+     "titulo": "EBC esclarece atuação na cobertura da posse Empresa é responsável pelo pool da cerimônia oficial e avalia exibição do festival cultural na TV Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse"
+    },
+    {
+     "titulo": "Israel lança onda de ataques aéreos no leste do Líbano neste domingo",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/israel-lanca-onda-de-ataques-aereos-no-leste-do-libano-neste-domingo"
+    },
+    {
+     "titulo": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade"
+    },
+    {
+     "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia"
     },
     {
@@ -1315,18 +1270,6 @@
     {
      "titulo": "Programação leva público ao Museu da Imagem e do Som no Rio",
      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio"
-    },
-    {
-     "titulo": "Milícia do Iraque diz que atacou base dos EUA no Kuwait",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/milicia-do-iraque-diz-que-atacou-base-dos-eua-no-kuwait"
-    },
-    {
-     "titulo": "Rússia bombardeia Kiev com mísseis logo após trégua de Natal",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/russia-bombardeia-kiev-com-misseis-logo-apos-tregua-de-natal"
-    },
-    {
-     "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao"
     }
    ]
   },
@@ -2254,6 +2197,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-27T16:57:44",
+     "titulo": "Homem é esfaqueado após briga por pagamento de programa sexual em Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/homem-e-esfaqueado-apos-briga-por-pagamento-de-programa-em-jundiai.ghtml"
+    },
+    {
      "data": "2026-12-27T14:06:06",
      "titulo": "Homem é preso por estupro no interior de SP",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/procurado-pela-justica-e-preso-em-sorocaba.ghtml"
@@ -2315,77 +2263,77 @@
     },
     {
      "data": "2026-12-27T05:03:12",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol, com nevoeiro ao amanhecer; o céu fica com muitas nuvens à tarde e à noite chove",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     },
     {
      "data": "2026-12-27T05:03:09",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-piedade-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T05:01:07",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T05:00:52",
-     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol, com nevoeiro ao amanhecer; o céu fica com muitas nuvens à tarde e à noite chove",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-jundiai-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     },
     {
      "data": "2026-12-27T05:00:46",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol, com nevoeiro ao amanhecer; o céu fica com muitas nuvens à tarde e à noite chove",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     },
     {
      "data": "2026-12-27T05:00:46",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol, com nevoeiro ao amanhecer; o céu fica com muitas nuvens à tarde e à noite chove",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     },
     {
      "data": "2026-12-27T05:00:40",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol, com nevoeiro ao amanhecer; o céu fica com muitas nuvens à tarde e à noite chove",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-itupeva-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     },
     {
      "data": "2026-12-27T05:00:10",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-itu-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T04:59:55",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-ipero-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T04:58:10",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T04:57:45",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol, com nevoeiro ao amanhecer; o céu fica com muitas nuvens à tarde e à noite chove",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     },
     {
      "data": "2026-12-27T04:57:39",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T04:57:08",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T04:56:43",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2026-12-27T04:56:12",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
@@ -2447,17 +2395,17 @@
      "data": "2026-12-26T05:05:11",
      "titulo": "Previsão do tempo hoje para São Roque (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-roque-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-26T05:04:34",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Muitas nuvens o dia todo, com aberturas de sol",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salto-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-27T13:47:00",
+     "titulo": "Em apenas um ano, Fundo Social do Estado equipa todos os Fundos Sociais Municipais com veículos 0 km",
+     "url": "https://www.agenciasp.sp.gov.br/social/em-apenas-um-ano-fundo-social-do-estado-equipa-todos-os-fundos-sociais-municipais-com-veiculos-0-km/"
+    },
     {
      "data": "2026-12-27T11:47:42",
      "titulo": "Governo de SP cria 12 Centros de Ciência para o Desenvolvimento voltados à inclusão de pessoas com deficiência",
@@ -2652,11 +2600,6 @@
      "data": "2026-12-22T17:18:40",
      "titulo": "Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano",
      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-onda-de-calor-no-natal-apos-capital-bater-recorde-do-ano-com-355-c/"
-    },
-    {
-     "data": "2026-12-22T17:08:13",
-     "titulo": "Fundo Social de SP e Polícia Militar distribuem 5 mil cestas básicas durante a Operação Verão Integrada",
-     "url": "https://www.agenciasp.sp.gov.br/social/fundo-social-de-sp-e-policia-militar-distribuem-5-mil-cestas-basicas-durante-a-operacao-verao-integrada/"
     }
    ]
   },
@@ -2724,7 +2667,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
     },
     {
-     "titulo": "1 LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
+     "titulo": "2 LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
     },
     {
