@@ -21,7 +21,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-27T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar)",
   "site": {
     "titulo": "Thais Cuba Art: aos 27 anos, ela reencontrou a pintura e transformou a arte em profissão",
@@ -31,5 +31,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18118641920580609",
+      "link": "https://www.instagram.com/p/Dhd75cfDVoK/",
+      "colaboracao": {
+        "thaiscuba.art": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1730924285066643"
+    },
+    "site": {
+      "id": 12925,
+      "link": "https://arevistamoderna.com.br/thais-cuba-art-aos-27-anos-ela-reencontrou-a-pintura-e-transformou-a-arte-em-profissao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-27T21:52:41.909967+00:00"
 }

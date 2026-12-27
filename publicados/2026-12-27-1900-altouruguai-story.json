@@ -10,8 +10,15 @@
   "horario": "2026-12-27T19:00:00-03:00",
   "origem": "2026-12-27-1730-altouruguai-servico-bolsa-familia-2027-pagamento-4-dias-uteis.json",
   "titulo": "Bolsa Família muda em 2027: a partir de março, pagamento será feito em 4 dias úteis, conforme o final do NIS",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T18:00:43.086106-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18429040990155682",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4061665269902025012"
+    }
+  },
+  "movido_em": "2026-12-27T21:51:06.610695+00:00"
 }
