@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-27-1130-altouruguai-getulio-vargas-ers-135-colisao-tres-mortes.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n⚠️ Três mulheres morreram em um acidente na noite deste sábado (26) na ERS-135, em Getúlio Vargas, perto do Trevo Sul. A colisão envolveu uma caminhonete Amarok, onde estavam as vítimas, e um caminhão. Duas morreram no local e a terceira chegou a ser levada ao Hospital São Roque, mas não resistiu.\n\nOs nomes das vítimas não foram divulgados oficialmente. O motorista do caminhão não estava no local quando as equipes chegaram, e a polícia apura relatos de que o caminhão teria batido em um veículo estacionado no centro da cidade antes do acidente. Bombeiros e o Comando Rodoviário da Brigada Militar atenderam a ocorrência, e a rodovia chegou a ficar totalmente bloqueada no trecho.\n\nFonte: Jornal Bom Dia, com informações do Corpo de Bombeiros e do Comando Rodoviário da Brigada Militar. Foto: Arquivo/Jornal Bom Dia.",
+  "titulo": "Três mulheres morrem em colisão entre caminhonete e caminhão na ERS-135, em Getúlio Vargas, na noite de sábado",
+  "fonte": "Jornal Bom Dia",
+  "fonte_url": "https://www.jornalbomdia.com.br/noticia/94550/colisao-provoca-tres-mortes-na-ers135-em-getulio-vargas",
+  "foto_credito": "Arquivo/Jornal Bom Dia",
+  "licenca_verificada": false,
+  "horario": "2026-12-27T11:30:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-27T06:15:00-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2026-12-27T06:15:00-03:00",
+  "teste_pergunta_final": false
+}

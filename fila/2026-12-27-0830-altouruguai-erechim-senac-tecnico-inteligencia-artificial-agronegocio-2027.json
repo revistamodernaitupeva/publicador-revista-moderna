@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-27-0830-altouruguai-erechim-senac-tecnico-inteligencia-artificial-agronegocio-2027.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🎓 O Senac Erechim terá dois cursos técnicos novos em 2027: Técnico em Inteligência Artificial e Técnico em Agronegócio. A ideia é preparar profissionais para áreas que estão crescendo no mercado de trabalho da região.\n\nO curso de Inteligência Artificial tem 1.200 horas e inclui programação em Python, estatística, banco de dados, computação em nuvem, Machine Learning e processamento de linguagem natural. Ao longo da formação, o aluno pode conquistar três certificações intermediárias: Assistente de Suporte Computacional, Assistente de Análise de Dados e Assistente de Desenvolvimento. O Senac Erechim está em recesso desde 22 de dezembro e volta a atender em 4 de janeiro.\n\nVocê faria um curso técnico em Inteligência Artificial?\n\nFonte: Jornal Boa Vista, com informações do Senac Erechim. Foto: Ilustrativa.",
+  "titulo": "Senac Erechim vai abrir cursos técnicos em Inteligência Artificial e em Agronegócio em 2027; veja como funcionam",
+  "fonte": "Jornal Boa Vista",
+  "fonte_url": "https://jornalboavista.com.br/tecnologia-e-agronegocio-senac-erechim-prepara-duas-novas-formacoes-tecnicas-para-2027/",
+  "foto_credito": "Ilustrativa",
+  "licenca_verificada": false,
+  "horario": "2026-12-27T08:30:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-27T06:15:00-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2026-12-27T06:15:00-03:00",
+  "teste_pergunta_final": true
+}
