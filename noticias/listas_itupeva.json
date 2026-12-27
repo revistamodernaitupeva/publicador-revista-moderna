@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-27T13:42:49.470213+00:00",
+ "gerado_em": "2026-12-27T15:42:51.045147+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-27T11:16:00",
+     "titulo": "Balanço 2026: Do agro ao turismo, a Terra da Uva fomenta bons negócios e valoriza a produção local",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/27/balanco-2026-do-agro-ao-turismo-a-terra-da-uva-fomenta-bons-negocios-e-valoriza-a-producao-local/"
+    },
     {
      "data": "2026-12-26T10:00:00",
      "titulo": "Balanço 2026: Do futebol à bocha, Esporte de Jundiaí atende 10 mil pessoas em 26 diferentes modalidades",
@@ -199,11 +204,6 @@
      "data": "2026-12-17T18:33:54",
      "titulo": "Ação integrada das Forças de Segurança garante Operação Natal Seguro em Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/acao-integrada-das-forcas-de-seguranca-garante-operacao-natal-seguro-em-jundiai/"
-    },
-    {
-     "data": "2026-12-17T16:48:00",
-     "titulo": "Sua marca na 9ª FENS: feira abre oportunidades de patrocínio para empresas",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/17/sua-marca-na-9a-fens-feira-abre-oportunidades-de-patrocinio-para-empresas/"
     }
    ]
   },
@@ -416,6 +416,66 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-27T12:16:09",
+     "titulo": "Danilo faz jogo duro e prioriza Palmeiras",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/danilo-faz-jogo-duro-e-prioriza-palmeiras/"
+    },
+    {
+     "data": "2026-12-27T11:21:30",
+     "titulo": "Veja os detalhes da oferta do São Paulo por Adson",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/veja-os-detalhes-da-oferta-do-sao-paulo-por-adson/"
+    },
+    {
+     "data": "2026-12-27T10:42:52",
+     "titulo": "Enzo e São Paulo negociam rescisão",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/enzo-e-sao-paulo-negociam-rescisao/"
+    },
+    {
+     "data": "2026-12-27T10:33:56",
+     "titulo": "Padrasto é preso após esfaquear enteado durante briga familiar em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/padrasto-esfaqueia-enteado-jundiai/"
+    },
+    {
+     "data": "2026-12-27T10:27:25",
+     "titulo": "Calor não dá trégua: Inmet estende alerta de onda de calor até terça-feira (29)",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/onda-de-calor-inmet-alerta-vermelho-jundiai/"
+    },
+    {
+     "data": "2026-12-27T10:08:10",
+     "titulo": "Projeto de lei prevê fim das notas de R$ 50, R$ 100 e R$ 200 no Brasil",
+     "url": "https://tribunadejundiai.com.br/economia/notas-50-100-200-reais-fim-circulacao-brasil/"
+    },
+    {
+     "data": "2026-12-27T10:07:26",
+     "titulo": "São Paulo sai na frente por Adson, mas tem concorrência",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-sai-na-frente-por-adson-mas-tem-concorrencia/"
+    },
+    {
+     "data": "2026-12-27T09:52:01",
+     "titulo": "Feriados de 2027 em Jundiaí: confira o calendário completo e as datas para emendar",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/feriados-2027-jundiai/"
+    },
+    {
+     "data": "2026-12-27T09:45:07",
+     "titulo": "São Paulo encerra 2026 com pior ataque desde 2019",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-encerra-2026-com-pior-ataque-desde-2019/"
+    },
+    {
+     "data": "2026-12-27T09:44:25",
+     "titulo": "Feriados de 2027: confira o calendário nacional e veja quando será possível emendar",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/feriados-2027-calendario-nacional/"
+    },
+    {
+     "data": "2026-12-27T09:31:39",
+     "titulo": "Homem é esfaqueado após discussão por pagamento de programa em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/homem-esfaqueado-programa-jundiai/"
+    },
+    {
+     "data": "2026-12-27T08:52:42",
+     "titulo": "Santos tem oferta recusada por Jacy",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-tem-oferta-recusada-por-jacy/"
+    },
+    {
      "data": "2026-12-27T08:05:24",
      "titulo": "Calor pela manhã e tempestades à tarde: como fica o tempo em Jundiaí neste domingo (27)",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-27-dezembro-2026/"
@@ -486,6 +546,11 @@
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-ganha-mais-um-concorrente-na-disputa-por-danilo/"
     },
     {
+     "data": "2026-12-26T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (26)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-26-dez-26/"
+    },
+    {
      "data": "2026-12-26T17:58:40",
      "titulo": "Palmeiras disputa senegalês de 17 anos com o Barcelona",
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-disputa-senegales-de-17-anos-com-o-barcelona/"
@@ -549,71 +614,6 @@
      "data": "2026-12-26T10:44:58",
      "titulo": "Ahtrio encerra 2026 com rockabilly, dança e cerveja artesanal em Jundiaí",
      "url": "https://tribunadejundiai.com.br/entretenimento/ahtrio-encerra-2026-com-rockabilly-danca-e-cerveja-artesanal-em-jundiai/"
-    },
-    {
-     "data": "2026-12-26T10:28:13",
-     "titulo": "Jundiaí prevê investimento de R$ 1 milhão em programa de incentivo para atletas em 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/investimento-bolsa-atleta-jundiai-2027/"
-    },
-    {
-     "data": "2026-12-26T10:14:28",
-     "titulo": "Rei da América 2026: Veja os finalistas",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/rei-da-america-2026-veja-os-finalistas/"
-    },
-    {
-     "data": "2026-12-26T09:40:31",
-     "titulo": "Calor intenso: Defesa Civil dá 8 dicas para economizar água sem comprometer a saúde",
-     "url": "https://tribunadejundiai.com.br/saude/dicas-economizar-agua-durante-calor/"
-    },
-    {
-     "data": "2026-12-26T09:30:11",
-     "titulo": "São Paulo não tem Alisson nos planos para 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-nao-tem-alisson-nos-planos-para-2027/"
-    },
-    {
-     "data": "2026-12-26T09:26:06",
-     "titulo": "Estação Espacial Internacional poderá ser vista a olho nu em Jundiaí neste sábado (26)",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/estacao-espacial-internacional-vista-em-jundiai/"
-    },
-    {
-     "data": "2026-12-26T09:08:05",
-     "titulo": "Menino de 9 anos sai de casa em São Paulo e é encontrado sozinho em estação de Jundiaí",
-     "url": "https://tribunadejundiai.com.br/policia/menino-encontrado-estacao-jundiai-natal/"
-    },
-    {
-     "data": "2026-12-26T08:45:59",
-     "titulo": "Neymar promete Santos forte em 2027 e “brigando por tudo”",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/neymar-promete-santos-forte-em-2027-e-brigando-por-tudo/"
-    },
-    {
-     "data": "2026-12-26T07:21:05",
-     "titulo": "Jundiaí segue sob alerta vermelho de calor e amarelo de tempestade neste sábado",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-26-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-26T07:16:25",
-     "titulo": "Corinthians: Ricardinho ganha protagonismo na reorganização interna",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-ricardinho-ganha-protagonismo-na-reorganizacao-interna/"
-    },
-    {
-     "data": "2026-12-25T18:23:57",
-     "titulo": "Cliente se recusa a pagar combustível, esfaqueia e arrasta frentista em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/policia/frentista-esfaqueado-arrastado-jundiai/"
-    },
-    {
-     "data": "2026-12-25T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta sexta-feira (25)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-25-dez-26/"
-    },
-    {
-     "data": "2026-12-25T17:49:43",
-     "titulo": "Neymar apoia 78 famílias e doa R$ 10 milhões para vítimas de enchentes",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/neymar-apoia-78-familias-e-doa-r-10-milhoes-para-vitimas-de-enchentes/"
-    },
-    {
-     "data": "2026-12-25T17:26:10",
-     "titulo": "Santos: 5 times procuram informações sobre Moisés",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-5-times-procuram-informacoes-sobre-moises/"
     }
    ]
   },
@@ -629,36 +629,60 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "FOGO Incêndio em casa de repouso deixa cinco feridos em São Paulo",
+     "url": "https://sampi.net.br/jundiai/noticias/3027839/brasil-e-mundo/2026/12/incendio-em-casa-de-repouso-deixa-cinco-feridos-em-sao-paulo"
+    },
+    {
+     "titulo": "DATAFOLHA Satisfação em viver no Brasil cai a 52%, pior marca desde 2018",
+     "url": "https://sampi.net.br/jundiai/noticias/3027838/brasil-e-mundo/2026/12/satisfacao-em-viver-no-brasil-cai-a-52-pior-marca-desde-2018"
+    },
+    {
+     "titulo": "BRASIL-PARAGUAI Apreensões de canetas emagrecedoras batem recorde na fronteira",
+     "url": "https://sampi.net.br/jundiai/noticias/3027837/brasil-e-mundo/2026/12/apreensoes-de-canetas-emagrecedoras-batem-recorde-na-fronteira"
+    },
+    {
+     "titulo": "POLÍTICA Lula 4 tem 281 promessas, mas só 11 trazem meta mensurável",
+     "url": "https://sampi.net.br/jundiai/noticias/3027836/brasil-e-mundo/2026/12/lula-4-tem-281-promessas-mas-so-11-trazem-meta-mensuravel"
+    },
+    {
+     "titulo": "PORTO BELO Cidade decreta emergência em área de incêndio em lar de idosos",
+     "url": "https://sampi.net.br/jundiai/noticias/3027835/brasil-e-mundo/2026/12/cidade-decreta-emergencia-em-area-de-incendio-em-lar-de-idosos"
+    },
+    {
+     "titulo": "POLÍTICA Carlos Bolsonaro e Malafaia trocam críticas por visita a Jair",
+     "url": "https://sampi.net.br/jundiai/noticias/3027833/brasil-e-mundo/2026/12/carlos-bolsonaro-e-malafaia-trocam-criticas-por-visita-a-jair"
+    },
+    {
+     "titulo": "ACIDENTE Criança e adolescente morrem afogados em barragem de Cubatão",
+     "url": "https://sampi.net.br/jundiai/noticias/3027832/brasil-e-mundo/2026/12/crianca-e-adolescente-morrem-afogados-em-barragem-de-cubatao"
+    },
+    {
+     "titulo": "ACIDENTE 🚛 Carreta perde freios e atinge casa no Jardim do Lago em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3027817/jundiai/2026/12/carreta-perde-freios-e-atinge-casa-no-jardim-do-lago-em-jundiai"
+    },
+    {
      "titulo": "CULINÁRIA Pudim de Panetone",
      "url": "https://sampi.net.br/jundiai/noticias/3027807/receitas-da-sonia/2026/12/pudim-de-panetone"
+    },
+    {
+     "titulo": "ROUBO E AMEAÇA Ladrão é preso pela PM no boteco",
+     "url": "https://sampi.net.br/jundiai/noticias/3027791/policia/2026/12/ladrao-e-preso-pela-pm-no-boteco"
     },
     {
      "titulo": "REI DA AMÉRICA Flaco López e Gómez, do Palmeiras, disputam prêmio com Messi",
      "url": "https://sampi.net.br/jundiai/noticias/3027770/esporte/2026/12/flaco-lopez-e-gomez-do-palmeiras-disputam-premio-com-messi"
     },
     {
-     "titulo": "TRAGÉDIA Vi aquelas que ficaram para morrer, diz vizinho que salvou idosos",
-     "url": "https://sampi.net.br/jundiai/noticias/3027769/brasil-e-mundo/2026/12/vi-aquelas-que-ficaram-para-morrer-diz-vizinho-que-salvou-idosos"
-    },
-    {
      "titulo": "SÃO SILVESTRE São Silvestre começa a entregar kits e espera 55 mil participante",
-     "url": "https://sampi.net.br/jundiai/noticias/3027763/geral/2026/12/sao-silvestre-comeca-a-entregar-kits-e-espera-55-mil-participante"
+     "url": "https://sampi.net.br/jundiai/noticias/3027763/esporte/2026/12/sao-silvestre-comeca-a-entregar-kits-e-espera-55-mil-participante"
     },
     {
      "titulo": "TRANSPORTE Linha 7-Rubi terá intervalos de 24 minutos entre Jundiaí e Morato",
      "url": "https://sampi.net.br/jundiai/noticias/3027760/jundiai/2026/12/linha-7rubi-tera-intervalos-de-24-minutos-entre-jundiai-e-morato"
     },
     {
-     "titulo": "INVESTIGAÇÃO Adolescente é morto na Cidade de Deus (RJ); família acusa PM",
-     "url": "https://sampi.net.br/jundiai/noticias/3027751/brasil-e-mundo/2026/12/adolescente-e-morto-na-cidade-de-deus-rj-familia-acusa-pm"
-    },
-    {
      "titulo": "ONDA DE CALOR SP tem Natal mais quente em 83 anos; sensação chega a 40°C",
      "url": "https://sampi.net.br/jundiai/noticias/3027737/jundiai/2026/12/sp-tem-natal-mais-quente-em-83-anos-sensacao-chega-a-40c--"
-    },
-    {
-     "titulo": "TRAGÉDIA Apenas uma funcionária estava na casa de repouso durante incêndio",
-     "url": "https://sampi.net.br/jundiai/noticias/3027735/brasil-e-mundo/2026/12/apenas-uma-funcionaria-estava-na-casa-de-repouso-durante-incendio"
     },
     {
      "titulo": "SAÚDE Mal-estar após beber: é ressaca, intolerância ou alergia?",
@@ -669,7 +693,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027727/jundiai/2026/12/golpes-com-sites-com-disparam-e-miram-compras-online-via-pix"
     },
     {
-     "titulo": "Idoso é preso após família chamar a PM; mas pagou fiança e saiu",
+     "titulo": "3 EM JUNDIAÍ Idoso é preso após família chamar a PM; mas pagou fiança e saiu",
      "url": "https://sampi.net.br/jundiai/noticias/3027724/geral/2026/12/idoso-e-preso-apos-familia-chamar-a-pm-mas-pagou-fianca-e-saiu"
     },
     {
@@ -689,7 +713,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027697/celebridades/2026/12/roupa-nova-anuncia-despedida-dos-palcos-apos-quase-50-anos"
     },
     {
-     "titulo": "2 ESFAQUEAMENTO Homem leva sete facadas em ataque no Centro de Jundiaí",
+     "titulo": "1 ESFAQUEAMENTO Homem leva sete facadas em ataque no Centro de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027696/geral/2026/12/homem-leva-sete-facadas-em-ataque-no-centro-de-jundiai"
     },
     {
@@ -721,28 +745,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027671/policia/2026/12/homem-dorme-na-casa-da-irma-e-acorda-preso-pela-pm"
     },
     {
-     "titulo": "3 ELA CHAMOU A POLÍCIA Homem dorme na casa da irmã e acorda preso pela PM",
+     "titulo": "2 ELA CHAMOU A POLÍCIA Homem dorme na casa da irmã e acorda preso pela PM",
      "url": "https://sampi.net.br/jundiai/noticias/3027671/geral/2026/12/homem-dorme-na-casa-da-irma-e-acorda-preso-pela-pm"
     },
     {
-     "titulo": "SAÚDE Covid-19 tem nova variante espalhada por todo o Brasil",
+     "titulo": "Covid-19 tem nova variante espalhada por todo o Brasil",
      "url": "https://sampi.net.br/jundiai/noticias/3027668/jundiai/2026/12/covid19-tem-nova-variante-espalhada-por-todo-o-brasil"
-    },
-    {
-     "titulo": "SAÚDE Atendimentos médicos aumentam 31% no Rio durante onda de calor",
-     "url": "https://sampi.net.br/jundiai/noticias/3027652/brasil-e-mundo/2026/12/atendimentos-medicos-aumentam-31-no-rio-durante-onda-de-calor"
-    },
-    {
-     "titulo": "TRAGÉDIA NO NATAL Incêndio em lar de idosos deixa 14 mortos na noite de Natal",
-     "url": "https://sampi.net.br/jundiai/noticias/3027651/brasil-e-mundo/2026/12/incendio-em-lar-de-idosos-deixa-14-mortos-na-noite-de-natal"
-    },
-    {
-     "titulo": "VIOLÊNCIA Jornalista morre após ser baleado em carro no interior de SP",
-     "url": "https://sampi.net.br/jundiai/noticias/3027650/brasil-e-mundo/2026/12/jornalista-morre-apos-ser-baleado-em-carro-no-interior-de-sp"
-    },
-    {
-     "titulo": "ORDEM Justiça manda Sabesp normalizar abastecimento de água em Botucatu",
-     "url": "https://sampi.net.br/jundiai/noticias/3027649/brasil-e-mundo/2026/12/justica-manda-sabesp-normalizar-abastecimento-de-agua-em-botucatu"
     },
     {
      "titulo": "FUTEBOL Corinthians vai de título e sonho da Libertadores à crise",
@@ -753,16 +761,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027635/esporte/2026/12/com-cinco-ouros-brasil-termina-2026-com-15-medalhas-em-mundiais"
     },
     {
-     "titulo": "TEMPO Sábado terá calor de até 36°C e chuva à noite em Jundiaí",
+     "titulo": "Sábado terá calor de até 36°C e chuva à noite em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027625/jundiai/2026/12/sabado-tera-calor-de-ate-36c-e-chuva-a-noite-em-jundiai"
     },
     {
      "titulo": "BASQUETE Argentino cai de cabeça e sofre concussão em jogo da Euroliga",
      "url": "https://sampi.net.br/jundiai/noticias/3027601/esporte/2026/12/argentino-cai-de-cabeca-e-sofre-concussao-em-jogo-da-euroliga"
-    },
-    {
-     "titulo": "1 ACIDENTE FATAL Motociclista morre após acidente na Avenida dos Imigrantes",
-     "url": "https://sampi.net.br/jundiai/noticias/3027581/jundiai/2026/12/motociclista-morre-apos-acidente-na-avenida-dos-imigrantes"
     },
     {
      "titulo": "FUTEBOL FEMININO São Paulo e Inter decidem Supercopa Feminina em dois jogos",
@@ -783,10 +787,6 @@
     {
      "titulo": "ATLETISMOAntártida vai receber triatlo de 100 km em meio a frio extremo",
      "url": "https://sampi.net.br/jundiai/noticias/3027407/esporte/2026/12/antartida-vai-receber-triatlo-de-100-km-em-meio-a-frio-extremo"
-    },
-    {
-     "titulo": "FUTEBOLLazio conquista Supercopa da Itália e encerra jejum de 7 anos",
-     "url": "https://sampi.net.br/jundiai/noticias/3027406/esporte/2026/12/lazio-conquista-supercopa-da-italia-e-encerra-jejum-de-7-anos"
     }
    ]
   },
@@ -862,6 +862,11 @@
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
    "itens": [
+    {
+     "data": "2026-12-26T18:00:00",
+     "titulo": "Falecimentos em Jundiaí neste sábado (26)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-26-dez-26/"
+    },
     {
      "data": "2026-12-25T18:00:00",
      "titulo": "Falecimentos em Jundiaí nesta sexta-feira (25)",
@@ -1056,11 +1061,6 @@
      "data": "2026-11-15T18:00:00",
      "titulo": "Falecimentos em Jundiaí neste domingo (15)",
      "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-15-nov-26/"
-    },
-    {
-     "data": "2026-11-14T18:00:00",
-     "titulo": "Falecimentos em Jundiaí neste sábado (14)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-14-nov-26/"
     }
    ]
   },
@@ -1273,7 +1273,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "PF prende advogado investigado por incitar atentado contra Lula O advogado é investigado por ameaças contra o chefe do Executivo e incentivo à prática de atos violentos contra Lula e seus apoiadores.",
+     "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia Defensoria Pública destaca que a falta de energia elétrica compromete a refrigeração dos ambientes, a conservação de alimentos e medicamentos, o abastecimento de água e o funcionamento de equipamentos médicos essenciais à manutenção da vida.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia"
+    },
+    {
+     "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
+    },
+    {
+     "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor"
+    },
+    {
+     "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula"
     },
     {
@@ -1315,18 +1327,6 @@
     {
      "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao"
-    },
-    {
-     "titulo": "Mobilidade urbana é questão de desigualdade social, diz especialista",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista"
-    },
-    {
-     "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5"
-    },
-    {
-     "titulo": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-27T14:06:06",
+     "titulo": "Homem é preso por estupro no interior de SP",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/procurado-pela-justica-e-preso-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-27T11:00:00",
      "titulo": "Garoto que criou violão de papelão para 'burlar' regra em escola viraliza na internet em vídeo tocando Nirvana",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/garoto-que-criou-violao-de-papelao-para-burlar-regra-em-escola-viraliza-na-internet-em-video-tocando-nirvana.ghtml"
@@ -2447,17 +2452,17 @@
      "data": "2026-12-26T05:04:34",
      "titulo": "Previsão do tempo hoje para Salto (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salto-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-26T05:04:14",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-27T11:47:42",
+     "titulo": "Governo de SP cria 12 Centros de Ciência para o Desenvolvimento voltados à inclusão de pessoas com deficiência",
+     "url": "https://www.agenciasp.sp.gov.br/ciencia-e-tecnologia/sp-12-centros-desenvolvimento/"
+    },
     {
      "data": "2026-12-27T10:06:02",
      "titulo": "Governo de SP monta gabinete de crise para acompanhar retomada do abastecimento de água na Baixada Santista",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-22T17:08:13",
      "titulo": "Fundo Social de SP e Polícia Militar distribuem 5 mil cestas básicas durante a Operação Verão Integrada",
      "url": "https://www.agenciasp.sp.gov.br/social/fundo-social-de-sp-e-policia-militar-distribuem-5-mil-cestas-basicas-durante-a-operacao-verao-integrada/"
-    },
-    {
-     "data": "2026-12-22T16:04:29",
-     "titulo": "Centro Paula Souza divulga lista de aprovados para o Intercâmbio Cultural 2027",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/centro-paula-souza-divulga-lista-de-aprovados-para-o-intercambio-cultural-2027/"
     }
    ]
   },
@@ -2672,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "2 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
+     "titulo": "ANIVERSÁRIO De bairro rural a polo econômico: Jacaré completa 41 anos como distrito de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/de-bairro-rural-a-polo-economico-jacare-completa-41-anos-como-distrito-de-cabreuva-5758"
+    },
+    {
+     "titulo": "Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal Velório será realizado nesta sexta-feira (25), a partir das 13h, no Centro de Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
     },
     {
@@ -2680,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/casa-em-cabreuva-vira-atracao-natalina-e-encanta-criancas-e-adultos-4411"
     },
     {
-     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão Desentendimento entre primos no bairro Vale Verde terminou com a Polícia Militar sendo acionada...",
+     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
     },
     {
@@ -2726,10 +2730,6 @@
     {
      "titulo": "Atualização Após repercussão no Portal da Cidade, mãe reconhece filho e devolve bicicleta furtada",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/apos-repercussao-no-portal-da-cidade-mae-reconhece-filho-e-devolve-bicicleta-furtada-0622"
-    },
-    {
-     "titulo": "Economia O doce segredo de Cabreúva que poucos moradores conhecem",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/o-doce-segredo-de-cabreuva-que-poucos-moradores-conhecem-5723"
     }
    ]
   },
