@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T21:43:27.667929+00:00",
+ "gerado_em": "2026-12-27T23:43:20.374068+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-27T22:20:45",
+     "titulo": "Mulher é morta em casa no bairro Moreiras, em Mairinque",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/mulher-e-morta-em-casa-em-mairinque.ghtml"
+    },
+    {
      "data": "2026-12-27T20:53:50",
      "titulo": "Serra do Japi: grupo de jovens é resgatado após se perder em trilha de cachoeira em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/serra-do-japi-grupo-de-jovens-e-resgatado-apos-se-perder-em-trilha-de-cachoeira-em-jundiai.ghtml"
@@ -2447,11 +2452,6 @@
      "data": "2026-12-26T05:06:44",
      "titulo": "Previsão do tempo hoje para Votorantim (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
-    },
-    {
-     "data": "2026-12-26T05:06:14",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-varzea-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     }
    ]
   },
@@ -2737,6 +2737,11 @@
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
     {
+     "data": "2026-12-27T20:16:08",
+     "titulo": "Dupla é flagrada pela GCM tentando furtar unidade dos Correios em Várzea Paulista",
+     "url": "https://poptvweb.com.br/dupla-e-flagrada-pela-gcm-tentando-furtar-unidade-dos-correios-em-varzea-paulista/"
+    },
+    {
      "data": "2026-12-27T09:08:44",
      "titulo": "Homem agride namorada com capacete, quebra quatro dentes dela e acaba preso em Itatiba",
      "url": "https://poptvweb.com.br/homem-agride-namorada-com-capacete-quebra-quatro-dentes-dela-e-acaba-preso-em-itatiba/"
@@ -2930,11 +2935,6 @@
      "data": "2026-12-19T19:01:43",
      "titulo": "Criminosos roubam R$ 19,8 mil de vítima na porta de casa; um é preso pela PM na Vila Nambi",
      "url": "https://poptvweb.com.br/criminosos-roubam-r-198-mil-de-vitima-na-porta-de-casa-um-e-preso-pela-pm-na-vila-nambi/"
-    },
-    {
-     "data": "2026-12-19T12:53:00",
-     "titulo": "Falta de pagamento da Prefeitura paralisa coleta de lixo em Campo Limpo Paulista",
-     "url": "https://poptvweb.com.br/falta-de-pagamento-da-prefeitura-paralisa-coleta-de-lixo-em-campo-limpo-paulista/"
     }
    ]
   }
