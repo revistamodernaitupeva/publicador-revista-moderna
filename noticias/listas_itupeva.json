@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T11:43:27.450074+00:00",
+ "gerado_em": "2026-12-27T13:42:49.470213+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,12 +629,20 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "CULINÁRIA Pudim de Panetone",
+     "url": "https://sampi.net.br/jundiai/noticias/3027807/receitas-da-sonia/2026/12/pudim-de-panetone"
+    },
+    {
      "titulo": "REI DA AMÉRICA Flaco López e Gómez, do Palmeiras, disputam prêmio com Messi",
      "url": "https://sampi.net.br/jundiai/noticias/3027770/esporte/2026/12/flaco-lopez-e-gomez-do-palmeiras-disputam-premio-com-messi"
     },
     {
      "titulo": "TRAGÉDIA Vi aquelas que ficaram para morrer, diz vizinho que salvou idosos",
      "url": "https://sampi.net.br/jundiai/noticias/3027769/brasil-e-mundo/2026/12/vi-aquelas-que-ficaram-para-morrer-diz-vizinho-que-salvou-idosos"
+    },
+    {
+     "titulo": "SÃO SILVESTRE São Silvestre começa a entregar kits e espera 55 mil participante",
+     "url": "https://sampi.net.br/jundiai/noticias/3027763/geral/2026/12/sao-silvestre-comeca-a-entregar-kits-e-espera-55-mil-participante"
     },
     {
      "titulo": "TRANSPORTE Linha 7-Rubi terá intervalos de 24 minutos entre Jundiaí e Morato",
@@ -757,10 +765,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027581/jundiai/2026/12/motociclista-morre-apos-acidente-na-avenida-dos-imigrantes"
     },
     {
-     "titulo": "Homem é esfaqueado ao cobrar uma aposta de futebol",
-     "url": "https://sampi.net.br/jundiai/noticias/3027551/geral/2026/12/homem-e-esfaqueado-ao-cobrar-uma-aposta-de-futebol"
-    },
-    {
      "titulo": "FUTEBOL FEMININO São Paulo e Inter decidem Supercopa Feminina em dois jogos",
      "url": "https://sampi.net.br/jundiai/noticias/3027525/geral/2026/12/sao-paulo-e-inter-decidem-supercopa-feminina-em-dois-jogos"
     },
@@ -783,10 +787,6 @@
     {
      "titulo": "FUTEBOLLazio conquista Supercopa da Itália e encerra jejum de 7 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027406/esporte/2026/12/lazio-conquista-supercopa-da-italia-e-encerra-jejum-de-7-anos"
-    },
-    {
-     "titulo": "PLANEJAMENTO Janeiro chega com contas que ameaçam o orçamento familiar",
-     "url": "https://sampi.net.br/jundiai/noticias/3027323/jundiai/2026/12/janeiro-chega-com-contas-que-ameacam-o-orcamento-familiar-"
     }
    ]
   },
@@ -1273,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C Segundo a Defesa Civil de São Paulo, a onda de calor vai persistir em todo o estado até a próxima quinta-feira (31), mantendo temperaturas elevadas em praticamente todas as regiões.",
+     "titulo": "PF prende advogado investigado por incitar atentado contra Lula O advogado é investigado por ameaças contra o chefe do Executivo e incentivo à prática de atos violentos contra Lula e seus apoiadores.",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula"
+    },
+    {
+     "titulo": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio"
+    },
+    {
+     "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc"
     },
     {
@@ -1319,14 +1327,6 @@
     {
      "titulo": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura"
-    },
-    {
-     "titulo": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo"
-    },
-    {
-     "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc"
     }
    ]
   },
@@ -2459,6 +2459,11 @@
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
     {
+     "data": "2026-12-27T10:06:02",
+     "titulo": "Governo de SP monta gabinete de crise para acompanhar retomada do abastecimento de água na Baixada Santista",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-gabinete-de-crise-para-acompanhar-retomada-do-abastecimento-de-agua-na-baixada-santista/"
+    },
+    {
      "data": "2026-12-27T08:43:00",
      "titulo": "Casa Paulista supera meio milhão de atendimentos habitacionais viabilizados em 4 anos, com 387 mil já concluídos",
      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/casa-paulista-supera-meio-milhao-de-atendimentos-habitacionais-viabilizados-em-4-anos-com-387-mil-ja-concluidos/"
@@ -2652,11 +2657,6 @@
      "data": "2026-12-22T16:04:29",
      "titulo": "Centro Paula Souza divulga lista de aprovados para o Intercâmbio Cultural 2027",
      "url": "https://www.agenciasp.sp.gov.br/educacao/centro-paula-souza-divulga-lista-de-aprovados-para-o-intercambio-cultural-2027/"
-    },
-    {
-     "data": "2026-12-22T15:35:42",
-     "titulo": "Rodovias estaduais de SP devem receber mais de 105 milhões de veículos durante as festas de Natal e Ano Novo",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/rodovias-estaduais-de-sp-devem-receber-mais-de-105-milhoes-de-veiculos-durante-as-festas-de-natal-e-ano-novo/"
     }
    ]
   },
@@ -2736,6 +2736,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-27T09:08:44",
+     "titulo": "Homem agride namorada com capacete, quebra quatro dentes dela e acaba preso em Itatiba",
+     "url": "https://poptvweb.com.br/homem-agride-namorada-com-capacete-quebra-quatro-dentes-dela-e-acaba-preso-em-itatiba/"
+    },
     {
      "data": "2026-12-26T15:59:48",
      "titulo": "Padrasto esfaqueia enteado durante confusão familiar e acaba preso por tentativa de homicídio em Jundiaí",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-19T12:53:00",
      "titulo": "Falta de pagamento da Prefeitura paralisa coleta de lixo em Campo Limpo Paulista",
      "url": "https://poptvweb.com.br/falta-de-pagamento-da-prefeitura-paralisa-coleta-de-lixo-em-campo-limpo-paulista/"
-    },
-    {
-     "data": "2026-12-19T10:34:14",
-     "titulo": "Motorista embriagado causa acidente na Rodovia dos Bandeirantes, foge na contramão e acaba preso",
-     "url": "https://poptvweb.com.br/motorista-embriagado-causa-acidente-na-rodovia-dos-bandeirantes-foge-na-contramao-e-acaba-preso/"
     }
    ]
   }
