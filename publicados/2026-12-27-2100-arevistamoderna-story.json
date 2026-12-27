@@ -10,7 +10,14 @@
   "horario": "2026-12-27T21:00:00-03:00",
   "origem": "2026-12-27-1900-sbri-campea-invicta-futsal-feminino-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T20:00:50.415525-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18165654076516350",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4061725744987466169"
+    }
+  },
+  "movido_em": "2026-12-27T23:51:14.243614+00:00"
 }
