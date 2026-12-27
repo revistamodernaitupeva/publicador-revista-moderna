@@ -1,0 +1,12 @@
+Rodada Itupeva 27/12/2026 (05:46)
+Robo (listas): J ok, TI ok (ultima 20/12, tudo ja usado), T ok, JJ ok, G ok, SP ok, TCL/TVP/TLV/TJA ok (nada novo), PC ok (so luto/policial), PT ok (so policial), P e CB: 403 (usei WebSearch/WebFetch: itupeva.sp.gov.br e IA Noticias).
+Robo (materias): 4 URLs ok (JJ golpes, JJ agua, SP calor, SP Arsesp).
+Itupeva tem muita materia ja usada pela conta itupeva2 (saude bucal, gestantes, fundo social, desperdicio zero, castracao, merenda etc.): descartadas por repeticao.
+Descartados: Sabesp/Arsesp Botucatu (fora da regiao); Balanco Esporte Jundiai (pouco util); Campo Limpo cassacao (politica); policiais (tema proibido); Brasil/mundo (incendio lar idosos SC: tragedia).
+Enfileirados:
+07:00 Concurso Prefeitura de Itupeva 79 vagas, ultimo dia (Prefeitura de Itupeva) - arte sem foto (foto da fonte era banner com texto). Itupeva.
+12:30 Onda de calor / frente fria / economia de agua (Agencia SP + Defesa Civil via JJ) - foto Agencia SP, placa borrada. Regiao/estado.
+19:00 SBRI campea invicta futsal feminino de Itupeva (IA Noticias) - gente e conquistas, arte sem foto (foto era de Jornal Expressao/divulgacao). Itupeva.
+22:00 Golpes com sites .com e Pix (Jornal de Jundiai) - foto do proprio JJ. Servico.
+Fotos baixadas e removidas: it-concurso-itupeva-79, it-calor-defesa-civil, it-golpes-pix.
+Obs: so 2 dos 4 sobre Itupeva (atingido o minimo); noticias novas de Itupeva escassas no domingo pos-Natal.
