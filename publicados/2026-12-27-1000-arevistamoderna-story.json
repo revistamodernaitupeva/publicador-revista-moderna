@@ -10,7 +10,14 @@
   "horario": "2026-12-27T10:00:00-03:00",
   "origem": "2026-12-27-0700-concurso-itupeva-79-vagas-ultimo-dia-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T09:01:26.609204-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17984449833174489",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4061393432286797146"
+    }
+  },
+  "movido_em": "2026-12-27T12:50:53.218008+00:00"
 }
