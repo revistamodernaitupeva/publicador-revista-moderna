@@ -1,0 +1,38 @@
+{
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-28-1105-falecimento-celso-pereira-gomes-jundiai.jpg"
+  ],
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\nNota de falecimento 🕊️\n\nCelso Pereira Gomes, de 81 anos, casado, morador do bairro Vila Rami, em Jundiaí, faleceu em 26 de dezembro. O sepultamento foi no cemitério municipal Nossa Senhora do Desterro, em 27 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\n#NotaDePesar #Jundiaí #Falecimento #Luto #RevistaModerna\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+  "fonte": "Velório Municipal de Jundiaí",
+  "foto_credito": "",
+  "licenca_verificada": false,
+  "horario": "2026-12-28T11:05:00-03:00",
+  "status": "publicado",
+  "site": {
+    "titulo": "Nota de falecimento: Celso Pereira Gomes, de 81 anos",
+    "texto": "Celso Pereira Gomes, de 81 anos, casado, morador do bairro Vila Rami, em Jundiaí, faleceu em 26 de dezembro. O sepultamento foi no cemitério municipal Nossa Senhora do Desterro, em 27 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-28-1105-falecimento-celso-pereira-gomes-jundiai-site.jpg",
+    "status": "publish"
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18002265807108851",
+      "link": "https://www.instagram.com/p/DhfqL8sjXVO/"
+    },
+    "facebook": {
+      "id": "464166133630381_1731587228333682"
+    },
+    "site": {
+      "id": 12956,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-celso-pereira-gomes-de-81-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T13:55:59.842175+00:00"
+}
