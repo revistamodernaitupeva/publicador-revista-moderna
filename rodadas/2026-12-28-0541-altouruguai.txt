@@ -1,0 +1,36 @@
+RODADA ALTO URUGUAI - 28/12/2026 (rotina diária, aprovação prévia do dono)
+Início 05:41. Grade-alvo: 6 matérias + 2 serviços + 2 reels. Montado: 6 postagens (4 matérias, 1 serviço, 1 reel) por falta de pauta boa.
+Sem PAUSA, sem atrasados de 27-28/12 (nenhum erro 2207051). Último post de ontem: Jornal Bom Dia (22:00) -> primeira matéria de hoje: Rádio Aratiba.
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias: listas 08:43 UTC; materias 08:45 UTC (ok).
+- Poucas novidades (fim de semana pós-Natal): Boa Vista (alerta de calor nacional, vítimas da ERS-135, tráfico), Rádio Aratiba (retrospectiva, RS-420), Bom Dia (nada novo desde 26/12), O Alto Uruguai (temporais de domingo, furto em Seberi, RGE/pets), Rádio Comunidade (nada novo desde 22/12).
+- Serviço previsão: MetSul Meteorologia, "Vem aí outra semana de alto risco..." (27/12/2026), lido hoje.
+- Outros serviços pesquisados e descartados: funcionamento de serviços estaduais no Ano-Novo (só páginas de 2024/2025), matrículas da rede estadual (página de 2025), processos seletivos de Erechim (sem página oficial atual lida hoje), Sine Erechim (matéria de 07/12), réveillon gratuito na região (nada oficial), reforma tributária a partir de 1º/1 (Secom, 26/11/2026; confirmado, mas é tipo "o que muda", repetido de ontem).
+
+FILA (hora | tipo | fonte | matéria | pergunta final?)
+07:00 | serviço (previsão do tempo) | MetSul | Semana da virada: 50 a 100 mm na maior parte do RS; instabilidade na metade norte em 31/12 e 1º/1 | não
+08:30 | matéria | Rádio Aratiba | RS-420: dois acidentes no fim de semana entre Aratiba e Erechim | SIM ("Você costuma passar por esse trecho da RS-420?")
+11:30 | matéria | Jornal Bom Dia | Fogos e rolhas de espumante: riscos para os olhos na virada | não
+13:00 | REEL | O Alto Uruguai | CPFL RGE: fios e carregadores são risco de choque para pets | não
+14:30 | matéria | Rádio Aratiba | Retrospectiva 2026: granizo, tornados e jornada de 42 horas | SIM ("Qual foi o fato que mais marcou o seu 2026?")
+19:00 | matéria | Jornal Bom Dia | Ressaca pode durar até 24 horas: como evitar | SIM ("Você vai pegar leve na virada deste ano?")
+Horários sem post: 16:00, 17:30 (2º serviço), 20:30 (2º reel), 22:00.
+Teste da pergunta final: 08:30, 14:30 e 19:00 (campo "teste_pergunta_final": true no JSON).
+
+FOTOS / ARTES
+- Previsão e retrospectiva: arte só com texto (fundo_texto.py). A imagem da Rádio Aratiba era uma vinheta com a marca da rádio.
+- Olhos: imagem da fonte (PNG) falhou 2 vezes no download -> Fireworks5_amk.jpg (AngMoKio, CC BY-SA 2.5), a mesma usada em 25/12.
+- Ressaca: recorte sem o calendário com texto que aparecia na imagem.
+- RS-420: foto do carro fora da pista, sem pessoas.
+- Reel: ffmpeg 6.1.1; 10 s, 1080x1920; quadro do segundo 5 conferido.
+- Removidas de fotos/ as fotos desta rodada (au-*).
+
+DESCARTADAS
+- Vítimas da ERS-135 identificadas: repete o acidente de ontem.
+- Tráfico em Erechim, furto em Seberi, jovem desaparecido no Goio-ên, carroceria em chamas na BR-386: limite de 1 crime/acidente por dia (ficou a RS-420), ou antigo.
+- Alerta de calor (Boa Vista) e temporais de domingo (O Alto Uruguai): nacional ou já passado; coberto pelo serviço da previsão.
+- Machadinho Parada Natalina/Réveillon: réveillon já postado em 26/12.
+- Barra do Rio Azul (Defesa Civil, com o governador; encerramento do Natal): institucional / mesmo evento do sorteio de ontem.
+- Atlântico (reforço e diretoria): esporte, pouco apelo.
+- Nova regra da LRF, Senac, Taquaruçu/Idese, Bertoletti: descartados ou já usados ontem.
