@@ -10,7 +10,14 @@
   "horario": "2026-12-28T10:00:00-03:00",
   "origem": "2026-12-28-0700-parque-cidade-piscina-recesso-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T09:01:05.496123-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "17986909014172715",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4062118104855684743"
+    }
+  },
+  "movido_em": "2026-12-28T12:50:46.988570+00:00"
 }
