@@ -10,7 +10,14 @@
   "horario": "2026-12-28T21:00:00-03:00",
   "origem": "2026-12-28-1930-renata-argento-influenciadora-jundiai-prata-925.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T20:00:52.071345-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18154598095570375",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4062450379170864126"
+    }
+  },
+  "movido_em": "2026-12-28T23:50:52.087353+00:00"
 }
