@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-28T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Jundiaí tem 3,5 milhões de pés de uva e produz cerca de 40 mil toneladas por ano",
     "texto": "Quantos pés de uva existem na Terra da Uva? Em Jundiaí, são aproximadamente 3,5 milhões de videiras, distribuídas em cerca de 400 propriedades rurais. Juntas, elas produzem uma safra anual estimada em 40 mil toneladas da fruta.\n\nOs números foram divulgados no domingo (27) pela Prefeitura de Jundiaí, no balanço de 2026 das atividades de agronegócio, abastecimento e turismo. Neste ano, o município destinou mais de R$ 1,5 milhão a subsídios rurais, reabriu a Casa da Agricultura e registrou mais de 200 atendimentos pelo programa Patrulha Agrícola.\n\nAtualmente, 24 agricultores participam do programa Produtor na Praça, com venda direta de frutas, verduras e legumes cultivados em suas propriedades. O Jundiaí Feito à Mão reúne mais de 300 artesãos cadastrados. A Festa da Uva de 2026 recebeu mais de 300 mil visitantes, de 397 cidades e 39 países.\n\nPara 2027, a proposta da administração municipal é investir em mais três ou quatro varejões noturnos em diferentes bairros. Segundo a prefeitura, Jundiaí recebe mais de 1,2 milhão de turistas por ano.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-28-1900-uvas-jundiai-35-milhoes-pes-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18082990430751197",
+      "link": "https://www.instagram.com/p/DhgglABjdw6/"
+    },
+    "facebook": {
+      "id": "464166133630381_1731956658296739"
+    },
+    "site": {
+      "id": 12985,
+      "link": "https://arevistamoderna.com.br/jundiai-tem-35-milhoes-de-pes-de-uva-e-produz-cerca-de-40-mil-toneladas-por-ano/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T21:51:20.431888+00:00"
 }

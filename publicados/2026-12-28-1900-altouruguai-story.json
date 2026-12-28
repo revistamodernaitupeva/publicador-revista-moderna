@@ -10,8 +10,15 @@
   "horario": "2026-12-28T19:00:00-03:00",
   "origem": "2026-12-28-1430-altouruguai-retrospectiva-2026-radio-aratiba-granizo-tornados-42-horas.json",
   "titulo": "Granizo, tornados e jornada de 42 horas: Rádio Aratiba relembra os fatos que marcaram 2026 no Alto Uruguai",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T18:00:51.315757-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18131520127914407",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4062390074910783696"
+    }
+  },
+  "movido_em": "2026-12-28T21:51:03.524448+00:00"
 }
