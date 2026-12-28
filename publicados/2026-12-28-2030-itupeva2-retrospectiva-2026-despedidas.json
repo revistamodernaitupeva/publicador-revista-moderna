@@ -24,7 +24,7 @@
     "arevistamoderna"
   ],
   "criado_em": "2026-12-28T10:26:27-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Retrospectiva 2026: as despedidas que marcaram o ano",
     "texto": "O ano de 2026 termina com a lembrança de artistas e personalidades que marcaram gerações de brasileiros. A Revista Moderna reuniu alguns dos nomes que se despediram ao longo dos últimos meses.\n\nNa televisão, o país perdeu dois autores de novelas de grande sucesso: Manoel Carlos, em 10 de janeiro, aos 92 anos, e Benedito Ruy Barbosa, em 7 de julho, aos 95. As atrizes Laura Cardoso, aos 98 anos, e Glória Menezes, aos 91, morreram em dias seguidos, em 17 e 18 de agosto. A dramaturgia também se despediu do ator e diretor Dennis Carvalho, em 28 de fevereiro, aos 78 anos, do ator e dramaturgo Juca de Oliveira, em 21 de março, aos 91, e do ator e diretor Gracindo Júnior, em setembro, aos 83.\n\nNa música, partiram Rick, da dupla com Renner, em 21 de setembro, aos 59 anos; Netinho, um dos nomes do axé, em 13 de outubro, aos 60; o cantor e compositor Benito di Paula, em 18 de outubro, aos 84; e a cantora Claudette Soares, em 13 de novembro, aos 91.\n\nO esporte perdeu Oscar Schmidt, ídolo do basquete, em 17 de abril, aos 68 anos. No jornalismo, o país se despediu de Renato Machado, em 16 de julho, aos 83, e do jornalista e escritor Zuenir Ventura, em 22 de setembro, aos 95.\n\nNo exterior, entre os nomes lembrados estão Catherine O'Hara (71 anos), Chuck Norris (86), Dolly Parton (80), Patrick Stewart (86), Michael Caine (93) e Clint Eastwood, que morreu em 22 de dezembro, aos 96.\n\nFonte: Terra, Exame e outros veículos | Texto de Revista Moderna",
@@ -33,5 +33,23 @@
   },
   "horario": "2026-12-28T20:30:00-03:00",
   "aprovado_em": "2026-12-28T10:33:47-03:00",
-  "aprovacao": "dono: agendar para as 20:30 (28/12/2026)"
+  "aprovacao": "dono: agendar para as 20:30 (28/12/2026)",
+  "resultado": {
+    "instagram": {
+      "id": "18127253464982125",
+      "link": "https://www.instagram.com/p/Dhgq5clIB4R/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1836180808512349"
+    },
+    "site": {
+      "id": 12991,
+      "link": "https://arevistamoderna.com.br/retrospectiva-2026-as-despedidas-que-marcaram-o-ano/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T23:21:47.585918+00:00"
 }
