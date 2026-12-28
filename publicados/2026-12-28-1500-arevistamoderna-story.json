@@ -10,7 +10,14 @@
   "horario": "2026-12-28T15:00:00-03:00",
   "origem": "2026-12-28-1400-giovanna-medeiros-influencer-varzea-paulista.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T14:00:55.622535-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18388969225301112",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4062269153938887659"
+    }
+  },
+  "movido_em": "2026-12-28T17:50:52.937747+00:00"
 }
