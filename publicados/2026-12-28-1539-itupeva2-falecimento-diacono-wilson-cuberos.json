@@ -19,7 +19,7 @@
     "arevistamoderna"
   ],
   "criado_em": "2026-12-28T15:33:15-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Morre o diácono Wilson Roberto Cuberos, de Campo Limpo Paulista",
     "texto": "A Diocese de Jundiaí informou a morte do diácono Wilson Roberto Cuberos, ocorrida na manhã desta segunda-feira, 28 de dezembro.\n\nEle era diácono emérito da Paróquia Santa Luzia, em Campo Limpo Paulista, e atuou na missão evangelizadora da Forania São João, que abrange o município e Várzea Paulista. Sua caminhada ficou marcada pelo serviço à comunidade católica.\n\nWilson deixa a esposa, Fátima, e três filhos, entre eles Luiz Felipe Cuberos, fundador da Comunidade Unidos por Cristo, de Várzea Paulista, e representante das Novas Comunidades no Conselho Diocesano da Ação Evangelizadora.\n\nEm nota oficial, a Diocese manifestou solidariedade à família, aos amigos e aos fiéis. Até o momento desta publicação, não haviam sido divulgados os horários e locais do velório e do sepultamento.",
@@ -28,5 +28,23 @@
   },
   "horario": "2026-12-28T15:39:01-03:00",
   "aprovado_em": "2026-12-28T15:34:01-03:00",
-  "aprovacao": "dono: Postar agora (28/12/2026)"
+  "aprovacao": "dono: Postar agora (28/12/2026)",
+  "resultado": {
+    "instagram": {
+      "id": "18125445970981098",
+      "link": "https://www.instagram.com/p/DhgKOKMDm9Z/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1835981948532235"
+    },
+    "site": {
+      "id": 12976,
+      "link": "https://arevistamoderna.com.br/morre-o-diacono-wilson-roberto-cuberos-de-campo-limpo-paulista/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T18:36:01.545757+00:00"
 }
