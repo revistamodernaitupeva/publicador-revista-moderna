@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-28-0700-altouruguai-servico-previsao-semana-virada-chuva-50-100-mm-temporais.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🌧️ A última semana de 2026 deve ser de chuva frequente no Rio Grande do Sul. Segundo a MetSul Meteorologia, a maioria das cidades gaúchas deve acumular entre 50 e 100 mm até sexta-feira (1º), com pontos que podem chegar a 150 ou 200 mm.\n\nO que esperar:\n☔ Segunda (28) a quarta (30): chuva em boa parte do Estado.\n⛈️ Quinta (31) e sexta (1º): instabilidade concentrada na metade norte, onde fica o Alto Uruguai, com risco de chuva forte, raios e vendavais isolados.\n\nFonte: MetSul Meteorologia, com informações da MetSul e do Inmet. Foto: Ilustrativa.",
+  "titulo": "Semana da virada terá de 50 a 100 mm de chuva na maior parte do RS, com temporais isolados no norte gaúcho",
+  "fonte": "MetSul Meteorologia",
+  "fonte_url": "https://metsul.com/2026-12-27-semana-chuva-temporais-calor/",
+  "foto_credito": "Ilustrativa",
+  "licenca_verificada": false,
+  "horario": "2026-12-28T07:00:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-28T06:20:00-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2026-12-28T06:20:00-03:00",
+  "teste_pergunta_final": false
+}
