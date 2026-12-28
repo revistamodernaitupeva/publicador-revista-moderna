@@ -21,7 +21,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-28T10:20:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar agora)",
   "site": {
     "titulo": "Isabela Goulart: de um recomeço difícil aos 20 anos a uma carreira de realização na estética",
@@ -31,5 +31,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18101322995661740",
+      "link": "https://www.instagram.com/p/DhflD9zDmIc/",
+      "colaboracao": {
+        "studio_isabela_goulart": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1731546925004379"
+    },
+    "site": {
+      "id": 12950,
+      "link": "https://arevistamoderna.com.br/isabela-goulart-de-um-recomeco-dificil-aos-20-anos-a-uma-carreira-de-realizacao-na-estetica/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T13:11:32.841327+00:00"
 }
