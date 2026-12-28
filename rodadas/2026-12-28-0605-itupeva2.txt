@@ -1,0 +1,12 @@
+Rodada itupeva2 28/12/2026 (segunda) - rotina diaria @revistamodernaitupeva
+BLOQUEIO: o push de posts para fila/ foi bloqueado pelo modo automatico (classificador de acoes). Nada desta conta foi enfileirado hoje; os posts prontos ficaram em rascunhos/ com status "rascunho" e "horario_sugerido". Dono avisado por notificacao.
+Robo Buscar noticias (listas itupeva): ok (09:06 UTC). J, TI, T, JJ, LV, G, TE, TLV, TVP, TCL, TJA, G1, SP, PC, PT ok; P (Prefeitura Itupeva) e CB 403; TV vazio.
+Robo materias: ok (14 URLs; Prefeitura de Itupeva 403).
+WebSearch/WebFetch: site da Prefeitura de Itupeva (ultima noticia 19/12, tudo ja publicado), Tribuna de Itupeva (pautas politicas/antigas), Jundiai Online (vagas de Itupeva), Tribuna Empregos (EDC Group 22/12, Murcia 23/12, CIEE 18/12). Varias paginas do jundiaionline/tribunadeitupeva recusadas pelo WebFetch (permissao).
+Rascunhos prontos:
+07:30 Segunda das Vagas (carrossel 6 telas; capa carteira de trabalho; >170 vagas: Jundiai Online Itupeva, EDC Group, Murcia, CIEE)
+10:30 Serra do Japi: fiscalizacao reforcada no acesso as cachoeiras (Prefeitura de Jundiai; foto SMMT, placa borrada)
+19:30 ja na fila: coluna do Bola (corridas de Itupeva 2026) - mantida.
+Sem post: 13:00, 16:00, 22:30 - nao houve materia nova e boa de Itupeva (nada novo da Prefeitura desde 19/12; o resto ja publicado). 
+Descartes: Parque Capivari (Louveira; foto so com reuniao e prefeito), Balanco do Esporte de Jundiai (repete Bolsa Atleta de ontem), Fundo Social do Estado (institucional, sem Itupeva), volei adaptado Itupeva (de 05/12, fora da janela de 3 dias), IPTU/ISS Itupeva (ja publicado em 05/12), CNPJ tecnico (Brasil, pouco local), policiais/obitos/politica Campo Limpo (proibidos), uvas/banho Defesa Civil/paralimpiadas/piscina (da @arevistamoderna hoje).
+Fotos baixadas e removidas: it2-serra-japi, it2-parque-capivari.
