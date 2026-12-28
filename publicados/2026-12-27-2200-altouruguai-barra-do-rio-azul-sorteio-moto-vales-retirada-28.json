@@ -14,9 +14,16 @@
   "foto_credito": "Divulgação/Prefeitura de Barra do Rio Azul",
   "licenca_verificada": false,
   "horario": "2026-12-27T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-27T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-27T06:15:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18159385954535448",
+      "link": "https://www.instagram.com/p/DheQVazieVf/"
+    }
+  },
+  "movido_em": "2026-12-28T00:50:51.354231+00:00"
 }
