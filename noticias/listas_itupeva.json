@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-28T17:43:29.318869+00:00",
+ "gerado_em": "2026-12-28T19:43:00.381286+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-28T15:57:00",
+     "titulo": "Defesa Civil alerta para temperaturas que podem superar os 35°C nesta semana, em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/28/defesa-civil-alerta-para-temperaturas-que-podem-superar-os-35c-nesta-semana-em-jundiai/"
+    },
     {
      "data": "2026-12-28T12:02:00",
      "titulo": "Confira o funcionamento dos serviços de coleta de resíduos neste fim de ano",
@@ -199,11 +204,6 @@
      "data": "2026-12-18T18:28:09",
      "titulo": "Balanço 2026: Jundiaí reduz criminalidade e amplia investimentos em tecnologia e segurança pública em 2026",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/18/balanco-2026-jundiai-reduz-criminalidade-e-amplia-investimentos-em-tecnologia-e-seguranca-publica-em-2026/"
-    },
-    {
-     "data": "2026-12-18T18:04:21",
-     "titulo": "Talento, dedicação e conquistas: Jundiaí homenageia destaques do esporte na Noite do Esporte 2026",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/18/talento-dedicacao-e-conquistas-jundiai-homenageia-destaques-do-esporte-na-noite-do-esporte-2026/"
     }
    ]
   },
@@ -416,6 +416,46 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-28T16:32:11",
+     "titulo": "Corinthians confirma mudanças no departamento de futebol para 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-confirma-mudancas-no-departamento-de-futebol-para-2027/"
+    },
+    {
+     "data": "2026-12-28T16:13:57",
+     "titulo": "Do bronze do pai ao ouro da filha: família do interior de SP faz história no hipismo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/amazona-itu-ouro-sul-americano-hipismo-filha-dudu-pacheco-2026/"
+    },
+    {
+     "data": "2026-12-28T15:52:52",
+     "titulo": "Sicoob Integrado alia solidez financeira às vantagens do cooperativismo",
+     "url": "https://tribunadejundiai.com.br/economia/sicoob-integrado-solidez-financeira-cooperativismo/"
+    },
+    {
+     "data": "2026-12-28T15:31:46",
+     "titulo": "São Paulo libera lateral e garante percentual para venda futura",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-libera-lateral-e-garante-percentual-para-venda-futura/"
+    },
+    {
+     "data": "2026-12-28T15:26:45",
+     "titulo": "Coleta de lixo em Jundiaí terá mudanças durante o Ano Novo; confira o calendário",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/coleta-lixo-jundiai-calendario-ano-novo-2027/"
+    },
+    {
+     "data": "2026-12-28T15:04:13",
+     "titulo": "Natal Encantado de Jundiaí arrecada mais de 5 toneladas de alimentos",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/natal-encantado-de-jundiai-toneladas-de-alimentos/"
+    },
+    {
+     "data": "2026-12-28T15:00:11",
+     "titulo": "Supercopa Rei 2027: Veja os preços e detalhes da venda de ingressos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/supercopa-rei-2027-veja-os-precos-e-detalhes-da-venda-de-ingressos/"
+    },
+    {
+     "data": "2026-12-28T14:52:28",
+     "titulo": "Sem ar-condicionado? Veja 8 dicas para dormir melhor nas noites de calor",
+     "url": "https://tribunadejundiai.com.br/curiosidades/dicas-dormir-melhor-noites-calor-sem-ar-condicionado/"
+    },
+    {
      "data": "2026-12-28T14:41:12",
      "titulo": "Santos vive otimismo para renovar empréstimo de Gabigol",
      "url": "https://tribunadejundiai.com.br/mais/esportes/santos-vive-otimismo-para-renovar-emprestimo-de-gabigol/"
@@ -574,46 +614,6 @@
      "data": "2026-12-27T16:42:56",
      "titulo": "Água tranquila não significa segurança: Defesa Civil alerta para perigos invisíveis em locais inadequados",
      "url": "https://tribunadejundiai.com.br/saude/bem-estar/calor-riscos-nadar-locais-inadequados-defesa-civil/"
-    },
-    {
-     "data": "2026-12-27T16:24:47",
-     "titulo": "Lelê Villar, jogadora presa na Rússia, chega ao Brasil após acordo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/lele-villar-jogadora-presa-na-russia-chega-ao-brasil-apos-acordo/"
-    },
-    {
-     "data": "2026-12-27T16:19:27",
-     "titulo": "Serra do Japi tem fiscalização intensificada após aumento da procura por cachoeiras",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/fiscalizacao-serra-do-japi-calor-cachoeiras/"
-    },
-    {
-     "data": "2026-12-27T15:38:09",
-     "titulo": "Arias é eleito o melhor jogador colombiano de 2027",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/arias-e-eleito-o-melhor-jogador-colombiano-de-2027/"
-    },
-    {
-     "data": "2026-12-27T14:54:55",
-     "titulo": "Jundiaí tem 3,5 milhões de pés de uva e produz cerca de 40 mil toneladas por ano",
-     "url": "https://tribunadejundiai.com.br/mais/turismo/jundiai-tem-35-milhoes-de-pes-de-uva-e-produz-cerca-de-40-mil-toneladas-por-ano/"
-    },
-    {
-     "data": "2026-12-27T14:54:46",
-     "titulo": "São Paulo quer contratar lateral destaque da Série B",
-     "url": "https://tribunadejundiai.com.br/noticias/sao-paulo-quer-contratar-lateral-destaque-da-serie-b/"
-    },
-    {
-     "data": "2026-12-27T14:07:39",
-     "titulo": "São Paulo chega a acordo com Vasco e fecha com Adson",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-chega-a-acordo-com-vasco-e-fecha-com-adson/"
-    },
-    {
-     "data": "2026-12-27T13:25:14",
-     "titulo": "São Paulo fecha contratação de Kanu; contrato será até 2028",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-fecha-contratacao-de-kanu-contrato-sera-ate-2028/"
-    },
-    {
-     "data": "2026-12-27T12:59:17",
-     "titulo": "Supercopa 2027: Veja os detalhes da venda de ingressos",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/supercopa-2027-veja-os-detalhes-da-venda-de-ingressos/"
     }
    ]
   },
@@ -628,6 +628,30 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "VIOLÊNCIA DOMÉSTICA Mulher é agredida após jogar a cerveja do marido no lixo",
+     "url": "https://sampi.net.br/jundiai/noticias/3028068/policia/2026/12/mulher-e-agredida-apos-jogar-a-cerveja-do-marido-no-lixo"
+    },
+    {
+     "titulo": "INTERNACIONAL Trump diz que Cuba é ameaça e promete devastação por retaliação",
+     "url": "https://sampi.net.br/jundiai/noticias/3028062/brasil-e-mundo/2026/12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-por-retaliacao"
+    },
+    {
+     "titulo": "2027 Caminho da Capacitação abre inscrições para mais de 400 vagas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028060/regiao/2026/12/caminho-da-capacitacao-abre-inscricoes-para-mais-de-400-vagas"
+    },
+    {
+     "titulo": "CALOR INTENSO Defesa Civil orienta população a evitar desperdício de água",
+     "url": "https://sampi.net.br/jundiai/noticias/3028054/regiao/2026/12/defesa-civil-orienta-populacao-a-evitar-desperdicio-de-agua"
+    },
+    {
+     "titulo": "CULTURA Ações educativas do Museu FAMA aproximam a arte das pessoas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028052/cultura/2026/12/acoes-educativas-do-museu-fama-aproximam-a-arte-das-pessoas"
+    },
+    {
+     "titulo": "DE PAI PARA FILHA Do bronze ao ouro, família de Itu faz história no hipismo",
+     "url": "https://sampi.net.br/jundiai/noticias/3028047/esporte/2026/12/do-bronze-ao-ouro-familia-de-itu-faz-historia-no-hipismo"
+    },
     {
      "titulo": "SERVIÇO Confira a escala da coleta de lixo no Ano Novo em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028040/jundiai/2026/12/confira-a-escala-da-coleta-de-lixo-no-ano-novo-em-jundiai"
@@ -697,14 +721,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027951/brasil-e-mundo/2026/12/brasil-condena-ataques-dos-eua-a-cuba-flagrante-violacao"
     },
     {
-     "titulo": "INTERNACIONAL Rússia e Irã condenam ataques dos Estados Unidos a Cuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3027950/brasil-e-mundo/2026/12/russia-e-ira-condenam-ataques-dos-estados-unidos-a-cuba"
-    },
-    {
-     "titulo": "INTERNACIONAL Estados Unidos lançam ataques armados contra Cuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3027948/brasil-e-mundo/2026/12/estados-unidos-lancam-ataques-armados-contra-cuba-"
-    },
-    {
      "titulo": "CRIA DO PEAMA Cristian Ribera entra na lista Forbes Under 30 Brasil de 2026",
      "url": "https://sampi.net.br/jundiai/noticias/3027944/geral/2026/12/cristian-ribera-entra-na-lista-forbes-under-30-brasil-de-2026"
     },
@@ -713,20 +729,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027943/policia/2026/12/cuidado-presos-de-saidinha-estao-a-solta-e-descumprindo-regras"
     },
     {
-     "titulo": "PROCON-SP Sabe como funcionam o Pix Saque e o Pix Troco? Veja modalidades",
-     "url": "https://sampi.net.br/jundiai/noticias/3027941/jundiai/2026/12/sabe-como-funcionam-o-pix-saque-e-o-pix-troco-veja-modalidades"
-    },
-    {
-     "titulo": "TENSÕES EUA bombardeiam instalações militares em Cuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3027935/jundiai/2026/12/eua-bombardeiam-instalacoes-militares-em-cuba"
-    },
-    {
-     "titulo": "CELEBRAÇÃO Bom Prato Jundiaí terá almoço especial de Ano Novo nesta quinta",
-     "url": "https://sampi.net.br/jundiai/noticias/3027929/jundiai/2026/12/bom-prato-jundiai-tera-almoco-especial-de-ano-novo-nesta-quinta"
-    },
-    {
-     "titulo": "ESTRADAS Volta do Natal tem pico previsto até 22h nas rodovias",
-     "url": "https://sampi.net.br/jundiai/noticias/3027862/jundiai/2026/12/volta-do-natal-tem-pico-previsto-ate-22h-nas-rodovias"
+     "titulo": "CUIDADO: Presos de 'saidinha' estão à solta e descumprindo regras",
+     "url": "https://sampi.net.br/jundiai/noticias/3027943/geral/2026/12/cuidado-presos-de-saidinha-estao-a-solta-e-descumprindo-regras"
     },
     {
      "titulo": "3 RESGATE 13 jovens se perdem na Serra do Japi e são resgatados pela GM",
@@ -783,10 +787,6 @@
     {
      "titulo": "FUTEBOL Corinthians vai de título e sonho da Libertadores à crise",
      "url": "https://sampi.net.br/jundiai/noticias/3027640/esporte/2026/12/corinthians-vai-de-titulo-e-sonho-da-libertadores-a-crise"
-    },
-    {
-     "titulo": "SURFE Com cinco ouros, Brasil termina 2026 com 15 medalhas em Mundiais",
-     "url": "https://sampi.net.br/jundiai/noticias/3027635/esporte/2026/12/com-cinco-ouros-brasil-termina-2026-com-15-medalhas-em-mundiais"
     }
    ]
   },
@@ -1273,7 +1273,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Moraes nega redução de pena ao ex-deputado Daniel Silveira Defesa havia feito pedido com base na recém-validada Lei da Dosimetria.",
+     "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado Empresa detentora do registro do produto identificou no mercado unidades com características divergentes das constantes na embalagem original.",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado"
+    },
+    {
+     "titulo": "Demissões na Sabesp após privatização afetam qualidade da água",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua"
+    },
+    {
+     "titulo": "País terá 953 municípios em alerta para excesso de calor nesta semana",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana"
+    },
+    {
+     "titulo": "Anvisa aprova registro de insulina de aplicação semanal",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-registro-de-insulina-de-aplicacao-semanal"
+    },
+    {
+     "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico"
+    },
+    {
+     "titulo": "Cubanos tentam manter rotina após ataque do Estados Unidos",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos"
+    },
+    {
+     "titulo": "Manifestantes em São Paulo condenam ataques dos EUA a Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-em-sao-paulo-condenam-ataque-dos-eua-cuba"
+    },
+    {
+     "titulo": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira"
     },
     {
@@ -1299,34 +1327,6 @@
     {
      "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu"
-    },
-    {
-     "titulo": "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df"
-    },
-    {
-     "titulo": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba"
-    },
-    {
-     "titulo": "Líderes mundiais condenam ataques dos EUA contra Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba"
-    },
-    {
-     "titulo": "Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-reagira-com-forca-mas-evitara-escalada-militar-diz-diaz-canel"
-    },
-    {
-     "titulo": "SP soma 23 mortes em decorrência das chuvas desde setembro",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-soma-23-mortes-em-decorrencia-das-chuvas-desde-setembro"
-    },
-    {
-     "titulo": "Brasil condena ataques dos EUA a Cuba: “flagrante violação”",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao"
-    },
-    {
-     "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/filmagens-indicam-que-incendio-em-loja-no-rio-foi-criminoso"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-28T19:11:42",
+     "titulo": "Menina de 5 anos achou corpo da mãe morta em Mairinque e pediu socorro aos vizinhos",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/filha-achou-corpo-da-mae-morta-em-mairinque-e-pediu-socorro-aos-vizinhos.ghtml"
+    },
+    {
+     "data": "2026-12-28T18:17:50",
+     "titulo": "Após jovens se perderem em trilha, prefeitura reforça proibição de acesso às cachoeiras e intensifica fiscalização na Serra do Japi",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/apos-jovens-se-perderem-em-trilha-prefeitura-reforca-proibicao-de-acesso-as-cachoeiras-e-intensifica-fiscalizacao-na-serra-do-japi.ghtml"
+    },
+    {
      "data": "2026-12-28T17:32:32",
      "titulo": "Caminhão desgovernado atinge carros estacionados e bate em poste no interior de SP",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/caminhao-atinge-carros-etacionados-em-avenida-de-jundiai.ghtml"
@@ -2270,7 +2280,7 @@
     },
     {
      "data": "2026-12-28T16:00:37",
-     "titulo": "Câmera de segurança registra momento em que jornalista é baleado em carro parado no semáforo em Itu; veja",
+     "titulo": "Câmera flagra momento em que jornalista é baleado em semáforo em Itu; vítima morreu no dia seguinte",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/camera-registra-momento-em-que-jornalista-e-baleado-em-semaforo-em-itu-veja.ghtml"
     },
     {
@@ -2442,22 +2452,27 @@
      "data": "2026-12-27T10:30:00",
      "titulo": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml"
-    },
-    {
-     "data": "2026-12-27T05:06:35",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-27T05:06:21",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-28T16:19:53",
+     "titulo": "Governo de SP entrega condomínio para idosos em situação de vulnerabilidade em Rio Claro",
+     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-entrega-condominio-para-idosos-em-situacao-de-vulnerabilidade-em-rio-claro/"
+    },
+    {
+     "data": "2026-12-28T15:30:48",
+     "titulo": "Saúde Digital Paulista resolve mais de 80% dos casos na atenção básica e supera 213 mil atendimentos",
+     "url": "https://www.agenciasp.sp.gov.br/saude/saude-digital-paulista-resolve-mais-de-80-dos-casos-na-atencao-basica-e-supera-213-mil-atendimentos/"
+    },
+    {
+     "data": "2026-12-28T15:04:37",
+     "titulo": "O que acontece com seu corpo nos dias de calor extremo? Veja sinais de alerta e saiba como se proteger",
+     "url": "https://www.agenciasp.sp.gov.br/saude/o-que-acontece-com-seu-corpo-nos-dias-de-calor-extremo-veja-sinais-de-alerta-e-saiba-como-se-proteger/"
+    },
     {
      "data": "2026-12-28T14:34:12",
      "titulo": "Caminho da Capacitação abre inscrições para mais de 400 vagas em seis municípios na Grande SP",
@@ -2642,21 +2657,6 @@
      "data": "2026-12-24T10:51:00",
      "titulo": "Com 9 mil leitos reabertos em 4 anos, SP amplia atendimento equivalente a 45 novos hospitais; 70% estão no interior e litoral",
      "url": "https://www.agenciasp.sp.gov.br/saude/com-9-mil-leitos-reabertos-em-4-anos-sp-amplia-atendimento-equivalente-a-45-novos-hospitais-70-estao-no-interior-e-litoral/"
-    },
-    {
-     "data": "2026-12-24T10:32:00",
-     "titulo": "Última chamada: Agenda Viva SP traz roteiro cultural imperdível para final do ano",
-     "url": "https://www.agenciasp.sp.gov.br/cultura/agenda-viva-sp-cultura/"
-    },
-    {
-     "data": "2026-12-24T09:18:00",
-     "titulo": "SP aumenta rede de Praças da Cidadania em quase 4 vezes, com 15 unidades entregues em 4 anos, e prepara expansão com mais 8",
-     "url": "https://www.agenciasp.sp.gov.br/social/sp-aumenta-rede-de-pracas-da-cidadania-em-quase-4-vezes-com-15-unidades-entregues-em-4-anos-e-prepara-expansao-com-mais-8/"
-    },
-    {
-     "data": "2026-12-24T08:54:05",
-     "titulo": "Especialista orienta como cuidar da alimentação durante as festas de fim de ano",
-     "url": "https://www.agenciasp.sp.gov.br/saude/especialista-orienta-como-cuidar-da-alimentacao-durante-as-festas-de-fim-de-ano/"
     }
    ]
   },
@@ -2672,16 +2672,16 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "Orgulho cabreuvano Do Capitão à faixa preta: Larissa faz história no karatê de Cabreúva",
+     "titulo": "Curiosidades Árvore que deu nome à Cabreúva está presente em perfumes de luxo pelo mundo",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/arvore-que-deu-nome-a-cabreuva-esta-presente-em-perfumes-de-luxo-pelo-mundo-0322"
+    },
+    {
+     "titulo": "Orgulho cabreuvano Do Capitão à faixa preta: Larissa faz história no karatê de Cabreúva Aos 19 anos, ex-aluna da escola Capitão e estudante de Direito conquista graduação inédita para...",
      "url": "https://cabreuva.portaldacidade.com/noticias/esportes/do-capitao-a-faixa-preta-larissa-faz-historia-no-karate-de-cabreuva-1629"
     },
     {
      "titulo": "Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização Justiça reconheceu a responsabilidade da empresa pelo acidente. Proteção contra a entrada de an...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bateu-em-capivara-na-dom-gabriel-veja-quanto-motorista-recebeu-de-indenizacao-5006"
-    },
-    {
-     "titulo": "ANIVERSÁRIO De bairro rural a polo econômico: Jacaré completa 41 anos como distrito de Cabreúva O distrito concentra atualmente a maior parte da população cabreuvana e já teve movimento para...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/de-bairro-rural-a-polo-economico-jacare-completa-41-anos-como-distrito-de-cabreuva-5758"
     },
     {
      "titulo": "1 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
@@ -2700,7 +2700,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
     },
     {
-     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
+     "titulo": "6 Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
     },
     {
@@ -2708,7 +2708,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-entra-em-alerta-vermelho-para-onda-de-calor-e-tera-natal-de-ate-340c-5647"
     },
     {
-     "titulo": "6 CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
+     "titulo": "CADEIA Cabreúva: nova lei prevê até 5 anos de prisão por manter passarinho silvestre ilegalmente",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-nova-lei-preve-ate-5-anos-de-prisao-por-manter-passarinho-silvestre-ilegalmente-0414"
     },
     {
