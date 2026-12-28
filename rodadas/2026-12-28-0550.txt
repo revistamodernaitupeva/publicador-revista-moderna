@@ -1,0 +1,11 @@
+Rodada 28/12/2026 05:46 (rotina diaria automatica, aprovada pelo dono em 07/12/2026)
+Robo (Buscar noticias, listas): ok. Fontes ok: J, TI, T, JJ, G, TE, TLV, TVP, TCL, TJA, SP, PT. Erro 403: P Prefeitura de Itupeva, CB Prefeitura de Cabreuva.
+Robo (materias): ok, 9 URLs. Fotos: ok (4).
+Tribuna Itupeva: todas as materias recentes ja tinham sido postadas (castracoes, merenda, desperdicio, acolhimento, saude, TCE, corrida). Complemento via WebSearch/WebFetch (IA Noticias, Prefeitura de Itupeva via IA).
+Enfileirado:
+07:00 Parque da Cidade/piscina no recesso (Prefeitura de Itupeva, via IA Noticias) - arte sem foto (foto Wikimedia Commons testada era de um condominio, descartada)
+12:30 Atletas de Itupeva nas Paralimpiadas Escolares (IA Noticias) - arte sem foto, atletas menores sem nome; foto original fora dos dominios aceitos
+19:00 Jundiai 3,5 milhoes de pes de uva (Tribuna de Jundiai) - foto uploads.tribunadejundiai.com.br
+22:00 Defesa Civil alerta banho em locais inadequados (Agencia SP) - foto Agencia SP (represa)
+Descartes: Serra do Japi (reserva), CNPJ tecnico e Economia Circular (Agencia Brasil, pouco impacto local), Espaco dos Motoristas e Caminhos do Vale (institucional), noticias policiais/obito (proibidos), politica Campo Limpo (proibido).
+Linha editorial: 2 de 4 sobre Itupeva, 1 gente e conquistas (Paralimpiadas), 0 Brasil/mundo. Ja existiam na fila 19:30 e 30/12 19:30 (colunistas), mantidos.
