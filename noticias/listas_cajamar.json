@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T08:39:14.914953+00:00",
+ "gerado_em": "2026-12-28T08:38:59.205245+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
@@ -211,6 +211,11 @@
    "fonte": "Destaque Regional",
    "itens": [
     {
+     "data": "2026-12-27T08:27:48",
+     "titulo": "Homem é preso por violência doméstica após agredir companheira em Barueri",
+     "url": "https://destaqueregional.com.br/homem-e-preso-por-violencia-domestica-apos-agredir-companheira-em-barueri/"
+    },
+    {
      "data": "2026-12-26T09:19:26",
      "titulo": "Prefeito Kauãn participa da noite de Natal com famílias em ceia solidária",
      "url": "https://destaqueregional.com.br/prefeito-kauan-participa-da-noite-de-natal-com-familias-em-ceia-solidaria/"
@@ -404,17 +409,32 @@
      "data": "2026-12-10T15:20:30",
      "titulo": "Capotamento fere policial no km 44 da Anhanguera, em Cajamar",
      "url": "https://destaqueregional.com.br/capotamento-fere-policial-no-km-44-da-anhanguera-em-cajamar/"
-    },
-    {
-     "data": "2026-12-10T08:35:30",
-     "titulo": "PM localiza moto furtada e detém dois suspeitos em Cajamar",
-     "url": "https://destaqueregional.com.br/pm-localiza-moto-furtada-e-detem-dois-suspeitos-em-cajamar/"
     }
    ]
   },
   "MR": {
    "fonte": "Metrópole Regional",
    "itens": [
+    {
+     "titulo": "Cajamar integra região que recebeu 14 frascos de vacina contra Mpox para cinco municípios",
+     "url": "https://www.metropoleregional.com.br/noticia/1157/cajamar/noticias/cajamar-integra-regiao-que-recebeu-14-frascos-de-vacina-contra-mpox-para-cinco-municipios.html"
+    },
+    {
+     "titulo": "Cajamar abre inscrições para o concurso Rainha de Cajamar 2027 com R$ 25 mil em premiações",
+     "url": "https://www.metropoleregional.com.br/noticia/1156/cajamar/noticias/cajamar-abre-inscricoes-para-o-concurso-rainha-de-cajamar-2027-com-r-25-mil-em-premiacoes.html"
+    },
+    {
+     "titulo": "Prefeitura de Cajamar abre seleção de estágio para seis cursos superiores com bolsa de R$ 1,5 mil",
+     "url": "https://www.metropoleregional.com.br/noticia/1155/cajamar/noticias/prefeitura-de-cajamar-abre-selecao-de-estagio-para-seis-cursos-superiores-com-bolsa-de-r-1-5-mil.html"
+    },
+    {
+     "titulo": "Polícia procura ex-vereador após desabamento que matou três pessoas em Franco da Rocha",
+     "url": "https://www.metropoleregional.com.br/noticia/1154/cajamar/policia/policia-procura-ex-vereador-apos-desabamento-que-matou-tres-pessoas-em-franco-da-rocha.html"
+    },
+    {
+     "titulo": "Último domingo de 2026 será de muito calor em Cajamar, com máxima prevista de 36°C",
+     "url": "https://www.metropoleregional.com.br/noticia/1153/cajamar/noticias/ultimo-domingo-de-2026-sera-de-muito-calor-em-cajamar-com-maxima-prevista-de-36-deg-c.html"
+    },
     {
      "titulo": "Perseguições, quedas e apreensões marcam madrugada de Natal em Cajamar durante operações da GCM",
      "url": "https://www.metropoleregional.com.br/noticia/1152/cajamar/policia/perseguicoes-quedas-e-apreensoes-marcam-madrugada-de-natal-em-cajamar-durante-operacoes-da-gcm.html"
@@ -434,26 +454,6 @@
     {
      "titulo": "Prefeito Kauăn anuncia programa que vai garantir alimentos a 18 mil alunos durante as férias em Cajamar",
      "url": "https://www.metropoleregional.com.br/noticia/1147/cajamar/noticias/prefeito-kau-n-anuncia-programa-que-vai-garantir-alimentos-a-18-mil-alunos-durante-as-ferias-em-cajamar.html"
-    },
-    {
-     "titulo": "GCM de Cajamar reforça fiscalização contra motos barulhentas e irregulares na véspera de Natal",
-     "url": "https://www.metropoleregional.com.br/noticia/1146/cajamar/policia/gcm-de-cajamar-reforca-fiscalizacao-contra-motos-barulhentas-e-irregulares-na-vespera-de-natal.html"
-    },
-    {
-     "titulo": "Câmara cassa mandato do prefeito de Campo Limpo Paulista; vice assume o comando da cidade",
-     "url": "https://www.metropoleregional.com.br/noticia/1145/cajamar/noticias/camara-cassa-mandato-do-prefeito-de-campo-limpo-paulista-vice-assume-o-comando-da-cidade.html"
-    },
-    {
-     "titulo": "Cajamar pode registrar o dia mais quente do ano nesta quinta-feira (24), com sensação térmica próxima dos 40°C",
-     "url": "https://www.metropoleregional.com.br/noticia/1144/cajamar/noticias/cajamar-pode-registrar-o-dia-mais-quente-do-ano-nesta-quinta-feira-24-com-sensacao-termica-proxima-dos-40-deg-c.html"
-    },
-    {
-     "titulo": "Bombeiros resgatam última vítima de desabamento em Franco da Rocha; tragédia deixa três mortos",
-     "url": "https://www.metropoleregional.com.br/noticia/1143/cajamar/noticias/bombeiros-resgatam-ultima-vitima-de-desabamento-em-franco-da-rocha-tragedia-deixa-tres-mortos.html"
-    },
-    {
-     "titulo": "Mais de 4,5 milhões de veículos devem circular pelas rodovias Anhanguera e Bandeirantes durante os feriados de Natal e Ano Novo",
-     "url": "https://www.metropoleregional.com.br/noticia/1142/cajamar/noticias/mais-de-4-5-milhoes-de-veiculos-devem-circular-pelas-rodovias-anhanguera-e-bandeirantes-durante-os-feriados-de-natal-e-ano-novo.html"
     }
    ]
   },
@@ -461,7 +461,23 @@
    "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
    "itens": [
     {
-     "titulo": "Geral Janones confessa “rachadinha” e pede arquivamento do caso André Janones admitiu, em acordo com a PGR, irregularidades relacionadas ao uso de cartão de crédito de um assessor para despesas pessoais. O acordo... 26/12/2026, 15:55",
+     "titulo": "Geral João morreu afogado aos 17 anos João Teixeira de Araújo, de apenas 17 anos, morreu afogado na barragem de Cubatão. 😢 Segundo as informações, o jovem foi sugado por um dos canos ex... 27/12/2026, 21:31",
+     "url": "https://www.cajamargerais.com.br/news/joao-morreu-afogado-aos-17-anos"
+    },
+    {
+     "titulo": "Geral Rua de Lazer e Alegria do Sibi 27/12/2026, 20:47",
+     "url": "https://www.cajamargerais.com.br/news/rua-de-lazer-e-alegria-do-sibi"
+    },
+    {
+     "titulo": "Geral Tifanny não atacará contra mulheres em 2027 27/12/2026, 19:52",
+     "url": "https://www.cajamargerais.com.br/news/tifanny-nao-atacara-contra-mulheres-em-2027"
+    },
+    {
+     "titulo": "Geral Influenciador Santiago Esteves morre após acidente de moto no Natal 27/12/2026, 10:49",
+     "url": "https://www.cajamargerais.com.br/news/influenciador-santiago-esteves-morre-apos-acidente-de-moto-no-natal"
+    },
+    {
+     "titulo": "Geral Janones confessa “rachadinha” e pede arquivamento do caso 26/12/2026, 15:55",
      "url": "https://www.cajamargerais.com.br/news/janones-confessa-rachadinha-e-pede-arquivamento-do-caso"
     },
     {
@@ -603,22 +619,6 @@
     {
      "titulo": "Geral Saulo é eleito presidente da Câmara dos Vereadores de Cajamar 09/12/2026, 12:52",
      "url": "https://www.cajamargerais.com.br/news/saulo-e-eleito-presidente-da-camara-dos-vereadores-de-cajamar"
-    },
-    {
-     "titulo": "Geral Presidente da Câmara dos Vereadores será escolhido nesta quarta-feira 09/12/2026, 09:21",
-     "url": "https://www.cajamargerais.com.br/news/presidente-da-camara-dos-vereadores-sera-escolhido-nesta-quarta-feira"
-    },
-    {
-     "titulo": "Geral 🚨 PADRE PAULO ESTÁ DESAPARECIDO 09/12/2026, 09:08",
-     "url": "https://www.cajamargerais.com.br/news/padre-paulo-esta-desaparecido"
-    },
-    {
-     "titulo": "Geral LUTO: Cidão (Aparecido Rodrigues) 08/12/2026, 14:16",
-     "url": "https://www.cajamargerais.com.br/news/luto-cidao-aparecido-rodrigues"
-    },
-    {
-     "titulo": "Geral 🚧 Estrada do Ponunduva tem tráfego prejudicado nesta terça-feira em razão de deslizamento de terra 08/12/2026, 14:01",
-     "url": "https://www.cajamargerais.com.br/news/estrada-do-ponunduva-tem-trafego-prejudicado-nesta-terca-feira-em-razao-de-desl"
     }
    ]
   },
@@ -1146,6 +1146,11 @@
    "fonte": "Prefeitura de Franco da Rocha",
    "itens": [
     {
+     "data": "2026-12-27T10:42:58",
+     "titulo": "60ª Corrida do Pouso Alegre",
+     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/27/60a-corrida-do-pouso-alegre/"
+    },
+    {
      "data": "2026-12-22T11:19:58",
      "titulo": "Franco da Rocha elege representantes da sociedade civil para o Conselho Municipal de Diversidade Sexual e de Gênero",
      "url": "https://www.francodarocha.sp.gov.br/noticia/2026/12/22/franco-da-rocha-elege-representantes-da-sociedade-civil-para-o-conselho-municipal-de-diversidade-sexual-e-de-genero/"
@@ -1339,11 +1344,6 @@
      "data": "2026-10-16T12:51:46",
      "titulo": "Agita Criançada 2026 reúne famílias em um dia de brincadeiras, música e fantasia",
      "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/16/agita-criancada-2026-reune-familias-em-um-dia-de-brincadeiras-musica-e-fantasia/"
-    },
-    {
-     "data": "2026-10-15T16:37:18",
-     "titulo": "Secretaria de Esportes abre inscrições para novas vagas de natação e hidroginástica",
-     "url": "https://www.francodarocha.sp.gov.br/noticia/2026/10/15/secretaria-de-esportes-abre-inscricoes-para-novas-vagas-de-natacao-e-hidroginastica/"
     }
    ]
   },
