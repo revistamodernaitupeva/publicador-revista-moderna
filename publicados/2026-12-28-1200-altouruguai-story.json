@@ -10,8 +10,15 @@
   "horario": "2026-12-28T12:00:00-03:00",
   "origem": "2026-12-28-0830-altouruguai-rs-420-dois-acidentes-fim-de-semana-aratiba-erechim.json",
   "titulo": "RS-420 tem dois acidentes no mesmo fim de semana entre Aratiba e Erechim; carro saiu da pista perto da Vila Trentin",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T11:00:48.878293-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18426437689087488",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4062178611439793317"
+    }
+  },
+  "movido_em": "2026-12-28T14:50:53.821469+00:00"
 }
