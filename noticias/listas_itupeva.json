@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-28T13:43:20.812874+00:00",
+ "gerado_em": "2026-12-28T15:43:03.277053+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-28T12:02:00",
+     "titulo": "Confira o funcionamento dos serviços de coleta de resíduos neste fim de ano",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/28/confira-o-funcionamento-dos-servicos-de-coleta-de-residuos-neste-fim-de-ano/"
+    },
+    {
+     "data": "2026-12-28T11:02:00",
+     "titulo": "Mais de 5 toneladas de alimentos são arrecadadas durante o Natal Encantado de Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/28/mais-de-5-toneladas-de-alimentos-sao-arrecadadas-durante-o-natal-encantado-de-jundiai/"
+    },
     {
      "data": "2026-12-28T10:00:00",
      "titulo": "Balanço 2026: Jundiaí encerra 2026 com nota ‘A’ em gestão fiscal, controle das contas públicas e capacidade de investimentos",
@@ -194,16 +204,6 @@
      "data": "2026-12-18T18:04:21",
      "titulo": "Talento, dedicação e conquistas: Jundiaí homenageia destaques do esporte na Noite do Esporte 2026",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/18/talento-dedicacao-e-conquistas-jundiai-homenageia-destaques-do-esporte-na-noite-do-esporte-2026/"
-    },
-    {
-     "data": "2026-12-18T17:24:18",
-     "titulo": "Estádio Jayme Cintra é oficialmente tombado como patrimônio histórico, cultural e arquitetônico de Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/18/estadio-jayme-cintra-e-oficialmente-tombado-como-patrimonio-historico-cultural-e-arquitetonico-de-jundiai/"
-    },
-    {
-     "data": "2026-12-18T15:00:48",
-     "titulo": "Hospital São Vicente apresenta planejamento estratégico com foco na ampliação e qualificação da assistência",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/18/hospital-sao-vicente-apresenta-planejamento-estrategico-com-foco-na-ampliacao-e-qualificacao-da-assistencia/"
     }
    ]
   },
@@ -629,6 +629,26 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "TEMPO Onda de calor deve continuar na última semana do ano",
+     "url": "https://sampi.net.br/jundiai/noticias/3028018/brasil-e-mundo/2026/12/onda-de-calor-deve-continuar-na-ultima-semana-do-ano"
+    },
+    {
+     "titulo": "DOAÇÕES Natal Encantado de Jundiaí arrecada cinco toneladas de alimentos",
+     "url": "https://sampi.net.br/jundiai/noticias/3028013/jundiai/2026/12/natal-encantado-de-jundiai-arrecada-cinco-toneladas-de-alimentos"
+    },
+    {
+     "titulo": "COMÉRCIO Trocas de presentes podem impulsionar vendas em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028009/jundiai/2026/12/trocas-de-presentes-podem-impulsionar-vendas-em-jundiai"
+    },
+    {
+     "titulo": "ALERTA Soltura de fogos de artifício deve considerar a rede elétrica",
+     "url": "https://sampi.net.br/jundiai/noticias/3027999/jundiai/2026/12/soltura-de-fogos-de-artificio-deve-considerar-a-rede-eletrica"
+    },
+    {
+     "titulo": "DEFESA CIVIL ORIENTA Alerta no verão: 5 pessoas morreram afogadas na região neste ano",
+     "url": "https://sampi.net.br/jundiai/noticias/3027988/jundiai/2026/12/alerta-no-verao-5-pessoas-morreram-afogadas-na-regiao-neste-ano"
+    },
+    {
      "titulo": "SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027966/jundiai/2026/12/caminhao-atinge-quatro-veiculos-em-acidente-em-jundiai"
     },
@@ -661,20 +681,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027943/policia/2026/12/cuidado-presos-de-saidinha-estao-a-solta-e-descumprindo-regras"
     },
     {
-     "titulo": "PROCON-SP Sabe como funcionam o Pix Saque e o Pix Troco? Veja modalidades",
-     "url": "https://sampi.net.br/jundiai/noticias/3027941/jundiai/2026/12/sabe-como-funcionam-o-pix-saque-e-o-pix-troco-veja-modalidades"
-    },
-    {
-     "titulo": "TENSÕES EUA bombardeiam instalações militares em Cuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3027935/jundiai/2026/12/eua-bombardeiam-instalacoes-militares-em-cuba"
-    },
-    {
      "titulo": "CELEBRAÇÃO Bom Prato Jundiaí terá almoço especial de Ano Novo nesta quinta",
      "url": "https://sampi.net.br/jundiai/noticias/3027929/jundiai/2026/12/bom-prato-jundiai-tera-almoco-especial-de-ano-novo-nesta-quinta"
-    },
-    {
-     "titulo": "DUAS OCORRÊNCIAS Traficante e homicida são presos pela PM na região",
-     "url": "https://sampi.net.br/jundiai/noticias/3027928/policia/2026/12/traficante-e-homicida-sao-presos-pela-pm-na-regiao"
     },
     {
      "titulo": "ESTRADAS Volta do Natal tem pico previsto até 22h nas rodovias",
@@ -703,10 +711,6 @@
     {
      "titulo": "JUSTIÇA PF prende advogado investigado por incitar atentado contra Lula",
      "url": "https://sampi.net.br/jundiai/noticias/3027840/brasil-e-mundo/2026/12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula"
-    },
-    {
-     "titulo": "POLÍTICA Lula 4 tem 281 promessas, mas só 11 trazem meta mensurável",
-     "url": "https://sampi.net.br/jundiai/noticias/3027836/brasil-e-mundo/2026/12/lula-4-tem-281-promessas-mas-so-11-trazem-meta-mensuravel"
     },
     {
      "titulo": "PORTO BELO Cidade decreta emergência em área de incêndio em lar de idosos",
@@ -783,10 +787,6 @@
     {
      "titulo": "MOTOCROSS ENDURO Felipe Ferian destaca conquistas aos 10 anos",
      "url": "https://sampi.net.br/jundiai/noticias/3027411/geral/2026/12/felipe-ferian-destaca-conquistas-aos-10-anos"
-    },
-    {
-     "titulo": "TÊNISDuelo Brasil x Holanda pela Copa Davis será em Florianópolis",
-     "url": "https://sampi.net.br/jundiai/noticias/3027409/esporte/2026/12/duelo-brasil-x-holanda-pela-copa-davis-sera-em-florianopolis"
     }
    ]
   },
@@ -1273,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Líderes mundiais condenam ataques dos EUA contra Cuba Países alertam que houve grave violação do direito internacional, com ameaça à paz na América Latina.",
+     "titulo": "Fachin propõe mudar regimento para conter guerra de liminares no STF A proposta de emenda regimental propõe a criação de um artigo para estabelecer que a decisão individual de um ministro será incapaz de suspender os efeitos de outra já proferida anteriormente por outro membro.",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf"
+    },
+    {
+     "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu"
+    },
+    {
+     "titulo": "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df"
+    },
+    {
+     "titulo": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba"
+    },
+    {
+     "titulo": "Líderes mundiais condenam ataques dos EUA contra Cuba",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba"
     },
     {
@@ -1311,22 +1327,6 @@
     {
      "titulo": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena"
-    },
-    {
-     "titulo": "Códigos Negros busca arte que use IA para reverter imaginário racista",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista"
-    },
-    {
-     "titulo": "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca"
-    },
-    {
-     "titulo": "Ao menos 21 pessoas morrem esmagadas em entrada de show em Camarões",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ao-menos-21-pessoas-morrem-esmagadas-em-entrada-de-show-em-camaroes"
-    },
-    {
-     "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-28T14:56:14",
+     "titulo": "Acidente com moto superesportiva na Raposo Tavares deixa piloto em estado grave",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/acidente-com-moto-superesportiva-deixa-piloto-em-estado-grave-na-raposo-tavares.ghtml"
+    },
+    {
      "data": "2026-12-28T13:03:09",
      "titulo": "Mesmo após o Natal, moradores de cidades da região de Sorocaba seguem sem água em dias de calor intenso",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/moradores-de-cidades-da-regiao-de-sorocaba-seguem-sem-agua-em-dias-de-calor-intenso.ghtml"
@@ -2447,11 +2452,6 @@
      "data": "2026-12-27T05:04:34",
      "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-nevoeiro-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-27T05:03:12",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-nevoeiro-ao-amanhecer-o-ceu-fica-com-muitas-nuvens-a-tarde-e-a-noite-chove.ghtml"
     }
    ]
   },
@@ -2459,13 +2459,18 @@
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
     {
+     "data": "2026-12-28T10:48:20",
+     "titulo": "Circuito Mais Mulher supera 100 mil participantes em quatro anos",
+     "url": "https://www.agenciasp.sp.gov.br/esportes/circuito-mais-mulher-supera-100-mil-participantes-em-quatro-anos/"
+    },
+    {
      "data": "2026-12-28T10:42:15",
      "titulo": "Troca de presentes? Procon-SP orienta consumidores sobre direitos após compras no Natal",
      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/procon-sp-natal/"
     },
     {
      "data": "2026-12-28T10:12:50",
-     "titulo": "IPVA 2027: estado de SP disponibiliza QR Code Pix para pagamento",
+     "titulo": "IPVA 2027: Estado de SP disponibiliza QR Code Pix para pagamento",
      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/ipva-2027-estado-de-sp-disponibiliza-qr-code-pix-para-pagamento/"
     },
     {
@@ -2652,11 +2657,6 @@
      "data": "2026-12-23T17:33:35",
      "titulo": "Fundo Social de SP e Defesa Civil realizam terceiro atendimento de ajuda humanitária a Suzano",
      "url": "https://www.agenciasp.sp.gov.br/social/fundo-social-de-sp-e-defesa-civil-realizam-terceiro-atendimento-de-ajuda-humanitaria-a-suzano/"
-    },
-    {
-     "data": "2026-12-23T16:59:31",
-     "titulo": "Litoral paulista chega ao Natal com 121 pontos próprios para banho",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/litoral-paulista-chega-ao-natal-com-121-pontos-proprios-para-banho/"
     }
    ]
   },
@@ -2672,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "3 Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização",
+     "titulo": "Orgulho cabreuvano Do Capitão à faixa preta: Larissa faz história no karatê de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/do-capitao-a-faixa-preta-larissa-faz-historia-no-karate-de-cabreuva-1629"
+    },
+    {
+     "titulo": "Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização Justiça reconheceu a responsabilidade da empresa pelo acidente. Proteção contra a entrada de an...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bateu-em-capivara-na-dom-gabriel-veja-quanto-motorista-recebeu-de-indenizacao-5006"
     },
     {
@@ -2680,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/de-bairro-rural-a-polo-economico-jacare-completa-41-anos-como-distrito-de-cabreuva-5758"
     },
     {
-     "titulo": "Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal Velório será realizado nesta sexta-feira (25), a partir das 13h, no Centro de Cabreúva",
+     "titulo": "1 Luto Bairro Vilarejo se despede de Edson Colen neste dia de Natal",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
     },
     {
@@ -2726,10 +2730,6 @@
     {
      "titulo": "POLÍCIA Pai vai atrás de tarado que importunou sua filha e o entrega à polícia em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/pai-vai-atras-de-tarado-que-importunou-sua-filha-e-o-entrega-a-policia-em-cabreuva-2825"
-    },
-    {
-     "titulo": "LUTO Cabreúva se despede de Rita Maria Pereira e Ana Paula Rodrigues",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-de-rita-maria-pereira-e-ana-paula-rodrigues-5123"
     }
    ]
   },
