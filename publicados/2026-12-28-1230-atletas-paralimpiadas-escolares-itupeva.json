@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-28T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Atletas de Itupeva conquistam dois ouros e título no futebol PC nas Paralimpíadas Escolares 2026",
     "texto": "Atletas do PEPT, o Projeto de Esporte Para Todos de Itupeva, conquistaram duas medalhas de ouro no atletismo e o título do futebol PC, modalidade para atletas com paralisia cerebral, nas Paralimpíadas Escolares 2026, realizadas na capital paulista.\n\nUma atleta sub-14 da classe F33, representando o Estado de São Paulo, venceu o lançamento de pelota e o arremesso de peso. Outro integrante do projeto fez parte da equipe paulista campeã do futebol PC.\n\nUm terceiro atleta sub-14 também competiu em três provas: terminou em 20º lugar nos 60 metros, em 9º no lançamento de pelota e em 10º no salto em distância.\n\nAs Paralimpíadas Escolares são organizadas pelo Comitê Paralímpico Brasileiro e reúnem representantes de todas as unidades da Federação. A primeira etapa do atletismo ocorreu de 18 a 20 de novembro.\n\nFonte: IA Notícias | Texto de Revista Moderna",
     "imagem": "2026-12-28-1230-atletas-paralimpiadas-escolares-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18020945546754867",
+      "link": "https://www.instagram.com/p/Dhfz6jimiSP/"
+    },
+    "facebook": {
+      "id": "464166133630381_1731663748326030"
+    },
+    "site": {
+      "id": 12962,
+      "link": "https://arevistamoderna.com.br/atletas-de-itupeva-conquistam-dois-ouros-e-titulo-no-futebol-pc-nas-paralimpiadas-escolares-2026/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T15:21:09.439311+00:00"
 }
