@@ -20,7 +20,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-28T14:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar 14:00)",
   "site": {
     "titulo": "Giovanna Medeiros: independente, influenciadora e empreendedora, ela mostra a rotina e os desafios nas redes",
@@ -30,5 +30,24 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17953274031069523",
+      "link": "https://www.instagram.com/p/Dhf-PVZJQpp/",
+      "colaboracao": {
+        "medeir1s_": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1731750211650717"
+    },
+    "site": {
+      "id": 12967,
+      "link": "https://arevistamoderna.com.br/giovanna-medeiros-independente-influenciadora-e-empreendedora-ela-mostra-a-rotina-e-os-desafios-nas-redes/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T16:51:34.479892+00:00"
 }

@@ -10,8 +10,15 @@
   "horario": "2026-12-28T14:00:00-03:00",
   "origem": "2026-12-28-1100-itupeva2-segunda-das-vagas.json",
   "titulo": "Segunda das Vagas: Itupeva e região têm mais de 170 vagas abertas",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T13:00:49.738008-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18110381633642539",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4062239410897665382"
+    }
+  },
+  "movido_em": "2026-12-28T16:51:47.054150+00:00"
 }
