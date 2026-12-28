@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-28T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Parque da Cidade de Itupeva abre até quarta (30) e fecha em 31 de dezembro e 1º de janeiro",
     "texto": "Os espaços de lazer de Itupeva têm funcionamento diferente durante o recesso de fim de ano da Prefeitura, que vai até 3 de janeiro. O Parque da Cidade segue aberto e fecha apenas nos dias 24, 25 e 31 de dezembro e em 1º de janeiro, segundo o decreto municipal nº 4.311/26.\n\nA Piscina Municipal ficou fechada de 24 a 27 de dezembro e volta a fechar de 31 de dezembro a 3 de janeiro. A Pista de Skate funciona normalmente todos os dias.\n\nO Ginásio Dorival Raymundo, a Casa da Cultura, a Biblioteca Municipal e o Parque da Mina ficam fechados durante todo o recesso e reabrem em 4 de janeiro de 2027. As Unidades Básicas de Saúde e o Posto de Vacinação também só voltam a atender nessa data.\n\nO Hospital Municipal Nossa Senhora Aparecida funciona sem interrupção, e a Farmácia do Hospital atende todos os dias, das 8h às 20h. Em emergências, os telefones são: ambulância, 192 ou (11) 4591-9292; Bombeiros, 193; Guarda Civil Municipal, 153; Polícia Militar, 190.\n\nFonte: Prefeitura de Itupeva | Texto de Revista Moderna",
     "imagem": "2026-12-28-0700-parque-cidade-piscina-recesso-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17960756226339579",
+      "link": "https://www.instagram.com/p/DhfOKM5lJ61/"
+    },
+    "facebook": {
+      "id": "464166133630381_1731386161687122"
+    },
+    "site": {
+      "id": 12931,
+      "link": "https://arevistamoderna.com.br/parque-da-cidade-de-itupeva-abre-ate-quarta-30-e-fecha-em-31-de-dezembro-e-1o-de-janeiro/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T09:51:07.093156+00:00"
 }
