@@ -16,8 +16,18 @@
     "pracimajc"
   ],
   "criado_em": "2026-12-27T22:45:25-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "horario": "2026-12-27T22:51:59-03:00",
   "aprovado_em": "2026-12-27T22:45:59-03:00",
-  "aprovacao": "dono: publicar agora, 27/12/2026"
+  "aprovacao": "dono: publicar agora, 27/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "18116129216462931",
+      "link": "https://www.instagram.com/p/DheXMfwIfBf/",
+      "colaboracao": {
+        "pracimajc": "convite enviado (aceitar no app)"
+      }
+    }
+  },
+  "movido_em": "2026-12-28T01:50:45.593604+00:00"
 }
