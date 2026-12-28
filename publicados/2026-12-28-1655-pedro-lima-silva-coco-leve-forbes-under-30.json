@@ -17,7 +17,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-28T16:55:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar agora)",
   "site": {
     "titulo": "Filho de comerciantes de Itupeva, Pedro Lima Silva criou a Coco Leve e entrou na lista Forbes Under 30",
@@ -41,7 +41,11 @@
       "id": 12981,
       "link": "https://arevistamoderna.com.br/filho-de-comerciantes-de-itupeva-pedro-lima-silva-criou-a-coco-leve-e-entrou-na-lista-forbes-under-30/",
       "status": "publish"
+    },
+    "facebook": {
+      "id": "464166133630381_1731881644970907"
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-28T19:50:54.562495+00:00"
 }
