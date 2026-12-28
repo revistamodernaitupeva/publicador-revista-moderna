@@ -18,7 +18,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-28T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (19:30 hoje)",
   "site": {
     "titulo": "Renata Argento, de 25 anos, é influenciadora digital de Jundiaí e região e conecta pessoas e marcas",
@@ -28,5 +28,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18066593768546370",
+      "link": "https://www.instagram.com/p/DhgkCBiGi4p/"
+    },
+    "facebook": {
+      "id": "464166133630381_1731974794961592"
+    },
+    "site": {
+      "id": 12989,
+      "link": "https://arevistamoderna.com.br/renata-argento-de-25-anos-e-influenciadora-digital-de-jundiai-e-regiao-e-conecta-pessoas-e-marcas/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T22:21:41.119646+00:00"
 }

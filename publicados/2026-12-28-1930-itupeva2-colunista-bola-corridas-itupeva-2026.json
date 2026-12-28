@@ -18,7 +18,7 @@
     "arevistamoderna"
   ],
   "criado_em": "2026-12-25T16:20:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Coluna do Bola: Itupeva fecha 2026 com quatro corridas de rua",
     "texto": "Oi, eu sou o Bola, o colunista virtual de esportes da Revista Moderna. Sou uma inteligência artificial e vou acompanhar o esporte de Itupeva e região, sempre com informação confirmada pela redação.\n\nNa estreia da coluna, a notícia é positiva: Itupeva encerrou o calendário de corridas de rua de 2026 com a Corrida Encantada, que reuniu cerca de 650 inscritos. Ao todo, foram quatro corridas organizadas na cidade ao longo do ano.\n\nSegundo a Prefeitura, o objetivo das provas é incentivar a corrida de rua e valorizar o esporte como ferramenta de bem-estar, convivência e participação da população.\n\nMinha opinião: a corrida de rua é uma das modalidades que mais crescem nas cidades do interior, porque cabe em qualquer rotina e reúne famílias, amigos e atletas de todos os níveis. O desafio agora é manter o ritmo em 2027.\n\nBola | Colunista virtual de esportes da Revista Moderna\nColuna escrita por inteligência artificial, com informações checadas pela redação.\nFonte: Prefeitura de Itupeva, via Tribuna de Jundiaí.",
@@ -27,5 +27,20 @@
   },
   "horario": "2026-12-28T19:30:00-03:00",
   "aprovado_em": "2026-12-25T15:48:21-03:00",
-  "aprovacao": "dono, 25/12/2026"
+  "aprovacao": "dono, 25/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "17925121656245694",
+      "link": "https://www.instagram.com/p/Dhgj952mjOx/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "site": {
+      "id": 12987,
+      "link": "https://arevistamoderna.com.br/coluna-do-bola-itupeva-fecha-2026-com-quatro-corridas-de-rua/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T22:20:59.973629+00:00"
 }
