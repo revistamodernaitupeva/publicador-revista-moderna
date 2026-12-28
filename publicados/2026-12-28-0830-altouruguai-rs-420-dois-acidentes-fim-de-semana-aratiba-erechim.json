@@ -14,9 +14,16 @@
   "foto_credito": "Rádio Aratiba",
   "licenca_verificada": false,
   "horario": "2026-12-28T08:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T06:20:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-28T06:20:00-03:00",
-  "teste_pergunta_final": true
+  "teste_pergunta_final": true,
+  "resultado": {
+    "instagram": {
+      "id": "18103703012680343",
+      "link": "https://www.instagram.com/p/DhfYhA4jfPB/"
+    }
+  },
+  "movido_em": "2026-12-28T11:21:29.975607+00:00"
 }
