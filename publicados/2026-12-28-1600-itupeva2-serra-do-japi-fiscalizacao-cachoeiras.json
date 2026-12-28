@@ -18,7 +18,7 @@
   "colaboradores": [
     "arevistamoderna"
   ],
-  "status": "aprovado",
+  "status": "publicado",
   "criado_em": "2026-12-28T06:55:00-03:00",
   "obs": "Rotina 28/12: envio direto para a fila bloqueado pelo modo automatico; aguardando o dono.",
   "site": {
@@ -29,5 +29,23 @@
   },
   "horario": "2026-12-28T16:00:00-03:00",
   "aprovado_em": "2026-12-28T10:18:57-03:00",
-  "aprovacao": "dono respondeu Sim no chat, 28/12/2026"
+  "aprovacao": "dono respondeu Sim no chat, 28/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "17889086703524835",
+      "link": "https://www.instagram.com/p/DhgL8-9mjsF/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1835994801864283"
+    },
+    "site": {
+      "id": 12978,
+      "link": "https://arevistamoderna.com.br/serra-do-japi-tem-fiscalizacao-reforcada-no-acesso-as-cachoeiras-durante-o-calor/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T18:51:21.681476+00:00"
 }
