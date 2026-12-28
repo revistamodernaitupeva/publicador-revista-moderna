@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2026-12-28-0830-altouruguai-rs-420-dois-acidentes-fim-de-semana-aratiba-erechim.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🚗 Um Gol emplacado em Aratiba saiu da pista na madrugada de domingo (27) na RS-420, perto da Vila Trentin, no trecho entre Aratiba e Erechim. O carro parou no meio da vegetação, à beira da rodovia.\n\nQuando os Bombeiros chegaram, pela manhã, não havia ninguém no local. A Polícia Rodoviária Estadual de Erechim registrou a ocorrência; ainda não há informações sobre ocupantes, feridos ou causas. Foi o segundo acidente no trecho no mesmo fim de semana: outro foi registrado na altura da Santa Cruz. Com o movimento de fim de ano, a recomendação é redobrar a atenção na estrada.\n\nVocê costuma passar por esse trecho da RS-420?\n\nFonte: Rádio Aratiba, com informações do Corpo de Bombeiros Militar e da Polícia Rodoviária Estadual. Foto: Rádio Aratiba.",
+  "titulo": "RS-420 tem dois acidentes no mesmo fim de semana entre Aratiba e Erechim; carro saiu da pista perto da Vila Trentin",
+  "fonte": "Rádio Aratiba",
+  "fonte_url": "https://www.radioaratiba.com.br/rs-420-registra-dois-acidentes-em-um-unico-fim-de-semana-entre-aratiba-e-erechim/",
+  "foto_credito": "Rádio Aratiba",
+  "licenca_verificada": false,
+  "horario": "2026-12-28T08:30:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-28T06:20:00-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2026-12-28T06:20:00-03:00",
+  "teste_pergunta_final": true
+}
