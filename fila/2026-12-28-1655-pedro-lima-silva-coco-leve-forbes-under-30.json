@@ -27,5 +27,21 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18115182926225224",
+      "link": "https://www.instagram.com/p/DhgSRE8D7T3/",
+      "colaboracao": {
+        "pedrococoleve": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "site": {
+      "id": 12981,
+      "link": "https://arevistamoderna.com.br/filho-de-comerciantes-de-itupeva-pedro-lima-silva-criou-a-coco-leve-e-entrou-na-lista-forbes-under-30/",
+      "status": "publish"
+    }
+  },
+  "tentativas": 1
 }
