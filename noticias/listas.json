@@ -1,10 +1,25 @@
 {
- "gerado_em": "2026-12-27T08:42:51.660186+00:00",
+ "gerado_em": "2026-12-28T08:43:33.979570+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-27T13:15:45",
+     "titulo": "Alerta de calor extremo e temporais atinge diversos estados do Brasil",
+     "url": "https://jornalboavista.com.br/alerta-de-calor-extremo-e-temporais-atinge-diversos-estados-do-brasil/"
+    },
+    {
+     "data": "2026-12-27T09:08:25",
+     "titulo": "Vítimas de grave acidente na ERS-135 são identificadas",
+     "url": "https://jornalboavista.com.br/vitimas-de-grave-acidente-na-ers-135-sao-identificadas/"
+    },
+    {
+     "data": "2026-12-27T08:29:37",
+     "titulo": "Tráfico de drogas leva homem à prisão em Erechim",
+     "url": "https://jornalboavista.com.br/trafico-de-drogas-leva-homem-a-prisao-em-erechim-11/"
+    },
     {
      "data": "2026-12-26T22:48:50",
      "titulo": "Grave acidente de trânsito deixa vítimas fatais e bloqueia totalmente a ERS-135 em Getúlio Vargas",
@@ -189,27 +204,22 @@
      "data": "2026-12-22T11:59:18",
      "titulo": "Secretaria de Saúde reforça cuidados para prevenir a dengue em Erechim",
      "url": "https://jornalboavista.com.br/secretaria-de-saude-reforca-cuidados-para-prevenir-a-dengue-em-erechim/"
-    },
-    {
-     "data": "2026-12-22T11:52:29",
-     "titulo": "Prefeitura terá ponto facultativo na véspera de Natal e Ano Novo",
-     "url": "https://jornalboavista.com.br/prefeitura-tera-ponto-facultativo-na-vespera-de-natal-e-ano-novo-2/"
-    },
-    {
-     "data": "2026-12-22T10:47:06",
-     "titulo": "Ventania derruba árvore de grande porte e bloqueia ERS-135 entre Erechim e Getúlio Vargas",
-     "url": "https://jornalboavista.com.br/ventania-derruba-arvore-de-grande-porte-e-bloqueia-ers-135-entre-erechim-e-getulio-vargas/"
-    },
-    {
-     "data": "2026-12-22T09:09:37",
-     "titulo": "Comil Escola forma 47 funcionários na educação básica",
-     "url": "https://jornalboavista.com.br/comil-escola-forma-47-funcionarios-na-educacao-basica/"
     }
    ]
   },
   "A": {
    "fonte": "Rádio Aratiba",
    "itens": [
+    {
+     "data": "2026-12-27T16:59:29",
+     "titulo": "Retrospectiva 2026: confira com a Rádio Aratiba os principais fatos que marcaram o ano",
+     "url": "https://www.radioaratiba.com.br/retrospectiva-2026-confira-com-a-radio-aratiba-os-principais-fatos-que-marcaram-o-ano/"
+    },
+    {
+     "data": "2026-12-27T15:46:05",
+     "titulo": "RS-420 registra dois acidentes em um único fim de semana entre Aratiba e Erechim",
+     "url": "https://www.radioaratiba.com.br/rs-420-registra-dois-acidentes-em-um-unico-fim-de-semana-entre-aratiba-e-erechim/"
+    },
     {
      "data": "2026-12-24T08:22:03",
      "titulo": "Óleo de canola é realmente mais saudável?",
@@ -399,16 +409,6 @@
      "data": "2026-12-11T14:45:22",
      "titulo": "Recital de Natal celebra talentos e marca o encerramento de ano das oficinas musicais em Aratiba",
      "url": "https://www.radioaratiba.com.br/recital-de-natal-celebra-talentos-e-marca-o-encerramento-de-ano-das-oficinas-musicais-em-aratiba/"
-    },
-    {
-     "data": "2026-12-11T10:17:08",
-     "titulo": "Receita de Bolo de Maçã de Liquidificador",
-     "url": "https://www.radioaratiba.com.br/receita-de-bolo-de-maca-de-liquidificador/"
-    },
-    {
-     "data": "2026-12-11T08:46:17",
-     "titulo": "Mariano Moro prepara tradicional Réveillon na Praça para receber 2027",
-     "url": "https://www.radioaratiba.com.br/mariano-moro-prepara-tradicional-reveillon-na-praca-para-receber-2027/"
     }
    ]
   },
@@ -601,24 +601,24 @@
      "url": "https://www.oaltouruguai.com.br/noticia/inspirado-no-padrasto-soldado-retorna-a-frederico-westphalen-para-integrar-o-37o-bpm/"
     },
     {
+     "titulo": "Geral Após sábado de calor, região tem risco de temporais isolados neste domingo 27/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/apos-sabado-de-calor-regiao-tem-risco-de-temporais-isolados-neste-domingo/"
+    },
+    {
+     "titulo": "Segurança Pública Brigada Militar prende homem por furto qualificado em Seberi 27/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-prende-homem-por-furto-qualificado-em-seberi/"
+    },
+    {
+     "titulo": "Geral RGE alerta para riscos de acidentes elétricos com pets no Ano-Novo e no verão 27/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/rge-alerta-para-riscos-de-acidentes-eletricos-com-pets-no-ano-novo-e-no-verao/"
+    },
+    {
      "titulo": "Geral Rompimento de adutora afeta abastecimento de água em quatro municípios da região 26/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/rompimento-de-adutora-afeta-abastecimento-de-agua-em-quatro-municipios-da-regiao/"
     },
     {
      "titulo": "Geral Supermercado Bertoletti encerra campanha de 52 anos com R$ 40 mil em premiações 26/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/supermercado-bertoletti-encerra-campanha-de-52-anos-com-r-40-mil-em-premiacoes/"
-    },
-    {
-     "titulo": "Segurança Pública Jovem de 21 anos morre em incêndio que destruiu residência em Planalto 26/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/jovem-de-21-anos-morre-em-incendio-que-destruiu-residencia-em-planalto/"
-    },
-    {
-     "titulo": "Região Taquaruçu do Sul lidera ranking de desenvolvimento socioeconômico da região 26/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/taquarucu-do-sul-lidera-ranking-de-desenvolvimento-socioeconomico-da-regiao/"
-    },
-    {
-     "titulo": "Geral Natal tem máxima de 39,7°C em Alpestre e sensação térmica de quase 49°C em Iraí 25/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/natal-tem-maxima-de-397c-em-alpestre-e-sensacao-termica-de-quase-49c-em-irai/"
     },
     {
      "titulo": "DEZ 31 FW - Feira do Produtor Frederico Westphalen",
@@ -649,10 +649,6 @@
      "url": "https://www.oaltouruguai.com.br/noticia/prefeitura-de-seberi-conquista-van-de-15-lugares-para-o-transporte-de-pacientes/"
     },
     {
-     "titulo": "Seberi realiza segunda edição da Ação Poste Limpo 18/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/seberi-realiza-segunda-edicao-da-acao-poste-limpo/"
-    },
-    {
      "titulo": "Brigada Militar reforça policiamento em Iraí e Ametista do Sul durante o verão 24/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-reforca-policiamento-em-irai-e-ametista-do-sul-durante-o-verao/"
     },
@@ -667,6 +663,10 @@
     {
      "titulo": "Dois homens são presos por tráfico em Iraí 12/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/dois-homens-sao-presos-por-trafico-em-irai/"
+    },
+    {
+     "titulo": "Jovem de 21 anos morre em incêndio que destruiu residência em Planalto 26/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/jovem-de-21-anos-morre-em-incendio-que-destruiu-residencia-em-planalto/"
     },
     {
      "titulo": "Brigada Militar apreende arma em Planalto 20/12/2026",
