@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-28T19:43:00.381286+00:00",
+ "gerado_em": "2026-12-28T21:42:43.124370+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-28T16:58:54",
+     "titulo": "Balanço 2026: Requalificação urbana, crescimento planejado e sustentabilidade estão entre os destaques de Planejamento Urbano e Meio Ambiente",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/28/balanco-2026-requalificacao-urbana-crescimento-planejado-e-sustentabilidade-estao-entre-os-destaques-de-planejamento-urbano-e-meio-ambiente/"
+    },
     {
      "data": "2026-12-28T15:57:00",
      "titulo": "Defesa Civil alerta para temperaturas que podem superar os 35°C nesta semana, em Jundiaí",
@@ -199,11 +204,6 @@
      "data": "2026-12-19T07:28:00",
      "titulo": "Com serviços em andamento nos bairros, Jundiaí amplia modernização da iluminação pública com mais de 4,2 mil luminárias de LED",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/com-servicos-em-andamento-nos-bairros-jundiai-amplia-modernizacao-da-iluminacao-publica-com-mais-de-42-mil-luminarias-de-led/"
-    },
-    {
-     "data": "2026-12-18T18:28:09",
-     "titulo": "Balanço 2026: Jundiaí reduz criminalidade e amplia investimentos em tecnologia e segurança pública em 2026",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/18/balanco-2026-jundiai-reduz-criminalidade-e-amplia-investimentos-em-tecnologia-e-seguranca-publica-em-2026/"
     }
    ]
   },
@@ -629,6 +629,22 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "EM JUNDIAÍ Defesa Civil alerta para temperaturas que podem superar os 35°C",
+     "url": "https://sampi.net.br/jundiai/noticias/3028107/jundiai/2026/12/defesa-civil-alerta-para-temperaturas-que-podem-superar-os-35c"
+    },
+    {
+     "titulo": "ATAQUE Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+     "url": "https://sampi.net.br/jundiai/noticias/3028097/regiao/2026/12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu"
+    },
+    {
+     "titulo": "ANO NOVO Sistema Anhanguera-Bandeirantes deve receber mais de 2,2 milhões",
+     "url": "https://sampi.net.br/jundiai/noticias/3028089/regiao/2026/12/sistema-anhanguerabandeirantes-deve-receber-mais-de-22-milhoes-"
+    },
+    {
+     "titulo": "PREVISÃO DO TEMPO O que acontece com seu corpo nos dias de calor extremo?",
+     "url": "https://sampi.net.br/jundiai/noticias/3028081/regiao/2026/12/o-que-acontece-com-seu-corpo-nos-dias-de-calor-extremo"
+    },
+    {
      "titulo": "VIOLÊNCIA DOMÉSTICA Mulher é agredida após jogar a cerveja do marido no lixo",
      "url": "https://sampi.net.br/jundiai/noticias/3028068/policia/2026/12/mulher-e-agredida-apos-jogar-a-cerveja-do-marido-no-lixo"
     },
@@ -673,10 +689,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028029/brasil-e-mundo/2026/12/fachin-propoe-regra-para-tentar-restringir-guerra-de-liminares"
     },
     {
-     "titulo": "EM JUNDIAÍ PM apreende drogas e prende suspeito de tráfico na Vila Nambi",
-     "url": "https://sampi.net.br/jundiai/noticias/3028025/policia/2026/12/pm-apreende-drogas-e-prende-suspeito-de-trafico-na-vila-nambi"
-    },
-    {
      "titulo": "INTERNACIONAL Cuba reagirá com força, mas evitará escalada, diz Díaz-Canel",
      "url": "https://sampi.net.br/jundiai/noticias/3028019/brasil-e-mundo/2026/12/cuba-reagira-com-forca-mas-evitara-escalada-diz-diazcanel"
     },
@@ -705,16 +717,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027976/jundiai/2026/12/jundiai-encerra-2026-com-nota-a-em-capacidade-de-pagamento"
     },
     {
-     "titulo": "SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
+     "titulo": "Caminhão atinge quatro veículos em acidente em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027966/jundiai/2026/12/caminhao-atinge-quatro-veiculos-em-acidente-em-jundiai"
     },
     {
      "titulo": "'MELHOR JUNTOS!' Edição 2027 do Sesc Verão convida à prática esportiva coletiva",
      "url": "https://sampi.net.br/jundiai/noticias/3027963/geral/2026/12/edicao-2027-do-sesc-verao-convida-a-pratica-esportiva-coletiva"
-    },
-    {
-     "titulo": "EMPREENDEDORISMO Inscrições para a 9ª Fens abrem em 4 de janeiro em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027957/jundiai/2026/12/inscricoes-para-a-9-fens-abrem-em-4-de-janeiro-em-jundiai"
     },
     {
      "titulo": "INTERNACIONAL Brasil condena ataques dos EUA a Cuba: 'flagrante violação'",
@@ -723,10 +731,6 @@
     {
      "titulo": "CRIA DO PEAMA Cristian Ribera entra na lista Forbes Under 30 Brasil de 2026",
      "url": "https://sampi.net.br/jundiai/noticias/3027944/geral/2026/12/cristian-ribera-entra-na-lista-forbes-under-30-brasil-de-2026"
-    },
-    {
-     "titulo": "EM JUNDIAÍ E REGIÃO CUIDADO: Presos de 'saidinha' estão à solta e descumprindo regras",
-     "url": "https://sampi.net.br/jundiai/noticias/3027943/policia/2026/12/cuidado-presos-de-saidinha-estao-a-solta-e-descumprindo-regras"
     },
     {
      "titulo": "CUIDADO: Presos de 'saidinha' estão à solta e descumprindo regras",
@@ -783,10 +787,6 @@
     {
      "titulo": "Mário Maurici de Lima Moraes Dezembro é o mês da proteção animal",
      "url": "https://sampi.net.br/jundiai/noticias/3027676/opinioes/2026/12/dezembro-e-o-mes-da-protecao-animal"
-    },
-    {
-     "titulo": "FUTEBOL Corinthians vai de título e sonho da Libertadores à crise",
-     "url": "https://sampi.net.br/jundiai/noticias/3027640/esporte/2026/12/corinthians-vai-de-titulo-e-sonho-da-libertadores-a-crise"
     }
    ]
   },
@@ -1273,7 +1273,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado Empresa detentora do registro do produto identificou no mercado unidades com características divergentes das constantes na embalagem original.",
+     "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix Instituições bancárias deverão informar custo total da operação. Medidas deverão ser implementadas a partir de 1º de julho de 2027.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+    },
+    {
+     "titulo": "Oposição quer restringir poder de guerra de Trump após agressão a Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba"
+    },
+    {
+     "titulo": "Fortes chuvas atingem cidades no Paraguai e no Equador",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/fortes-chuvas-atingem-cidades-no-paraguai-e-no-equador"
+    },
+    {
+     "titulo": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos"
+    },
+    {
+     "titulo": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba"
+    },
+    {
+     "titulo": "São Silvestre antecipa largada por causa do calor; veja novos horários",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios"
+    },
+    {
+     "titulo": "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba"
+    },
+    {
+     "titulo": "Anvisa proíbe bioestimulador de colágeno falsificado",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-bioestimulador-de-colageno-falsificado"
     },
     {
@@ -1293,40 +1321,12 @@
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico"
     },
     {
-     "titulo": "Cubanos tentam manter rotina após ataque do Estados Unidos",
+     "titulo": "Cubanos tentam manter rotina após ataque dos Estados Unidos",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos"
     },
     {
      "titulo": "Manifestantes em São Paulo condenam ataques dos EUA a Cuba",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-em-sao-paulo-condenam-ataque-dos-eua-cuba"
-    },
-    {
-     "titulo": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira"
-    },
-    {
-     "titulo": "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-cuba-e-ameaca-e-promete-devastacao-caso-haja-retaliacao"
-    },
-    {
-     "titulo": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes"
-    },
-    {
-     "titulo": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro"
-    },
-    {
-     "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
-    },
-    {
-     "titulo": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf"
-    },
-    {
-     "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-28T21:28:53",
+     "titulo": "Com Kassab no governo Lula, ex-prefeito de Sorocaba diz que vai assumir secretaria do Ministério das Cidades em 2027",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/ex-prefeito-de-sorocaba-diz-que-vai-assumir-secretaria-do-ministerio-das-cidades-em-2027.ghtml"
+    },
+    {
+     "data": "2026-12-28T20:20:12",
+     "titulo": "VÍDEO: bebê engasgado de 1 ano e meio é socorrido por policiais militares em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/video-bebe-engasgado-de-1-ano-e-meio-e-socorrido-por-policiais-militares-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-28T19:11:42",
      "titulo": "Menina de 5 anos achou corpo da mãe morta em Mairinque e pediu socorro aos vizinhos",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/filha-achou-corpo-da-mae-morta-em-mairinque-e-pediu-socorro-aos-vizinhos.ghtml"
@@ -2282,6 +2292,11 @@
      "data": "2026-12-28T16:00:37",
      "titulo": "Câmera flagra momento em que jornalista é baleado em semáforo em Itu; vítima morreu no dia seguinte",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/camera-registra-momento-em-que-jornalista-e-baleado-em-semaforo-em-itu-veja.ghtml"
+    },
+    {
+     "data": "2026-12-28T15:45:06",
+     "titulo": "Após perder ação milionária por uso de imagem, Sérgio Reis é cobrado a pagar mais de R$ 560 mil em honorários advocatícios",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/apos-perder-acao-milionaria-por-uso-de-imagem-sergio-reis-e-cobrado-a-pagar-mais-de-r-560-mil-em-honorarios-advocaticios.ghtml"
     },
     {
      "data": "2026-12-28T14:56:14",
@@ -2437,27 +2452,17 @@
      "data": "2026-12-27T11:00:00",
      "titulo": "Famílias adotam cães e gatos com deficiência e transformam rotina: 'Aprendemos muito mais com eles'",
      "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/27/familias-adotam-caes-e-gatos-com-deficiencia-e-transformam-rotina-aprendemos-muito-mais-com-eles.ghtml"
-    },
-    {
-     "data": "2026-12-27T10:30:00",
-     "titulo": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml"
-    },
-    {
-     "data": "2026-12-27T10:30:00",
-     "titulo": "Receita Nosso Campo: aprenda a preparar uma parmegiana na churrasqueira",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/receita-nosso-campo-aprenda-a-preparar-uma-parmegiana-na-churrasqueira.ghtml"
-    },
-    {
-     "data": "2026-12-27T10:30:00",
-     "titulo": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-28T18:19:02",
+     "titulo": "Com novos radares e painel integrado, tempo para Defesa Civil de SP decidir alertas cai de 4 minutos para menos de 1",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/com-novos-radares-e-painel-integrado-tempo-para-defesa-civil-de-sp-decidir-alertas-cai-de-4-minutos-para-menos-de-1/"
+    },
     {
      "data": "2026-12-28T16:19:53",
      "titulo": "Governo de SP entrega condomínio para idosos em situação de vulnerabilidade em Rio Claro",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-24T12:01:25",
      "titulo": "Corpo de Bombeiros de SP encerra buscas após desabamento em Franco da Rocha",
      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/corpo-de-bombeiros-de-sp-encerra-buscas-apos-desabamento-em-franco-da-rocha/"
-    },
-    {
-     "data": "2026-12-24T10:51:00",
-     "titulo": "Com 9 mil leitos reabertos em 4 anos, SP amplia atendimento equivalente a 45 novos hospitais; 70% estão no interior e litoral",
-     "url": "https://www.agenciasp.sp.gov.br/saude/com-9-mil-leitos-reabertos-em-4-anos-sp-amplia-atendimento-equivalente-a-45-novos-hospitais-70-estao-no-interior-e-litoral/"
     }
    ]
   },
@@ -2736,6 +2736,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-28T17:05:24",
+     "titulo": "Cliente esfaqueado por travesti no Centro de Jundiaí permanece internado",
+     "url": "https://poptvweb.com.br/cliente-esfaqueado-por-travesti-no-centro-de-jundiai-permanece-internado/"
+    },
     {
      "data": "2026-12-28T08:46:26",
      "titulo": "Casal briga por causa de cerveja, mulher acaba agredida e homem preso",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-20T13:21:48",
      "titulo": "Jovem denuncia estupro durante corrida por aplicativo em Jundiaí",
      "url": "https://poptvweb.com.br/jovem-denuncia-estupro-durante-corrida-por-aplicativo-em-jundiai/"
-    },
-    {
-     "data": "2026-12-20T10:23:21",
-     "titulo": "Tragédia na Dom Gabriel: jovem morre e motorista fica gravemente ferido em capotamento em Jundiaí",
-     "url": "https://poptvweb.com.br/tragedia-na-dom-gabriel-jovem-morre-e-motorista-fica-gravemente-ferido-em-capotamento-em-jundiai/"
     }
    ]
   }
