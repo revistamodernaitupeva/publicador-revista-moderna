@@ -23,7 +23,7 @@
   "colaboradores": [
     "arevistamoderna"
   ],
-  "status": "aprovado",
+  "status": "publicado",
   "criado_em": "2026-12-28T06:15:53-03:00",
   "site": {
     "titulo": "Segunda das Vagas: Itupeva e região começam a semana com mais de 170 vagas de emprego",
@@ -34,5 +34,23 @@
   "obs": "Rotina 28/12: o envio direto para a fila foi bloqueado pelo modo automatico; aguardando o dono mover para fila/.",
   "horario": "2026-12-28T11:00:00-03:00",
   "aprovado_em": "2026-12-28T10:18:57-03:00",
-  "aprovacao": "dono respondeu Sim no chat, 28/12/2026"
+  "aprovacao": "dono respondeu Sim no chat, 28/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "18019157529002267",
+      "link": "https://www.instagram.com/p/DhfpqW7G4wF/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1835698441893919"
+    },
+    "site": {
+      "id": 12954,
+      "link": "https://arevistamoderna.com.br/segunda-das-vagas-itupeva-e-regiao-comecam-a-semana-com-mais-de-170-vagas-de-emprego/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T13:51:42.469172+00:00"
 }
