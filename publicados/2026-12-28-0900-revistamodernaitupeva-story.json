@@ -10,8 +10,15 @@
   "horario": "2026-12-28T09:00:00-03:00",
   "origem": "2026-12-27-2251-itupeva2-sbri-jogadoras-caras-campea-futsal-feminino.json",
   "titulo": "SBRI/Jogadoras Caras é campeã invicta do futsal feminino de Itupeva",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T08:00:54.731830-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18032812148921921",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4062088295768445021"
+    }
+  },
+  "movido_em": "2026-12-28T11:51:29.664407+00:00"
 }
