@@ -16,7 +16,7 @@
   "licenca_verificada": false,
   "criado_em": "2026-12-28T06:10:00-03:00",
   "horario": "2026-12-28T18:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-28T06:10:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
@@ -27,5 +27,17 @@
     "tags": [
       "Valinhos"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18108770765039270",
+      "link": "https://www.instagram.com/p/DhgZrN8DfOd/"
+    },
+    "site": {
+      "id": 12983,
+      "link": "https://arevistamoderna.com.br/valinhos-abre-949-vagas-em-cursos-gratuitos-no-centro-cultural/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-28T20:51:05.648885+00:00"
 }
