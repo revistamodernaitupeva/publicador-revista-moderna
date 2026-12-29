@@ -1,0 +1,41 @@
+RODADA ALTO URUGUAI - 29/12/2026 (rotina diária, aprovação prévia do dono)
+Início 05:41. Grade: 6 matérias + 2 serviços + 2 reels = 10 postagens (completa).
+Sem PAUSA, sem atrasados de 28-29/12 (nenhum erro 2207051). Último post de ontem: Jornal Bom Dia (19:00) -> primeira matéria de hoje: Jornal Boa Vista (08:30).
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias: listas 08:42 UTC; materias 08:49 e 08:51 UTC (ok).
+- Dia fraco (semana entre Natal e Ano-Novo): Boa Vista e Bom Dia com releases repetidos; Rádio Aratiba só dicas de saúde (suco verde, foto de 2015); Rádio Comunidade só a agenda da IGR Termas e Lagos (institucional).
+- Serviço Sisu: Secom/Governo Federal, "Inscrições do Sisu 2027 começam dia 19 de janeiro" (18/12/2026), lido hoje. (Página do MEC caiu em verificação anti-spam.)
+- Serviço salário mínimo: Decreto nº 13.219, de 23/12/2026 (portal da legislação da Presidência) e Agência Brasil (24/12/2026), lidos hoje.
+- Outros serviços pesquisados e descartados: processos seletivos da Prefeitura de Erechim (página oficial não abriu; o único achado tinha inscrições encerradas em 04/12), vagas do Sine Erechim (nada oficial atual), UFFS (sem edital aberto confirmado), IPVA 2027 (prazo do maior desconto termina quarta, 30, mas já postado em 25/12), previsão do tempo (tipo de ontem).
+
+FILA (hora | tipo | fonte | matéria | pergunta final?)
+07:00 | serviço (prazos/calendário) | Secom/MEC | Sisu 2027: inscrições de 19 a 23/1, resultado do Enem em 18/1 | não
+08:30 | matéria | Jornal Boa Vista | Procon de Erechim atende 8h30-16h sem fechar ao meio-dia | SIM ("Você já precisou do Procon para resolver algum problema de compra?")
+11:30 | matéria | O Alto Uruguai | FW paga R$ 8,7 milhões aos servidores (2ª parcela do 13º e salário de dezembro) | não
+13:00 | REEL | Jornal Bom Dia | Cacique Doble: CDL sorteia R$ 15 mil em vales e premia 11 consumidores | não
+14:30 | matéria | Jornal Boa Vista | CDL Erechim 60 anos: cliente ganha carro elétrico BYD Dolphin Mini no último sorteio | SIM ("Você cadastrou suas notas na campanha deste ano?")
+16:00 | matéria | Jornal Bom Dia | Severiano de Almeida: 12 novos aviários, de 460 mil para 900 mil aves | não
+17:30 | serviço (o que muda) | Presidência da República | Salário mínimo de R$ 1.743 vale a partir de sexta (1º); diária R$ 58,10, hora R$ 8,30 | não
+19:00 | matéria | O Alto Uruguai | Rodeio Bonito: loja tem estoque de iPhones furtado; BM apreende três adolescentes | SIM ("Seu comércio ou sua casa tem câmeras de monitoramento?")
+20:30 | REEL | Jornal Boa Vista | CRPM Norte recebe 55 novos soldados da Brigada Militar | não
+22:00 | matéria | Jornal Bom Dia | Barão de Cotegipe 62 anos: Trilha do Barão (17/1) e feira com encontro de cervejeiros (22/1) | não
+Teste da pergunta final: 08:30, 14:30 e 19:00 (campo "teste_pergunta_final": true no JSON).
+
+FOTOS / ARTES
+- Sisu, salário mínimo e CDL: arte só com texto (fundo_texto.py). Na CDL, a foto da fonte era um grupo com autoridades (prefeito em exercício); trocada por arte de texto. Wikimedia Commons não abriu hoje.
+- Severiano: recorte só da terraplanagem, sem o prefeito, o vice e o secretário que aparecem na foto.
+- Procon e Barão de Cotegipe: recorte das artes de divulgação das prefeituras.
+- Rodeio Bonito: vidro quebrado, sem pessoas; adolescentes sem nome nem imagem (ECA); nome da loja omitido.
+- Cacique Doble (reel): sorteio no calçadão, criança em contexto positivo.
+- Reels: ffmpeg 6.1.1; 10 s, 1080x1920, H.264 + AAC; quadro do segundo 5 conferido.
+- Removidas de fotos/ as fotos desta rodada (au-*).
+
+DESCARTADAS
+- IPVA 2027 (prazo até quarta, 30): assunto já postado em 25/12.
+- Fogos com estampido (Boa Vista, Bom Dia, FW): já postado em 25/12.
+- Humaniza Erechim, Cresol Centro Sul, balanço de obras da SDE, IGR Termas e Lagos, Tupanci do Sul (SIM): institucional ou já postado.
+- Diocese (posse de padres): pouco apelo, sobrou na grade.
+- Preso condutor da ERS-135, briga em Erechim, corpo localizado em FW, arma em Jaboticaba: limite de 1 crime/acidente por dia (ficou Rodeio Bonito) ou já coberto.
+- Mesas diretoras de Câmaras (Palmitinho, Ametista), férias de prefeito em Maximiliano, pedido de recursos de deputado: política.
+- Atlântico (reforço/diretoria), suco verde, calor (notícia de 25/12): esporte, genérico ou antigo.
