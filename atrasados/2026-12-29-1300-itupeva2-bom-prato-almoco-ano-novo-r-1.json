@@ -16,7 +16,7 @@
   "foto_credito": "Agência SP (Governo do Estado de São Paulo)",
   "licenca_verificada": false,
   "horario": "2026-12-29T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "aprovado_em": "2026-12-29T06:19:39-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-29T06:19:39-03:00",
@@ -41,5 +41,7 @@
       "id": "1048345461884189_1837040508426379"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-29T16:01:16.677072+00:00"
 }
