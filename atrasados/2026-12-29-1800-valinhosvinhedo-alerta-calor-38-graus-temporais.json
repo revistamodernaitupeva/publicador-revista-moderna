@@ -16,7 +16,7 @@
   "licenca_verificada": true,
   "criado_em": "2026-12-29T06:25:00-03:00",
   "horario": "2026-12-29T18:00:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "aprovado_em": "2026-12-29T06:25:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
@@ -34,5 +34,7 @@
       "link": "https://www.instagram.com/p/Dhi-e-rn-sO/"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-29T21:01:09.267053+00:00"
 }
