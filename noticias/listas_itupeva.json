@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-29T13:43:29.409167+00:00",
+ "gerado_em": "2026-12-29T15:42:38.864143+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-29T11:00:00",
+     "titulo": "Balanço 2026: Jundiaí atrai empresas, qualifica profissionais e gera bons negócios quando o assunto é desenvolvimento econômico",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/29/balanco-2026-jundiai-atrai-empresas-qualifica-profissionais-e-gera-bons-negocios-quando-o-assunto-e-desenvolvimento-economico/"
+    },
     {
      "data": "2026-12-29T10:16:06",
      "titulo": "Fim de ano seguro: Jundiaí reforça orientações e fiscalização no trânsito",
@@ -199,11 +204,6 @@
      "data": "2026-12-19T09:33:00",
      "titulo": "Balanço 2026: Habitação Social está entre as prioridades do Governo para melhorar as condições de vida das famílias de Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/balanco-2026-habitacao-social-esta-entre-as-prioridades-do-governo-para-melhorar-as-condicoes-de-vida-das-familias-de-jundiai/"
-    },
-    {
-     "data": "2026-12-19T08:48:00",
-     "titulo": "Famílias atendidas pelos CRAS de Jundiaí têm manhã de experiências e diversão no Mundo das Crianças",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/familias-atendidas-pelos-cras-de-jundiai-tem-manha-de-experiencias-e-diversao-no-mundo-das-criancas/"
     }
    ]
   },
@@ -629,6 +629,26 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "TEMPO Onda de calor ganha força em SP; dez estados sob alerta máximo",
+     "url": "https://sampi.net.br/jundiai/noticias/3028259/brasil-e-mundo/2026/12/onda-de-calor-ganha-forca-em-sp-dez-estados-sob-alerta-maximo"
+    },
+    {
+     "titulo": "INTERNACIONAL Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+     "url": "https://sampi.net.br/jundiai/noticias/3028257/brasil-e-mundo/2026/12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Maxi Shopping tem pista de patinação no gelo até 14 de fevereiro",
+     "url": "https://sampi.net.br/jundiai/noticias/3028252/jundiai/2026/12/maxi-shopping-tem-pista-de-patinacao-no-gelo-ate-14-de-fevereiro"
+    },
+    {
+     "titulo": "LUTO NO FUTEBOL Morre esposa de Julián Quiñones, destaque do México na Copa",
+     "url": "https://sampi.net.br/jundiai/noticias/3028248/geral/2026/12/morre-esposa-de-julian-quinones-destaque-do-mexico-na-copa"
+    },
+    {
+     "titulo": "CARREIRA PM de SP prorroga inscrições para 2 mil vagas de soldado",
+     "url": "https://sampi.net.br/jundiai/noticias/3028238/jundiai/2026/12/pm-de-sp-prorroga-inscricoes-para-2-mil-vagas-de-soldado"
+    },
+    {
      "titulo": "NESTE FIM DE ANO Jundiaí reforça orientações e fiscalização no trânsito",
      "url": "https://sampi.net.br/jundiai/noticias/3028235/jundiai/2026/12/jundiai-reforca-orientacoes-e-fiscalizacao-no-transito"
     },
@@ -665,14 +685,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028215/brasil-e-mundo/2026/12/bateria-de-bicicleta-eletrica-causa-incendio-em-apartamento"
     },
     {
-     "titulo": "TENTATIVA DE GOLPE Justiça diz que advogado tomou iniciativas concretas contra Lula",
-     "url": "https://sampi.net.br/jundiai/noticias/3028214/brasil-e-mundo/2026/12/justica-diz-que-advogado-tomou-iniciativas-concretas-contra-lula"
-    },
-    {
-     "titulo": "CARTA CONJUNTA Brasil, Canadá e México defendem soberania cubana",
-     "url": "https://sampi.net.br/jundiai/noticias/3028208/brasil-e-mundo/2026/12/brasil-canada-e-mexico-defendem-soberania-cubana"
-    },
-    {
      "titulo": "ESTAVA DE 'SAIDINHA' Ladrão que assaltou casa de sargento volta para a cadeia",
      "url": "https://sampi.net.br/jundiai/noticias/3028206/policia/2026/12/ladrao-que-assaltou-casa-de-sargento-volta-para-a-cadeia"
     },
@@ -685,8 +697,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028186/policia/2026/12/clube-de-campo-e-invadido-e-depredado-por-bando-em-jundiai"
     },
     {
+     "titulo": "Clube de campo é invadido e depredado por bando em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028186/geral/2026/12/clube-de-campo-e-invadido-e-depredado-por-bando-em-jundiai"
+    },
+    {
      "titulo": "ESPORTE São Silvestre antecipa largada devido ao calor; veja os horários",
-     "url": "https://sampi.net.br/jundiai/noticias/3028155/esporte/2026/12/sao-silvestre-antecipa-largada-devido-ao-calor-veja-os-horarios"
+     "url": "https://sampi.net.br/jundiai/noticias/3028155/geral/2026/12/sao-silvestre-antecipa-largada-devido-ao-calor-veja-os-horarios"
     },
     {
      "titulo": "POLÊMICA Projeto prevê fim das notas de R$ 50, R$ 100 e R$ 200",
@@ -745,19 +761,15 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028009/jundiai/2026/12/trocas-de-presentes-podem-impulsionar-vendas-em-jundiai"
     },
     {
-     "titulo": "ALERTA Soltura de fogos de artifício deve considerar a rede elétrica",
-     "url": "https://sampi.net.br/jundiai/noticias/3027999/jundiai/2026/12/soltura-de-fogos-de-artificio-deve-considerar-a-rede-eletrica"
-    },
-    {
      "titulo": "3 SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027966/jundiai/2026/12/caminhao-atinge-quatro-veiculos-em-acidente-em-jundiai"
     },
     {
-     "titulo": "'MELHOR JUNTOS!' Edição 2027 do Sesc Verão convida à prática esportiva coletiva",
+     "titulo": "'MELHOR JUNTOS!'Edição 2027 do Sesc Verão convida à prática esportiva coletiva",
      "url": "https://sampi.net.br/jundiai/noticias/3027963/geral/2026/12/edicao-2027-do-sesc-verao-convida-a-pratica-esportiva-coletiva"
     },
     {
-     "titulo": "CRIA DO PEAMA Cristian Ribera entra na lista Forbes Under 30 Brasil de 2026",
+     "titulo": "CRIA DO PEAMACristian Ribera entra na lista Forbes Under 30 Brasil de 2026",
      "url": "https://sampi.net.br/jundiai/noticias/3027944/geral/2026/12/cristian-ribera-entra-na-lista-forbes-under-30-brasil-de-2026"
     },
     {
@@ -775,18 +787,6 @@
     {
      "titulo": "MÚSICA Governo confirma mais 31 atrações musicais para a posse de Lula",
      "url": "https://sampi.net.br/jundiai/noticias/3027841/celebridades/2026/12/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula"
-    },
-    {
-     "titulo": "Carreta perde freios e atinge casa no Jardim do Lago em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027817/jundiai/2026/12/carreta-perde-freios-e-atinge-casa-no-jardim-do-lago-em-jundiai"
-    },
-    {
-     "titulo": "CULINÁRIA Pudim de Panetone",
-     "url": "https://sampi.net.br/jundiai/noticias/3027807/receitas-da-sonia/2026/12/pudim-de-panetone"
-    },
-    {
-     "titulo": "REI DA AMÉRICA Flaco López e Gómez, do Palmeiras, disputam prêmio com Messi",
-     "url": "https://sampi.net.br/jundiai/noticias/3027770/esporte/2026/12/flaco-lopez-e-gomez-do-palmeiras-disputam-premio-com-messi"
     }
    ]
   },
@@ -1273,7 +1273,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências Ministro britânico pede redução das tensões após ofensiva dos EUA.",
+     "titulo": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos O decano do STF ordenou que sejam enviados a seu gabinete, sob sigilo, os contracheques dos últimos três meses de todos os conselheiros do TCDF, incluindo seus substitutos, bem como de todos os membros do MPCDF.",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos"
+    },
+    {
+     "titulo": "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar",
+     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/gabaritos-da-reaplicacao-do-enem-estao-disponiveis-veja-como-acessar"
+    },
+    {
+     "titulo": "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtq-no-mundo"
+    },
+    {
+     "titulo": "Ministério reforça combate em áreas que levam fumaça a Santarém",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem"
+    },
+    {
+     "titulo": "Anvisa determina recolhimento de lote de água Indaiá",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
+    },
+    {
+     "titulo": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf"
+    },
+    {
+     "titulo": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba"
+    },
+    {
+     "titulo": "Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/reino-unido-diz-nao-poder-apoiar-ataque-cuba-por-falta-de-evidencias"
     },
     {
@@ -1299,34 +1327,6 @@
     {
      "titulo": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim"
-    },
-    {
-     "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes"
-    },
-    {
-     "titulo": "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ataque-dos-eua-agrava-danos-saude-publica-de-cuba-alertam-entidades"
-    },
-    {
-     "titulo": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba"
-    },
-    {
-     "titulo": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar"
-    },
-    {
-     "titulo": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba"
-    },
-    {
-     "titulo": "Embaixador apela para países deterem guerra de Trump contra Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba"
-    },
-    {
-     "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-29T13:45:38",
+     "titulo": "Jovem tatua volante da Mega-Sena com números ligados ao tempo que viveu com o pai: 'Maior que qualquer prêmio'",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/jovem-tatua-volante-da-mega-sena-com-numeros-ligados-ao-tempo-que-viveu-com-o-pai.ghtml"
+    },
+    {
      "data": "2026-12-29T13:07:55",
      "titulo": "Casal descobre incêndio em apartamento pelo grupo do condomínio e faz campanha para reforma em Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/casal-descobriu-incendio-em-apartamento-pelo-grupo-do-condominio-e-faz-campanha-para-reforma-em-sorocaba.ghtml"
@@ -2447,17 +2452,52 @@
      "data": "2026-12-28T05:05:08",
      "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-28T05:03:41",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-29T12:27:00",
+     "titulo": "Livros gratuitos contam a história do Time São Paulo, do Centro de Treinamento Paralímpico Brasileiro e da Escola da Inclusão",
+     "url": "https://www.agenciasp.sp.gov.br/social/livros-contam-a-historia-do-time-sao-paulo-do-centro-de-treinamento-paralimpico-brasileiro-e-da-escola-da-inclusao-baixe-o-seu/"
+    },
+    {
+     "data": "2026-12-29T11:51:05",
+     "titulo": "São Silvestre: com antecipação do horário, veja esquema do Metrô de SP e recomendações da Defesa Civil",
+     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/sao-silvestre-com-antecipacao-do-horario-veja-esquema-do-metro-de-sp-e-recomendacoes-da-defesa-civil/"
+    },
+    {
+     "data": "2026-12-29T11:47:00",
+     "titulo": "São Paulo amplia presença global e projeta R$ 2,8 bilhões em negócios com estratégia de promoção internacional",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/sao-paulo-28-bi-negocios/"
+    },
+    {
+     "data": "2026-12-29T11:46:21",
+     "titulo": "Com aportes de R$ 3 bilhões em 2026, total de alunos do ensino técnico paulista chega a 321 mil alunos",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/com-aportes-de-r-3-bilhoes-em-2026-total-de-alunos-do-ensino-tecnico-paulista-chega-a-321-mil-alunos/"
+    },
+    {
+     "data": "2026-12-29T11:30:00",
+     "titulo": "SP amplia rede hospitalar e entrega 20 novas unidades de saúde em quatro anos, com outras 22 em andamento e R$ 3,4 bilhões em investimentos",
+     "url": "https://www.agenciasp.sp.gov.br/saude/sp-novas-unidades-saude-quatro-anos/"
+    },
+    {
+     "data": "2026-12-29T11:14:10",
+     "titulo": "Metrô de SP terá operação especial no Réveillon com horário de funcionamento estendido durante a madrugada",
+     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/metro-de-sp-tera-operacao-especial-no-reveillon-com-horario-de-funcionamento-estendido-durante-a-madrugada/"
+    },
+    {
+     "data": "2026-12-29T10:54:54",
+     "titulo": "PM de SP prende dois homens suspeitos de sete roubos na Vila Olímpia, zona sul da capital",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-prende-dois-homens-suspeitos-de-sete-roubos-na-vila-olimpia-zona-sul-da-capital/"
+    },
+    {
+     "data": "2026-12-29T10:51:00",
+     "titulo": "Carteira de projetos da InvestSP quintuplica em quatro anos e alcança R$ 322 bilhões",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/invest-sp-322-bilhoes/"
+    },
     {
      "data": "2026-12-29T09:56:00",
      "titulo": "Registros de produtores artesanais crescem quase sete vezes em quatro anos em São Paulo",
@@ -2617,46 +2657,6 @@
      "data": "2026-12-27T10:06:02",
      "titulo": "Governo de SP monta gabinete de crise para acompanhar retomada do abastecimento de água na Baixada Santista",
      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-gabinete-de-crise-para-acompanhar-retomada-do-abastecimento-de-agua-na-baixada-santista/"
-    },
-    {
-     "data": "2026-12-27T08:43:00",
-     "titulo": "Casa Paulista supera meio milhão de atendimentos habitacionais viabilizados em 4 anos, com 387 mil já concluídos",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/casa-paulista-supera-meio-milhao-de-atendimentos-habitacionais-viabilizados-em-4-anos-com-387-mil-ja-concluidos/"
-    },
-    {
-     "data": "2026-12-26T20:01:43",
-     "titulo": "Homem tenta fugir da polícia e é preso com carro roubado e placas clonadas na zona norte de SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/homem-tenta-fugir-da-policia-e-e-preso-com-carro-roubado-e-placas-clonadas-na-zona-norte-de-sp/"
-    },
-    {
-     "data": "2026-12-26T16:43:48",
-     "titulo": "Defesa Civil de SP alerta que onda de calor seguirá por todo o estado, com temperaturas de até 42° e previsão de temporais",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/"
-    },
-    {
-     "data": "2026-12-26T15:11:00",
-     "titulo": "7ª Pesquisa de Percepção do Turismo paulista se estende até 24 de janeiro",
-     "url": "https://www.agenciasp.sp.gov.br/turismo/turismo-paulista-24-janeiro/"
-    },
-    {
-     "data": "2026-12-26T14:06:58",
-     "titulo": "Arsesp intensifica fiscalização e monitora operação da Sabesp durante todo o final de ano",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/arsesp-intensifica-fiscalizacao-e-monitora-operacao-da-sabesp-durante-todo-o-final-de-ano/"
-    },
-    {
-     "data": "2026-12-26T11:06:30",
-     "titulo": "Defesa Civil registra rajadas de vento de 117 km/h e quedas de árvores provocadas por temporais em municípios paulistas",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-registra-rajadas-de-vento-de-117-km-h-e-quedas-de-arvores-provocadas-por-temporais-em-municipios-paulistas/"
-    },
-    {
-     "data": "2026-12-26T10:41:00",
-     "titulo": "Cirurgias para tratar câncer de pele sobem 61,8% em três anos",
-     "url": "https://www.agenciasp.sp.gov.br/saude/cirurgias-cancer-pele-sobem/"
-    },
-    {
-     "data": "2026-12-26T09:33:30",
-     "titulo": "Praias de SP ganham bandeiras bilíngues que indicam qualidade da água; saiba como consultar",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/praias-de-sp-ganham-bandeiras-bilingues-que-indicam-qualidade-da-agua-saiba-como-consultar/"
     }
    ]
   },
@@ -2672,19 +2672,15 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "Inusitado Deu ruim! Homem vai atrás de drogas e leva tiro no traseiro em Cabreúva",
+     "titulo": "Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/byd-e-mercado-livre-em-cabreuva-veja-o-que-se-sabe-ate-agora-4311"
+    },
+    {
+     "titulo": "Inusitado Deu ruim! Homem vai atrás de drogas e leva tiro no traseiro em Cabreúva Baleado após uma discussão em uma chácara na zona rural, homem foi atendido na UPA do Jacaré e...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/deu-ruim-homem-vai-atras-de-drogas-e-leva-tiro-no-bumbum-em-cabreuva-0226"
     },
     {
-     "titulo": "Curiosidades Árvore que deu nome à Cabreúva está presente em perfumes de luxo pelo mundo Levantamento do Portal da Cidade revela que marcas nacionais e internacionais utilizam notas ar...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/arvore-que-deu-nome-a-cabreuva-esta-presente-em-perfumes-de-luxo-pelo-mundo-0322"
-    },
-    {
-     "titulo": "Orgulho cabreuvano Do Capitão à faixa preta: Larissa faz história no karatê de Cabreúva Aos 19 anos, ex-aluna da escola Capitão e estudante de Direito conquista graduação inédita para...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/do-capitao-a-faixa-preta-larissa-faz-historia-no-karate-de-cabreuva-1629"
-    },
-    {
-     "titulo": "2 Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização",
+     "titulo": "Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização Justiça reconheceu a responsabilidade da empresa pelo acidente. Proteção contra a entrada de an...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bateu-em-capivara-na-dom-gabriel-veja-quanto-motorista-recebeu-de-indenizacao-5006"
     },
     {
@@ -2700,11 +2696,15 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/casa-em-cabreuva-vira-atracao-natalina-e-encanta-criancas-e-adultos-4411"
     },
     {
+     "titulo": "Orgulho cabreuvano Do Capitão à faixa preta: Larissa faz história no karatê de Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/esportes/do-capitao-a-faixa-preta-larissa-faz-historia-no-karate-de-cabreuva-1629"
+    },
+    {
      "titulo": "4 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
     },
     {
-     "titulo": "6 Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
+     "titulo": "Segurança pública Saidinha de Natal começa nesta quarta com previsão de 30 mil presos nas ruas",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saidinha-de-natal-comeca-nesta-quarta-com-previsao-de-30-mil-presos-nas-ruas-5749"
     },
     {
