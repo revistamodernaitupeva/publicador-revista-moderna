@@ -18,7 +18,7 @@
   "foto_credito": "Divulgação / Prefeitura de Itupeva (via Tribuna de Jundiaí)",
   "licenca_verificada": false,
   "horario": "2026-12-29T19:30:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "aprovado_em": "2026-12-29T06:21:02-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-29T06:21:02-03:00",
@@ -43,5 +43,7 @@
       "id": "1048345461884189_1837389905058106"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-29T22:31:06.754683+00:00"
 }
