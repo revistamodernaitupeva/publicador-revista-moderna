@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-29T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Anhanguera e Bandeirantes terão 2,25 milhões de veículos no Ano Novo; veja os horários de pico",
     "texto": "O Sistema Anhanguera-Bandeirantes deve receber cerca de 2,251 milhões de veículos durante o feriado de Ano Novo, segundo estimativa da concessionária Motiva AutoBAn. A operação especial será realizada entre quarta-feira (30) e domingo (3).\n\nNa saída para o feriado, a previsão é de maior concentração de veículos na quarta-feira (30), das 16h às 20h, e na quinta-feira (31), das 9h às 14h. No retorno, o fluxo mais intenso deve ocorrer no domingo (3), entre 15h e 22h.\n\nA recomendação é planejar os deslocamentos com antecedência e evitar os horários de maior movimento. Antes de pegar a estrada, é importante verificar pneus, freios, faróis e lanternas, respeitar os limites de velocidade, manter distância segura, usar o cinto de segurança e evitar o celular ao volante.\n\nDurante toda a operação, a frota da concessionária fará inspeções de tráfego, socorro mecânico e atendimento médico aos usuários. As condições das rodovias podem ser acompanhadas pelos canais oficiais da Motiva AutoBAn, e o apoio pode ser acionado pelo WhatsApp 0800 055 5550.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-29-0700-rodovias-anhanguera-bandeirantes-ano-novo-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18107040272389982",
+      "link": "https://www.instagram.com/p/Dhhy9FLGLUi/"
+    },
+    "facebook": {
+      "id": "464166133630381_1732431354915936"
+    },
+    "site": {
+      "id": 12999,
+      "link": "https://arevistamoderna.com.br/anhanguera-e-bandeirantes-terao-225-milhoes-de-veiculos-no-ano-novo-veja-os-horarios-de-pico/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-29T09:51:09.068723+00:00"
 }
