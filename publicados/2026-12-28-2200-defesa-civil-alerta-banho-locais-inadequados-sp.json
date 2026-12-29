@@ -13,11 +13,26 @@
   "foto_credito": "Agência SP",
   "licenca_verificada": false,
   "horario": "2026-12-28T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Defesa Civil alerta: córregos, piscinões e reservatórios não são lugares para banho",
     "texto": "A Defesa Civil de São Paulo alertou, neste domingo (27), para os riscos de usar córregos, reservatórios, piscinões e outras estruturas urbanas para banho ou lazer. Com o verão e as altas temperaturas, a procura por lugares para se refrescar cresce, mas águas calmas podem esconder perigos graves.\n\nEsses ambientes foram projetados para abastecimento, saneamento, drenagem e controle de cheias. Neles podem existir correntezas intensas, turbulência, sucção perto de barragens e comportas, desníveis inesperados, vegetação submersa e aumento repentino do volume de água, principalmente em períodos de chuva.\n\nInstalações de tratamento de esgoto e reservatórios industriais também oferecem risco de contaminação por agentes biológicos e substâncias químicas, além de gases tóxicos. Chafarizes, piscinas abandonadas e construções inundadas podem causar choques elétricos e desabamentos.\n\nEntre as orientações estão respeitar sinalizações, cercas e restrições de acesso, manter crianças supervisionadas perto de córregos e reservatórios, evitar águas de procedência desconhecida e não nadar nem atravessar locais com correnteza.\n\nFonte: Agência SP | Texto de Revista Moderna",
     "imagem": "2026-12-28-2200-defesa-civil-alerta-banho-locais-inadequados-sp-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18125101735952622",
+      "link": "https://www.instagram.com/p/Dhg1tf9D52Y/"
+    },
+    "facebook": {
+      "id": "464166133630381_1732062464952825"
+    },
+    "site": {
+      "id": 12993,
+      "link": "https://arevistamoderna.com.br/defesa-civil-alerta-corregos-piscinoes-e-reservatorios-nao-sao-lugares-para-banho/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-29T00:56:01.042141+00:00"
 }
