@@ -16,7 +16,7 @@
   "foto_credito": "Agência SP (Governo do Estado de São Paulo); placas borradas pela Revista Moderna",
   "licenca_verificada": false,
   "horario": "2026-12-29T07:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T06:18:07-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-29T06:18:07-03:00",
@@ -28,5 +28,23 @@
     "texto": "O IPVA 2027 pode ser pago por QR Code Pix no estado de São Paulo, além das opções tradicionais: rede bancária autorizada, correspondentes bancários como casas lotéricas, internet banking e guichê de caixa. A informação é da Secretaria da Fazenda e Planejamento (Sefaz-SP).\n\nPara usar o Pix, o contribuinte deve emitir o QR Code exclusivamente no endereço oficial pixveiculos.fazenda.sp.gov.br, digitado diretamente no navegador. Antes de concluir o pagamento, é preciso conferir se o destinatário é a Secretaria da Fazenda e Planejamento, com CNPJ 46.377.222/0003-90 e conta no Banco do Brasil. Se os dados forem diferentes, a orientação é não concluir a operação.\n\nA Sefaz-SP não envia QR Codes Pix por e-mail, SMS, carta ou qualquer outro meio. O documento deve ser gerado pelo próprio proprietário do veículo, no sistema oficial, e links recebidos por mensagem não devem ser usados.\n\nOs vencimentos seguem o final da placa e começam em 11 de janeiro (final 1), indo até 22 de janeiro (final 0). Quem pagar em cota única em janeiro tem 3% de desconto; em fevereiro, a cota única não tem desconto. O parcelamento, também sem desconto, pode ser feito em até cinco vezes, de janeiro a maio. As alíquotas são de 4% para carros de passeio e de 2% para motos acima de 180 cilindradas, e motos de até 180 cilindradas de pessoas físicas são isentas, assim como veículos com mais de 20 anos de fabricação.\n\nFonte: Agência SP | Texto de Revista Moderna",
     "imagem": "2026-12-29-0730-itupeva2-ipva-2027-pix-qr-code-golpes-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17962845993342972",
+      "link": "https://www.instagram.com/p/Dhh2VfziRF8/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1836689688461461"
+    },
+    "site": {
+      "id": 13001,
+      "link": "https://arevistamoderna.com.br/ipva-2027-pode-ser-pago-por-pix-veja-como-emitir-o-qr-code-oficial-e-evitar-golpes/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-29T10:20:46.802514+00:00"
 }
