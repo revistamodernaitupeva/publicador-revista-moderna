@@ -28,5 +28,18 @@
   },
   "horario": "2026-12-29T17:25:51-03:00",
   "aprovado_em": "2026-12-29T17:20:51-03:00",
-  "aprovacao": "dono: Postar agora (29/12/2026)"
+  "aprovacao": "dono: Postar agora (29/12/2026)",
+  "resultado": {
+    "instagram": {
+      "id": "18144378751728686",
+      "link": "https://www.instagram.com/p/Dhi7oMZjTvD/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1837306838399746"
+    }
+  },
+  "tentativas": 1
 }
