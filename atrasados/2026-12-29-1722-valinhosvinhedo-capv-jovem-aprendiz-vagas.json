@@ -15,7 +15,7 @@
   "foto_credito": "Ilustrativa (Folha de Valinhos)",
   "licenca_verificada": false,
   "criado_em": "2026-12-29T17:25:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "site": {
     "titulo": "CAPV abre vagas para o Programa Jovem Aprendiz em Valinhos",
     "texto": "O Círculo de Amigos do Patrulheiro de Valinhos (CAPV) abriu vagas para o Programa Jovem Aprendiz. A oportunidade é voltada a jovens a partir de 16 anos que desejam entrar no mercado de trabalho e conquistar o primeiro emprego.\n\nSegundo a entidade, o programa permite que os participantes adquiram conhecimentos práticos, desenvolvam competências pessoais e profissionais e vivam experiências importantes para o início da trajetória no mundo do trabalho.\n\nAs inscrições podem ser feitas pelo QR Code disponível nos materiais de divulgação do CAPV. Para tirar dúvidas, os interessados podem falar com a equipe pelo WhatsApp, nos números (19) 98171-0308, (19) 98171-0324 e (19) 98186-3578.\n\nFonte: Folha de Valinhos | Texto de Revista Moderna",
@@ -34,5 +34,7 @@
       "link": "https://www.instagram.com/p/Dhi7DYLGrrL/"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-29T20:31:12.085881+00:00"
 }
