@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-29T08:38:58.145788+00:00",
+ "gerado_em": "2026-12-29T20:19:29.821734+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
    "fonte": "Prefeitura de Cajamar",
    "itens": [
+    {
+     "data": "2026-12-29T09:00:00",
+     "titulo": "Bolsa Família: Prefeitura de Cajamar convoca famílias para regularizar pendências de frequência escolar",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/29/bolsa-familia-prefeitura-de-cajamar-convoca-familias-para-regularizar-pendencias-de-frequencia-escolar/"
+    },
     {
      "data": "2026-12-23T21:00:00",
      "titulo": "Prefeitura abre inscrições para o concurso Rainha de Cajamar 2027",
@@ -199,17 +204,22 @@
      "data": "2026-12-01T09:04:00",
      "titulo": "Fim de semana cultural em Cajamar reúne música, teatro e valorização dos talentos locais",
      "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/fim-de-semana-cultural-em-cajamar-reune-musica-teatro-e-valorizacao-dos-talentos-locais/"
-    },
-    {
-     "data": "2026-11-30T15:52:59",
-     "titulo": "Programa SuperAção realiza visitas às famílias de Cajamar para oferecer acompanhamento e novas oportunidades",
-     "url": "https://cajamar.sp.gov.br/noticias/2026/11/30/programa-superacao-realiza-visitas-as-familias-de-cajamar-para-oferecer-acompanhamento-e-novas-oportunidades/"
     }
    ]
   },
   "DR": {
    "fonte": "Destaque Regional",
    "itens": [
+    {
+     "data": "2026-12-29T11:10:32",
+     "titulo": "Cajamar abriu 12 empresas por dia em 2026",
+     "url": "https://destaqueregional.com.br/cajamar-abriu-12-empresas-por-dia-em-2026/"
+    },
+    {
+     "data": "2026-12-29T10:53:48",
+     "titulo": "Kauãn destaca avanços em dois anos do Complexo de Saúde de Cajamar",
+     "url": "https://destaqueregional.com.br/kauan-destaca-avancos-em-dois-anos-do-complexo-de-saude-de-cajamar/"
+    },
     {
      "data": "2026-12-28T19:10:32",
      "titulo": "5G puro da TIM supera 1 Gbps em Cajamar após atualização",
@@ -399,22 +409,24 @@
      "data": "2026-12-12T08:52:09",
      "titulo": "Cajamar tem 260 vagas de emprego em logística, limpeza e comércio",
      "url": "https://destaqueregional.com.br/cajamar-tem-260-vagas-de-emprego-em-logistica-limpeza-e-comercio/"
-    },
-    {
-     "data": "2026-12-11T09:47:50",
-     "titulo": "GCM de Cajamar evita possível feminicídio e prende homem com facas",
-     "url": "https://destaqueregional.com.br/gcm-de-cajamar-evita-possivel-feminicidio-e-prende-homem-com-facas/"
-    },
-    {
-     "data": "2026-12-11T07:49:06",
-     "titulo": "Polícia Militar socorre bebê com reação alérgica grave em Cajamar",
-     "url": "https://destaqueregional.com.br/policia-militar-socorre-bebe-com-reacao-alergica-grave-em-cajamar/"
     }
    ]
   },
   "MR": {
    "fonte": "Metrópole Regional",
    "itens": [
+    {
+     "titulo": "Ano Novo em Cajamar: veja o que abre e fecha nos serviços municipais",
+     "url": "https://www.metropoleregional.com.br/noticia/1164/cajamar/noticias/ano-novo-em-cajamar-veja-o-que-abre-e-fecha-nos-servicos-municipais.html"
+    },
+    {
+     "titulo": "Flávio Comajo encerra 2026 com atuação marcada pela inclusão, saúde, meio ambiente e presença nos bairros de Cajamar",
+     "url": "https://www.metropoleregional.com.br/noticia/1163/cajamar/camara-cajamar/flavio-comajo-encerra-2026-com-atuacao-marcada-pela-inclusao-saude-meio-ambiente-e-presenca-nos-bairros-de-cajamar.html"
+    },
+    {
+     "titulo": "Última terça-feira de 2026 será de muito sol e calor intenso em Cajamar, com máxima acima dos 35°C",
+     "url": "https://www.metropoleregional.com.br/noticia/1162/cajamar/noticias/ultima-terca-feira-de-2026-sera-de-muito-sol-e-calor-intenso-em-cajamar-com-maxima-acima-dos-35-deg-c.html"
+    },
     {
      "titulo": "Falta de água afeta bairros de Cajamar nesta segunda-feira (28)",
      "url": "https://www.metropoleregional.com.br/noticia/1161/cajamar/noticias/falta-de-agua-afeta-bairros-de-cajamar-nesta-segunda-feira-28.html"
@@ -442,18 +454,6 @@
     {
      "titulo": "Prefeitura de Cajamar abre seleção de estágio para seis cursos superiores com bolsa de R$ 1,5 mil",
      "url": "https://www.metropoleregional.com.br/noticia/1155/cajamar/noticias/prefeitura-de-cajamar-abre-selecao-de-estagio-para-seis-cursos-superiores-com-bolsa-de-r-1-5-mil.html"
-    },
-    {
-     "titulo": "Polícia procura ex-vereador após desabamento que matou três pessoas em Franco da Rocha",
-     "url": "https://www.metropoleregional.com.br/noticia/1154/cajamar/policia/policia-procura-ex-vereador-apos-desabamento-que-matou-tres-pessoas-em-franco-da-rocha.html"
-    },
-    {
-     "titulo": "Último domingo de 2026 será de muito calor em Cajamar, com máxima prevista de 36°C",
-     "url": "https://www.metropoleregional.com.br/noticia/1153/cajamar/noticias/ultimo-domingo-de-2026-sera-de-muito-calor-em-cajamar-com-maxima-prevista-de-36-deg-c.html"
-    },
-    {
-     "titulo": "Perseguições, quedas e apreensões marcam madrugada de Natal em Cajamar durante operações da GCM",
-     "url": "https://www.metropoleregional.com.br/noticia/1152/cajamar/policia/perseguicoes-quedas-e-apreensoes-marcam-madrugada-de-natal-em-cajamar-durante-operacoes-da-gcm.html"
     }
    ]
   },
@@ -461,7 +461,11 @@
    "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
    "itens": [
     {
-     "titulo": "Geral Talita faleceu aos 30 anos A cajamarense Talita Castro Pinheiro, de apenas 30 anos, era professora, noiva e uma mulher temente a Deus, ligada à Congregação. 💔 Infelizmente, Ta... 29/12/2026, 07:35",
+     "titulo": "Geral Valdeir falece em acidente de moto Um acidente fatal foi registrado na manhã de hoje, em Jundiaí. 😢 Infelizmente, Valdeir da Silva, de apenas 26 anos, não resistiu e foi a óbito. 🖤 ... 29/12/2026, 18:32",
+     "url": "https://www.cajamargerais.com.br/news/valdeir-falece-em-acidente-de-moto"
+    },
+    {
+     "titulo": "Geral Talita faleceu aos 30 anos 29/12/2026, 07:35",
      "url": "https://www.cajamargerais.com.br/news/talita-faleceu-aos-30-anos"
     },
     {
@@ -615,10 +619,6 @@
     {
      "titulo": "Geral Deputada do PSOL é contra a redução da maioridade penal 10/12/2026, 13:21",
      "url": "https://www.cajamargerais.com.br/news/deputada-do-psol-e-contra-a-reducao-da-maioridade-penal"
-    },
-    {
-     "titulo": "Geral NTC é campeão do Futsal de Cajamar 2026 10/12/2026, 10:18",
-     "url": "https://www.cajamargerais.com.br/news/ntc-e-campeao-do-futsal-de-cajamar-2026"
     }
    ]
   },
@@ -831,6 +831,11 @@
    "fonte": "Jornal da Região – Cajamar",
    "itens": [
     {
+     "data": "2026-12-29T10:00:58",
+     "titulo": "Bolsa Família: Prefeitura de Cajamar convoca famílias",
+     "url": "https://jr.jor.br/2026/12/29/bolsa-familia-prefeitura-de-cajamar-convoca-familias/"
+    },
+    {
      "data": "2026-12-24T12:45:27",
      "titulo": "Kauãn anuncia programa que vai garantir alimentos a 18 mil alunos durante as férias em Cajamar",
      "url": "https://jr.jor.br/2026/12/24/kauan-anuncia-programa-que-vai-garantir-alimentos-a-18-mil-alunos-durante-as-ferias-em-cajamar/"
@@ -1024,11 +1029,6 @@
      "data": "2026-08-24T18:33:50",
      "titulo": "Prefeito Kauãn abraça campanha de Danilo Joan para deputado estadual",
      "url": "https://jr.jor.br/2026/08/24/prefeito-kauan-abraca-campanha-de-danilo-joan-para-deputado-estadual/"
-    },
-    {
-     "data": "2026-08-24T07:48:27",
-     "titulo": "Carreta com batatas tomba na Rodovia Silvio Santos, em Cajamar",
-     "url": "https://jr.jor.br/2026/08/24/carreta-com-batatas-tomba-na-rodovia-silvio-santos-em-cajamar/"
     }
    ]
   },
