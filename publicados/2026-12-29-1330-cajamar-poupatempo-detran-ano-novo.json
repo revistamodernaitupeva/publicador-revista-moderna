@@ -15,7 +15,14 @@
   "licenca_verificada": true,
   "criado_em": "2026-12-29T06:04:13-03:00",
   "horario": "2026-12-29T13:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T06:04:13-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono em 22/12/2026"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono em 22/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "18115872314227040",
+      "link": "https://www.instagram.com/p/DhiflMBpa-E/"
+    }
+  },
+  "movido_em": "2026-12-29T16:21:06.107299+00:00"
 }
