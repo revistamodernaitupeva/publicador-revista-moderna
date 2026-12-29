@@ -21,7 +21,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-29T09:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar amanha 09:30)",
   "site": {
     "titulo": "Tainá Oliveira, a Embaixadora Beleza Negra Regional 2027, representa Itatiba e região",
@@ -31,5 +31,25 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18106755122544567",
+      "link": "https://www.instagram.com/p/DhiEI6HmYED/",
+      "colaboracao": {
+        "belezanegraitatiba": "convite enviado (aceitar no app)",
+        "thatta.oliveiraa": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1732544711571267"
+    },
+    "site": {
+      "id": 13007,
+      "link": "https://arevistamoderna.com.br/taina-oliveira-a-embaixadora-beleza-negra-regional-2027-representa-itatiba-e-regiao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-29T12:21:31.707400+00:00"
 }
