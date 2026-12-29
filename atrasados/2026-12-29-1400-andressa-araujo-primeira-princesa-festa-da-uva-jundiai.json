@@ -21,7 +21,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-29T14:00:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "aprovacao": "aprovado pelo usuario (agendar amanha 14:00)",
   "site": {
     "titulo": "Andressa Araujo, 1ª Princesa da 42ª Festa da Uva de Jundiaí 2027, transformou preconceito em força",
@@ -45,5 +45,7 @@
       "id": "464166133630381_1732783981547340"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-29T17:01:15.095927+00:00"
 }
