@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T08:59:05.911418+00:00",
+ "gerado_em": "2026-12-29T20:11:16.548888+00:00",
  "grupo": "valinhosvinhedo",
  "fontes": {
   "TV": {
@@ -211,6 +211,31 @@
    "fonte": "Folha de Valinhos",
    "itens": [
     {
+     "data": "2026-12-29T13:42:10",
+     "titulo": "Adelia Bissoto Barbisan",
+     "url": "https://www.folhadevalinhos.com.br/obituario/adelia-bissoto-barbisan/"
+    },
+    {
+     "data": "2026-12-29T11:54:10",
+     "titulo": "CAPV abre vagas para o Programa Jovem Aprendiz em Valinhos; saiba como se inscrever",
+     "url": "https://www.folhadevalinhos.com.br/destaque/capv-abre-vagas-para-o-programa-jovem-aprendiz-em-valinhos-saiba-como-se-inscrever/"
+    },
+    {
+     "data": "2026-12-29T09:10:14",
+     "titulo": "DJ belga Charlotte de Witte apresenta seu techno em noite de pré-réveillon no Laroc",
+     "url": "https://www.folhadevalinhos.com.br/alternativa/dj-belga-charlotte-de-witte-apresenta-seu-techno-em-noite-de-pre-reveillon-no-laroc/"
+    },
+    {
+     "data": "2026-12-29T08:48:47",
+     "titulo": "Calor intenso eleva temperaturas a 43,3°C no estado de SP, aponta balanço",
+     "url": "https://www.folhadevalinhos.com.br/destaque/calor-intenso-eleva-temperaturas-a-433c-no-estado-de-sp-aponta-balanco/"
+    },
+    {
+     "data": "2026-12-29T08:22:18",
+     "titulo": "Empresário mobiliza clientes em Valinhos e arrecada R$ 5.105 para a ACES",
+     "url": "https://www.folhadevalinhos.com.br/destaque/empresario-mobiliza-clientes-em-valinhos-e-arrecada-r-5-105-para-a-aces/"
+    },
+    {
      "data": "2026-12-28T15:07:43",
      "titulo": "Alunos da rede municipal de Valinhos receberão mochilas junto com kit escolar em 2027",
      "url": "https://www.folhadevalinhos.com.br/destaque/alunos-da-rede-municipal-de-valinhos-receberao-mochilas-junto-com-kit-escolar-em-2027/"
@@ -384,31 +409,6 @@
      "data": "2026-12-23T08:29:14",
      "titulo": "Bem-Estar Animal de Valinhos disponibiliza filhotes de gatos para adoção",
      "url": "https://www.folhadevalinhos.com.br/destaque/bem-estar-animal-de-valinhos-disponibiliza-filhotes-de-gatos-para-adocao/"
-    },
-    {
-     "data": "2026-12-22T14:57:11",
-     "titulo": "Recanto dos Velhinhos busca novos voluntários para ampliar o atendimento aos idosos",
-     "url": "https://www.folhadevalinhos.com.br/destaque/recanto-dos-velhinhos-busca-novos-voluntarios-para-ampliar-o-atendimento-aos-idosos/"
-    },
-    {
-     "data": "2026-12-22T14:16:42",
-     "titulo": "Blitz educativa voltada a motociclistas é encerrada em Valinhos",
-     "url": "https://www.folhadevalinhos.com.br/destaque/blitz-educativa-voltada-a-motociclistas-e-encerrada-em-valinhos/"
-    },
-    {
-     "data": "2026-12-22T14:09:40",
-     "titulo": "ACES encerra 2026 com emocionante mostra cultural em Valinhos",
-     "url": "https://www.folhadevalinhos.com.br/destaque/aces-emociona-o-publico-com-mostra-cultural-e-apresentacoes-de-cerca-de-100-criancas-e-adolescentes-em-valinhos/"
-    },
-    {
-     "data": "2026-12-22T10:24:14",
-     "titulo": "Interceptor Rigesa: DAEV conclui obra de R$ 1,2 mi e beneficia 40 mil pessoas em Valinhos",
-     "url": "https://www.folhadevalinhos.com.br/destaque/daev-conclui-obras-do-novo-interceptor-rigesa-e-beneficia-40-mil-pessoas-em-valinhos/"
-    },
-    {
-     "data": "2026-12-22T08:16:57",
-     "titulo": "Fundo Social inicia preparo de doce de figo para a Festa do Figo e Expogoiaba 2027",
-     "url": "https://www.folhadevalinhos.com.br/destaque/fundo-social-inicia-preparo-de-doce-de-figo-para-a-festa-do-figo-e-expogoiaba-2027/"
     }
    ]
   },
@@ -621,23 +621,27 @@
    "fonte": "Prefeitura de Valinhos",
    "itens": [
     {
-     "titulo": "Há 5 dias DEZ 23 Esportes e Lazer Valinhos encerra ano esportivo de 2026 com resultados expressivos na melhor idade Cidade celebra pódios no JOMI e desempenho de destaque na Natação Master, com dezenas de medalhas e atletas entre os melhores do Estado",
+     "titulo": "Há 3 horas DEZ 29 Segurança Pública Defesa Civil de Valinhos orienta população sobre cuidados durante períodos de calor intenso Campanha alerta para os riscos das altas temperaturas, reforça medidas de proteção à saúde e incentiva o consumo consciente de água",
+     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60378/defesa-civil-de-valinhos-orienta-populacao-sobre-cuidados-durante-periodos-de-calor-intenso/"
+    },
+    {
+     "titulo": "Há 6 dias DEZ 23 Esportes e Lazer Valinhos encerra ano esportivo de 2026 com resultados expressivos na melhor idade Cidade celebra pódios no JOMI e desempenho de destaque na Natação Master, com dezenas de medalhas e atletas entre os melhores do Estado",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60377/valinhos-encerra-ano-esportivo-de-2026-com-resultados-expressivos-na-melhor-idade/"
     },
     {
-     "titulo": "Há 5 dias DEZ 23 Obras Prefeitura conclui pavimentação em trecho afetado por erosão no Jardim Samambaia Obra de contenção na Rua Anna Formágio atende a uma reivindicação de 13 anos dos moradores; via permanece interditada nos próximos dias para a execução dos serviços finais",
+     "titulo": "Há 6 dias DEZ 23 Obras Prefeitura conclui pavimentação em trecho afetado por erosão no Jardim Samambaia Obra de contenção na Rua Anna Formágio atende a uma reivindicação de 13 anos dos moradores; via permanece interditada nos próximos dias para a execução dos serviços finais",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60376/prefeitura-conclui-pavimentacao-em-trecho-afetado-por-erosao-no-jardim-samambaia/"
     },
     {
-     "titulo": "Há 6 dias DEZ 22 Verde e Agricultura Feiras Livres têm programação especial no período de Natal e Ano Novo As atividades terão datas regulares de funcionamento, intervalos para recesso e edições com adesão facultativa do feirante",
+     "titulo": "22 DEZ 2026 - 14h06 DEZ 22 Verde e Agricultura Feiras Livres têm programação especial no período de Natal e Ano Novo As atividades terão datas regulares de funcionamento, intervalos para recesso e edições com adesão facultativa do feirante",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60375/feiras-livres-tem-programacao-especial-no-periodo-de-natal-e-ano-novo/"
     },
     {
-     "titulo": "Há 6 dias DEZ 22 Mobilidade Urbana Valinhos conclui campanha de segurança no trânsito voltada aos motociclistas Com o tema “Volte para quem te espera”, campanha abordou centenas de motociclistas em cinco ações educativas realizadas em parceria com o Detran-SP e a concessionária Rota das Bandeiras",
+     "titulo": "22 DEZ 2026 - 13h40 DEZ 22 Mobilidade Urbana Valinhos conclui campanha de segurança no trânsito voltada aos motociclistas Com o tema “Volte para quem te espera”, campanha abordou centenas de motociclistas em cinco ações educativas realizadas em parceria com o Detran-SP e a concessionária Rota das Bandeiras",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60374/valinhos-conclui-campanha-de-seguranca-no-transito-voltada-aos-motociclistas/"
     },
     {
-     "titulo": "Há 6 dias DEZ 22 Bem-Estar Animal Verde e Agricultura Bem-Estar Animal de Valinhos disponibiliza filhotes de gatos para adoção Adoção fortalece a causa animal e colabora com a redução de maus-tratos",
+     "titulo": "22 DEZ 2026 - 08h02 DEZ 22 Bem-Estar Animal Verde e Agricultura Bem-Estar Animal de Valinhos disponibiliza filhotes de gatos para adoção Adoção fortalece a causa animal e colabora com a redução de maus-tratos",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60373/bem-estar-animal-de-valinhos-disponibiliza-filhotes-de-gatos-para-adocao/"
     },
     {
@@ -737,10 +741,6 @@
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60349/quatro-corais-se-apresentam-na-matriz-de-sao-sebastiao-nesta-terca-feira-15-na-programacao-de-natal-de-valinhos/"
     },
     {
-     "titulo": "15 DEZ 2026 - 17h36 DEZ 15 Cultura NATAL LUZ: Comissão julgadora conclui avaliação do 1º Concurso de Decoração Natalina de Valinhos Classificação preliminar dos 61 participantes será publicada nesta terça-feira (15) nos Atos Oficiais do município",
-     "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60348/natal-luz-comissao-julgadora-conclui-avaliacao-do-1-concurso-de-decoracao-natalina-de-valinhos/"
-    },
-    {
      "titulo": "INFORMAÇÕES CARTÃO SUS",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/51697/cartao-sus-passa-a-ser-emitido-na-secretaria-da-saude-a-partir-do-dia-11-de-abril"
     }
@@ -749,6 +749,11 @@
   "JV": {
    "fonte": "Jornal de Vinhedo",
    "itens": [
+    {
+     "data": "2026-12-29T12:11:02",
+     "titulo": "Anhanguera e Bandeirantes esperam 2,25 milhões de veículos",
+     "url": "https://jornaldevinhedo.com.br/anhanguera-e-bandeirantes-esperam-225-milhoes-de-veiculos/"
+    },
     {
      "data": "2026-12-28T18:09:43",
      "titulo": "Louveira altera coleta de lixo na semana do Réveillon",
@@ -943,11 +948,6 @@
      "data": "2026-12-11T20:16:06",
      "titulo": "Matriz de Sant’Ana tem Cantata de Natal nesta sexta em Vinhedo",
      "url": "https://jornaldevinhedo.com.br/matriz-de-santana-tem-cantata-de-natal-nesta-sexta-em-vinhedo/"
-    },
-    {
-     "data": "2026-12-10T17:08:50",
-     "titulo": "SP decreta emergência em dez cidades após temporais",
-     "url": "https://jornaldevinhedo.com.br/sp-emergencia-dez-cidades-temporais-dezembro-2026/"
     }
    ]
   },
