@@ -31,5 +31,19 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18086380889544793",
+      "link": "https://www.instagram.com/p/DhijCi8D1jD/",
+      "colaboracao": {
+        "andressaa_aaraujoo": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1732783981547340"
+    }
+  },
+  "tentativas": 1
 }
