@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-29T21:42:49.150209+00:00",
+ "gerado_em": "2026-12-29T23:42:35.450789+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-29T19:34:11",
+     "titulo": "Prefeitura de Jundiaí regulamenta lei que proíbe fogos com estampido e estabelece regras para aplicação de multas",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/29/prefeitura-de-jundiai-regulamenta-lei-que-proibe-fogos-com-estampido-e-estabelece-regras-para-aplicacao-de-multas/"
+    },
     {
      "data": "2026-12-29T17:50:21",
      "titulo": "Confira o que abre e fecha em Jundiaí no feriado de Ano Novo",
@@ -199,11 +204,6 @@
      "data": "2026-12-20T08:15:00",
      "titulo": "Doado pela Cereser, tonel vai abrigar exposição permanente sobre a história e a tradição da Uva Niagara Rosada de Jundiahy",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/20/doado-pela-cereser-tonel-vai-abrigar-exposicao-permanente-sobre-a-historia-e-a-tradicao-da-uva-niagara-rosada-de-jundiahy/"
-    },
-    {
-     "data": "2026-12-20T08:00:00",
-     "titulo": "Balanço 2026: Jundiaí amplia acesso à saúde com investimentos em infraestrutura, tecnologia e atendimento",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/20/balanco-2026-jundiai-amplia-acesso-a-saude-com-investimentos-em-infraestrutura-tecnologia-e-atendimento/"
     }
    ]
   },
@@ -416,6 +416,61 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-29T20:05:35",
+     "titulo": "Corinthians anuncia novo técnico para o Sub-17",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-anuncia-novo-tecnico-para-o-sub-17/"
+    },
+    {
+     "data": "2026-12-29T19:45:16",
+     "titulo": "Calor não dá trégua: Jundiaí registra 30°C às 19h desta terça-feira (29)",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/calor-jundiai-30-graus-19h/"
+    },
+    {
+     "data": "2026-12-29T19:26:50",
+     "titulo": "Calor extremo está associado a 120 mil mortes no Brasil em 20 anos; idosos são os mais vulneráveis",
+     "url": "https://tribunadejundiai.com.br/saude/calor-extremo-mortes-brasil-idosos-riscos-saude/"
+    },
+    {
+     "data": "2026-12-29T19:23:56",
+     "titulo": "Meia se reapresenta e tem saída confirmada do Corinthians",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/meia-se-reapresenta-e-tem-saida-confirmada-do-corinthians/"
+    },
+    {
+     "data": "2026-12-29T19:09:29",
+     "titulo": "Campo Limpo Paulista antecipa salários e inicia retomada da normalidade administrativa",
+     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/campo-limpo-paulista-antecipa-salarios-servidores/"
+    },
+    {
+     "data": "2026-12-29T18:53:07",
+     "titulo": "Como denunciar fogos com estampido em Jundiaí pelo celular",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/como-denunciar-fogos-com-estampido-jundiai/"
+    },
+    {
+     "data": "2026-12-29T18:50:49",
+     "titulo": "Palmeiras aposta em 3 jogadores e diretor revela oferta de R$ 90 mi",
+     "url": "https://tribunadejundiai.com.br/noticias/palmeiras-aposta-em-3-jogadores-e-diretor-revela-oferta-de-r-90-mi/"
+    },
+    {
+     "data": "2026-12-29T18:35:34",
+     "titulo": "Após seis anos, Jundiaí regulamenta lei contra fogos com estampido e multas podem superar R$ 5 mil",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-regulamenta-lei-fogos-estampido-multas/"
+    },
+    {
+     "data": "2026-12-29T18:06:41",
+     "titulo": "Nasce a quinta filha de Neymar, jogador do Santos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/nasce-a-quinta-filha-de-neymar-jogador-do-santos/"
+    },
+    {
+     "data": "2026-12-29T17:18:29",
+     "titulo": "São Paulo escolhe membros do Conselho de Adminstração",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-escolhe-membros-do-conselho-de-adminstracao/"
+    },
+    {
+     "data": "2026-12-29T16:53:20",
+     "titulo": "Corinthians libera André para realizar exames médicos e concretizar venda",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-libera-andre-para-realizar-exames-medicos-e-concretizar-venda/"
+    },
+    {
      "data": "2026-12-29T15:53:24",
      "titulo": "IPVA 2027 começa a vencer em 11 de janeiro; veja como pagar",
      "url": "https://tribunadejundiai.com.br/mais/brasil/ipva-2027-calendario-pagamento-pix-desconto-parcelamento/"
@@ -559,61 +614,6 @@
      "data": "2026-12-29T08:45:46",
      "titulo": "Em carta à ONU, Lula chama ataque dos EUA a Cuba de inaceitável e Brasil pede fala em reunião de emergência",
      "url": "https://tribunadejundiai.com.br/politica/lula-carta-onu-ataques-eua-cuba-reuniao-emergencia-conselho-seguranca/"
-    },
-    {
-     "data": "2026-12-29T08:18:21",
-     "titulo": "Atacante da base do São Paulo é comparado a Neymar na Espanha",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/atacante-da-base-do-sao-paulo-e-comparado-a-neymar-na-espanha/"
-    },
-    {
-     "data": "2026-12-29T07:35:01",
-     "titulo": "Palmeiras intensifica negociações para definir futuro de jogadores emprestados",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-intensifica-negociacoes-para-definir-futuro-de-jogadores-emprestados/"
-    },
-    {
-     "data": "2026-12-29T07:03:30",
-     "titulo": "São Paulo tem 9 saídas confirmadas para 2027; veja a lista",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-tem-9-saidas-confirmadas-para-2027-veja-a-lista/"
-    },
-    {
-     "data": "2026-12-29T06:25:54",
-     "titulo": "Caso Gabigol: Entenda por que o Cruzeiro mudou de ideia e aceitou empréstimo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/caso-gabigol-entenda-por-que-o-cruzeiro-mudou-de-ideia-e-aceitou-emprestimo/"
-    },
-    {
-     "data": "2026-12-28T20:53:58",
-     "titulo": "Santos empresta zagueiro para time da Série B",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-empresta-zagueiro-para-time-da-serie-b/"
-    },
-    {
-     "data": "2026-12-28T20:32:36",
-     "titulo": "Novela Endrick: Agente revela pressão do Milan pelo atacante",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/novela-endrick-agente-revela-pressao-do-milan-pelo-atacante/"
-    },
-    {
-     "data": "2026-12-28T20:12:57",
-     "titulo": "Santos precisará pagar R$ 30 milhões para manter Gabigol após empréstimo",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-precisara-pagar-r-30-milhoes-para-manter-gabigol-apos-emprestimo/"
-    },
-    {
-     "data": "2026-12-28T19:52:14",
-     "titulo": "Indústrias de Jundiaí e região devem ficar atentas à renovação de benefícios fiscais em SP",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/industrias-de-jundiai-e-regiao-devem-ficar-atentas-a-renovacao-de-beneficios-fiscais-em-sp/"
-    },
-    {
-     "data": "2026-12-28T19:51:40",
-     "titulo": "Palmeiras começa pré-temporada com apenas 5 jogadores",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-comeca-pre-temporada-com-apenas-5-jogadores/"
-    },
-    {
-     "data": "2026-12-28T19:35:41",
-     "titulo": "Prefeitura de Jundiaí avança na transformação urbana e prepara cidade para crescer de forma sustentável",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-planejamento-urbano-sustentabilidade-balanco-2026/"
-    },
-    {
-     "data": "2026-12-28T19:25:01",
-     "titulo": "Presidente do Corinthians diz que Memphis deveria ter sido demitido",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-corinthians-diz-que-memphis-deveria-ter-sido-demitido/"
     }
    ]
   },
@@ -629,16 +629,56 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "PREOCUPAÇÃO Diógenes , goleiro do Santos, desaparece em acidente em Búzios",
+     "url": "https://sampi.net.br/jundiai/noticias/3028389/geral/2026/12/diogenes--goleiro-do-santos-desaparece-em-acidente-em-buzios"
+    },
+    {
+     "titulo": "Dom Arnaldo Um ano que se abre à esperança",
+     "url": "https://sampi.net.br/jundiai/noticias/3028374/opinioes/2026/12/um-ano-que-se-abre-a-esperanca"
+    },
+    {
+     "titulo": "Ariadne Gattolini O perigo dos 'salvadores'",
+     "url": "https://sampi.net.br/jundiai/noticias/3028372/opinioes/2026/12/o-perigo-dos-salvadores"
+    },
+    {
+     "titulo": "ATAQUE Justificativa dos EUA contra Cuba é ficção, diz Brasil na ONU",
+     "url": "https://sampi.net.br/jundiai/noticias/3028371/brasil-e-mundo/2026/12/justificativa-dos-eua-contra-cuba-e-ficcao-diz-brasil-na-onu"
+    },
+    {
+     "titulo": "José Renato Nalini Yerevan, jan!",
+     "url": "https://sampi.net.br/jundiai/noticias/3028370/opinioes/2026/12/yerevan-jan"
+    },
+    {
+     "titulo": "RÉVEILLON Copacabana terá esquema de segurança com 3,5 mil policiais",
+     "url": "https://sampi.net.br/jundiai/noticias/3028369/brasil-e-mundo/2026/12/copacabana-tera-esquema-de-seguranca-com-35-mil-policiais"
+    },
+    {
+     "titulo": "MEIO AMBIENTE El Niño deve enfraquecer no 1º semestre e dar lugar à La Niña",
+     "url": "https://sampi.net.br/jundiai/noticias/3028367/brasil-e-mundo/2026/12/el-nino-deve-enfraquecer-no-1-semestre-e-dar-lugar-a-la-nina"
+    },
+    {
+     "titulo": "POLÍTICA Alcolumbre aumenta auxílio-moradia do Senado em 90%",
+     "url": "https://sampi.net.br/jundiai/noticias/3028362/brasil-e-mundo/2026/12/alcolumbre-aumenta-auxiliomoradia-do-senado-em-90"
+    },
+    {
+     "titulo": "INTERNACIONAL Na ONU, Cuba acusa EUA de ameaçarem a América Latina",
+     "url": "https://sampi.net.br/jundiai/noticias/3028360/brasil-e-mundo/2026/12/na-onu-cuba-acusa-eua-de-ameacarem-a-america-latina"
+    },
+    {
+     "titulo": "TEMPORAL Torre de igreja histórica em Cuiabá desaba após fortes chuvas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028356/brasil-e-mundo/2026/12/torre-de-igreja-historica-em-cuiaba-desaba-apos-fortes-chuvas"
+    },
+    {
+     "titulo": "SÃO PAULO Deslizamento, furto de cabos e falha afetam três linhas de trens",
+     "url": "https://sampi.net.br/jundiai/noticias/3028354/brasil-e-mundo/2026/12/deslizamento-furto-de-cabos-e-falha-afetam-tres-linhas-de-trens"
+    },
+    {
      "titulo": "FIM DO ANO Confira o que abre e fecha em Jundiaí no feriado de Ano Novo",
      "url": "https://sampi.net.br/jundiai/noticias/3028348/jundiai/2026/12/confira-o-que-abre-e-fecha-em-jundiai-no-feriado-de-ano-novo"
     },
     {
      "titulo": "FISCALIZAÇÃO Jundiaí regulamenta proibição de fogos com estampido",
      "url": "https://sampi.net.br/jundiai/noticias/3028342/regiao/2026/12/jundiai-regulamenta-proibicao-de-fogos-com-estampido-"
-    },
-    {
-     "titulo": "INTERNACIONAL Na ONU, potências globais questionam agressão dos EUA contra Cuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3028334/brasil-e-mundo/2026/12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
     },
     {
      "titulo": "TERÇA-FEIRA (29) Descarrilamento de trem prejudica operação da Linha 7-Rubi",
@@ -653,16 +693,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028313/politica/2026/12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba"
     },
     {
-     "titulo": "IGP-M Inflação do aluguel desacelera em dezembro e fecha o ano em 6,73%",
-     "url": "https://sampi.net.br/jundiai/noticias/3028305/brasil-e-mundo/2026/12/inflacao-do-aluguel-desacelera-em-dezembro-e-fecha-o-ano-em-673"
-    },
-    {
      "titulo": "TRÁFICO PM descobre refinaria e apreende 49 kg de cocaína e crack",
      "url": "https://sampi.net.br/jundiai/noticias/3028288/policia/2026/12/pm-descobre-refinaria-e-apreende-49-kg-de-cocaina-e-crack"
-    },
-    {
-     "titulo": "SAÚDE Anvisa determina recolhimento de lote de água Indaiá",
-     "url": "https://sampi.net.br/jundiai/noticias/3028284/brasil-e-mundo/2026/12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
     },
     {
      "titulo": "SEM GÁS Anvisa determina recolhimento de lote de água Indaiá",
@@ -689,14 +721,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028261/jundiai/2026/12/jundiai-tem-alta-procura-para-cnh-entenda-mudancas-nos-processos"
     },
     {
-     "titulo": "TEMPO Onda de calor ganha força em SP; dez estados sob alerta máximo",
-     "url": "https://sampi.net.br/jundiai/noticias/3028259/brasil-e-mundo/2026/12/onda-de-calor-ganha-forca-em-sp-dez-estados-sob-alerta-maximo"
-    },
-    {
-     "titulo": "INTERNACIONAL Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3028257/brasil-e-mundo/2026/12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba"
-    },
-    {
      "titulo": "EM JUNDIAÍ Maxi Shopping tem pista de patinação no gelo até 14 de fevereiro",
      "url": "https://sampi.net.br/jundiai/noticias/3028252/jundiai/2026/12/maxi-shopping-tem-pista-de-patinacao-no-gelo-ate-14-de-fevereiro"
     },
@@ -717,16 +741,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028233/jundiai/2026/12/cbs-mudara-nota-fiscal-precos-e-rotina-de-pequenos-negocios"
     },
     {
-     "titulo": "POLÍTICA Embate geracional tensiona esquerda, direita e centrão",
-     "url": "https://sampi.net.br/jundiai/noticias/3028226/brasil-e-mundo/2026/12/embate-geracional-tensiona-esquerda-direita-e-centrao"
-    },
-    {
      "titulo": "FUTEBOL Com dores no joelho, Zico diz que pode ter feito seu último jogo",
      "url": "https://sampi.net.br/jundiai/noticias/3028224/esporte/2026/12/com-dores-no-joelho-zico-diz-que-pode-ter-feito-seu-ultimo-jogo"
-    },
-    {
-     "titulo": "POLÍTICA Moraes nega visita de Malafaia a Bolsonaro após críticas a filhos",
-     "url": "https://sampi.net.br/jundiai/noticias/3028222/brasil-e-mundo/2026/12/moraes-nega-visita-de-malafaia-a-bolsonaro-apos-criticas-a-filhos"
     },
     {
      "titulo": "Ladrão que assaltou casa de sargento volta para a cadeia",
@@ -765,28 +781,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028102/opinioes/2026/12/o-quebranozes-o-ultimo-ato"
     },
     {
-     "titulo": "DE PAI PARA FILHA Do bronze ao ouro, família de Itu faz história no hipismo",
+     "titulo": "DE PAI PARA FILHADo bronze ao ouro, família de Itu faz história no hipismo",
      "url": "https://sampi.net.br/jundiai/noticias/3028047/geral/2026/12/do-bronze-ao-ouro-familia-de-itu-faz-historia-no-hipismo"
     },
     {
      "titulo": "3 SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027966/jundiai/2026/12/caminhao-atinge-quatro-veiculos-em-acidente-em-jundiai"
-    },
-    {
-     "titulo": "'MELHOR JUNTOS!'Edição 2027 do Sesc Verão convida à prática esportiva coletiva",
-     "url": "https://sampi.net.br/jundiai/noticias/3027963/geral/2026/12/edicao-2027-do-sesc-verao-convida-a-pratica-esportiva-coletiva"
-    },
-    {
-     "titulo": "CRIA DO PEAMACristian Ribera entra na lista Forbes Under 30 Brasil de 2026",
-     "url": "https://sampi.net.br/jundiai/noticias/3027944/geral/2026/12/cristian-ribera-entra-na-lista-forbes-under-30-brasil-de-2026"
-    },
-    {
-     "titulo": "2 EM JUNDIAÍ E REGIÃO CUIDADO: Presos de 'saidinha' estão à solta e descumprindo regras",
-     "url": "https://sampi.net.br/jundiai/noticias/3027943/geral/2026/12/cuidado-presos-de-saidinha-estao-a-solta-e-descumprindo-regras"
-    },
-    {
-     "titulo": "MÚSICA Governo confirma mais 31 atrações musicais para a posse de Lula",
-     "url": "https://sampi.net.br/jundiai/noticias/3027841/celebridades/2026/12/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula"
     }
    ]
   },
@@ -802,60 +802,7 @@
    "fonte": "Prefeitura de Louveira",
    "itens": [
     {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
-     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
-    },
-    {
-     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
-     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
-    },
-    {
-     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
-     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
-    },
-    {
-     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+     "erro": "<urlopen error [Errno 104] Connection reset by peer>"
     }
    ]
   },
@@ -1273,7 +1220,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté Outras decisões cobram medidas emergenciais em municípios afetados. Segundo Ministério da Saúde, 67 cidades paulistas apresentam condições severas ou baixas de calor excessivo.",
+     "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP Três editais somados têm valor estimado de R$ 149,7 milhões.",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp"
+    },
+    {
+     "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia"
+    },
+    {
+     "titulo": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro"
+    },
+    {
+     "titulo": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor"
+    },
+    {
+     "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial"
+    },
+    {
+     "titulo": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu"
+    },
+    {
+     "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate"
     },
     {
@@ -1303,30 +1274,6 @@
     {
      "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina"
-    },
-    {
-     "titulo": "Copacabana terá esquema especial de segurança com 3,5 mil policiais",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais"
-    },
-    {
-     "titulo": "Saiba como proteger a saúde dos idosos nos dias de calor intenso",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso"
-    },
-    {
-     "titulo": "Déficit do Governo Central cai 55% em novembro",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro"
-    },
-    {
-     "titulo": "São Paulo: termômetros devem marcar 21 °C no início da São Silvestre",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-paulo-termometros-devem-marcar-21c-no-inicio-da-sao-silvestre"
-    },
-    {
-     "titulo": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial"
-    },
-    {
-     "titulo": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
     }
    ]
   },
@@ -1844,6 +1791,11 @@
    "fonte": "Tribuna de Jundiaí – Campo Limpo Paulista",
    "itens": [
     {
+     "data": "2026-12-29T19:09:29",
+     "titulo": "Campo Limpo Paulista antecipa salários e inicia retomada da normalidade administrativa",
+     "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/campo-limpo-paulista-antecipa-salarios-servidores/"
+    },
+    {
      "data": "2026-12-24T20:09:25",
      "titulo": "Justiça nega liminar para retorno de Adeildo Nogueira à Prefeitura de Campo Limpo Paulista",
      "url": "https://tribunadejundiai.com.br/politica/justica-nega-liminar-adeildo-nogueira/"
@@ -2037,11 +1989,6 @@
      "data": "2025-08-12T12:18:29",
      "titulo": "Prefeitura de Campo Limpo Paulista lança Refis 2025 e facilita negociação de débitos",
      "url": "https://tribunadejundiai.com.br/cidades/campo-limpo-paulista/prefeitura-campo-limpo-paulista-refis-2025-negociacao-debitos/"
-    },
-    {
-     "data": "2025-06-09T17:40:03",
-     "titulo": "Campo Limpo Paulista e Itupeva recebem novas pistas de autoatendimento da CCR AutoBAn",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/autoatendimento-pedagio-campo-limpo-itupeva-ccr-autoban/"
     }
    ]
   },
@@ -2254,6 +2201,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-29T22:11:55",
+     "titulo": "Grupo é detido suspeito de pichar muro de cemitério com mensagem política em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/grupo-e-detido-suspeito-de-pichar-muro-de-cemiterio-com-mensagem-politica-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-29T20:18:35",
      "titulo": "Aluno-soldado intubado após treino com gás lacrimogêneo recebe alta médica em Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/aluno-soldado-intubado-apos-treino-com-gas-lacrimogeneo-recebe-alta-medica-em-sorocaba.ghtml"
@@ -2447,11 +2399,6 @@
      "data": "2026-12-28T14:56:14",
      "titulo": "Acidente com moto superesportiva na Raposo Tavares deixa piloto em estado grave",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/acidente-com-moto-superesportiva-deixa-piloto-em-estado-grave-na-raposo-tavares.ghtml"
-    },
-    {
-     "data": "2026-12-28T13:03:09",
-     "titulo": "Mesmo após o Natal, moradores de cidades da região de Sorocaba seguem sem água em dias de calor intenso",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/moradores-de-cidades-da-regiao-de-sorocaba-seguem-sem-agua-em-dias-de-calor-intenso.ghtml"
     }
    ]
   },
@@ -2692,7 +2639,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
     },
     {
-     "titulo": "5 VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão",
+     "titulo": "6 VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
     },
     {
