@@ -1,0 +1,32 @@
+Rodada itupeva2 - terca 29/12/2026 (inicio 06:04)
+Conta: revistamodernaitupeva (instagram_id 17841402372000934) | plataformas do config: instagram, facebook, site
+
+FONTES (robo, listas grupo itupeva, gerado 09:06 UTC)
+- ok: J (Pref. Jundiai), T (Tribuna geral), TI (so ate 20/12 alem da Lotofacil), JJ, LV, G (Ag. Brasil), TE (sem novidade desde 20/11), TLV/TVP/TCL/TJA, G1, SP (Ag. SP), PC, PT, TL, J2
+- erro/vazio: P (Prefeitura de Itupeva, 403) e CB - esperados. TV nao veio na lista.
+- WebSearch/WebFetch: site da Prefeitura de Itupeva sem noticias depois de 19/12 (recesso); Diario de Itupeva (diariodeitupeva.com.br) lido via WebFetch; IA Noticias.
+- materias pedidas ao robo: 12 + 1 (Ag. Brasil) - todas ok.
+
+MATERIAS CONSIDERADAS E DESCARTES
+- Itupeva 10a melhor cidade no IPS 2026 (Diario de Itupeva 26/12 + Tribuna + Gazeta SP) -> REPORTAGEM ESPECIAL 19:30.
+- Turcao, tropeiro, 80 anos (Diario de Itupeva 23/12): descartada - foto so "reproducao/internet", fonte secundaria (post de Instagram), 6 dias.
+- Escolas Desperdicio Zero, castracoes, merenda, Family Cirkus, vinhos Circuito das Frutas, recesso/piscina/coleta: ja publicados pelas duas contas.
+- Concurso Educacao Itupeva (nov/2026): prazo vencido.
+- Sesc Verao 2027 em Jundiai (Tribuna/JJ 28/12): boa pauta, mas as fotos eram de atletas famosos (Flavia Saraiva, Gabrielzinho, Luisa Baptista) e a foto do predio (Pref. Jundiai 2015) tem 680 px. Ficou para outro dia (programacao comeca 2/1).
+- Fogos x rede eletrica (Tribuna/CPFL): imagem feita com IA e "reproducao proibida" -> descartada.
+- Cristian Ribera Forbes Under 30 / Lara Pacheco hipismo (Itu): sem foto possivel (atleta / menor com arquivo pessoal).
+- Parque Capivari (Louveira, reuniao 16/12) e ROMU Cabreuva (21/12): antigas.
+- Policiais (Pop TV), politica (Campo Limpo, Cuba/EUA), Nissan (publicidade): temas proibidos.
+- Ja na fila/publicados da @arevistamoderna hoje/ontem: rodovias Ano Novo, Taina, Larissa karate, Andressa Festa da Uva, Lotofacil Itupeva, CPTM, Pedro Forbes Under 30, Defesa Civil banho -> evitados.
+
+FOTOS (workflow Baixar foto): it2-ipva-pix (Ag. SP, placas borradas), it2-lojas-marina (Tribuna), it2-bom-prato-sp (Ag. SP), it2-ips-2026 e it2-ips-2025 (Tribuna/Prefeitura de Itupeva), it2-pix-bc (Ag. Brasil; URL original deu falha, baixada pela URL /smart/ 1170x700). Descartadas: sesc-verao, sesc-verao-jj (atletas), bom-prato-jundiai, fogos-fiacao (IA), sesc-jundiai-predio (680 px). Todas apagadas de fotos/.
+
+FILA (instagram + facebook + site, colab @arevistamoderna)
+07:30 IPVA 2027 por Pix: QR Code oficial e golpes (Ag. SP) - estado/bolso
+10:30 Lojas Marina: da sala de casa a tres lojas em Jundiai (Tribuna) - gente e conquistas
+13:00 Bom Prato: almoco de Ano Novo por R$ 1 (Ag. SP + Tribuna) - regiao/servico
+16:00 Emprestimo no Pix: novas regras do Banco Central (Ag. Brasil) - Brasil
+19:30 REPORTAGEM ESPECIAL: Itupeva no top 10 de qualidade de vida do Brasil (IPS 2026), carrossel 3 telas, 8 paragrafos no site - Itupeva
+22:30 vazio - sem materia nova e com foto (Itupeva em recesso, sem noticias oficiais desde 19/12).
+Simulacao: todos "publicaria no instagram/facebook/site".
+Ontem (28/12): 6 posts itupeva2 em publicados/ com links de Instagram, Facebook e site; nenhum em atrasados/. Nenhum erro 2207051.
