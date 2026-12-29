@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-29T20:11:33.279363+00:00",
+ "gerado_em": "2026-12-29T21:42:49.150209+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-29T17:50:21",
+     "titulo": "Confira o que abre e fecha em Jundiaí no feriado de Ano Novo",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/29/confira-o-que-abre-e-fecha-em-jundiai-no-feriado-de-ano-novo-2/"
+    },
     {
      "data": "2026-12-29T16:00:00",
      "titulo": "Balanço 2026: Jundiaí amplia investimentos em infraestrutura e cuidado com os bairros",
@@ -199,11 +204,6 @@
      "data": "2026-12-20T08:00:00",
      "titulo": "Balanço 2026: Jundiaí amplia acesso à saúde com investimentos em infraestrutura, tecnologia e atendimento",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/20/balanco-2026-jundiai-amplia-acesso-a-saude-com-investimentos-em-infraestrutura-tecnologia-e-atendimento/"
-    },
-    {
-     "data": "2026-12-19T15:33:21",
-     "titulo": "Praça LAPIS é inaugurada no Fazenda Grande com novos espaços de lazer e convivência",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/praca-lapis-e-inaugurada-no-fazenda-grande-com-novos-espacos-de-lazer-e-convivencia/"
     }
    ]
   },
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "FIM DO ANO Confira o que abre e fecha em Jundiaí no feriado de Ano Novo",
+     "url": "https://sampi.net.br/jundiai/noticias/3028348/jundiai/2026/12/confira-o-que-abre-e-fecha-em-jundiai-no-feriado-de-ano-novo"
+    },
+    {
+     "titulo": "FISCALIZAÇÃO Jundiaí regulamenta proibição de fogos com estampido",
+     "url": "https://sampi.net.br/jundiai/noticias/3028342/regiao/2026/12/jundiai-regulamenta-proibicao-de-fogos-com-estampido-"
+    },
+    {
      "titulo": "INTERNACIONAL Na ONU, potências globais questionam agressão dos EUA contra Cuba",
      "url": "https://sampi.net.br/jundiai/noticias/3028334/brasil-e-mundo/2026/12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
     },
@@ -663,6 +671,10 @@
     {
      "titulo": "VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028279/policia/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
+    },
+    {
+     "titulo": "Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028279/geral/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
     },
     {
      "titulo": "'MACACA' Mulher sofre injúria racial: 'preta fedida e galinha de macumba'",
@@ -725,7 +737,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028189/jundiai/2026/12/sp-prorroga-ate-fim-de-2027-parte-dos-beneficios-fiscais-de-icms"
     },
     {
-     "titulo": "2 QUERIAM SE REFRESCAR Clube de campo é invadido e depredado por bando em Jundiaí",
+     "titulo": "1 QUERIAM SE REFRESCAR Clube de campo é invadido e depredado por bando em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028186/geral/2026/12/clube-de-campo-e-invadido-e-depredado-por-bando-em-jundiai"
     },
     {
@@ -753,20 +765,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028102/opinioes/2026/12/o-quebranozes-o-ultimo-ato"
     },
     {
-     "titulo": "PRATICIDADE Lanche de metro ganhou espaço nas encomendas de Natal em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3028087/jundiai/2026/12/lanche-de-metro-ganhou-espaco-nas-encomendas-de-natal-em-jundiai"
-    },
-    {
-     "titulo": "VERÃO Calor intenso dispara procura por ar-condicionado e ventilador",
-     "url": "https://sampi.net.br/jundiai/noticias/3028085/jundiai/2026/12/calor-intenso-dispara-procura-por-arcondicionado-e-ventilador"
-    },
-    {
      "titulo": "DE PAI PARA FILHA Do bronze ao ouro, família de Itu faz história no hipismo",
      "url": "https://sampi.net.br/jundiai/noticias/3028047/geral/2026/12/do-bronze-ao-ouro-familia-de-itu-faz-historia-no-hipismo"
-    },
-    {
-     "titulo": "Confira a escala da coleta de lixo no Ano Novo em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3028040/jundiai/2026/12/confira-a-escala-da-coleta-de-lixo-no-ano-novo-em-jundiai"
     },
     {
      "titulo": "3 SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
@@ -781,7 +781,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027944/geral/2026/12/cristian-ribera-entra-na-lista-forbes-under-30-brasil-de-2026"
     },
     {
-     "titulo": "1 EM JUNDIAÍ E REGIÃO CUIDADO: Presos de 'saidinha' estão à solta e descumprindo regras",
+     "titulo": "2 EM JUNDIAÍ E REGIÃO CUIDADO: Presos de 'saidinha' estão à solta e descumprindo regras",
      "url": "https://sampi.net.br/jundiai/noticias/3027943/geral/2026/12/cuidado-presos-de-saidinha-estao-a-solta-e-descumprindo-regras"
     },
     {
@@ -1273,7 +1273,39 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Copacabana terá esquema especial de segurança com 3,5 mil policiais Pontos de revista, reconhecimento facial e monitoramento por drones são algumas das medidas de segurança a serem adotadas durante a festa de Réveillon.",
+     "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté Outras decisões cobram medidas emergenciais em municípios afetados. Segundo Ministério da Saúde, 67 cidades paulistas apresentam condições severas ou baixas de calor excessivo.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate"
+    },
+    {
+     "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro"
+    },
+    {
+     "titulo": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina"
+    },
+    {
+     "titulo": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia"
+    },
+    {
+     "titulo": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp"
+    },
+    {
+     "titulo": "Sabesp é multada por prefeitura de Itanhaém após esgoto chegar à praia",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia"
+    },
+    {
+     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia"
+    },
+    {
+     "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina"
+    },
+    {
+     "titulo": "Copacabana terá esquema especial de segurança com 3,5 mil policiais",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais"
     },
     {
@@ -1295,38 +1327,6 @@
     {
      "titulo": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
-    },
-    {
-     "titulo": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro"
-    },
-    {
-     "titulo": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-brasileira-abre-2027-com-amistosos-contra-polonia-e-suecia"
-    },
-    {
-     "titulo": "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar"
-    },
-    {
-     "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673"
-    },
-    {
-     "titulo": "TCDF: Gilmar Mendes pede explicação sobre pagamento de penduricalhos",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tcdf-gilmar-mendes-pede-explicacao-sobre-pagamento-de-penduricalhos"
-    },
-    {
-     "titulo": "Gabaritos da reaplicação do Enem estão disponíveis; veja como acessar",
-     "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/gabaritos-da-reaplicacao-do-enem-estao-disponiveis-veja-como-acessar"
-    },
-    {
-     "titulo": "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtq-no-mundo"
-    },
-    {
-     "titulo": "Ministério reforça combate em áreas que levam fumaça a Santarém",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-29T20:18:35",
+     "titulo": "Aluno-soldado intubado após treino com gás lacrimogêneo recebe alta médica em Sorocaba",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/aluno-soldado-intubado-apos-treino-com-gas-lacrimogeneo-recebe-alta-medica-em-sorocaba.ghtml"
+    },
+    {
      "data": "2026-12-29T19:11:13",
      "titulo": "Detentos descumprem regras da saidinha e são presos em cidades do interior de SP",
      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/29/detentos-descumprem-regras-da-saidinha-e-sao-presos-em-cidades-do-interior-de-sp.ghtml"
@@ -2270,7 +2275,7 @@
     },
     {
      "data": "2026-12-29T15:58:18",
-     "titulo": "Marido da secretária da Cidadania de Sorocaba é detido suspeito de violência doméstica",
+     "titulo": "Marido da secretária da Cidadania de Sorocaba é preso suspeito de violência doméstica",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/marido-da-secretaria-da-cidadania-de-sorocaba-e-detido-suspeito-de-violencia-domestica.ghtml"
     },
     {
@@ -2447,17 +2452,22 @@
      "data": "2026-12-28T13:03:09",
      "titulo": "Mesmo após o Natal, moradores de cidades da região de Sorocaba seguem sem água em dias de calor intenso",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/moradores-de-cidades-da-regiao-de-sorocaba-seguem-sem-agua-em-dias-de-calor-intenso.ghtml"
-    },
-    {
-     "data": "2026-12-28T10:20:46",
-     "titulo": "70 pedidos de patentes e R$ 25 milhões em ISS: Parque Tecnológico de Sorocaba completa 14 anos como polo de inovação",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/parque-tecnologico-de-sorocaba-completa-14-anos-como-polo-de-inovacao.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-29T18:30:38",
+     "titulo": "Polícia Civil prende suspeito de matar comerciante durante assalto a hamburgueria em Taboão da Serra",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-prende-suspeito-de-matar-comerciante-durante-assalto-a-hamburgueria-em-taboao-da-serra/"
+    },
+    {
+     "data": "2026-12-29T18:14:48",
+     "titulo": "Defesa Civil de SP monitora onda de calor e alerta para possibilidade de novo recorde histórico de temperatura na capital",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-monitora-onda-de-calor-e-alerta-para-possibilidade-de-novo-recorde-historico-de-temperatura-na-capital/"
+    },
     {
      "data": "2026-12-29T17:05:38",
      "titulo": "Secretaria de Estado da Saúde libera mais 200 frascos de vacina contra a mpox para a capital paulista",
@@ -2505,7 +2515,7 @@
     },
     {
      "data": "2026-12-29T11:46:21",
-     "titulo": "Com aportes de R$ 3 bilhões em 2026, total de alunos do ensino técnico paulista chega a 321 mil",
+     "titulo": "Com aportes de R$ 3 bilhões em 2026, total de alunos nas Etecs chega a 321 mil",
      "url": "https://www.agenciasp.sp.gov.br/educacao/com-aportes-de-r-3-bilhoes-em-2026-total-de-alunos-do-ensino-tecnico-paulista-chega-a-321-mil-alunos/"
     },
     {
@@ -2647,16 +2657,6 @@
      "data": "2026-12-28T08:28:11",
      "titulo": "Calor e chuva: Defesa Civil de SP alerta para novos temporais em meio a temperaturas altas",
      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/calor-e-chuva-defesa-civil-de-sp-alerta-para-novos-temporais-em-meio-a-temperaturas-altas/"
-    },
-    {
-     "data": "2026-12-28T08:24:00",
-     "titulo": "Crédito para produtoras rurais soma R$ 52 milhões e dobra valor disponível por beneficiária em SP",
-     "url": "https://www.agenciasp.sp.gov.br/agro/credito-para-produtoras-rurais-soma-r52-milhoes-e-dobra-valor-disponivel-por-beneficiaria-em-sp/"
-    },
-    {
-     "data": "2026-12-28T07:51:00",
-     "titulo": "Bom Prato serve almoço especial de Ano Novo por R$ 1 nas 71 unidades fixas",
-     "url": "https://www.agenciasp.sp.gov.br/social/bom-prato-serve-almoco-especial-de-ano-novo-por-r-1-nas-71-unidades-fixas/"
     }
    ]
   },
@@ -2736,6 +2736,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-29T17:41:28",
+     "titulo": "Guarda Municipal de Jundiaí reforça combate aos fogos com estampido",
+     "url": "https://poptvweb.com.br/guarda-municipal-de-jundiai-reforca-combate-aos-fogos-com-estampido/"
+    },
     {
      "data": "2026-12-29T10:13:04",
      "titulo": "Depois de beber vinho, homem parte para cima do companheiro e acaba preso em Itupeva",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-21T19:54:40",
      "titulo": "Menina de 12 anos fica presa debaixo de carro após motorista embriagado provocar acidente em Jundiaí",
      "url": "https://poptvweb.com.br/menina-de-12-anos-fica-presa-debaixo-de-carro-apos-motorista-embriagado-provocar-acidente-em-jundiai/"
-    },
-    {
-     "data": "2026-12-21T16:54:29",
-     "titulo": "Justiça mantém presos os três envolvidos em atropelamento em adega de Várzea Paulista",
-     "url": "https://poptvweb.com.br/justica-mantem-presos-os-tres-envolvidos-em-atropelamento-em-adega-de-varzea-paulista/"
     }
    ]
   }
