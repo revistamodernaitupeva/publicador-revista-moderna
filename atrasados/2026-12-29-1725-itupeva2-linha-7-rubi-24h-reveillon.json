@@ -19,7 +19,7 @@
     "arevistamoderna"
   ],
   "criado_em": "2026-12-29T17:19:29-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "site": {
     "titulo": "Linha 7-Rubi terá trens 24 horas na virada do ano",
     "texto": "Os trens da Linha 7-Rubi, que ligam Jundiaí à capital, vão circular sem parar na passagem de 31 de dezembro para 1º de janeiro, segundo a concessionária TIC Trens. A linha é uma opção para moradores de Itupeva que pretendem comemorar em São Paulo.\n\nHá uma regra importante para a madrugada: o embarque só será permitido em Palmeiras-Barra Funda, e as outras estações funcionarão apenas para desembarque. O intervalo previsto é de 12,5 minutos até Francisco Morato e de 25 minutos entre Francisco Morato e Jundiaí.\n\nNa quinta-feira (31), antes da operação especial, os horários seguem o padrão de dia útil. Nos dias 1º e 2 de janeiro, das 4h à meia-noite, os intervalos serão de 8 minutos até Francisco Morato e de 24 minutos no trecho até Jundiaí. No domingo (3), vale a programação normal de domingo.\n\nAs obras de modernização e a passagem de trens de carga podem deixar a viagem mais lenta. Vale se programar com antecedência.",
@@ -41,5 +41,7 @@
       "id": "1048345461884189_1837306838399746"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-29T20:35:50.650742+00:00"
 }
