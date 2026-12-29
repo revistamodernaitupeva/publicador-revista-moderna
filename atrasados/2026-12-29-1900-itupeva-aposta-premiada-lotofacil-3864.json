@@ -13,7 +13,7 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-29T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "site": {
     "titulo": "Itupeva tem aposta premiada na Lotofácil: jogo feito na cidade acertou 14 dezenas e rendeu R$ 1.898,34",
     "texto": "Um jogo registrado na Lotérica Nova Itupeva acertou 14 dezenas no concurso 3864 da Lotofácil, sorteado no domingo (27), e rendeu R$ 1.898,34 ao apostador.\n\nOutras duas apostas da região de Jundiaí também foram premiadas na faixa de 14 acertos. Uma delas foi registrada em Jundiaí, na Caçula Loterias, com prêmio de R$ 1.898,34. A outra veio de Várzea Paulista, na Trevo da Sorte Loterias: o jogo, com 16 dezenas marcadas, conquistou duas premiações e somou R$ 3.796,68. Juntas, as três apostas da região levaram R$ 7.593,36.\n\nO prêmio principal, de R$ 485.879,88 por aposta, foi dividido entre três jogos registrados em Ipiaú (BA), Passo de Torres (SC) e São Paulo (SP). Dois deles foram feitos pelos canais eletrônicos da Caixa.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
@@ -29,5 +29,7 @@
       "id": "464166133630381_1732996571526081"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-29T22:00:55.394534+00:00"
 }
