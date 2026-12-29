@@ -10,7 +10,14 @@
   "horario": "2026-12-29T10:00:00-03:00",
   "origem": "2026-12-29-0700-rodovias-anhanguera-bandeirantes-ano-novo-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T09:01:01.562781-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18048916088844633",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4062843017018292981"
+    }
+  },
+  "movido_em": "2026-12-29T12:51:03.472728+00:00"
 }
