@@ -10,7 +10,14 @@
   "horario": "2026-12-29T15:00:00-03:00",
   "origem": "2026-12-29-0930-taina-oliveira-embaixadora-beleza-negra-itatiba.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T14:01:15.164511-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18013638833789158",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4062994054995869394"
+    }
+  },
+  "movido_em": "2026-12-29T17:51:11.065760+00:00"
 }
