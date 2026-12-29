@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-29T17:42:55.507156+00:00",
+ "gerado_em": "2026-12-29T19:43:32.343885+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-29T16:00:00",
+     "titulo": "Balanço 2026: Jundiaí amplia investimentos em infraestrutura e cuidado com os bairros",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/29/balanco-2026-jundiai-amplia-investimentos-em-infraestrutura-e-cuidado-com-os-bairros/"
+    },
     {
      "data": "2026-12-29T11:00:00",
      "titulo": "Balanço 2026: Jundiaí atrai empresas, qualifica profissionais e gera bons negócios quando o assunto é desenvolvimento econômico",
@@ -199,11 +204,6 @@
      "data": "2026-12-19T15:33:21",
      "titulo": "Praça LAPIS é inaugurada no Fazenda Grande com novos espaços de lazer e convivência",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/praca-lapis-e-inaugurada-no-fazenda-grande-com-novos-espacos-de-lazer-e-convivencia/"
-    },
-    {
-     "data": "2026-12-19T09:33:00",
-     "titulo": "Balanço 2026: Habitação Social está entre as prioridades do Governo para melhorar as condições de vida das famílias de Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/19/balanco-2026-habitacao-social-esta-entre-as-prioridades-do-governo-para-melhorar-as-condicoes-de-vida-das-familias-de-jundiai/"
     }
    ]
   },
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-29T15:53:24",
+     "titulo": "IPVA 2027 começa a vencer em 11 de janeiro; veja como pagar",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/ipva-2027-calendario-pagamento-pix-desconto-parcelamento/"
+    },
+    {
+     "data": "2026-12-29T15:22:37",
+     "titulo": "Linha 7-Rubi terá circulação de trens 24 horas durante a virada de Ano Novo",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/linha-7-rubi-reveillon-2027-horarios/"
+    },
+    {
+     "data": "2026-12-29T15:21:07",
+     "titulo": "PM desmantela ‘casa bomba’ e apreende mais de 49 kg de drogas em Várzea Paulista",
+     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/pm-apreende-49-kg-drogas-casa-bomba-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-29T14:55:07",
+     "titulo": "Desemprego cai para 5% no Brasil e atinge o menor nível da história, aponta IBGE",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/desemprego-cai-5-por-cento-menor-taxa-historica-ibge-novembro-2026/"
+    },
+    {
      "data": "2026-12-29T14:25:09",
      "titulo": "ACE Jundiaí celebra conquistas de 2026 e planeja novas ações",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/ace-jundiai-balanco-2026-projetos-empreendedorismo-2027/"
@@ -594,26 +614,6 @@
      "data": "2026-12-28T19:25:01",
      "titulo": "Presidente do Corinthians diz que Memphis deveria ter sido demitido",
      "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-corinthians-diz-que-memphis-deveria-ter-sido-demitido/"
-    },
-    {
-     "data": "2026-12-28T18:49:18",
-     "titulo": "Alvo do São Paulo em 2026 é barrado de reapresentação",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/alvo-do-sao-paulo-em-2026-e-barrado-de-reapresentacao/"
-    },
-    {
-     "data": "2026-12-28T18:24:39",
-     "titulo": "São Paulo e Enzo chegam a acordo por rescisão",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-e-enzo-chegam-a-acordo-por-rescisao/"
-    },
-    {
-     "data": "2026-12-28T17:22:24",
-     "titulo": "Mais de 2,2 milhões de veículos devem circular pela Anhanguera e Bandeirantes no Ano Novo",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/movimento-rodovias-anhanguera-bandeirantes-ano-novo-2027/"
-    },
-    {
-     "data": "2026-12-28T17:21:39",
-     "titulo": "Palmeiras anuncia renovação de goleiro",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-anuncia-renovacao-de-goleiro/"
     }
    ]
   },
@@ -629,8 +629,32 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "POLÔNIA E SUÉCIA Seleção brasileira abre 2027 com amistosos",
+     "url": "https://sampi.net.br/jundiai/noticias/3028321/esporte/2026/12/selecao-brasileira-abre-2027-com-amistosos-"
+    },
+    {
+     "titulo": "EUA ATACA CUBA Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+     "url": "https://sampi.net.br/jundiai/noticias/3028313/politica/2026/12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba"
+    },
+    {
+     "titulo": "IGP-M Inflação do aluguel desacelera em dezembro e fecha o ano em 6,73%",
+     "url": "https://sampi.net.br/jundiai/noticias/3028305/brasil-e-mundo/2026/12/inflacao-do-aluguel-desacelera-em-dezembro-e-fecha-o-ano-em-673"
+    },
+    {
+     "titulo": "TRÁFICO PM descobre refinaria e apreende 49 kg de cocaína e crack",
+     "url": "https://sampi.net.br/jundiai/noticias/3028288/policia/2026/12/pm-descobre-refinaria-e-apreende-49-kg-de-cocaina-e-crack"
+    },
+    {
+     "titulo": "SAÚDE Anvisa determina recolhimento de lote de água Indaiá",
+     "url": "https://sampi.net.br/jundiai/noticias/3028284/brasil-e-mundo/2026/12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
+    },
+    {
      "titulo": "SEM GÁS Anvisa determina recolhimento de lote de água Indaiá",
      "url": "https://sampi.net.br/jundiai/noticias/3028282/jundiai/2026/12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
+    },
+    {
+     "titulo": "VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028279/policia/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
     },
     {
      "titulo": "'MACACA' Mulher sofre injúria racial: 'preta fedida e galinha de macumba'",
@@ -658,7 +682,7 @@
     },
     {
      "titulo": "LUTO NO FUTEBOL Morre esposa de Julián Quiñones, destaque do México na Copa",
-     "url": "https://sampi.net.br/jundiai/noticias/3028248/esporte/2026/12/morre-esposa-de-julian-quinones-destaque-do-mexico-na-copa"
+     "url": "https://sampi.net.br/jundiai/noticias/3028248/geral/2026/12/morre-esposa-de-julian-quinones-destaque-do-mexico-na-copa"
     },
     {
      "titulo": "CARREIRA PM de SP prorroga inscrições para 2 mil vagas de soldado",
@@ -689,18 +713,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028220/brasil-e-mundo/2026/12/reformas-do-palacio-da-alvorada-no-lula-3-somam-r-36-milhoes"
     },
     {
-     "titulo": "ALERTA Poluição por fumaça em Santarém (PA) atinge níveis extremos",
-     "url": "https://sampi.net.br/jundiai/noticias/3028219/brasil-e-mundo/2026/12/poluicao-por-fumaca-em-santarem-pa-atinge-niveis-extremos"
-    },
-    {
-     "titulo": "TRANSTORNOS Cariocas sofrem com falta de luz e água em meio a onda de calor",
-     "url": "https://sampi.net.br/jundiai/noticias/3028216/brasil-e-mundo/2026/12/cariocas-sofrem-com-falta-de-luz-e-agua-em-meio-a-onda-de-calor"
-    },
-    {
-     "titulo": "ESTAVA DE 'SAIDINHA' Ladrão que assaltou casa de sargento volta para a cadeia",
-     "url": "https://sampi.net.br/jundiai/noticias/3028206/policia/2026/12/ladrao-que-assaltou-casa-de-sargento-volta-para-a-cadeia"
-    },
-    {
      "titulo": "Ladrão que assaltou casa de sargento volta para a cadeia",
      "url": "https://sampi.net.br/jundiai/noticias/3028206/geral/2026/12/ladrao-que-assaltou-casa-de-sargento-volta-para-a-cadeia"
     },
@@ -709,7 +721,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028189/jundiai/2026/12/sp-prorroga-ate-fim-de-2027-parte-dos-beneficios-fiscais-de-icms"
     },
     {
-     "titulo": "3 QUERIAM SE REFRESCAR Clube de campo é invadido e depredado por bando em Jundiaí",
+     "titulo": "2 QUERIAM SE REFRESCAR Clube de campo é invadido e depredado por bando em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028186/geral/2026/12/clube-de-campo-e-invadido-e-depredado-por-bando-em-jundiai"
     },
     {
@@ -753,19 +765,15 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028047/geral/2026/12/do-bronze-ao-ouro-familia-de-itu-faz-historia-no-hipismo"
     },
     {
-     "titulo": "SERVIÇO Confira a escala da coleta de lixo no Ano Novo em Jundiaí",
+     "titulo": "Confira a escala da coleta de lixo no Ano Novo em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028040/jundiai/2026/12/confira-a-escala-da-coleta-de-lixo-no-ano-novo-em-jundiai"
     },
     {
-     "titulo": "DOAÇÕES Natal Encantado de Jundiaí arrecada cinco toneladas de alimentos",
-     "url": "https://sampi.net.br/jundiai/noticias/3028013/jundiai/2026/12/natal-encantado-de-jundiai-arrecada-cinco-toneladas-de-alimentos"
-    },
-    {
-     "titulo": "2 SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
+     "titulo": "3 SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3027966/jundiai/2026/12/caminhao-atinge-quatro-veiculos-em-acidente-em-jundiai"
     },
     {
-     "titulo": "'MELHOR JUNTOS!' Edição 2027 do Sesc Verão convida à prática esportiva coletiva",
+     "titulo": "'MELHOR JUNTOS!'Edição 2027 do Sesc Verão convida à prática esportiva coletiva",
      "url": "https://sampi.net.br/jundiai/noticias/3027963/geral/2026/12/edicao-2027-do-sesc-verao-convida-a-pratica-esportiva-coletiva"
     },
     {
@@ -777,16 +785,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3027943/geral/2026/12/cuidado-presos-de-saidinha-estao-a-solta-e-descumprindo-regras"
     },
     {
-     "titulo": "13 jovens se perdem na Serra do Japi e são resgatados pela GM",
-     "url": "https://sampi.net.br/jundiai/noticias/3027856/jundiai/2026/12/13-jovens-se-perdem-na-serra-do-japi-e-sao-resgatados-pela-gm"
-    },
-    {
      "titulo": "MÚSICA Governo confirma mais 31 atrações musicais para a posse de Lula",
      "url": "https://sampi.net.br/jundiai/noticias/3027841/celebridades/2026/12/governo-confirma-mais-31-atracoes-musicais-para-a-posse-de-lula"
-    },
-    {
-     "titulo": "CULINÁRIA Pudim de Panetone",
-     "url": "https://sampi.net.br/jundiai/noticias/3027807/receitas-da-sonia/2026/12/pudim-de-panetone"
     }
    ]
   },
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1216,7 +1273,39 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar Inscrição começa dia 1º de janeiro e vai até 30 de junho. Serviço inicial tem duração de 12 meses prorrogável por igual período.",
+     "titulo": "Copacabana terá esquema especial de segurança com 3,5 mil policiais Pontos de revista, reconhecimento facial e monitoramento por drones são algumas das medidas de segurança a serem adotadas durante a festa de Réveillon.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais"
+    },
+    {
+     "titulo": "Saiba como proteger a saúde dos idosos nos dias de calor intenso",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saiba-como-proteger-saude-dos-idosos-nos-dias-de-calor-intenso"
+    },
+    {
+     "titulo": "Déficit do Governo Central cai 55% em novembro",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro"
+    },
+    {
+     "titulo": "São Paulo: termômetros devem marcar 21 °C no início da São Silvestre",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-paulo-termometros-devem-marcar-21c-no-inicio-da-sao-silvestre"
+    },
+    {
+     "titulo": "EBC esclarece Justiça sobre a transmissão da posse presidencial",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ebc-esclarece-justica-sobre-transmissao-da-posse-presidencial"
+    },
+    {
+     "titulo": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba"
+    },
+    {
+     "titulo": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro"
+    },
+    {
+     "titulo": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-brasileira-abre-2027-com-amistosos-contra-polonia-e-suecia"
+    },
+    {
+     "titulo": "Jovens que completam 18 anos em 2027 devem fazer o alistamento militar",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jovens-que-completam-18-anos-em-2027-devem-fazer-o-alistamento-militar"
     },
     {
@@ -1238,38 +1327,6 @@
     {
      "titulo": "Ministério reforça combate em áreas que levam fumaça a Santarém",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem"
-    },
-    {
-     "titulo": "Anvisa determina recolhimento de lote de água Indaiá",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
-    },
-    {
-     "titulo": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf"
-    },
-    {
-     "titulo": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba"
-    },
-    {
-     "titulo": "Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/reino-unido-diz-nao-poder-apoiar-ataque-cuba-por-falta-de-evidencias"
-    },
-    {
-     "titulo": "Desemprego cai para 5%, menor taxa desde 2012",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012"
-    },
-    {
-     "titulo": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ataque-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos"
-    },
-    {
-     "titulo": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana"
-    },
-    {
-     "titulo": "Militante do MST conta como está Havana após ataque dos EUA",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua"
     }
    ]
   },
@@ -1582,6 +1639,11 @@
    "fonte": "Tribuna de Jundiaí – Várzea Paulista",
    "itens": [
     {
+     "data": "2026-12-29T15:21:07",
+     "titulo": "PM desmantela ‘casa bomba’ e apreende mais de 49 kg de drogas em Várzea Paulista",
+     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/pm-apreende-49-kg-drogas-casa-bomba-varzea-paulista/"
+    },
+    {
      "data": "2026-12-24T13:46:55",
      "titulo": "UBSs de Várzea Paulista terão plantão no fim de ano; veja horários",
      "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/ubs-varzea-paulista-plantao-fim-de-ano/"
@@ -1775,11 +1837,6 @@
      "data": "2026-10-22T15:34:29",
      "titulo": "Ranking revela Várzea Paulista entre as 30 cidades mais seguras do país; veja a posição",
      "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/ranking-revela-varzea-paulista-entre-as-30-cidades-mais-seguras-do-pais/"
-    },
-    {
-     "data": "2026-10-20T17:16:38",
-     "titulo": "Várzea Paulista terá ônibus gratuitos no segundo turno das eleições; veja o que muda",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/varzea-paulista-tera-onibus-gratuitos-no-segundo-turno-das-eleicoes-veja-o-que-muda/"
     }
    ]
   },
@@ -2197,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-29T19:11:13",
+     "titulo": "Detentos descumprem regras da saidinha e são presos em cidades do interior de SP",
+     "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/29/detentos-descumprem-regras-da-saidinha-e-sao-presos-em-cidades-do-interior-de-sp.ghtml"
+    },
+    {
+     "data": "2026-12-29T18:28:48",
+     "titulo": "Homem é preso suspeito de agredir companheira após discussão em Itupeva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/homem-e-preso-suspeito-de-agredir-companheira-apos-discussao-em-itupeva.ghtml"
+    },
+    {
      "data": "2026-12-29T17:18:35",
      "titulo": "VÍDEO: peixes 'saltam' contra a correnteza na Piracema do Rio Tietê",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/peixes-sao-flagrados-saltando-contra-a-correnteza-na-piracema-do-rio-tiete.ghtml"
@@ -2385,22 +2452,17 @@
      "data": "2026-12-28T10:20:46",
      "titulo": "70 pedidos de patentes e R$ 25 milhões em ISS: Parque Tecnológico de Sorocaba completa 14 anos como polo de inovação",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/parque-tecnologico-de-sorocaba-completa-14-anos-como-polo-de-inovacao.ghtml"
-    },
-    {
-     "data": "2026-12-28T05:06:21",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-28T05:06:04",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-29T14:58:43",
+     "titulo": "Governo de SP emite alerta e reforça mobilização da rede de saúde para enfrentar onda de calor",
+     "url": "https://www.agenciasp.sp.gov.br/saude/mobilizacao-saude-onda-de-calor/"
+    },
     {
      "data": "2026-12-29T14:00:23",
      "titulo": "Operação da Polícia de SP apreende 18 veículos de luxo e clássicos em investigação sobre desvio de quase R$ 15 milhões",
@@ -2595,11 +2657,6 @@
      "data": "2026-12-28T07:15:00",
      "titulo": "Abre e fecha no Ano Novo: confira o funcionamento dos serviços estaduais",
      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/abre-e-fecha-no-ano-novo-confira-o-funcionamento-dos-servicos-estaduais-2/"
-    },
-    {
-     "data": "2026-12-27T17:53:03",
-     "titulo": "Polícia de SP cumpre mandados de busca e apreensão e de internação contra um adolescente investigado por violência on-line",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-de-sp-cumpre-mandados-de-busca-e-apreensao-e-de-internacao-contra-um-adolescente-investigado-por-violencia-on-line/"
     }
    ]
   },
@@ -2615,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
+     "titulo": "ATENÇÃO Gás gratuito: 386 vales vencem em janeiro em Cabreúva",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gas-gratuito-386-vales-vencem-em-janeiro-em-cabreuva-3129"
+    },
+    {
+     "titulo": "Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora Operações logísticas de empresas ligadas às multinacionais e projetos de novos galpões no munic...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/byd-e-mercado-livre-em-cabreuva-veja-o-que-se-sabe-ate-agora-4311"
     },
     {
@@ -2623,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/deu-ruim-homem-vai-atras-de-drogas-e-leva-tiro-no-bumbum-em-cabreuva-0226"
     },
     {
-     "titulo": "Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização Justiça reconheceu a responsabilidade da empresa pelo acidente. Proteção contra a entrada de an...",
+     "titulo": "2 Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bateu-em-capivara-na-dom-gabriel-veja-quanto-motorista-recebeu-de-indenizacao-5006"
     },
     {
@@ -2669,10 +2730,6 @@
     {
      "titulo": "Paixão sobre rodas Cabreúva tem 782 Fuscas registrados, e Luiz da Adélia preserva um deles",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-tem-782-fuscas-registrados-e-luiz-da-adelia-preserva-um-deles-1218"
-    },
-    {
-     "titulo": "DESAPARECIMENTO Viu esses meninos? Irmãos desaparecidos podem estar em Cabreúva e região",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/familia-de-cabreuva-procura-irmaos-desaparecidos-desde-domingo-20-em-jundiai-3944"
     }
    ]
   },
