@@ -28,5 +28,12 @@
   },
   "horario": "2026-12-29T17:25:00-03:00",
   "aprovado_em": "2026-12-29T17:19:55-03:00",
-  "aprovacao": "dono respondeu 'Postar agora' em 29/12/2026"
+  "aprovacao": "dono respondeu 'Postar agora' em 29/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "18664756771051760",
+      "link": "https://www.instagram.com/p/Dhi7G_eGvFr/"
+    }
+  },
+  "tentativas": 1
 }

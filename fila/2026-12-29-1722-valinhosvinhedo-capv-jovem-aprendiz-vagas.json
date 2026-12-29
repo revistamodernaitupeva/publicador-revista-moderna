@@ -27,5 +27,12 @@
   },
   "horario": "2026-12-29T17:22:00-03:00",
   "aprovado_em": "2026-12-29T17:17:00-03:00",
-  "aprovacao": "dono no chat: postar agora"
+  "aprovacao": "dono no chat: postar agora",
+  "resultado": {
+    "instagram": {
+      "id": "18111828155367341",
+      "link": "https://www.instagram.com/p/Dhi7DYLGrrL/"
+    }
+  },
+  "tentativas": 1
 }
