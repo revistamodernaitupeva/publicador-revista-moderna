@@ -14,9 +14,16 @@
   "foto_credito": "Divulgação/Prefeitura de Erechim",
   "licenca_verificada": false,
   "horario": "2026-12-29T08:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T06:02:11-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-29T06:02:11-03:00",
-  "teste_pergunta_final": true
+  "teste_pergunta_final": true,
+  "resultado": {
+    "instagram": {
+      "id": "18184391770450463",
+      "link": "https://www.instagram.com/p/Dhh9QWSFEQL/"
+    }
+  },
+  "movido_em": "2026-12-29T11:21:01.175717+00:00"
 }
