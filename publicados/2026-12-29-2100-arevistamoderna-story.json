@@ -10,7 +10,14 @@
   "horario": "2026-12-29T21:00:00-03:00",
   "origem": "2026-12-28-2255-sabrina-sato-nicolas-prattes-deixam-maternidade-rio.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T20:00:55.062906-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18125367736963006",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4063175174790308221"
+    }
+  },
+  "movido_em": "2026-12-29T23:50:54.774990+00:00"
 }
