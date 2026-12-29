@@ -10,8 +10,15 @@
   "horario": "2026-12-29T20:30:00-03:00",
   "origem": "2026-12-28-2030-itupeva2-retrospectiva-2026-despedidas.json",
   "titulo": "Retrospectiva 2026: as despedidas que marcaram o ano",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T19:31:06.836135-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18124659289954600",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4063160643432544999"
+    }
+  },
+  "movido_em": "2026-12-29T23:22:02.785327+00:00"
 }
