@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T01:33:10.185843+00:00",
+ "gerado_em": "2026-12-29T08:47:39.118365+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,11 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-28T20:53:58",
+     "titulo": "Santos empresta zagueiro para time da Série B",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-empresta-zagueiro-para-time-da-serie-b/"
+    },
+    {
      "data": "2026-12-28T20:32:36",
      "titulo": "Novela Endrick: Agente revela pressão do Milan pelo atacante",
      "url": "https://tribunadejundiai.com.br/mais/esportes/novela-endrick-agente-revela-pressao-do-milan-pelo-atacante/"
@@ -609,11 +614,6 @@
      "data": "2026-12-28T07:36:44",
      "titulo": "Resultado da Timemania 2486: aposta de Goiás ganha R$ 54 mil e prêmio principal acumula",
      "url": "https://tribunadejundiai.com.br/loterias/resultado-timemania-concurso-2486/"
-    },
-    {
-     "data": "2026-12-28T07:35:11",
-     "titulo": "Resultado do Dia de Sorte 1382: loteria acumula pela nona vez e prêmio chega a R$ 2,4 milhões",
-     "url": "https://tribunadejundiai.com.br/loterias/sorteio-dia-de-sorte-concurso-1382-2/"
     }
    ]
   },
@@ -2254,6 +2254,41 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-29T05:03:56",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-salto-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
+    },
+    {
+     "data": "2026-12-29T05:03:22",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
+    },
+    {
+     "data": "2026-12-29T05:00:06",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
+    },
+    {
+     "data": "2026-12-29T04:59:39",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ipero-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
+    },
+    {
+     "data": "2026-12-29T04:57:35",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
+    },
+    {
+     "data": "2026-12-29T04:57:01",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
+    },
+    {
+     "data": "2026-12-29T04:56:05",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
+    },
+    {
      "data": "2026-12-28T22:14:50",
      "titulo": "Cão atingido por bomba passa por cirurgia e será colocado para adoção em Várzea Paulista",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/cao-atingido-por-bomba-passa-por-cirurgia-e-sera-colocado-para-adocao.ghtml"
@@ -2417,41 +2452,6 @@
      "data": "2026-12-28T04:56:09",
      "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-28T04:55:31",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-27T22:20:45",
-     "titulo": "Mulher é morta em casa no bairro Moreiras, em Mairinque",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/mulher-e-morta-em-casa-em-mairinque.ghtml"
-    },
-    {
-     "data": "2026-12-27T20:53:50",
-     "titulo": "Serra do Japi: grupo de jovens é resgatado após se perder em trilha de cachoeira em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/serra-do-japi-grupo-de-jovens-e-resgatado-apos-se-perder-em-trilha-de-cachoeira-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-27T19:07:09",
-     "titulo": "Bombeiro de folga é investigado por acidente que matou casal e feriu bebê em rodovia de Itu",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/bombeiro-e-investigado-por-acidente-que-matou-casal-e-feriu-bebe-em-rodovia-de-itu.ghtml"
-    },
-    {
-     "data": "2026-12-27T16:57:44",
-     "titulo": "Homem é esfaqueado após briga por pagamento de programa sexual em Jundiaí",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/homem-e-esfaqueado-apos-briga-por-pagamento-de-programa-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-27T14:06:06",
-     "titulo": "Homem é preso por estupro no interior de SP",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/procurado-pela-justica-e-preso-em-sorocaba.ghtml"
-    },
-    {
-     "data": "2026-12-27T11:00:00",
-     "titulo": "Garoto que criou violão de papelão para 'burlar' regra em escola viraliza na internet em vídeo tocando Nirvana",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/garoto-que-criou-violao-de-papelao-para-burlar-regra-em-escola-viraliza-na-internet-em-video-tocando-nirvana.ghtml"
     }
    ]
   },
