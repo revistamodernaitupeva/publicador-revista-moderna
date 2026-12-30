@@ -30,5 +30,19 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18125181338085322",
+      "link": "https://www.instagram.com/p/Dhko84IIAf5/",
+      "colaboracao": {
+        "zeldasimplicio": "convite enviado (aceitar no app)",
+        "revistamodernaitupeva": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "464166133630381_1733585118133893"
+    }
+  },
+  "tentativas": 1
 }
