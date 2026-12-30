@@ -13,7 +13,7 @@
   "foto_credito": "Agência SP",
   "licenca_verificada": false,
   "horario": "2026-12-29T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "site": {
     "titulo": "Bilhetes magnéticos da CPTM só valem até 31 de dezembro; veja como pagar a partir de 1º de janeiro",
     "texto": "Os passageiros que ainda têm bilhetes magnéticos da CPTM podem utilizá-los até 31 de dezembro de 2026 nas Linhas 7-Rubi, 8-Diamante, 9-Esmeralda, 10-Turquesa, 11-Coral, 12-Safira e 13-Jade. A partir de 1º de janeiro de 2027, esse modelo de passagem deixará de ser aceito nos bloqueios das 97 estações do sistema.\n\nSeguem valendo o Bilhete Único, o cartão TOP e o QR Code. As passagens também podem ser adquiridas antecipadamente pelo celular, no aplicativo TOP, na Carteira Digital TOP ou no Webchat, e validadas diretamente nos bloqueios.\n\nOutra alternativa é o pagamento por aproximação (NFC), com cartões de crédito e débito, físicos ou virtuais, e relógios inteligentes compatíveis das bandeiras Elo, Mastercard e Visa.\n\nPara quem prefere o atendimento presencial, bilheterias e terminais de autoatendimento nas estações seguem disponíveis para a compra de bilhetes QR Code, inclusive com pagamento via Pix. Há ainda uma rede credenciada de pontos de venda físicos que aceitam dinheiro.\n\nFonte: Agência SP | Texto de Revista Moderna",
@@ -29,5 +29,7 @@
       "id": "464166133630381_1733099811515757"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-30T01:01:01.262032+00:00"
 }
