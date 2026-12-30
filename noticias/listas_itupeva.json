@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-30T19:43:37.614658+00:00",
+ "gerado_em": "2026-12-30T21:42:52.635274+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-30T17:08:00",
+     "titulo": "Jundiaí regulamenta fiscalização da Guarda contra motos barulhentas, “rolezinhos” e manobras ilegais",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/30/jundiai-regulamenta-fiscalizacao-da-guarda-contra-motos-barulhentas-rolezinhos-e-manobras-ilegais/"
+    },
+    {
+     "data": "2026-12-30T17:00:00",
+     "titulo": "Jundiaí amplia atuação da Guarda Municipal no combate a crimes ambientais, descarte irregular e loteamentos clandestinos",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/30/jundiai-amplia-atuacao-da-guarda-municipal-no-combate-a-crimes-ambientais-descarte-irregular-e-loteamentos-clandestinos/"
+    },
     {
      "data": "2026-12-30T16:37:00",
      "titulo": "Balanço 2026: Assistência Social amplia rede de proteção e fortalece políticas de inclusão em Jundiaí",
@@ -194,16 +204,6 @@
      "data": "2026-12-21T16:55:35",
      "titulo": "Semana de Natal em Jundiaí terá calor de até 32 °C e possibilidade de chuvas rápidas",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/semana-de-natal-em-jundiai-tera-calor-de-ate-32-c-e-possibilidade-de-chuvas-rapidas/"
-    },
-    {
-     "data": "2026-12-21T15:10:00",
-     "titulo": "Prefeito Gustavo Martinelli apresenta balanço de 2026 e coloca crescimento planejado entre as prioridades de Jundiaí para 2027",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/prefeito-gustavo-martinelli-apresenta-balanco-de-2026-e-coloca-crescimento-planejado-entre-as-prioridades-de-jundiai-para-2027/"
-    },
-    {
-     "data": "2026-12-21T13:05:50",
-     "titulo": "Fundo Social de Jundiaí entrega mais de 900 brinquedos novos à ONG Paraíso, no Morada das Vinhas",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/fundo-social-de-jundiai-entrega-mais-de-900-brinquedos-novos-a-ong-paraiso-no-morada-das-vinhas/"
     }
    ]
   },
@@ -629,6 +629,14 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "ONDA DE CALOR Inmet prorroga alerta vermelho até os primeiros dias de 2027",
+     "url": "https://sampi.net.br/jundiai/noticias/3028612/brasil-e-mundo/2026/12/inmet-prorroga-alerta-vermelho-ate-os-primeiros-dias-de-2027"
+    },
+    {
+     "titulo": "CASO CONFIRMADO Morcego com raiva é identificado no bairro Caxambu, em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028588/jundiai/2026/12/morcego-com-raiva-e-identificado-no-bairro-caxambu-em-jundiai"
+    },
+    {
      "titulo": "EM JUNDIAÍ Mecânico tem prejuízo com furto e tenta desvendar o crime",
      "url": "https://sampi.net.br/jundiai/noticias/3028566/policia/2026/12/mecanico-tem-prejuizo-com-furto-e-tenta-desvendar-o-crime"
     },
@@ -741,10 +749,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028382/esporte/2026/12/goleiro-do-santos-desaparece-em-acidente-de-lancha-em-buzios"
     },
     {
-     "titulo": "ATAQUE Justificativa dos EUA contra Cuba é ficção, diz Brasil na ONU",
-     "url": "https://sampi.net.br/jundiai/noticias/3028371/brasil-e-mundo/2026/12/justificativa-dos-eua-contra-cuba-e-ficcao-diz-brasil-na-onu"
-    },
-    {
      "titulo": "Samuel Vidilli Essa é a cidade que a gente quer?",
      "url": "https://sampi.net.br/jundiai/noticias/3028366/opinioes/2026/12/essa-e-a-cidade-que-a-gente-quer"
     },
@@ -755,10 +759,6 @@
     {
      "titulo": "Rosângela Portela Seguir em frente, sempre!",
      "url": "https://sampi.net.br/jundiai/noticias/3028364/opinioes/2026/12/seguir-em-frente-sempre"
-    },
-    {
-     "titulo": "FIM DO ANO Confira o que abre e fecha em Jundiaí no feriado de Ano Novo",
-     "url": "https://sampi.net.br/jundiai/noticias/3028348/jundiai/2026/12/confira-o-que-abre-e-fecha-em-jundiai-no-feriado-de-ano-novo"
     },
     {
      "titulo": "Descarrilamento de trem prejudica operação da Linha 7-Rubi",
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro Ministro rejeitou pedido da defesa para reduzir pena de 27 anos.",
+     "titulo": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira A iniciativa federal, que sucede a Operação Natal, contará com ações educativas e de orientação aos usuários das rodovias. A fiscalização também será intensificada no período para coibir condutas de risco.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira"
+    },
+    {
+     "titulo": "Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca"
+    },
+    {
+     "titulo": "Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro"
+    },
+    {
+     "titulo": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil"
+    },
+    {
+     "titulo": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista"
+    },
+    {
+     "titulo": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri"
+    },
+    {
+     "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "Fecomércio espera solução para falta de energia no Rio",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fecomercio-espera-solucao-para-falta-de-energia-no-rio"
-    },
-    {
-     "titulo": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro"
-    },
-    {
-     "titulo": "BC abre concurso e adota medida que amplia participação feminina",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina"
-    },
-    {
-     "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
-    },
-    {
-     "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo"
-    },
-    {
-     "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo"
-    },
-    {
-     "titulo": "Calor na cidade do Rio leva a 10 mil atendimentos médicos",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/calor-na-cidade-do-rio-leva-10-mil-atendimentos-medicos"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-30T21:36:03",
+     "titulo": "Com instabilidade na rede elétrica, vacinas da Prefeitura de Sorocaba são armazenadas em prédio do estado",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/com-instabilidade-na-rede-eletrica-vacinas-da-prefeitura-de-sorocaba-sao-armazenadas-em-predio-do-estado.ghtml"
+    },
+    {
+     "data": "2026-12-30T20:08:50",
+     "titulo": "Dupla armada invade casa, rouba joias e TVs e obriga namorado da vítima a dirigir na fuga em Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/dupla-armada-invade-casa-rouba-joias-e-tvs-e-obriga-namorado-da-vitima-a-dirigir-na-fuga-em-jundiai.ghtml"
+    },
+    {
      "data": "2026-12-30T19:09:43",
      "titulo": "Homem é preso por violência doméstica e ameaça na Vila Aparecida, em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/homem-e-preso-por-violencia-domestica-e-ameaca-na-vila-aparecida-em-jundiai.ghtml"
@@ -2330,7 +2340,7 @@
     },
     {
      "data": "2026-12-30T05:01:17",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com diminuição de nuvens de manhã; tarde ensolarada e noite com poucas nuvens",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Dia de sol com aumento de nuvens a partir da tarde; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-diminuicao-de-nuvens-de-manha-tarde-ensolarada-e-noite-com-poucas-nuvens.ghtml"
     },
     {
@@ -2370,7 +2380,7 @@
     },
     {
      "data": "2026-12-30T04:57:49",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
     },
     {
@@ -2442,22 +2452,32 @@
      "data": "2026-12-29T10:30:24",
      "titulo": "Drone autônomo, usina solar gigante e desafio de IA: como Sorocaba virou polo de tecnologia que transforma a indústria no Brasil",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/drone-autonomo-usina-solar-gigante-e-desafio-de-ia-como-sorocaba-virou-polo-de-tecnologia-que-transforma-a-industria-no-brasil.ghtml"
-    },
-    {
-     "data": "2026-12-29T05:06:22",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-29T05:06:14",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-30T18:30:45",
+     "titulo": "Governo de SP amplia apoio às famílias atingidas pelas chuvas no Alto Tietê",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-amplia-apoio-as-familias-atingidas-pelas-chuvas-no-alto-tiete/"
+    },
+    {
+     "data": "2026-12-30T17:30:11",
+     "titulo": "Força-tarefa do Governo de SP reforça fiscalizações regionais de abastecimento de água e inspeciona reparo de adutora do sistema São Lourenço",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/forca-tarefa-do-governo-de-sp-reforca-fiscalizacoes-regionais-de-abastecimento-de-agua-e-inspeciona-reparo-de-adutora-do-sistema-sao-lourenco/"
+    },
+    {
+     "data": "2026-12-30T17:02:49",
+     "titulo": "Cidade de São Paulo registra 37,2°C pelo 2º dia seguido, recorde para dezembro, e Defesa Civil mantém alerta para calor",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/cidade-de-sao-paulo-registra-372c-pelo-2o-dia-seguido-recorde-para-dezembro-e-defesa-civil-mantem-alerta-para-calor/"
+    },
+    {
+     "data": "2026-12-30T17:00:02",
+     "titulo": "Réveillon: mais de 80% dos pontos monitorados no Litoral Norte de SP estão próprios para banho",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/reveillon-mais-de-80-dos-pontos-monitorados-no-litoral-norte-de-sp-estao-proprios-para-banho/"
+    },
     {
      "data": "2026-12-30T14:39:23",
      "titulo": "Baixada Santista tem abastecimento de água normalizado",
@@ -2637,26 +2657,6 @@
      "data": "2026-12-29T09:34:29",
      "titulo": "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-prorroga-inscricoes-para-concurso-com-2-mil-vagas-de-soldado/"
-    },
-    {
-     "data": "2026-12-29T09:06:12",
-     "titulo": "SP lança portal gratuito com curso e ferramentas para adequar o agro à lei antidesmatamento da União Europeia",
-     "url": "https://www.agenciasp.sp.gov.br/agro/sp-lanca-portal-gratuito-com-curso-e-ferramentas-para-adequar-o-agro-a-lei-antidesmatamento-da-uniao-europeia/"
-    },
-    {
-     "data": "2026-12-29T08:48:22",
-     "titulo": "Agenda Viva SP destaca oficinas, espetáculos, games e atrações culturais para toda a família nesta semana",
-     "url": "https://www.agenciasp.sp.gov.br/cultura/agenda-viva-sp-destaca-oficinas-espetaculos-games-e-atracoes-culturais-para-toda-a-familia-nesta-semana/"
-    },
-    {
-     "data": "2026-12-29T08:12:00",
-     "titulo": "Siga Fácil: saiba como pagar as tarifas dos pórticos eletrônicos das rodovias de SP com segurança",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/siga-facil-saiba-como-pagar-as-tarifas-dos-porticos-eletronicos-das-rodovias-de-sp-com-seguranca/"
-    },
-    {
-     "data": "2026-12-29T08:05:00",
-     "titulo": "Fábricas de Cultura vão ampliar itinerância, leitura e cultura digital em novo ciclo de gestão",
-     "url": "https://www.agenciasp.sp.gov.br/cultura/fabricas-de-cultura-vao-ampliar-itinerancia-leitura-e-cultura-digital-em-novo-ciclo-de-gestao/"
     }
    ]
   },
