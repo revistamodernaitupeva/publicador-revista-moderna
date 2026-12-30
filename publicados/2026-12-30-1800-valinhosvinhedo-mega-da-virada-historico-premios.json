@@ -16,7 +16,7 @@
   "licenca_verificada": false,
   "criado_em": "2026-12-30T06:15:00-03:00",
   "horario": "2026-12-30T18:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
@@ -27,5 +27,17 @@
     "tags": [
       "Valinhos"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18059682485817400",
+      "link": "https://www.instagram.com/p/DhljRiXDLfI/"
+    },
+    "site": {
+      "id": 13033,
+      "link": "https://arevistamoderna.com.br/valinhos-nunca-teve-aposta-vencedora-na-mega-virada-promete-r-1-bilhao/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-30T20:51:02.866330+00:00"
 }
