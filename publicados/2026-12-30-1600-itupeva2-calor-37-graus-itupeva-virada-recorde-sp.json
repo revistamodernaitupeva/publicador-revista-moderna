@@ -16,7 +16,7 @@
   "foto_credito": "Governo do Estado de SP / Agência SP (arquivo)",
   "licenca_verificada": false,
   "horario": "2026-12-30T16:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T06:14:07-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-30T06:14:07-03:00",
@@ -28,5 +28,23 @@
     "texto": "A onda de calor segue intensa na região de Itupeva nos últimos dias de 2026. A previsão citada pelo site Itupeva Agora indica máxima de 37°C nesta quarta-feira (30) e também na quinta-feira (31), véspera de Ano-Novo, com tempo firme. Na sexta-feira (1º), a temperatura deve ficar perto de 35°C, com possibilidade de pancadas isoladas, e o fim de semana deve ter tempestades e temperaturas mais baixas.\n\nNa capital paulista, os termômetros marcaram 37,2°C na terça-feira (29), no Mirante de Santana, igualando o recorde de temperatura para dezembro. Segundo o meteorologista William Minhoto, do Centro de Gerenciamento de Emergências da Defesa Civil do Estado, as condições desta quarta-feira podem levar a 38°C, o que superaria o recorde histórico de 37,8°C, registrado em outubro de 2014.\n\nDiante da persistência do calor, a Secretaria de Estado da Saúde emitiu alerta aos municípios e serviços de saúde, com atenção especial às urgências e aos grupos mais vulneráveis, como crianças, idosos, gestantes e pessoas com doenças crônicas.\n\nA Defesa Civil recomenda manter a hidratação, evitar a exposição direta ao sol nos horários mais quentes, permanecer em locais ventilados e reduzir atividades físicas ao ar livre nos períodos de maior calor. Também é importante nunca deixar pessoas ou animais dentro de veículos fechados.\n\nFonte: Defesa Civil do Estado de SP (Agência SP) e Itupeva Agora | Texto de Revista Moderna",
     "imagem": "2026-12-30-1600-itupeva2-calor-37-graus-itupeva-virada-recorde-sp-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17981358174179317",
+      "link": "https://www.instagram.com/p/DhlVjstjljz/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1838490104948086"
+    },
+    "site": {
+      "id": 13029,
+      "link": "https://arevistamoderna.com.br/calor-pode-chegar-a-37c-em-itupeva-nesta-quarta-e-na-virada-sp-pode-bater-recorde-historico/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-30T18:51:18.960960+00:00"
 }
