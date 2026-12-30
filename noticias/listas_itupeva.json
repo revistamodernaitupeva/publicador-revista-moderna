@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-30T15:42:59.760141+00:00",
+ "gerado_em": "2026-12-30T17:42:59.295050+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-30T14:04:00",
+     "titulo": "VISAM identifica morcego positivo para raiva e reforça orientações preventivas em Jundiaí",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/30/visam-identifica-morcego-positivo-para-raiva-e-reforca-orientacoes-preventivas-em-jundiai/"
+    },
     {
      "data": "2026-12-30T11:14:00",
      "titulo": "Festa da Uva terá shows de drones, brindes ao pôr do sol e até cortejo das máscaras na programação cultural",
@@ -199,11 +204,6 @@
      "data": "2026-12-21T09:35:20",
      "titulo": "Prefeitura propõe prorrogar até junho de 2027 o programa de descontos para regularização de débitos municipais",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/prefeitura-propoe-prorrogar-ate-junho-de-2027-o-programa-de-descontos-para-regularizacao-de-debitos-municipais/"
-    },
-    {
-     "data": "2026-12-21T08:05:00",
-     "titulo": "Mais de 20 obras em andamento movimentam R$ 300 milhões em investimentos em Jundiaí",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/mais-de-20-obras-em-andamento-movimentam-r-300-milhoes-em-investimentos-em-jundiai/"
     }
    ]
   },
@@ -416,6 +416,56 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-30T14:34:56",
+     "titulo": "Trump escala secretário adjunto dos EUA como seu representante na posse de Lula",
+     "url": "https://tribunadejundiai.com.br/politica/trump-escala-secretario-adjunto-representante-posse-lula-brasilia/"
+    },
+    {
+     "data": "2026-12-30T14:23:58",
+     "titulo": "Velório de Diógenes será fechado para familiares e amigos",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/velorio-de-diogenes-sera-fechado-para-familiares-e-amigos/"
+    },
+    {
+     "data": "2026-12-30T13:55:28",
+     "titulo": "Caso Diógenes: Condutor de lancha só podia navegar por lazer",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/caso-diogenes-condutor-de-lancha-so-podia-navegar-por-lazer/"
+    },
+    {
+     "data": "2026-12-30T13:30:45",
+     "titulo": "Homem é preso após agredir e ameaçar esposa na Vila Aparecida, em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/policia/violencia-domestica-jundiai-homem-preso-apos-agredir-esposa/"
+    },
+    {
+     "data": "2026-12-30T12:59:56",
+     "titulo": "Corinthians anuncia patrocínio por três anos; acordo renderá cerca de R$ 8 milhões anuais",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-anuncia-patrocinio-por-tres-anos-acordo-rendera-cerca-de-r-8-milhoes-anuais/"
+    },
+    {
+     "data": "2026-12-30T11:57:09",
+     "titulo": "Há 10 anos lutando pela causa, vereador Faouaz celebra fiscalização sobre soltura de rojões",
+     "url": "https://tribunadejundiai.com.br/politica/jundiai-regulamenta-fiscalizacao-proibicao-rojoes-fogos-estampido/"
+    },
+    {
+     "data": "2026-12-30T11:40:42",
+     "titulo": "Jundiaí realiza 350 espetáculos e reúne 120 mil pessoas nos teatros municipais em 2026",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-balanco-cultura-350-espetaculos-120-mil-pessoas-2026/"
+    },
+    {
+     "data": "2026-12-30T11:26:33",
+     "titulo": "Kanu passa nos exames médicos, mas São Paulo deve anunciar zagueiro somente em 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/kanu-passa-nos-exames-medicos-mas-sao-paulo-deve-anunciar-zagueiro-somente-em-2027/"
+    },
+    {
+     "data": "2026-12-30T11:19:06",
+     "titulo": "PM apreende dois adolescentes e 150 porções de entorpecentes em Várzea Paulista",
+     "url": "https://tribunadejundiai.com.br/policia/pm-apreende-adolescentes-150-porcoes-drogas-varzea-paulista/"
+    },
+    {
+     "data": "2026-12-30T11:05:25",
+     "titulo": "Procurado por roubo é capturado pela Polícia Militar em Campo Limpo Paulista",
+     "url": "https://tribunadejundiai.com.br/policia/procurado-roubo-capturado-policia-militar-campo-limpo-paulista/"
+    },
+    {
      "data": "2026-12-30T10:37:29",
      "titulo": "Rivais do Santos se solidarizam após falecimento de Diógenes",
      "url": "https://tribunadejundiai.com.br/mais/esportes/rivais-do-santos-se-solidarizam-apos-falecimento-de-diogenes/"
@@ -564,56 +614,6 @@
      "data": "2026-12-29T18:53:07",
      "titulo": "Como denunciar fogos com estampido em Jundiaí pelo celular",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/como-denunciar-fogos-com-estampido-jundiai/"
-    },
-    {
-     "data": "2026-12-29T18:50:49",
-     "titulo": "Palmeiras aposta em 3 jogadores e diretor revela oferta de R$ 90 mi",
-     "url": "https://tribunadejundiai.com.br/noticias/palmeiras-aposta-em-3-jogadores-e-diretor-revela-oferta-de-r-90-mi/"
-    },
-    {
-     "data": "2026-12-29T18:35:34",
-     "titulo": "Após seis anos, Jundiaí regulamenta lei contra fogos com estampido e multas podem superar R$ 5 mil",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-regulamenta-lei-fogos-estampido-multas/"
-    },
-    {
-     "data": "2026-12-29T18:06:41",
-     "titulo": "Nasce a quinta filha de Neymar, jogador do Santos",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/nasce-a-quinta-filha-de-neymar-jogador-do-santos/"
-    },
-    {
-     "data": "2026-12-29T17:18:29",
-     "titulo": "São Paulo escolhe membros do Conselho de Adminstração",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-escolhe-membros-do-conselho-de-adminstracao/"
-    },
-    {
-     "data": "2026-12-29T16:53:20",
-     "titulo": "Corinthians libera André para realizar exames médicos e concretizar venda",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-libera-andre-para-realizar-exames-medicos-e-concretizar-venda/"
-    },
-    {
-     "data": "2026-12-29T15:53:24",
-     "titulo": "IPVA 2027 começa a vencer em 11 de janeiro; veja como pagar",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/ipva-2027-calendario-pagamento-pix-desconto-parcelamento/"
-    },
-    {
-     "data": "2026-12-29T15:22:37",
-     "titulo": "Linha 7-Rubi terá circulação de trens 24 horas durante a virada de Ano Novo",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/linha-7-rubi-reveillon-2027-horarios/"
-    },
-    {
-     "data": "2026-12-29T15:21:07",
-     "titulo": "PM desmantela ‘casa bomba’ e apreende mais de 49 kg de drogas em Várzea Paulista",
-     "url": "https://tribunadejundiai.com.br/cidades/varzea-paulista/pm-apreende-49-kg-drogas-casa-bomba-varzea-paulista/"
-    },
-    {
-     "data": "2026-12-29T14:55:07",
-     "titulo": "Desemprego cai para 5% no Brasil e atinge o menor nível da história, aponta IBGE",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/desemprego-cai-5-por-cento-menor-taxa-historica-ibge-novembro-2026/"
-    },
-    {
-     "data": "2026-12-29T14:25:09",
-     "titulo": "ACE Jundiaí celebra conquistas de 2026 e planeja novas ações",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ace-jundiai-balanco-2026-projetos-empreendedorismo-2027/"
     }
    ]
   },
@@ -629,8 +629,36 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "ONDA DE CALOR Dois morrem ao entrar no mar em Búzios; suspeita é choque térmico",
+     "url": "https://sampi.net.br/jundiai/noticias/3028554/brasil-e-mundo/2026/12/dois-morrem-ao-entrar-no-mar-em-buzios-suspeita-e-choque-termico"
+    },
+    {
+     "titulo": "DINHEIRO Você tem até esta quarta-feira para sacar até R$ 1.621; veja como",
+     "url": "https://sampi.net.br/jundiai/noticias/3028552/brasil-e-mundo/2026/12/voce-tem-ate-esta-quartafeira-para-sacar-ate-r-1621-veja-como"
+    },
+    {
+     "titulo": "TECNOLOGIA Cijun encerra 2026 com inovação para saúde e educação em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028543/jundiai/2026/12/cijun-encerra-2026-com-inovacao-para-saude-e-educacao-em-jundiai"
+    },
+    {
+     "titulo": "OPERAÇÃO DA PM RÉVEILLON: PM vai coibir 'randandan', pancadões e outras badernas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028541/policia/2026/12/reveillon-pm-vai-coibir-randandan-pancadoes-e-outras-badernas"
+    },
+    {
+     "titulo": "SINCOMERCIO Saldão de janeiro pode reforçar o caixa do comércio",
+     "url": "https://sampi.net.br/jundiai/noticias/3028530/jundiai/2026/12/saldao-de-janeiro-pode-reforcar-o-caixa-do-comercio"
+    },
+    {
+     "titulo": "TRAGÉDIA Pai de primeira viagem, Diógenes faria 26 anos na próxima semana",
+     "url": "https://sampi.net.br/jundiai/noticias/3028529/esporte/2026/12/pai-de-primeira-viagem-diogenes-faria-26-anos-na-proxima-semana"
+    },
+    {
      "titulo": "AOS 25 ANOS Morto em Búzios, goleiro do Santos tem sonhos interrompidos",
      "url": "https://sampi.net.br/jundiai/noticias/3028528/esporte/2026/12/morto-em-buzios-goleiro-do-santos-tem-sonhos-interrompidos"
+    },
+    {
+     "titulo": "ENTREGUES AOS PAIS Adolescentes detidos traficando são liberados na delegacia",
+     "url": "https://sampi.net.br/jundiai/noticias/3028527/policia/2026/12/adolescentes-detidos-traficando-sao-liberados-na-delegacia"
     },
     {
      "titulo": "LUTO Clubes e CBF lamentam morte do goleiro Diógenes",
@@ -645,6 +673,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028520/jundiai/2026/12/46-mil-viajantes-passarao-pela-rodoviaria-de-jundiai-nas-festas"
     },
     {
+     "titulo": "ATRAÇÕES Festa da Uva terá show de drones e cortejo de máscaras",
+     "url": "https://sampi.net.br/jundiai/noticias/3028518/jundiai/2026/12/festa-da-uva-tera-show-de-drones-e-cortejo-de-mascaras"
+    },
+    {
      "titulo": "ANO NOVO Confira os melhores horários para pegar as rodovias de SP",
      "url": "https://sampi.net.br/jundiai/noticias/3028512/jundiai/2026/12/confira-os-melhores-horarios-para-pegar-as-rodovias-de-sp"
     },
@@ -657,8 +689,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028481/jundiai/2026/12/jundiai-pode-chegar-aos-35c-na-vespera-de-ano-novo"
     },
     {
-     "titulo": "URGENTE Corpo do goleiro Diógenes, do Santos, é encontrado em Búzios",
-     "url": "https://sampi.net.br/jundiai/noticias/3028476/brasil-e-mundo/2026/12/corpo-do-goleiro-diogenes-do-santos-e-encontrado-em-buzios"
+     "titulo": "INVESTIGAÇÃO Tombamento de lancha pode ter causado tragédia com Diógenes",
+     "url": "https://sampi.net.br/jundiai/noticias/3028476/brasil-e-mundo/2026/12/tombamento-de-lancha-pode-ter-causado-tragedia-com-diogenes"
     },
     {
      "titulo": "PROTEÇÃO Mulher apanha do marido e pede medida protetiva",
@@ -671,10 +703,6 @@
     {
      "titulo": "ANO NOVO Linha 7-Rubi terá horários mais espaçados e operação 24h",
      "url": "https://sampi.net.br/jundiai/noticias/3028456/jundiai/2026/12/linha-7rubi-tera-horarios-mais-espacados-e-operacao-24h"
-    },
-    {
-     "titulo": "EM JUNDIAÍ Mulher é agredida, vizinho tenta ajudá-la e acaba ferido também",
-     "url": "https://sampi.net.br/jundiai/noticias/3028445/policia/2026/12/mulher-e-agredida-vizinho-tenta-ajudala-e-acaba-ferido-tambem"
     },
     {
      "titulo": "TRAGÉDIA Buscas por goleiro do Santos seguem durante a noite em Búzios",
@@ -693,7 +721,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028411/brasil-e-mundo/2026/12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia"
     },
     {
-     "titulo": "TRAGÉDIA EM BÚZIOS 'Aparece, meu parceiro': Neymar faz apelo por Diógenes",
+     "titulo": "TRAGÉDIA EM BÚZIOS'Aparece, meu parceiro': Neymar faz apelo por Diógenes",
      "url": "https://sampi.net.br/jundiai/noticias/3028410/esporte/2026/12/aparece-meu-parceiro-neymar-faz-apelo-por-diogenes"
     },
     {
@@ -733,14 +761,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028364/opinioes/2026/12/seguir-em-frente-sempre"
     },
     {
-     "titulo": "POLÍTICA Alcolumbre aumenta auxílio-moradia do Senado em 90%",
-     "url": "https://sampi.net.br/jundiai/noticias/3028362/brasil-e-mundo/2026/12/alcolumbre-aumenta-auxiliomoradia-do-senado-em-90"
-    },
-    {
-     "titulo": "TEMPORAL Torre de igreja histórica em Cuiabá desaba após fortes chuvas",
-     "url": "https://sampi.net.br/jundiai/noticias/3028356/brasil-e-mundo/2026/12/torre-de-igreja-historica-em-cuiaba-desaba-apos-fortes-chuvas"
-    },
-    {
      "titulo": "FIM DO ANO Confira o que abre e fecha em Jundiaí no feriado de Ano Novo",
      "url": "https://sampi.net.br/jundiai/noticias/3028348/jundiai/2026/12/confira-o-que-abre-e-fecha-em-jundiai-no-feriado-de-ano-novo"
     },
@@ -757,10 +777,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028312/jundiai/2026/12/calor-faz-disparar-venda-de-piscinas-e-acessorios-para-pets"
     },
     {
-     "titulo": "SEM GÁS Anvisa determina recolhimento de lote de água Indaiá",
-     "url": "https://sampi.net.br/jundiai/noticias/3028282/jundiai/2026/12/anvisa-determina-recolhimento-de-lote-de-agua-indaia"
-    },
-    {
      "titulo": "1 VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028279/geral/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
     },
@@ -769,24 +785,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028276/geral/2026/12/mulher-sofre-injuria-racial-preta-fedida-e-galinha-de-macumba"
     },
     {
-     "titulo": "SERVIÇOS PÚBLICOS Jundiaí notifica empresa e busca normalizar coleta de lixo",
-     "url": "https://sampi.net.br/jundiai/noticias/3028273/jundiai/2026/12/jundiai-notifica-empresa-e-busca-normalizar-coleta-de-lixo--"
-    },
-    {
-     "titulo": "EMISSÃO E RENOVAÇÃO Jundiaí tem alta procura para CNH; entenda mudanças nos processos",
-     "url": "https://sampi.net.br/jundiai/noticias/3028261/jundiai/2026/12/jundiai-tem-alta-procura-para-cnh-entenda-mudancas-nos-processos"
-    },
-    {
-     "titulo": "EM JUNDIAÍ Maxi Shopping tem pista de patinação no gelo até 14 de fevereiro",
-     "url": "https://sampi.net.br/jundiai/noticias/3028252/jundiai/2026/12/maxi-shopping-tem-pista-de-patinacao-no-gelo-ate-14-de-fevereiro"
-    },
-    {
      "titulo": "LUTO NO FUTEBOLMorre esposa de Julián Quiñones, destaque do México na Copa",
      "url": "https://sampi.net.br/jundiai/noticias/3028248/geral/2026/12/morre-esposa-de-julian-quinones-destaque-do-mexico-na-copa"
-    },
-    {
-     "titulo": "FUTEBOLCom dores no joelho, Zico diz que pode ter feito seu último jogo",
-     "url": "https://sampi.net.br/jundiai/noticias/3028224/esporte/2026/12/com-dores-no-joelho-zico-diz-que-pode-ter-feito-seu-ultimo-jogo"
     }
    ]
   },
@@ -871,6 +871,11 @@
      "data": "2026-12-30T09:54:49",
      "titulo": "Santos se pronuncia após falecimento de Diógenes: “Dor imensurável”",
      "url": "https://tribunadejundiai.com.br/mais/esportes/santos-se-pronuncia-apos-falecimento-de-diogenes-dor-imensuravel/"
+    },
+    {
+     "data": "2026-12-29T18:00:00",
+     "titulo": "Falecimentos em Jundiaí nesta terça-feira (29)",
+     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-29-dez-26/"
     },
     {
      "data": "2026-12-27T18:00:00",
@@ -1056,11 +1061,6 @@
      "data": "2026-11-18T18:00:00",
      "titulo": "Falecimentos em Jundiaí nesta quarta-feira (18)",
      "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-18-nov-26/"
-    },
-    {
-     "data": "2026-11-17T18:00:00",
-     "titulo": "Falecimentos em Jundiaí nesta terça-feira (17)",
-     "url": "https://tribunadejundiai.com.br/mais/minuto-de-silencio/falecimentos-em-jundiai-17-nov-26/"
     }
    ]
   },
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Calor extremo: Saúde publica orientações para proteger idosos Exposição prolongada ao calor pode provocar desidratação e exaustão térmica, além de evoluir para situações mais graves.",
+     "titulo": "EBC terá programação especial para cobertura da posse e de shows Apresentação da cerimônia começa às 8h da manhã. À noite, TV Brasil, Rádio Nacional e Rede Nacional de Comunicação Pública transmitem o festival a partir das 20h",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows"
+    },
+    {
+     "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil"
+    },
+    {
+     "titulo": "Fecomércio espera solução para falta de energia no Rio",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fecomercio-espera-solucao-para-falta-de-energia-no-rio"
+    },
+    {
+     "titulo": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro"
+    },
+    {
+     "titulo": "BC abre concurso e adota medida que amplia participação feminina",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina"
+    },
+    {
+     "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
+    },
+    {
+     "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio"
-    },
-    {
-     "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
-    },
-    {
-     "titulo": "Exposição ao sol exige cuidados para evitar complicações; veja dicas",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas"
-    },
-    {
-     "titulo": "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular"
-    },
-    {
-     "titulo": "2026 em imagens: veja fotos que marcaram o ano",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/2026-em-imagens-veja-fotos-que-marcaram-o-ano"
-    },
-    {
-     "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira"
-    },
-    {
-     "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-30T16:38:28",
+     "titulo": "Ano Novo: confira o que abre e o que fecha durante o feriado prolongado em Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/ano-novo-confira-o-que-abre-e-o-que-fecha-durante-o-feriado-prolongado-em-jundiai.ghtml"
+    },
+    {
      "data": "2026-12-30T14:13:32",
      "titulo": "De pool party a retiro budista: veja opções de festas de Réveillon em Sorocaba e Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/de-pool-party-a-retiro-budista-veja-opcoes-de-festas-de-reveillon-em-sorocaba-e-jundiai.ghtml"
@@ -2274,6 +2279,31 @@
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/parque-tecnologico-de-sorocaba-vive-maior-expansao-da-historia-e-projeta-mil-pessoas-trabalhando-no-local-em-seis-meses.ghtml"
     },
     {
+     "data": "2026-12-30T05:06:48",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-votorantim-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-30T05:04:20",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-30T05:04:17",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-salto-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-30T05:01:17",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Sol com diminuição de nuvens de manhã; tarde ensolarada e noite com poucas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-mairinque-sp-sol-com-diminuicao-de-nuvens-de-manha-tarde-ensolarada-e-noite-com-poucas-nuvens.ghtml"
+    },
+    {
+     "data": "2026-12-30T05:01:02",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-jundiai-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
+    },
+    {
      "data": "2026-12-30T05:00:43",
      "titulo": "Previsão do tempo hoje para Itupeva (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-itupeva-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
@@ -2292,6 +2322,16 @@
      "data": "2026-12-30T04:57:49",
      "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
+    },
+    {
+     "data": "2026-12-30T04:57:41",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Dia ensolarado, com nevoeiro ao amanhecer; as nuvens aumentam à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-cabreuva-sp-dia-ensolarado-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-30T04:56:50",
+     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Sol com diminuição de nuvens de manhã; tarde ensolarada e noite com poucas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-diminuicao-de-nuvens-de-manha-tarde-ensolarada-e-noite-com-poucas-nuvens.ghtml"
     },
     {
      "data": "2026-12-29T22:11:55",
@@ -2412,52 +2452,32 @@
      "data": "2026-12-29T04:59:39",
      "titulo": "Previsão do tempo hoje para Iperó (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ipero-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
-    },
-    {
-     "data": "2026-12-29T04:57:35",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Muitas nuvens o dia todo, com aberturas de sol",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
-    },
-    {
-     "data": "2026-12-29T04:57:19",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-29T04:57:13",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-29T04:57:01",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
-    },
-    {
-     "data": "2026-12-29T04:56:19",
-     "titulo": "Previsão do tempo hoje para Araçariguama (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-aracariguama-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-29T04:56:05",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Muitas nuvens o dia todo, com aberturas de sol",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-28T22:14:50",
-     "titulo": "Cão atingido por bomba passa por cirurgia e será colocado para adoção em Várzea Paulista",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/cao-atingido-por-bomba-passa-por-cirurgia-e-sera-colocado-para-adocao.ghtml"
-    },
-    {
-     "data": "2026-12-28T21:28:53",
-     "titulo": "Com Kassab no governo Lula, ex-prefeito de Sorocaba diz que vai assumir secretaria do Ministério das Cidades em 2027",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/ex-prefeito-de-sorocaba-diz-que-vai-assumir-secretaria-do-ministerio-das-cidades-em-2027.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-30T14:39:23",
+     "titulo": "Baixada Santista tem abastecimento de água normalizado",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/baixada-santista-tem-abastecimento-de-agua-normalizado/"
+    },
+    {
+     "data": "2026-12-30T14:28:29",
+     "titulo": "Helicóptero Águia da PM salva cinco pessoas em duas ocorrências no litoral de SP",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/helicoptero-aguia-da-pm-salva-cinco-pessoas-em-duas-ocorrencias-no-litoral-de-sp/"
+    },
+    {
+     "data": "2026-12-30T14:17:54",
+     "titulo": "PM de SP apreende celulares com registro de roubo e furto em galeria do centro da capital",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-apreende-celulares-com-registro-de-roubo-e-furto-em-galeria-do-centro-da-capital/"
+    },
+    {
+     "data": "2026-12-30T13:24:13",
+     "titulo": "Centro TEA Paulista divulga cronograma de oficinas esportivas, pedagógicas e de arteterapia para o início de 2027",
+     "url": "https://www.agenciasp.sp.gov.br/social/centro-tea-paulista-divulga-cronograma-de-oficinas-esportivas-pedagogicas-e-de-arteterapia-para-o-inicio-de-2027/"
+    },
     {
      "data": "2026-12-30T11:43:08",
      "titulo": "CPTM terá operação especial na Linha 10-Turquesa na virada do ano e no domingo (3)",
@@ -2637,26 +2657,6 @@
      "data": "2026-12-29T08:05:00",
      "titulo": "Fábricas de Cultura vão ampliar itinerância, leitura e cultura digital em novo ciclo de gestão",
      "url": "https://www.agenciasp.sp.gov.br/cultura/fabricas-de-cultura-vao-ampliar-itinerancia-leitura-e-cultura-digital-em-novo-ciclo-de-gestao/"
-    },
-    {
-     "data": "2026-12-29T07:55:34",
-     "titulo": "Polícia Militar recaptura 121 beneficiados pela saída temporária de fim de ano em SP",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-militar-recaptura-121-beneficiados-pela-saida-temporaria-de-fim-de-ano-em-sp/"
-    },
-    {
-     "data": "2026-12-29T07:31:03",
-     "titulo": "Calor intenso eleva temperaturas a 43,3°C no estado de SP, aponta balanço da Defesa Civil",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/calor-intenso-eleva-temperaturas-a-433c-no-estado-de-sp-aponta-balanco-da-defesa-civil/"
-    },
-    {
-     "data": "2026-12-29T07:23:00",
-     "titulo": "Com apoio do Governo de SP, produtores rurais realizam mais de 7 mil análises de solo para elevar a produtividade no campo",
-     "url": "https://www.agenciasp.sp.gov.br/agro/com-apoio-do-governo-de-sp-produtores-rurais-realizam-mais-de-7-mil-analises-de-solo-para-elevar-a-produtividade-no-campo/"
-    },
-    {
-     "data": "2026-12-29T07:00:00",
-     "titulo": "Réveillon da Avenida Paulista terá cerca de 2 mil PMs e 10 torres de observação",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/reveillon-da-av-paulista-tera-cerca-de-2-mil-pms-e-10-torres-de-observacao/"
     }
    ]
   },
