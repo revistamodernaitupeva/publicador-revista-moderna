@@ -16,7 +16,7 @@
   "foto_credito": "Prefeitura de Itupeva (via Tribuna de Jundiaí)",
   "licenca_verificada": false,
   "horario": "2026-12-30T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T06:14:07-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-30T06:14:07-03:00",
@@ -28,5 +28,23 @@
     "texto": "A Saúde de Itupeva encerra 2026 com mais de 8 mil consultas médicas e exames diagnósticos realizados em ações especiais, segundo dados da Prefeitura. Somados, o programa Saúde em Ação e o mutirão de dezembro chegaram a 8.286 procedimentos, com o objetivo de ampliar o acesso aos especialistas e reduzir as filas da rede municipal.\n\nO Saúde em Ação, realizado em julho, contabilizou 4.270 exames diagnósticos e 3.260 consultas com especialistas. Já o último mutirão do ano, nos dias 5 e 6 de dezembro, registrou 756 atendimentos: 279 consultas em especialidades como endocrinologia, cirurgia vascular, cardiologia, neurologia e ortopedia, além de 477 exames de ultrassonografia. A cidade também anunciou um mutirão de oftalmologia para atender cerca de 1,5 mil pessoas que aguardavam consulta.\n\nOutro destaque do ano é a dengue. Até 26 de novembro, Itupeva tinha 7 casos confirmados, contra 582 no mesmo período de 2025, uma redução de cerca de 98,8%, sem óbitos nos dois anos. A Prefeitura atribui o resultado aos mutirões semanais nos bairros, às visitas casa a casa e ao monitoramento do mosquito, e reforça a importância da vacinação de crianças e adolescentes de 10 a 14 anos.\n\nEm prestação de contas, a Prefeitura informou ter aplicado mais de R$ 84 milhões em saúde até agosto, o equivalente a 22,07% da receita de impostos e transferências, acima do mínimo constitucional de 15%. A secretária municipal de Saúde, Catarina Hass, afirmou que as iniciativas devem continuar em 2027, com foco na ampliação dos atendimentos e na redução das filas.\n\nFonte: Prefeitura de Itupeva, via Tribuna de Jundiaí e Itupeva Agora | Texto de Revista Moderna",
     "imagem": "2026-12-30-1300-itupeva2-saude-itupeva-balanco-2026-8-mil-consultas-dengue-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18143609539644898",
+      "link": "https://www.instagram.com/p/DhlBBqUDViW/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1838300068300423"
+    },
+    "site": {
+      "id": 13014,
+      "link": "https://arevistamoderna.com.br/saude-de-itupeva-fecha-2026-com-mais-de-8-mil-consultas-e-exames-e-dengue-988-menor/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-30T15:52:01.858472+00:00"
 }
