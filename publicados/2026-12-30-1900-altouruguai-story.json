@@ -10,8 +10,15 @@
   "horario": "2026-12-30T19:00:00-03:00",
   "origem": "2026-12-30-1730-altouruguai-erechim-calor-procura-ar-condicionado-instalacao-limpeza-dispara.json",
   "titulo": "Onda de calor faz disparar a procura por ar-condicionado, instalação e limpeza de aparelhos nas lojas de Erechim",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T18:01:05.732958-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18083465399755725",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4063839823630038694"
+    }
+  },
+  "movido_em": "2026-12-30T21:51:30.643183+00:00"
 }

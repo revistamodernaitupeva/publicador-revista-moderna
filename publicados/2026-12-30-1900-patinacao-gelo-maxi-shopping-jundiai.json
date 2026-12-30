@@ -13,11 +13,26 @@
   "foto_credito": "Jornal de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-30T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Pista de patinação no gelo do Maxi Shopping, em Jundiaí, funciona até 14 de fevereiro; veja valores e horários",
     "texto": "A pista de patinação no gelo instalada na Praça das Bandeiras do Maxi Shopping Jundiaí funcionará até 14 de fevereiro. O espaço é aberto a pessoas de todas as idades, de quem já tem experiência a quem está aprendendo.\n\nO funcionamento é de segunda a sábado, das 10h às 22h, e aos domingos e feriados, das 11h às 22h. A bilheteria fecha às 21h30. Podem patinar adultos e crianças acima de 5 anos; para quem tem de 2 a 5 anos, existe o Big Ice Car, um trenó em que a criança senta e o monitor conduz.\n\nOs valores são R$ 65 por 30 minutos e R$ 75 por 60 minutos, no dinheiro ou nos cartões de débito e crédito. A renovação de 30 minutos custa R$ 50 a mais, de segunda a sexta-feira, e deve ser comprada antes da retirada do kit segurança. O combo família, com três ingressos, sai por R$ 180, e o Big Ice Car custa R$ 38 por cinco minutos.\n\nCapacete, joelheiras, luvas e cotoveleiras são obrigatórios e gratuitos. As meias descartáveis custam R$ 10 a unidade.\n\nFonte: Jornal de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-30-1900-patinacao-gelo-maxi-shopping-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18667658971062523",
+      "link": "https://www.instagram.com/p/DhlqOEljVd2/"
+    },
+    "facebook": {
+      "id": "464166133630381_1734024324756639"
+    },
+    "site": {
+      "id": 13035,
+      "link": "https://arevistamoderna.com.br/pista-de-patinacao-no-gelo-do-maxi-shopping-em-jundiai-funciona-ate-14-de-fevereiro-veja-valores-e-horarios/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-30T21:51:51.887901+00:00"
 }
