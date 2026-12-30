@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-30T09:44:12.064581+00:00",
+ "gerado_em": "2026-12-30T11:42:58.451138+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-30T08:00:00",
+     "titulo": "Balanço 2026: Cultura investe em formação artística, valoriza talentos e amplia acesso da população às artes",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/30/balanco-2026-cultura-investe-em-formacao-artistica-valoriza-talentos-e-amplia-acesso-da-populacao-as-artes/"
+    },
     {
      "data": "2026-12-29T19:34:11",
      "titulo": "Prefeitura de Jundiaí regulamenta lei que proíbe fogos com estampido e estabelece regras para aplicação de multas",
@@ -199,17 +204,27 @@
      "data": "2026-12-20T14:16:38",
      "titulo": "Jundiaí recebe investimentos e tecnologia para modernizar a coleta seletiva",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/20/jundiai-recebe-investimentos-e-tecnologia-para-modernizar-a-coleta-seletiva/"
-    },
-    {
-     "data": "2026-12-20T08:15:00",
-     "titulo": "Doado pela Cereser, tonel vai abrigar exposição permanente sobre a história e a tradição da Uva Niagara Rosada de Jundiahy",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/20/doado-pela-cereser-tonel-vai-abrigar-exposicao-permanente-sobre-a-historia-e-a-tradicao-da-uva-niagara-rosada-de-jundiahy/"
     }
    ]
   },
   "TI": {
    "fonte": "Tribuna de Jundiaí – Itupeva",
    "itens": [
+    {
+     "data": "2026-12-30T07:03:56",
+     "titulo": "Lotofácil premia quatro apostas da região de Jundiaí em dois dias",
+     "url": "https://tribunadejundiai.com.br/loterias/lotofacil-premia-apostas-regiao-jundiai-28-29-dezembro-2026/"
+    },
+    {
+     "data": "2026-12-30T06:58:19",
+     "titulo": "Resultados das loterias de terça-feira (29/12/2026): quatro concursos somam R$ 12,9 milhões em premiações",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-29-12-2026/"
+    },
+    {
+     "data": "2026-12-30T06:49:58",
+     "titulo": "Resultado da Lotofácil 3866: duas apostas dividem R$ 1,47 milhão; Itupeva e Louveira têm jogos premiados",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3866/"
+    },
     {
      "data": "2026-12-28T07:29:45",
      "titulo": "Resultado da Lotofácil 3864: três apostas dividem R$ 1,45 milhão; região de Jundiaí também tem ganhadores",
@@ -394,27 +409,57 @@
      "data": "2026-10-24T12:03:35",
      "titulo": "Itupeva registra mais de 300 presenças em ação de prevenção ao câncer de mama",
      "url": "https://tribunadejundiai.com.br/cidades/itupeva/outubro-rosa-itupeva-306-presencas-mamografia/"
-    },
-    {
-     "data": "2026-10-23T16:10:23",
-     "titulo": "Boa notícia para moradores! Bairro de Itupeva recebe obras de saneamento",
-     "url": "https://tribunadejundiai.com.br/cidades/itupeva/saneamento-itupeva-rede-esgoto/"
-    },
-    {
-     "data": "2026-10-22T15:13:04",
-     "titulo": "Homem de 37 anos morre atropelado ao tentar atravessar rodovia entre Jundiaí e Itupeva",
-     "url": "https://tribunadejundiai.com.br/policia/atropelamento-jundiai-itupeva/"
-    },
-    {
-     "data": "2026-10-21T14:24:56",
-     "titulo": "RD Saúde tem 50 vagas de emprego em Itupeva para quem não tem experiência; veja os benefícios",
-     "url": "https://tribunadejundiai.com.br/economia/empregos/rd-saude-50-vagas-emprego-itupeva/"
     }
    ]
   },
   "T": {
    "fonte": "Tribuna de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-30T08:42:06",
+     "titulo": "Caso Diógenes: Polícia descarta colisão e condutor é preso",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/caso-diogenes-policia-descarta-colisao-e-condutor-e-preso/"
+    },
+    {
+     "data": "2026-12-30T07:46:20",
+     "titulo": "Lucas não deve se reapresentar dia 2 e iniciará 2027 livre",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/lucas-nao-deve-se-reapresentar-dia-2-e-iniciara-2027-livre/"
+    },
+    {
+     "data": "2026-12-30T07:03:56",
+     "titulo": "Lotofácil premia quatro apostas da região de Jundiaí em dois dias",
+     "url": "https://tribunadejundiai.com.br/loterias/lotofacil-premia-apostas-regiao-jundiai-28-29-dezembro-2026/"
+    },
+    {
+     "data": "2026-12-30T06:58:19",
+     "titulo": "Resultados das loterias de terça-feira (29/12/2026): quatro concursos somam R$ 12,9 milhões em premiações",
+     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-29-12-2026/"
+    },
+    {
+     "data": "2026-12-30T06:56:37",
+     "titulo": "Resultado do Dia de Sorte 1384: aposta pela internet ganha R$ 2,8 milhões após dez acumulações",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1384/"
+    },
+    {
+     "data": "2026-12-30T06:54:08",
+     "titulo": "Resultado da Timemania 2487: aposta de Goiás ganha R$ 76 mil e prêmio principal acumula",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-timemania-concurso-2487/"
+    },
+    {
+     "data": "2026-12-30T06:51:52",
+     "titulo": "Resultado da Quina 7198: prêmio acumula pela quinta vez e chega a R$ 9,8 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7198/"
+    },
+    {
+     "data": "2026-12-30T06:49:58",
+     "titulo": "Resultado da Lotofácil 3866: duas apostas dividem R$ 1,47 milhão; Itupeva e Louveira têm jogos premiados",
+     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3866/"
+    },
+    {
+     "data": "2026-12-30T06:37:28",
+     "titulo": "Calor e tempo seco marcam os últimos dias de 2026 em Jundiaí; chuva deve voltar no sábado",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-30-dezembro-2026/"
+    },
     {
      "data": "2026-12-29T22:26:00",
      "titulo": "Bombeiros usam helicóptero com sensores infravermelhos nas buscas por Diógenes",
@@ -569,51 +614,6 @@
      "data": "2026-12-29T11:15:46",
      "titulo": "Operação de Gabigol pode custar R$ 70 milhões ao Santos",
      "url": "https://tribunadejundiai.com.br/mais/esportes/operacao-de-gabigol-pode-custar-r-70-milhoes-ao-santos/"
-    },
-    {
-     "data": "2026-12-29T11:01:39",
-     "titulo": "O perigo não começa à meia-noite: como proteger seu pet durante o Réveillon",
-     "url": "https://tribunadejundiai.com.br/mais/mundo-pet/como-proteger-pet-reveillon-evitar-fugas/"
-    },
-    {
-     "data": "2026-12-29T10:18:16",
-     "titulo": "Jundiaí destaca revitalização do Centro, obras no São Camilo e ações ambientais no balanço de 2026",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-balanco-planejamento-urbano-meio-ambiente-2026/"
-    },
-    {
-     "data": "2026-12-29T09:49:19",
-     "titulo": "Resultados das loterias de segunda-feira (28/12/2026): seis concursos somam R$ 11,6 milhões em premiações",
-     "url": "https://tribunadejundiai.com.br/loterias/resultados-loterias-28-12-2026/"
-    },
-    {
-     "data": "2026-12-29T09:47:05",
-     "titulo": "Resultado do Super Sete 939: aposta de Aracaju ganha R$ 35 mil e prêmio principal acumula",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-super-sete-concurso-939/"
-    },
-    {
-     "data": "2026-12-29T09:45:32",
-     "titulo": "Resultado da Dupla Sena 3049: ninguém acerta as seis dezenas e prêmio acumula para R$ 1,3 milhão",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-dupla-sena-concurso-3049/"
-    },
-    {
-     "data": "2026-12-29T09:44:00",
-     "titulo": "Resultado do Dia de Sorte 1383: prêmio chega a R$ 2,9 milhões e aposta de Cabreúva é premiada",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-dia-de-sorte-concurso-1383/"
-    },
-    {
-     "data": "2026-12-29T09:42:27",
-     "titulo": "Resultado da Quina 7197: prêmio acumula pela quarta vez e chega a R$ 8,6 milhões",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-quina-concurso-7197/"
-    },
-    {
-     "data": "2026-12-29T09:40:34",
-     "titulo": "Resultado da Lotomania 3016: prêmio acumula pela décima vez consecutiva e chega a R$ 9,2 milhões",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotomania-concurso-3016/"
-    },
-    {
-     "data": "2026-12-29T09:38:30",
-     "titulo": "Resultado da Lotofácil 3865: duas apostas dividem R$ 1,73 milhão; Jundiaí tem dois jogos premiados",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3865/"
     }
    ]
   },
@@ -628,6 +628,10 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "MAIS UM Ladrão tem 'saidinha' revogada e é capturado pela PM",
+     "url": "https://sampi.net.br/jundiai/noticias/3028417/policia/2026/12/ladrao-tem-saidinha-revogada-e-e-capturado-pela-pm"
+    },
     {
      "titulo": "TRAGÉDIA Buscas por goleiro do Santos seguem durante a noite em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028414/esporte/2026/12/buscas-por-goleiro-do-santos-seguem-durante-a-noite-em-buzios"
@@ -658,15 +662,19 @@
     },
     {
      "titulo": "PREOCUPAÇÃO Diógenes , goleiro do Santos, desaparece em acidente em Búzios",
-     "url": "https://sampi.net.br/jundiai/noticias/3028389/geral/2026/12/diogenes--goleiro-do-santos-desaparece-em-acidente-em-buzios"
+     "url": "https://sampi.net.br/jundiai/noticias/3028389/esporte/2026/12/diogenes--goleiro-do-santos-desaparece-em-acidente-em-buzios"
     },
     {
      "titulo": "CORRIDA DE RUA São Silvestre reúne histórias de superação e paixão pela corrida",
-     "url": "https://sampi.net.br/jundiai/noticias/3028386/geral/2026/12/sao-silvestre-reune-historias-de-superacao-e-paixao-pela-corrida"
+     "url": "https://sampi.net.br/jundiai/noticias/3028386/esporte/2026/12/sao-silvestre-reune-historias-de-superacao-e-paixao-pela-corrida"
     },
     {
      "titulo": "URGENTE Goleiro do Santos desaparece em acidente de lancha em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028382/esporte/2026/12/goleiro-do-santos-desaparece-em-acidente-de-lancha-em-buzios"
+    },
+    {
+     "titulo": "SEGURANÇA PÚBLICA Lei prevê que GM de Jundiaí passe a se chamar Polícia Municipal",
+     "url": "https://sampi.net.br/jundiai/noticias/3028378/politica/2026/12/lei-preve-que-gm-de-jundiai-passe-a-se-chamar-policia-municipal"
     },
     {
      "titulo": "Dom Arnaldo Um ano que se abre à esperança",
@@ -722,15 +730,11 @@
     },
     {
      "titulo": "POLÔNIA E SUÉCIA Seleção brasileira abre 2027 com amistosos",
-     "url": "https://sampi.net.br/jundiai/noticias/3028321/esporte/2026/12/selecao-brasileira-abre-2027-com-amistosos-"
+     "url": "https://sampi.net.br/jundiai/noticias/3028321/geral/2026/12/selecao-brasileira-abre-2027-com-amistosos-"
     },
     {
-     "titulo": "EUA ATACA CUBA Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
-     "url": "https://sampi.net.br/jundiai/noticias/3028313/politica/2026/12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-a-cuba"
-    },
-    {
-     "titulo": "TRÁFICO PM descobre refinaria e apreende 49 kg de cocaína e crack",
-     "url": "https://sampi.net.br/jundiai/noticias/3028288/policia/2026/12/pm-descobre-refinaria-e-apreende-49-kg-de-cocaina-e-crack"
+     "titulo": "VERÃO Calor faz disparar venda de piscinas e acessórios para pets",
+     "url": "https://sampi.net.br/jundiai/noticias/3028312/jundiai/2026/12/calor-faz-disparar-venda-de-piscinas-e-acessorios-para-pets"
     },
     {
      "titulo": "SEM GÁS Anvisa determina recolhimento de lote de água Indaiá",
@@ -743,10 +747,6 @@
     {
      "titulo": "1 VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028279/geral/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
-    },
-    {
-     "titulo": "'MACACA' Mulher sofre injúria racial: 'preta fedida e galinha de macumba'",
-     "url": "https://sampi.net.br/jundiai/noticias/3028276/policia/2026/12/mulher-sofre-injuria-racial-preta-fedida-e-galinha-de-macumba"
     },
     {
      "titulo": "SERVIÇOS PÚBLICOS Jundiaí notifica empresa e busca normalizar coleta de lixo",
@@ -773,10 +773,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028235/jundiai/2026/12/jundiai-reforca-orientacoes-e-fiscalizacao-no-transito"
     },
     {
-     "titulo": "REFORMA TRIBUTÁRIA CBS mudará nota fiscal, preços e rotina de pequenos negócios",
-     "url": "https://sampi.net.br/jundiai/noticias/3028233/jundiai/2026/12/cbs-mudara-nota-fiscal-precos-e-rotina-de-pequenos-negocios"
-    },
-    {
      "titulo": "FUTEBOLCom dores no joelho, Zico diz que pode ter feito seu último jogo",
      "url": "https://sampi.net.br/jundiai/noticias/3028224/esporte/2026/12/com-dores-no-joelho-zico-diz-que-pode-ter-feito-seu-ultimo-jogo"
     },
@@ -785,8 +781,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028206/geral/2026/12/ladrao-que-assaltou-casa-de-sargento-volta-para-a-cadeia"
     },
     {
-     "titulo": "PARA A INDÚSTRIA SP prorroga até fim de 2027 parte dos benefícios fiscais de ICMS",
-     "url": "https://sampi.net.br/jundiai/noticias/3028189/jundiai/2026/12/sp-prorroga-ate-fim-de-2027-parte-dos-beneficios-fiscais-de-icms"
+     "titulo": "2 QUERIAM SE REFRESCAR Clube de campo é invadido e depredado por bando em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028186/geral/2026/12/clube-de-campo-e-invadido-e-depredado-por-bando-em-jundiai"
+    },
+    {
+     "titulo": "ESPORTE São Silvestre antecipa largada devido ao calor; veja os horários",
+     "url": "https://sampi.net.br/jundiai/noticias/3028155/geral/2026/12/sao-silvestre-antecipa-largada-devido-ao-calor-veja-os-horarios"
     }
    ]
   },
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Lula telefona para presidente de Cuba e presta solidariedade Presidente brasileiro criticou omissão de Conselho de Segurança da ONU e condenou uso de poder econômico e bélico contra ilha caribenha",
+     "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda A mudança está prevista na Lei 15.588/2026, publicada no Diário Oficial da União em 16 de dezembro.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda"
+    },
+    {
+     "titulo": "Exposição ao sol exige cuidados para evitar complicações; veja dicas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/exposicao-ao-sol-exige-cuidados-para-evitar-complicacoes-veja-dicas"
+    },
+    {
+     "titulo": "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular"
+    },
+    {
+     "titulo": "2026 em imagens: veja fotos que marcaram o ano",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/2026-em-imagens-veja-fotos-que-marcaram-o-ano"
+    },
+    {
+     "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira"
+    },
+    {
+     "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta"
+    },
+    {
+     "titulo": "Lula telefona para presidente de Cuba e presta solidariedade",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu"
-    },
-    {
-     "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate"
-    },
-    {
-     "titulo": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro"
-    },
-    {
-     "titulo": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina"
-    },
-    {
-     "titulo": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia"
-    },
-    {
-     "titulo": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp"
-    },
-    {
-     "titulo": "Sabesp é multada por prefeitura de Itanhaém após esgoto chegar à praia",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-30T10:24:37",
+     "titulo": "Parque Tecnológico de Sorocaba vive maior expansão da história e projeta mil pessoas trabalhando no local em seis meses",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/parque-tecnologico-de-sorocaba-vive-maior-expansao-da-historia-e-projeta-mil-pessoas-trabalhando-no-local-em-seis-meses.ghtml"
+    },
+    {
      "data": "2026-12-30T05:00:43",
      "titulo": "Previsão do tempo hoje para Itupeva (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-itupeva-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
@@ -2360,17 +2365,17 @@
     },
     {
      "data": "2026-12-29T05:02:53",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
      "data": "2026-12-29T05:01:07",
-     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Jundiaí (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-jundiai-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
      "data": "2026-12-29T05:00:25",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-itupeva-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
@@ -2380,7 +2385,7 @@
     },
     {
      "data": "2026-12-29T05:00:08",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
@@ -2390,12 +2395,12 @@
     },
     {
      "data": "2026-12-29T04:59:39",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ipero-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
     },
     {
      "data": "2026-12-29T04:57:35",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
     },
     {
@@ -2405,7 +2410,7 @@
     },
     {
      "data": "2026-12-29T04:57:13",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-cabreuva-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
@@ -2447,17 +2452,47 @@
      "data": "2026-12-28T18:17:50",
      "titulo": "Após jovens se perderem em trilha, prefeitura reforça proibição de acesso às cachoeiras e intensifica fiscalização na Serra do Japi",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/apos-jovens-se-perderem-em-trilha-prefeitura-reforca-proibicao-de-acesso-as-cachoeiras-e-intensifica-fiscalizacao-na-serra-do-japi.ghtml"
-    },
-    {
-     "data": "2026-12-28T17:32:32",
-     "titulo": "Caminhão desgovernado atinge carros estacionados e bate em poste no interior de SP",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/caminhao-atinge-carros-etacionados-em-avenida-de-jundiai.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-30T08:36:00",
+     "titulo": "Provão Paulista é porta de acesso ao ensino superior com 62,2 mil vagas para alunos da rede pública",
+     "url": "https://www.agenciasp.sp.gov.br/educacao/provao-paulista-622-mil-vagas/"
+    },
+    {
+     "data": "2026-12-30T08:11:19",
+     "titulo": "Turismo de verão deve movimentar R$ 45,2 bilhões em São Paulo e atrair 17,3 milhões de visitantes",
+     "url": "https://www.agenciasp.sp.gov.br/turismo/turismo-de-verao-deve-movimentar-r-452-bilhoes-em-sao-paulo-e-atrair-173-milhoes-de-visitantes/"
+    },
+    {
+     "data": "2026-12-30T08:00:00",
+     "titulo": "Metas de saneamento básico são superadas pelo 2º ano seguido levando esgoto tratado para 6 milhões de pessoas em SP",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/metas-de-saneamento-basico-sao-superadas-pelo-2o-ano-seguido-levando-esgoto-tratado-para-6-milhoes-de-pessoas-em-sp/"
+    },
+    {
+     "data": "2026-12-30T07:56:59",
+     "titulo": "Governo de SP prorroga distribuição de marmitas do Bom Prato a famílias atingidas por alagamentos em Itaquaquecetuba",
+     "url": "https://www.agenciasp.sp.gov.br/social/bom-prato-itaquaquecetuba/"
+    },
+    {
+     "data": "2026-12-30T07:40:00",
+     "titulo": "Saúde da mulher: SP realiza, em média, seis exames preventivos por minuto e supera 12,5 milhões na gestão",
+     "url": "https://www.agenciasp.sp.gov.br/saude/saude-mulher-12-mi/"
+    },
+    {
+     "data": "2026-12-30T07:24:35",
+     "titulo": "Governo de SP monta força-tarefa para fiscalizar o abastecimento de água durante o Réveillon",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-forca-tarefa-para-fiscalizar-o-abastecimento-de-agua-durante-o-reveillon-2/"
+    },
+    {
+     "data": "2026-12-30T07:15:00",
+     "titulo": "Estoque da Fundação Pró-Sangue cai no período de festas e férias; veja como doar neste final de ano",
+     "url": "https://www.agenciasp.sp.gov.br/saude/estoque-da-fundacao-pro-sangue-cai-no-periodo-de-festas-e-ferias-veja-como-doar-neste-final-de-ano/"
+    },
     {
      "data": "2026-12-29T18:30:38",
      "titulo": "Polícia Civil prende suspeito de matar comerciante durante assalto a hamburgueria em Taboão da Serra",
@@ -2622,41 +2657,6 @@
      "data": "2026-12-28T14:23:46",
      "titulo": "Polícia Civil prende quatro pessoas em operação contra lavagem de dinheiro do tráfico no interior de SP",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-prende-quatro-pessoas-em-operacao-contra-lavagem-de-dinheiro-do-trafico-no-interior-de-sp/"
-    },
-    {
-     "data": "2026-12-28T13:37:32",
-     "titulo": "Passageiros da CPTM têm até 31 de dezembro para utilizar bilhetes magnéticos",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/passageiros-da-cptm-tem-ate-31-de-dezembro-para-utilizar-bilhetes-magneticos/"
-    },
-    {
-     "data": "2026-12-28T13:17:00",
-     "titulo": "SP Global Tech soma R$ 146,4 milhões em negócios projetados e conecta startups paulistas a mais de 35 países",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/sp-global-tech-soma-r-1464-milhoes-em-negocios-projetados-e-conecta-startups-paulistas-a-mais-de-35-paises/"
-    },
-    {
-     "data": "2026-12-28T10:48:20",
-     "titulo": "Circuito Mais Mulher supera 100 mil participantes em quatro anos",
-     "url": "https://www.agenciasp.sp.gov.br/esportes/circuito-mais-mulher-supera-100-mil-participantes-em-quatro-anos/"
-    },
-    {
-     "data": "2026-12-28T10:42:15",
-     "titulo": "Troca de presentes? Procon-SP orienta consumidores sobre direitos após compras no Natal",
-     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/procon-sp-natal/"
-    },
-    {
-     "data": "2026-12-28T10:12:50",
-     "titulo": "IPVA 2027: Estado de SP disponibiliza QR Code Pix para pagamento",
-     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/ipva-2027-estado-de-sp-disponibiliza-qr-code-pix-para-pagamento/"
-    },
-    {
-     "data": "2026-12-28T09:20:00",
-     "titulo": "Lei Paulista de Incentivo ao Esporte alcançou 64% dos municípios de SP e beneficiou mais de 403 mil pessoas em quatro anos",
-     "url": "https://www.agenciasp.sp.gov.br/esportes/lei-paulista-de-incentivo-ao-esporte-alcancou-64-dos-municipios-de-sp-e-beneficiou-mais-de-403-mil-pessoas-em-quatro-anos/"
-    },
-    {
-     "data": "2026-12-28T08:28:11",
-     "titulo": "Calor e chuva: Defesa Civil de SP alerta para novos temporais em meio a temperaturas altas",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/calor-e-chuva-defesa-civil-de-sp-alerta-para-novos-temporais-em-meio-a-temperaturas-altas/"
     }
    ]
   },
@@ -2704,7 +2704,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/esportes/do-capitao-a-faixa-preta-larissa-faz-historia-no-karate-de-cabreuva-1629"
     },
     {
-     "titulo": "5 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
+     "titulo": "6 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
     },
     {
