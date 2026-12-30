@@ -15,7 +15,14 @@
   "licenca_verificada": true,
   "criado_em": "2026-12-30T05:51:05-03:00",
   "horario": "2026-12-30T18:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T05:51:05-03:00",
-  "aprovacao": "automatica - rotina diaria autorizada pelo dono em 22/12/2026"
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono em 22/12/2026",
+  "resultado": {
+    "instagram": {
+      "id": "18112027907198040",
+      "link": "https://www.instagram.com/p/DhlmtO-milK/"
+    }
+  },
+  "movido_em": "2026-12-30T21:20:58.468058+00:00"
 }
