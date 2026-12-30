@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T20:19:29.821734+00:00",
+ "gerado_em": "2026-12-30T08:38:23.337717+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
@@ -211,6 +211,11 @@
    "fonte": "Destaque Regional",
    "itens": [
     {
+     "data": "2026-12-29T19:34:37",
+     "titulo": "Vazamento faz Sabesp desligar água em Santana de Parnaíba e Pirapora",
+     "url": "https://destaqueregional.com.br/vazamento-faz-sabesp-desligar-agua-em-santana-de-parnaiba-e-pirapora/"
+    },
+    {
      "data": "2026-12-29T11:10:32",
      "titulo": "Cajamar abriu 12 empresas por dia em 2026",
      "url": "https://destaqueregional.com.br/cajamar-abriu-12-empresas-por-dia-em-2026/"
@@ -404,11 +409,6 @@
      "data": "2026-12-13T08:25:00",
      "titulo": "Ao vivo – Avenida Tenente Marques em Cajamar",
      "url": "https://destaqueregional.com.br/ao-vivo-avenida-tenente-marques-em-cajamar-4k-1/"
-    },
-    {
-     "data": "2026-12-12T08:52:09",
-     "titulo": "Cajamar tem 260 vagas de emprego em logística, limpeza e comércio",
-     "url": "https://destaqueregional.com.br/cajamar-tem-260-vagas-de-emprego-em-logistica-limpeza-e-comercio/"
     }
    ]
   },
@@ -1761,6 +1761,10 @@
    "fonte": "Jornal Primeira Impressão (reserva; foco em Caieiras)",
    "itens": [
     {
+     "titulo": "Melhoramentos negocia áreas por R$ 367 milhões e levanta incertezas sobre o futuro de Caieiras",
+     "url": "https://www.jornalprimeiraimpressao.net/post/melhoramentos-negocia-áreas-por-r-367-milhões-e-levanta-incertezas-sobre-o-futuro-de-caieiras"
+    },
+    {
      "titulo": "Natal milionário: levantamento aponta mais de R$ 1 milhão em despesas atribuídas à decoração natalina de Caieiras",
      "url": "https://www.jornalprimeiraimpressao.net/post/natal-milionário-levantamento-aponta-mais-de-r-1-milhão-em-despesas-atribuídas-à-decoração-natalin"
     },
@@ -1775,10 +1779,6 @@
     {
      "titulo": "EXCLUSIVO | Caieiras prepara festa de aniversário com João Bosco & Vinícius e Kamisa 10",
      "url": "https://www.jornalprimeiraimpressao.net/post/exclusivo-caieiras-prepara-festa-de-aniversário-com-joão-bosco-vinícius-e-kamisa-10"
-    },
-    {
-     "titulo": "Novo aeroporto: enquanto São Paulo discute o futuro da aviação, Caieiras precisa desengavetar o antigo projeto",
-     "url": "https://www.jornalprimeiraimpressao.net/post/novo-aeroporto-enquanto-são-paulo-discute-o-futuro-da-aviação-caieiras-precisa-desengavetar-o-anti"
     },
     {
      "titulo": "Mulher é morta a facadas pelo marido em Franco da Rocha; homem é preso após acidente e confronto com policiais",
@@ -1799,6 +1799,10 @@
     {
      "titulo": "Five Travel realiza mais uma Experiência, dessa vez o destino foi a cidade de Cunha",
      "url": "https://www.jornalprimeiraimpressao.net/post/five-travel-realiza-mais-uma-experiência-dessa-vez-o-destino-foi-a-cidade-de-cunha"
+    },
+    {
+     "titulo": "Novo aeroporto: enquanto São Paulo discute o futuro da aviação, Caieiras precisa desengavetar o antigo projeto",
+     "url": "https://www.jornalprimeiraimpressao.net/post/novo-aeroporto-enquanto-são-paulo-discute-o-futuro-da-aviação-caieiras-precisa-desengavetar-o-anti"
     },
     {
      "titulo": "MP cobra adequação de cargos comissionados em Caieiras e alerta para eventual crime de responsabilidade do prefeito",
