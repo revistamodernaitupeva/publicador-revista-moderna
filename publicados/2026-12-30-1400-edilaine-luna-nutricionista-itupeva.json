@@ -22,7 +22,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-30T14:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (agendar 30/12 14:00)",
   "site": {
     "titulo": "Moradora de Itupeva, a nutricionista Edilaine Candiane Luna é formada pela Universidade Paulista desde 2016",
@@ -32,5 +32,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17967359772256924",
+      "link": "https://www.instagram.com/p/DhlH3VwIdMq/"
+    },
+    "facebook": {
+      "id": "464166133630381_1733818474777224"
+    },
+    "site": {
+      "id": 13016,
+      "link": "https://arevistamoderna.com.br/moradora-de-itupeva-a-nutricionista-edilaine-candiane-luna-e-formada-pela-universidade-paulista-desde-2016/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-30T16:51:50.605098+00:00"
 }
