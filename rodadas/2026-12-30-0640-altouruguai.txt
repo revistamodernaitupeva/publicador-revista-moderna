@@ -1,0 +1,49 @@
+Rodada Alto Uruguai - 30/12/2026 (montada às 05:42-06:40, rotina diária automática)
+
+Checagens: sem PAUSA; sem atrasados (2207051) de 29 ou 30/12; nenhum post de hoje já na fila. Último post de ontem: 22:00 Jornal Bom Dia -> primeira matéria de hoje (08:30) é do Jornal Boa Vista.
+Clone local estava divergente do origin (cópia antiga); feito backup em branch local e reset para origin/main antes de trabalhar.
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias (listas 30/12 08:43 UTC + materias): Jornal Boa Vista, Jornal Bom Dia, O Alto Uruguai, Rádio Aratiba, Rádio Comunidade FM 105.9 (sem matéria nova desde 28/12).
+- Serviço: Aviso Hidrometeorológico nº 29/2026 da Defesa Civil do RS (estado.rs.gov.br, lido hoje); pmerechim.rs.gov.br (processos seletivos); fgtas.rs.gov.br (vagas Sine).
+
+GRADE NA FILA (pergunta final = teste de engajamento)
+07:00 SERVIÇO  Defesa Civil RS  - tempestade/granizo/vento >80 km/h nesta quarta (tipo: previsão do tempo)
+08:30 MATÉRIA  Jornal Boa Vista - Humaniza Erechim: obras nas rótulas São José e JB em 5/1  [PERGUNTA]
+11:30 MATÉRIA  Jornal Bom Dia   - Multas de trânsito R$ 1,88 mi em 2026 (+44,5%)
+13:00 REEL     O Alto Uruguai   - Goleiro "Paredão" Lúcio se aposenta (União Frederiquense)
+14:30 MATÉRIA  Jornal Boa Vista - Pix: empréstimo só com autorização e 24 h (BC)  [PERGUNTA]
+16:00 MATÉRIA  O Alto Uruguai   - PRF: Natal sem mortes na região de Erechim/Passo Fundo pelo 2º ano
+17:30 MATÉRIA* Jornal Bom Dia   - Calor faz disparar procura por ar-condicionado em Erechim (*substitui o 2º serviço)
+19:00 MATÉRIA  Jornal Boa Vista - Mais de mil novos MEIs em Erechim em 2026  [PERGUNTA]
+20:30 REEL     Jornal Bom Dia   - Rua Coberta de 1.230 m2 na Praça Júlio de Castilhos (R$ 1,96 mi)
+22:00 MATÉRIA  Rádio Aratiba    - Diocese de Erexim: troca de padres e calendário de posses
+Pergunta final em: 08:30, 14:30, 19:00 (teste_pergunta_final true no JSON). 11:30, 16:00, 17:30, 22:00 sem pergunta.
+
+2º SERVIÇO NÃO ENCONTRADO
+- Ontem foram prazos/calendário (Sisu) e "o que muda" (salário mínimo); hoje só valiam previsão, vagas/concursos ou eventos gratuitos.
+- Concursos da Prefeitura de Erechim: editais abertos de dezembro (320 mecânico, 321 analista) com inscrições já encerradas ou sem data confirmável na fonte oficial.
+- Vagas Sine/FGTAS: só achei boletins oficiais antigos (abril) e notas de imprensa de 06/12. Sem dado oficial atual.
+- Eventos gratuitos de Réveillon na região: nada oficial encontrado. -> 17:30 virou matéria de feed (regra do passo 7).
+
+DESCARTADAS
+- Câmara de Aratiba homenageia pesquisadora e Seu Ivo (Bom Dia): foto de grupo na Câmara com vereadores (pessoas públicas); sem foto alternativa.
+- Severiano de Almeida, concurso de desenho (Bom Dia): foto com a secretária de Educação (autoridade) e não dava para recortar só a criança na proporção.
+- Benjamin Constant do Sul 31 anos: evento já passou (27 e 28/12); fala de prefeito.
+- IPVA desconto até hoje e abono até hoje: assuntos já postados em 25 e 27/12.
+- CRPM 55 soldados / BM 26 policiais: já postado ontem (20:30).
+- Defesa Civil alerta Erechim (Boa Vista): coberto pelo serviço das 07:00.
+- Bombeiros interditam imóvel; tráfico em Erechim; PRF placas clonadas; corpo localizado em FW: crime/menor relevância (máx. 1 por dia, preferi não usar).
+- Iraí: rompimento de canalização (já normalizado ontem). Receita de lombo (Rádio Aratiba): conteúdo de marca (Café Pilão).
+- Governo Federal rombo, posse do governador, Paparico Bacchi/Consepro: política.
+- Rádio Comunidade: sem matéria nova.
+
+FOTOS
+- Rua Coberta: imagem do projeto (render) da Prefeitura, crédito "Projeto/Prefeitura de Erechim".
+- Ar-condicionado: imagem ilustrativa da matéria do Bom Dia (crédito Ilustrativa).
+- Serviço: fundo gerado por arte/fundo_texto.py (sem foto).
+- Goleiro Lúcio: atleta regional (não é atleta famoso nacional); foto de treino publicada pela fonte.
+- Fotos baixadas por esta rodada removidas de fotos/ (fotos de outras contas mantidas).
+
+REELS: ffmpeg 6.1.1 disponível; 2 vídeos 1080x1920, 10 s, ~0,4 MB, quadro conferido (título inteiro).
+SIMULACAO=true publicar.py: os 10 posts aceitos ("publicaria no instagram").
