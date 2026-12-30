@@ -14,9 +14,16 @@
   "foto_credito": "Divulgação/Prefeitura de Barão de Cotegipe",
   "licenca_verificada": false,
   "horario": "2026-12-29T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-29T06:02:11-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-29T06:02:11-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18176984506463074",
+      "link": "https://www.instagram.com/p/DhjZ8A6iTo8/"
+    }
+  },
+  "movido_em": "2026-12-30T00:50:59.493028+00:00"
 }
