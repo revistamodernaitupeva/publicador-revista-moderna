@@ -20,7 +20,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-30T09:30:00-03:00",
-  "status": "aprovado",
+  "status": "falhou",
   "aprovacao": "aprovado pelo usuario (agendar 30/12 09:30)",
   "site": {
     "titulo": "Nordestina radicada em São Paulo, Joselda Simplício, a Zelda, é modelo, sacoleira e influenciadora digital",
@@ -44,5 +44,7 @@
       "id": "464166133630381_1733585118133893"
     }
   },
-  "tentativas": 2
+  "tentativas": 3,
+  "motivo": "falhou apos varias tentativas",
+  "movido_em": "2026-12-30T12:30:54.692839+00:00"
 }
