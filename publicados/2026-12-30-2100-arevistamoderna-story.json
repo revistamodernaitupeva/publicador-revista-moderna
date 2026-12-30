@@ -10,7 +10,14 @@
   "horario": "2026-12-30T21:00:00-03:00",
   "origem": "2026-12-30-2000-bruno-sttegen-itupeva-representante-compras-terraplanagem.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T20:00:59.656722-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18220181650366469",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4063900024450143019"
+    }
+  },
+  "movido_em": "2026-12-30T23:51:06.831359+00:00"
 }
