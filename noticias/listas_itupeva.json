@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T23:42:35.450789+00:00",
+ "gerado_em": "2026-12-30T08:47:38.615694+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,31 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-29T22:26:00",
+     "titulo": "Bombeiros usam helicóptero com sensores infravermelhos nas buscas por Diógenes",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/bombeiros-usam-helicoptero-com-sensores-infravermelhos-nas-buscas-por-diogenes/"
+    },
+    {
+     "data": "2026-12-29T22:10:46",
+     "titulo": "Ecovias prevê cerca de 1 milhão de veículos rumo à Baixada Santista no Ano Novo",
+     "url": "https://tribunadejundiai.com.br/mais/brasil/reveillon-baixada-santista-1-milhao-veiculos/"
+    },
+    {
+     "data": "2026-12-29T21:53:26",
+     "titulo": "Goleiro do Santos desaparece em acidente de lancha em Búzios; filho de 11 meses morre",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/goleiro-santos-diogenes-desaparecido-acidente-lancha-buzios/"
+    },
+    {
+     "data": "2026-12-29T21:45:43",
+     "titulo": "São Paulo: Conselho aprova orçamento com déficit",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-conselho-aprova-orcamento-com-deficit/"
+    },
+    {
+     "data": "2026-12-29T21:10:12",
+     "titulo": "Goleiro do Santos está desaparecido após acidente em Búzios",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/goleiro-do-santos-esta-desaparecido-apos-acidente-em-buzios/"
+    },
+    {
      "data": "2026-12-29T20:05:35",
      "titulo": "Corinthians anuncia novo técnico para o Sub-17",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-anuncia-novo-tecnico-para-o-sub-17/"
@@ -589,31 +614,6 @@
      "data": "2026-12-29T09:38:30",
      "titulo": "Resultado da Lotofácil 3865: duas apostas dividem R$ 1,73 milhão; Jundiaí tem dois jogos premiados",
      "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3865/"
-    },
-    {
-     "data": "2026-12-29T09:34:50",
-     "titulo": "As 7 decisões de 2026 que mudaram a vida de quem depende do INSS",
-     "url": "https://tribunadejundiai.com.br/mais/opiniao/inss-em-2026-7-decisoes-que-mudaram-a-vida-dos-segurados/"
-    },
-    {
-     "data": "2026-12-29T09:16:15",
-     "titulo": "Giffa abre barril de chope por conta da casa em celebração de fim de ano em Jundiaí",
-     "url": "https://tribunadejundiai.com.br/entretenimento/giffa-jundiai-brinde-fim-de-ano-2026/"
-    },
-    {
-     "data": "2026-12-29T09:07:27",
-     "titulo": "O que está em jogo em cada faixa da tabela do Brasileirão?",
-     "url": "https://tribunadejundiai.com.br/post/o-que-esta-em-jogo-em-cada-faixa-da-tabela-do-brasileirao/"
-    },
-    {
-     "data": "2026-12-29T08:50:17",
-     "titulo": "Jundiaí segue sob alerta vermelho de calor e pode ter sensação térmica de 37°C nesta terça-feira (29)",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-29-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-29T08:45:46",
-     "titulo": "Em carta à ONU, Lula chama ataque dos EUA a Cuba de inaceitável e Brasil pede fala em reunião de emergência",
-     "url": "https://tribunadejundiai.com.br/politica/lula-carta-onu-ataques-eua-cuba-reuniao-emergencia-conselho-seguranca/"
     }
    ]
   },
@@ -629,8 +629,40 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "TRAGÉDIA Buscas por goleiro do Santos seguem durante a noite em Búzios",
+     "url": "https://sampi.net.br/jundiai/noticias/3028414/esporte/2026/12/buscas-por-goleiro-do-santos-seguem-durante-a-noite-em-buzios"
+    },
+    {
+     "titulo": "INVESTIGAÇÃO Polícia apura morte de coronel e ex-candidato ao governo de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3028413/brasil-e-mundo/2026/12/policia-apura-morte-de-coronel-e-excandidato-ao-governo-de-sp"
+    },
+    {
+     "titulo": "NEGÓCIOS Magalu cai 19,76% após negar negócio com gigante chinesa",
+     "url": "https://sampi.net.br/jundiai/noticias/3028412/brasil-e-mundo/2026/12/magalu-cai-1976-apos-negar-negocio-com-gigante-chinesa"
+    },
+    {
+     "titulo": "ECONOMIA Brasil aciona Lei da Reciprocidade contra União Europeia",
+     "url": "https://sampi.net.br/jundiai/noticias/3028411/brasil-e-mundo/2026/12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia"
+    },
+    {
+     "titulo": "TRAGÉDIA EM BÚZIOS 'Aparece, meu parceiro': Neymar faz apelo por Diógenes",
+     "url": "https://sampi.net.br/jundiai/noticias/3028410/esporte/2026/12/aparece-meu-parceiro-neymar-faz-apelo-por-diogenes"
+    },
+    {
+     "titulo": "LUTO Influenciador Filipe Catira morre após ser ferido por tiro",
+     "url": "https://sampi.net.br/jundiai/noticias/3028409/celebridades/2026/12/influenciador-filipe-catira-morre-apos-ser-ferido-por-tiro"
+    },
+    {
+     "titulo": "TRAGÉDIA Mãe, filho do goleiro do Santos e babá morrem em Búzios",
+     "url": "https://sampi.net.br/jundiai/noticias/3028401/esporte/2026/12/mae-filho-do-goleiro-do-santos-e-baba-morrem-em-buzios"
+    },
+    {
      "titulo": "PREOCUPAÇÃO Diógenes , goleiro do Santos, desaparece em acidente em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028389/geral/2026/12/diogenes--goleiro-do-santos-desaparece-em-acidente-em-buzios"
+    },
+    {
+     "titulo": "URGENTE Goleiro do Santos desaparece em acidente de lancha em Búzios",
+     "url": "https://sampi.net.br/jundiai/noticias/3028382/esporte/2026/12/goleiro-do-santos-desaparece-em-acidente-de-lancha-em-buzios"
     },
     {
      "titulo": "Dom Arnaldo Um ano que se abre à esperança",
@@ -649,20 +681,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028370/opinioes/2026/12/yerevan-jan"
     },
     {
-     "titulo": "RÉVEILLON Copacabana terá esquema de segurança com 3,5 mil policiais",
-     "url": "https://sampi.net.br/jundiai/noticias/3028369/brasil-e-mundo/2026/12/copacabana-tera-esquema-de-seguranca-com-35-mil-policiais"
-    },
-    {
-     "titulo": "MEIO AMBIENTE El Niño deve enfraquecer no 1º semestre e dar lugar à La Niña",
-     "url": "https://sampi.net.br/jundiai/noticias/3028367/brasil-e-mundo/2026/12/el-nino-deve-enfraquecer-no-1-semestre-e-dar-lugar-a-la-nina"
-    },
-    {
      "titulo": "POLÍTICA Alcolumbre aumenta auxílio-moradia do Senado em 90%",
      "url": "https://sampi.net.br/jundiai/noticias/3028362/brasil-e-mundo/2026/12/alcolumbre-aumenta-auxiliomoradia-do-senado-em-90"
-    },
-    {
-     "titulo": "INTERNACIONAL Na ONU, Cuba acusa EUA de ameaçarem a América Latina",
-     "url": "https://sampi.net.br/jundiai/noticias/3028360/brasil-e-mundo/2026/12/na-onu-cuba-acusa-eua-de-ameacarem-a-america-latina"
     },
     {
      "titulo": "TEMPORAL Torre de igreja histórica em Cuiabá desaba após fortes chuvas",
@@ -705,7 +725,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028279/policia/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
     },
     {
-     "titulo": "Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
+     "titulo": "2 VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028279/geral/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
     },
     {
@@ -741,7 +761,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028233/jundiai/2026/12/cbs-mudara-nota-fiscal-precos-e-rotina-de-pequenos-negocios"
     },
     {
-     "titulo": "FUTEBOL Com dores no joelho, Zico diz que pode ter feito seu último jogo",
+     "titulo": "FUTEBOLCom dores no joelho, Zico diz que pode ter feito seu último jogo",
      "url": "https://sampi.net.br/jundiai/noticias/3028224/esporte/2026/12/com-dores-no-joelho-zico-diz-que-pode-ter-feito-seu-ultimo-jogo"
     },
     {
@@ -765,28 +785,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028141/celebridades/2026/12/o-que-e-a-febre-do-umidificador-que-deixou-felipe-neto-doente"
     },
     {
-     "titulo": "CORRIDA São Silvestre antecipa largada por causa do forte calor",
+     "titulo": "CORRIDASão Silvestre antecipa largada por causa do forte calor",
      "url": "https://sampi.net.br/jundiai/noticias/3028140/esporte/2026/12/sao-silvestre-antecipa-largada-por-causa-do-forte-calor"
-    },
-    {
-     "titulo": "Francisco Carbonari Feliz Ano Novo",
-     "url": "https://sampi.net.br/jundiai/noticias/3028105/opinioes/2026/12/feliz-ano-novo"
-    },
-    {
-     "titulo": "Vandermir Francesconi Junior Embalo, esforço e cansaço",
-     "url": "https://sampi.net.br/jundiai/noticias/3028103/opinioes/2026/12/embalo-esforco-e-cansaco"
-    },
-    {
-     "titulo": "Nelson Manzatto O quebra-nozes, o último ato",
-     "url": "https://sampi.net.br/jundiai/noticias/3028102/opinioes/2026/12/o-quebranozes-o-ultimo-ato"
-    },
-    {
-     "titulo": "DE PAI PARA FILHADo bronze ao ouro, família de Itu faz história no hipismo",
-     "url": "https://sampi.net.br/jundiai/noticias/3028047/geral/2026/12/do-bronze-ao-ouro-familia-de-itu-faz-historia-no-hipismo"
-    },
-    {
-     "titulo": "3 SEM VÍTIMAS Caminhão atinge quatro veículos em acidente em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3027966/jundiai/2026/12/caminhao-atinge-quatro-veiculos-em-acidente-em-jundiai"
     }
    ]
   },
@@ -802,7 +802,60 @@
    "fonte": "Prefeitura de Louveira",
    "itens": [
     {
-     "erro": "<urlopen error [Errno 104] Connection reset by peer>"
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
     }
    ]
   },
@@ -1220,7 +1273,15 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP Três editais somados têm valor estimado de R$ 149,7 milhões.",
+     "titulo": "Lula telefona para presidente de Cuba e presta solidariedade Presidente brasileiro criticou omissão de Conselho de Segurança da ONU e condenou uso de poder econômico e bélico contra ilha caribenha",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade"
+    },
+    {
+     "titulo": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj"
+    },
+    {
+     "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp"
     },
     {
@@ -1266,14 +1327,6 @@
     {
      "titulo": "Sabesp é multada por prefeitura de Itanhaém após esgoto chegar à praia",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia"
-    },
-    {
-     "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia"
-    },
-    {
-     "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina"
     }
    ]
   },
@@ -2241,6 +2294,11 @@
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/casal-descobriu-incendio-em-apartamento-pelo-grupo-do-condominio-e-faz-campanha-para-reforma-em-sorocaba.ghtml"
     },
     {
+     "data": "2026-12-29T11:01:22",
+     "titulo": "Previsão do tempo hoje para Mairinque (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-mairinque-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
+    },
+    {
      "data": "2026-12-29T10:30:24",
      "titulo": "Drone autônomo, usina solar gigante e desafio de IA: como Sorocaba virou polo de tecnologia que transforma a indústria no Brasil",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/drone-autonomo-usina-solar-gigante-e-desafio-de-ia-como-sorocaba-virou-polo-de-tecnologia-que-transforma-a-industria-no-brasil.ghtml"
@@ -2257,7 +2315,7 @@
     },
     {
      "data": "2026-12-29T05:05:26",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
@@ -2267,7 +2325,7 @@
     },
     {
      "data": "2026-12-29T05:04:33",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml"
     },
     {
@@ -2277,7 +2335,7 @@
     },
     {
      "data": "2026-12-29T05:03:22",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
@@ -2297,7 +2355,7 @@
     },
     {
      "data": "2026-12-29T05:00:12",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-itu-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
@@ -2307,7 +2365,7 @@
     },
     {
      "data": "2026-12-29T05:00:06",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
@@ -2322,7 +2380,7 @@
     },
     {
      "data": "2026-12-29T04:57:19",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
@@ -2342,7 +2400,7 @@
     },
     {
      "data": "2026-12-29T04:56:05",
-     "titulo": "Previsão do tempo hoje para Alumínio (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "titulo": "Previsão do tempo hoje para Alumínio (SP): Muitas nuvens o dia todo, com aberturas de sol",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-aluminio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
     },
     {
@@ -2394,11 +2452,6 @@
      "data": "2026-12-28T15:45:06",
      "titulo": "Após perder ação milionária por uso de imagem, Sérgio Reis é cobrado a pagar mais de R$ 560 mil em honorários advocatícios",
      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/apos-perder-acao-milionaria-por-uso-de-imagem-sergio-reis-e-cobrado-a-pagar-mais-de-r-560-mil-em-honorarios-advocaticios.ghtml"
-    },
-    {
-     "data": "2026-12-28T14:56:14",
-     "titulo": "Acidente com moto superesportiva na Raposo Tavares deixa piloto em estado grave",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/acidente-com-moto-superesportiva-deixa-piloto-em-estado-grave-na-raposo-tavares.ghtml"
     }
    ]
   },
@@ -2639,7 +2692,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bairro-vilarejo-se-despede-de-edson-colen-neste-dia-de-natal-3219"
     },
     {
-     "titulo": "6 VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão",
+     "titulo": "VALE VERDE Era para resolver uma infiltração, mas a discussão terminou em vassourada e camburão",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/era-para-resolver-uma-infiltracao-mas-a-discussao-terminou-em-vassourada-e-camburao-3448"
     },
     {
@@ -2651,7 +2704,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/esportes/do-capitao-a-faixa-preta-larissa-faz-historia-no-karate-de-cabreuva-1629"
     },
     {
-     "titulo": "4 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
+     "titulo": "5 Fim da linha PM prende suspeito de integrar o PCC com 486 porções de drogas em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/pm-prende-suspeito-de-integrar-o-pcc-com-486-porcoes-de-drogas-em-cabreuva-0942"
     },
     {
