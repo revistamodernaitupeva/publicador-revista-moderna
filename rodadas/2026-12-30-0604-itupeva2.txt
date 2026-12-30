@@ -1,0 +1,32 @@
+Rodada itupeva2 - quarta 30/12/2026 (inicio 06:04)
+Conta: revistamodernaitupeva (instagram_id 17841402372000934) | plataformas do config: instagram, facebook, site
+Obs. git: main local divergia de origin/main (commits antigos); salvo em backup-main-antigo e alinhado com origin/main.
+
+FONTES
+- Lista do robo (grupo itupeva) gerada 08:47 UTC pela rotina da @arevistamoderna minutos antes: reaproveitada (nao foi pedida outra).
+  ok: J, T, TI (so Lotofacil depois de 20/12), JJ, LV, G, TE (sem novidade), TLV/TVP/TCL/TJA, G1, SP, PC, PT, TL, J2. Erro esperado: P e CB (403). TV nao veio.
+- Materias pedidas ao robo: 9, todas ok (gerado 09:08 UTC).
+- WebSearch/WebFetch: Tribuna secao Itupeva (nada novo depois de 20/12), Itupeva Agora (ianoticias.jor.br), portal da Prefeitura de Itupeva (nada novo; recesso).
+
+CONSIDERADAS E DESCARTADAS
+- REFIS Itupeva ate 31/03/2027 (Itupeva Agora): comunicado da Prefeitura parece de outubro e pode confundir com o post de IPTU/ISS de 28/12. Fica para janeiro.
+- USF Vila Sao Joao grupo de gestantes (18/12): 12 dias e fotos de gestantes identificaveis.
+- Itatibao/Centenario (12/12), taekwondo Jundiai (19/10), caratecas Itupeva (03/2026): antigas.
+- Jovem que tatuou volante da Mega (g1 Sorocaba): sem foto possivel (g1).
+- Etecs 321 mil alunos, ACE Jundiai balanco: fracas para o leitor.
+- Policiais (Pop TV, g1, PC), Buzios/goleiro (tragedia), politica (Cuba/EUA, Senado, Campo Limpo): temas proibidos.
+- Da @arevistamoderna hoje/ontem (evitados): CNH Jundiai, abre e fecha Ano Novo Jundiai, patinacao Maxi, fogos com estampido, Zelda, Edilaine, Bruno Sttegen; e as URLs pedidas por ela (FENS, transporte fim de ano, transito, Nucleo VIVA, gas Cabreuva, ROMU, fuscas, Parque Capivari).
+
+FOTOS (Baixar foto): it2-pm-soldado (Ag. SP), it2-mutirao-emprego-jd (Pref. Jundiai, ja estava em fotos/), it2-saude-itupeva (Pref. Itupeva via Tribuna), it2-calor-sp (Ag. SP), it2-natal-jundiai (Pref. Jundiai). Descartadas: it2-emprego-jundiai (vista aerea generica), it2-saude-oftalmo (paciente), it2-dengue-itupeva. As 7 baixadas hoje foram apagadas de fotos/.
+
+FILA (instagram + facebook + site, colab @arevistamoderna)
+07:30 PM de SP prorroga inscricoes para 2 mil vagas de soldado (Ag. SP) - estado/emprego
+10:30 Jundiai Empreendedora fecha 2026 com 10 mil vagas (Tribuna/Pref. Jundiai) - regiao
+13:00 Saude de Itupeva 2026: 8.286 consultas e exames, dengue -98,8% (Pref. Itupeva via Tribuna/Itupeva Agora) - Itupeva
+16:00 Calor de 37C em Itupeva hoje e na virada; SP pode bater recorde (Defesa Civil SP + Itupeva Agora) - Itupeva
+19:30 Coluna do Bolso (IA): salario minimo 2027 R$ 1.743 - ja estava na fila (aprovada 25/12); valor confirmado (decreto, ver post Alto Uruguai 29/12)
+22:30 Natal Encantado de Jundiai arrecada 5 t de alimentos (Pref. Jundiai) - regiao/solidariedade
+Sem post de "gente e conquistas" proprio hoje: nenhum perfil/conquista novo com foto nos ultimos 3 dias.
+Simulacao: todos "publicaria no instagram/facebook/site".
+
+ONTEM (29/12): 07:30 publicado completo. 10:30, 13:00, 16:00, 17:25 (Linha 7) e 19:30 (reportagem especial) sairam no Instagram e Facebook, mas o SITE falhou ("ERRO no site: Expecting value: line 1 column 1 (char 0)" = WordPress devolvendo pagina que nao e JSON) e foram para atrasados/. O mesmo aconteceu com posts da @arevistamoderna e de Valinhos/Vinhedo. Nenhum erro 2207051.
