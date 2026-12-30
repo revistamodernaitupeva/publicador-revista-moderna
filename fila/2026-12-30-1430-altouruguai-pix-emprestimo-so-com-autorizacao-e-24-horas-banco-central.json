@@ -1,0 +1,22 @@
+{
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-30-1430-altouruguai-pix-emprestimo-so-com-autorizacao-e-24-horas-banco-central.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n💸 O Banco Central mudou as regras para a oferta de empréstimos durante pagamentos por Pix. Os bancos só poderão mostrar propostas de crédito na hora do Pix se o cliente autorizar antes e, mesmo assim, terão de esperar pelo menos 24 horas para apresentar a primeira oferta. As novas regras valem a partir de 1º de julho de 2027.\n\nO que muda:\n📋 O app terá de mostrar valor, parcelas, juros, tarifas e custo total\n🚫 Fica proibido induzir o cliente a contratar crédito por impulso ou confundir o empréstimo com uma opção de pagamento\n📱 Os aplicativos terão uma área própria para simular e acompanhar esses empréstimos\n🧾 Também haverá regras contra pagamento em dobro em cobranças com Pix e boleto\n\nVocê já recebeu oferta de empréstimo na hora de pagar com Pix?\n\nFonte: Jornal Boa Vista, com informações do Banco Central. Foto: Jornal Boa Vista.",
+  "titulo": "Pix vai mudar: bancos só poderão oferecer empréstimo no pagamento se você autorizar, e só depois de 24 horas",
+  "fonte": "Jornal Boa Vista",
+  "fonte_url": "https://jornalboavista.com.br/banco-central-endurece-regras-para-emprestimos-oferecidos-durante-pagamentos-por-pix/",
+  "foto_credito": "Jornal Boa Vista",
+  "licenca_verificada": false,
+  "horario": "2026-12-30T14:30:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-30T06:01:03-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2026-12-30T06:01:03-03:00",
+  "teste_pergunta_final": true
+}
