@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T21:42:52.635274+00:00",
+ "gerado_em": "2026-12-30T23:42:46.706338+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,41 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2026-12-30T20:04:51",
+     "titulo": "Santos confirma informações sobre velório de Diógenes e demais vítimas",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-confirma-informacoes-sobre-velorio-de-diogenes-e-demais-vitimas/"
+    },
+    {
+     "data": "2026-12-30T19:18:06",
+     "titulo": "Palmeiras pode “ajudar” o São Paulo com R$ 2,5 milhões",
+     "url": "https://tribunadejundiai.com.br/noticias/palmeiras-pode-ajudar-o-sao-paulo-com-r-25-milhoes/"
+    },
+    {
+     "data": "2026-12-30T18:53:07",
+     "titulo": "Esposa de Diógenes dá detalhes do acidente com a lancha",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/esposa-de-diogenes-da-detalhes-do-acidente-com-a-lancha/"
+    },
+    {
+     "data": "2026-12-30T18:23:05",
+     "titulo": "Irmão de Diógenes se manifesta após tragédia na família",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/irmao-de-diogenes-se-manifesta-apos-tragedia-na-familia/"
+    },
+    {
+     "data": "2026-12-30T18:15:33",
+     "titulo": "JSL abre mais de 20 vagas de emprego para motoristas em Jundiaí",
+     "url": "https://tribunadejundiai.com.br/economia/empregos/jsl-vagas-de-emprego-motoristas-jundiai/"
+    },
+    {
+     "data": "2026-12-30T17:33:11",
+     "titulo": "Santos publica despedida a Diógenes: “Querido por todos no clube”",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-publica-despedida-a-diogenes-querido-por-todos-no-clube/"
+    },
+    {
+     "data": "2026-12-30T16:52:07",
+     "titulo": "Velório de Diógenes precisa ser adiado",
+     "url": "https://tribunadejundiai.com.br/noticias/velorio-de-diogenes-precisa-ser-adiado/"
+    },
+    {
      "data": "2026-12-30T15:54:19",
      "titulo": "Palmeiras dá sequência à pré-temporada e Benedetti quer “colher frutos”",
      "url": "https://tribunadejundiai.com.br/mais/esportes/palmeiras-da-sequencia-a-pre-temporada-e-benedetti-quer-colher-frutos/"
@@ -579,41 +614,6 @@
      "data": "2026-12-30T06:37:28",
      "titulo": "Calor e tempo seco marcam os últimos dias de 2026 em Jundiaí; chuva deve voltar no sábado",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-30-dezembro-2026/"
-    },
-    {
-     "data": "2026-12-29T22:26:00",
-     "titulo": "Bombeiros usam helicóptero com sensores infravermelhos nas buscas por Diógenes",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/bombeiros-usam-helicoptero-com-sensores-infravermelhos-nas-buscas-por-diogenes/"
-    },
-    {
-     "data": "2026-12-29T22:10:46",
-     "titulo": "Ecovias prevê cerca de 1 milhão de veículos rumo à Baixada Santista no Ano Novo",
-     "url": "https://tribunadejundiai.com.br/mais/brasil/reveillon-baixada-santista-1-milhao-veiculos/"
-    },
-    {
-     "data": "2026-12-29T21:53:26",
-     "titulo": "Goleiro do Santos desaparece em acidente de lancha em Búzios; filho de 11 meses morre",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/goleiro-santos-diogenes-desaparecido-acidente-lancha-buzios/"
-    },
-    {
-     "data": "2026-12-29T21:45:43",
-     "titulo": "São Paulo: Conselho aprova orçamento com déficit",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-conselho-aprova-orcamento-com-deficit/"
-    },
-    {
-     "data": "2026-12-29T21:10:12",
-     "titulo": "Goleiro do Santos está desaparecido após acidente em Búzios",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/goleiro-do-santos-esta-desaparecido-apos-acidente-em-buzios/"
-    },
-    {
-     "data": "2026-12-29T20:05:35",
-     "titulo": "Corinthians anuncia novo técnico para o Sub-17",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-anuncia-novo-tecnico-para-o-sub-17/"
-    },
-    {
-     "data": "2026-12-29T19:45:16",
-     "titulo": "Calor não dá trégua: Jundiaí registra 30°C às 19h desta terça-feira (29)",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/calor-jundiai-30-graus-19h/"
     }
    ]
   },
@@ -629,8 +629,16 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "INVESTIGAÇÃO PC diz que ninguém usava colete no momento do acidente com lancha",
+     "url": "https://sampi.net.br/jundiai/noticias/3028615/brasil-e-mundo/2026/12/pc-diz-que-ninguem-usava-colete-no-momento-do-acidente-com-lancha"
+    },
+    {
      "titulo": "ONDA DE CALOR Inmet prorroga alerta vermelho até os primeiros dias de 2027",
      "url": "https://sampi.net.br/jundiai/noticias/3028612/brasil-e-mundo/2026/12/inmet-prorroga-alerta-vermelho-ate-os-primeiros-dias-de-2027"
+    },
+    {
+     "titulo": "ANO NOVO Itupeva promove trabalho conjunto de fiscalização em motocicletas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028596/regiao/2026/12/itupeva-promove-trabalho-conjunto-de-fiscalizacao-em-motocicletas"
     },
     {
      "titulo": "CASO CONFIRMADO Morcego com raiva é identificado no bairro Caxambu, em Jundiaí",
@@ -667,10 +675,6 @@
     {
      "titulo": "AOS 25 ANOS Morto em Búzios, goleiro do Santos tem sonhos interrompidos",
      "url": "https://sampi.net.br/jundiai/noticias/3028528/esporte/2026/12/morto-em-buzios-goleiro-do-santos-tem-sonhos-interrompidos"
-    },
-    {
-     "titulo": "ENTREGUES AOS PAIS Adolescentes detidos traficando são liberados na delegacia",
-     "url": "https://sampi.net.br/jundiai/noticias/3028527/policia/2026/12/adolescentes-detidos-traficando-sao-liberados-na-delegacia"
     },
     {
      "titulo": "LUTO Clubes e CBF lamentam morte do goleiro Diógenes",
@@ -767,10 +771,6 @@
     {
      "titulo": "POLÔNIA E SUÉCIA Seleção brasileira abre 2027 com amistosos",
      "url": "https://sampi.net.br/jundiai/noticias/3028321/geral/2026/12/selecao-brasileira-abre-2027-com-amistosos-"
-    },
-    {
-     "titulo": "VERÃO Calor faz disparar venda de piscinas e acessórios para pets",
-     "url": "https://sampi.net.br/jundiai/noticias/3028312/jundiai/2026/12/calor-faz-disparar-venda-de-piscinas-e-acessorios-para-pets"
     },
     {
      "titulo": "1 VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
@@ -1273,7 +1273,31 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira A iniciativa federal, que sucede a Operação Natal, contará com ações educativas e de orientação aos usuários das rodovias. A fiscalização também será intensificada no período para coibir condutas de risco.",
+     "titulo": "Sancionada lei que cria cota nacional nos streamings Sancionada lei que cria cota nacional nos streamings. Plataformas terão de reservar pelo menos 10% para produções nacionais.",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings"
+    },
+    {
+     "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+    },
+    {
+     "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao"
+    },
+    {
+     "titulo": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais"
+    },
+    {
+     "titulo": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos"
+    },
+    {
+     "titulo": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal"
+    },
+    {
+     "titulo": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira"
     },
     {
@@ -1303,30 +1327,6 @@
     {
      "titulo": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques"
-    },
-    {
-     "titulo": "Tempo seco aumenta alertas de baixa umidade e calor no país",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tempo-seco-aumenta-alertas-de-baixa-umidade-e-calor-no-pais"
-    },
-    {
-     "titulo": "Mudança de horário da São Silvestre vai favorecer muito, diz corredora",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/mudanca-de-horario-da-sao-silvestre-vai-favorecer-muito-diz-corredora"
-    },
-    {
-     "titulo": "Ligue 180: orientações contra violência mais que dobram em dezembro",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ligue-180-orientacoes-contra-violencia-mais-que-dobram-em-dezembro"
-    },
-    {
-     "titulo": "EBC terá programação especial para cobertura da posse e de shows",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows"
-    },
-    {
-     "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil"
-    },
-    {
-     "titulo": "Fecomércio espera solução para falta de energia no Rio",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fecomercio-espera-solucao-para-falta-de-energia-no-rio"
     }
    ]
   },
@@ -2254,6 +2254,26 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-30T22:56:58",
+     "titulo": "Para aliviar o calor, animais do Zooparque de Itatiba ganham picolés de frutas e carne congelada",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/para-aliviar-o-calor-animais-do-zooparque-de-itatiba-ganham-picoles-de-frutas-e-carne-congelada.ghtml"
+    },
+    {
+     "data": "2026-12-30T22:37:48",
+     "titulo": "Unidades do Bom Prato de Sorocaba e Jundiaí servem cardápio de Ano Novo a R$ 1",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/unidades-do-bom-prato-de-sorocaba-e-jundiai-servem-cardapio-de-ano-novo-a-r-1.ghtml"
+    },
+    {
+     "data": "2026-12-30T22:19:56",
+     "titulo": "Família faz buscas por jovem de 20 anos que desapareceu após sair para trabalhar em Laranjal Paulista",
+     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/30/familia-faz-buscas-por-jovem-de-20-anos-que-desapareceu-apos-sair-para-trabalhar-em-laranjal-paulista.ghtml"
+    },
+    {
+     "data": "2026-12-30T22:03:49",
+     "titulo": "Homem é esfaqueado no pescoço após tentar intervir em discussão familiar em Salto",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/homem-e-esfaqueado-no-pescoco-apos-tentar-intervir-em-discussao-familiar-em-salto.ghtml"
+    },
+    {
      "data": "2026-12-30T21:36:03",
      "titulo": "Com instabilidade na rede elétrica, vacinas da Prefeitura de Sorocaba são armazenadas em prédio do estado",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/com-instabilidade-na-rede-eletrica-vacinas-da-prefeitura-de-sorocaba-sao-armazenadas-em-predio-do-estado.ghtml"
@@ -2432,32 +2452,17 @@
      "data": "2026-12-29T15:58:18",
      "titulo": "Marido da secretária da Cidadania de Sorocaba é preso suspeito de violência doméstica",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/marido-da-secretaria-da-cidadania-de-sorocaba-e-detido-suspeito-de-violencia-domestica.ghtml"
-    },
-    {
-     "data": "2026-12-29T13:45:38",
-     "titulo": "Jovem tatua volante da Mega-Sena com números ligados ao tempo que viveu com o pai: 'Maior que qualquer prêmio'",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/jovem-tatua-volante-da-mega-sena-com-numeros-ligados-ao-tempo-que-viveu-com-o-pai.ghtml"
-    },
-    {
-     "data": "2026-12-29T13:07:55",
-     "titulo": "Casal descobre incêndio em apartamento pelo grupo do condomínio e faz campanha para reforma em Sorocaba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/casal-descobriu-incendio-em-apartamento-pelo-grupo-do-condominio-e-faz-campanha-para-reforma-em-sorocaba.ghtml"
-    },
-    {
-     "data": "2026-12-29T11:01:22",
-     "titulo": "Previsão do tempo hoje para Mairinque (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-mairinque-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
-    },
-    {
-     "data": "2026-12-29T10:30:24",
-     "titulo": "Drone autônomo, usina solar gigante e desafio de IA: como Sorocaba virou polo de tecnologia que transforma a indústria no Brasil",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/drone-autonomo-usina-solar-gigante-e-desafio-de-ia-como-sorocaba-virou-polo-de-tecnologia-que-transforma-a-industria-no-brasil.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-30T19:01:04",
+     "titulo": "Ônibus SP Por Todas marca presença no Réveillon da Paulista pelo segundo ano consecutivo",
+     "url": "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/onibus-sp-por-todas-marca-presenca-no-reveillon-da-paulista-pelo-segundo-ano-consecutivo/"
+    },
     {
      "data": "2026-12-30T18:30:45",
      "titulo": "Governo de SP amplia apoio às famílias atingidas pelas chuvas no Alto Tietê",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-29T09:56:00",
      "titulo": "Registros de produtores artesanais crescem quase sete vezes em quatro anos em São Paulo",
      "url": "https://www.agenciasp.sp.gov.br/agro/registros-de-produtores-artesanais-crescem-quase-sete-vezes-em-quatro-anos-em-sao-paulo/"
-    },
-    {
-     "data": "2026-12-29T09:34:29",
-     "titulo": "PM de SP prorroga inscrições para concurso com 2 mil vagas de soldado",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-prorroga-inscricoes-para-concurso-com-2-mil-vagas-de-soldado/"
     }
    ]
   },
@@ -2684,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/operacao-da-pm-flagra-presos-descumprindo-regras-da-saidinha-em-cabreuva-e-regiao-0520"
     },
     {
-     "titulo": "5 Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
+     "titulo": "4 Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/byd-e-mercado-livre-em-cabreuva-veja-o-que-se-sabe-ate-agora-4311"
     },
     {
@@ -2692,7 +2692,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gas-gratuito-386-vales-vencem-em-janeiro-em-cabreuva-3129"
     },
     {
-     "titulo": "4 Inusitado Deu ruim! Homem vai atrás de drogas e leva tiro no traseiro em Cabreúva",
+     "titulo": "5 Inusitado Deu ruim! Homem vai atrás de drogas e leva tiro no traseiro em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/deu-ruim-homem-vai-atras-de-drogas-e-leva-tiro-no-bumbum-em-cabreuva-0226"
     },
     {
