@@ -1,0 +1,38 @@
+{
+  "tipo": "feed",
+  "imagens": [
+    "2026-12-30-1500-falecimento-maria-da-conceicao-pereira-jundiai.jpg"
+  ],
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\nNota de falecimento 🕊️\n\nMaria da Conceição Pereira, de 79 anos, viúva, moradora do bairro Jardim Paulista, em Jundiaí, faleceu em 28 de dezembro. O sepultamento foi no cemitério Memorial Parque da Paz, em 29 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\n#NotaDePesar #Jundiaí #Falecimento #Luto #RevistaModerna\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+  "fonte": "Velório Municipal de Jundiaí",
+  "foto_credito": "",
+  "licenca_verificada": false,
+  "horario": "2026-12-30T15:15:00-03:00",
+  "status": "publicado",
+  "site": {
+    "titulo": "Nota de falecimento: Maria da Conceição Pereira, de 79 anos",
+    "texto": "Maria da Conceição Pereira, de 79 anos, viúva, moradora do bairro Jardim Paulista, em Jundiaí, faleceu em 28 de dezembro. O sepultamento foi no cemitério Memorial Parque da Paz, em 29 de dezembro.\n\nNossos sentimentos à família e aos amigos.\n\nFonte: Velório Municipal de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2026-12-30-1500-falecimento-maria-da-conceicao-pereira-jundiai-site.jpg",
+    "status": "publish"
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18126016624981886",
+      "link": "https://www.instagram.com/p/DhlQZc_kQ0l/"
+    },
+    "facebook": {
+      "id": "464166133630381_1733878011437937"
+    },
+    "site": {
+      "id": 13027,
+      "link": "https://arevistamoderna.com.br/nota-de-falecimento-maria-da-conceicao-pereira-de-79-anos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-30T18:06:07.012329+00:00"
+}
