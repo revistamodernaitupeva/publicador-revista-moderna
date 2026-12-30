@@ -13,9 +13,17 @@
   "foto_credito": "Projeto/Prefeitura de Erechim",
   "licenca_verificada": false,
   "horario": "2026-12-30T20:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T06:01:03-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-30T06:01:03-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18083414714453449",
+      "link": "https://www.instagram.com/reel/Dhl0cXNt7rj/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2026-12-30T23:21:24.312736+00:00"
 }
