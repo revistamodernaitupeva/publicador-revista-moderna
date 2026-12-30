@@ -10,7 +10,14 @@
   "horario": "2026-12-30T15:00:00-03:00",
   "origem": "2026-12-30-1400-edilaine-luna-nutricionista-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T14:01:01.515923-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18128541083051745",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4063718987619895612"
+    }
+  },
+  "movido_em": "2026-12-30T17:51:28.714838+00:00"
 }
