@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-30T13:43:20.348480+00:00",
+ "gerado_em": "2026-12-30T15:42:59.760141+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-30T11:14:00",
+     "titulo": "Festa da Uva terá shows de drones, brindes ao pôr do sol e até cortejo das máscaras na programação cultural",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/30/festa-da-uva-tera-shows-de-drones-brindes-ao-por-do-sol-e-ate-cortejo-das-mascaras-na-programacao-cultural/"
+    },
     {
      "data": "2026-12-30T08:00:00",
      "titulo": "Balanço 2026: Cultura investe em formação artística, valoriza talentos e amplia acesso da população às artes",
@@ -199,11 +204,6 @@
      "data": "2026-12-21T08:05:00",
      "titulo": "Mais de 20 obras em andamento movimentam R$ 300 milhões em investimentos em Jundiaí",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/mais-de-20-obras-em-andamento-movimentam-r-300-milhoes-em-investimentos-em-jundiai/"
-    },
-    {
-     "data": "2026-12-20T14:16:38",
-     "titulo": "Jundiaí recebe investimentos e tecnologia para modernizar a coleta seletiva",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/20/jundiai-recebe-investimentos-e-tecnologia-para-modernizar-a-coleta-seletiva/"
     }
    ]
   },
@@ -629,8 +629,28 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
-     "titulo": "CLIMA El Niño deve perder força no primeiro semestre de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3028492/jundiai/2026/12/el-nino-deve-perder-forca-no-primeiro-semestre-de-2027"
+     "titulo": "AOS 25 ANOS Morto em Búzios, goleiro do Santos tem sonhos interrompidos",
+     "url": "https://sampi.net.br/jundiai/noticias/3028528/esporte/2026/12/morto-em-buzios-goleiro-do-santos-tem-sonhos-interrompidos"
+    },
+    {
+     "titulo": "LUTO Clubes e CBF lamentam morte do goleiro Diógenes",
+     "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
+    },
+    {
+     "titulo": "SALDO NEGATIVO Jundiaí perde 335 vagas de emprego em novembro; 2,1 mil no ano",
+     "url": "https://sampi.net.br/jundiai/noticias/3028522/jundiai/2026/12/jundiai-perde-335-vagas-de-emprego-em-novembro-21-mil-no-ano"
+    },
+    {
+     "titulo": "VIAGENS 46 mil viajantes passarão pela Rodoviária de Jundiaí nas festas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028520/jundiai/2026/12/46-mil-viajantes-passarao-pela-rodoviaria-de-jundiai-nas-festas"
+    },
+    {
+     "titulo": "ANO NOVO Confira os melhores horários para pegar as rodovias de SP",
+     "url": "https://sampi.net.br/jundiai/noticias/3028512/jundiai/2026/12/confira-os-melhores-horarios-para-pegar-as-rodovias-de-sp"
+    },
+    {
+     "titulo": "CULTURA NAS FÉRIAS Biblioteca de Jundiaí terá xadrez e programação literária",
+     "url": "https://sampi.net.br/jundiai/noticias/3028509/cultura/2026/12/biblioteca-de-jundiai-tera-xadrez-e-programacao-literaria"
     },
     {
      "titulo": "TEMPO Jundiaí pode chegar aos 35°C na véspera de Ano Novo",
@@ -657,10 +677,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028445/policia/2026/12/mulher-e-agredida-vizinho-tenta-ajudala-e-acaba-ferido-tambem"
     },
     {
-     "titulo": "MAIS UM Ladrão tem 'saidinha' revogada e é capturado pela PM",
-     "url": "https://sampi.net.br/jundiai/noticias/3028417/policia/2026/12/ladrao-tem-saidinha-revogada-e-e-capturado-pela-pm"
-    },
-    {
      "titulo": "TRAGÉDIA Buscas por goleiro do Santos seguem durante a noite em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028414/esporte/2026/12/buscas-por-goleiro-do-santos-seguem-durante-a-noite-em-buzios"
     },
@@ -685,7 +701,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028409/celebridades/2026/12/influenciador-filipe-catira-morre-apos-ser-ferido-por-tiro"
     },
     {
-     "titulo": "TRAGÉDIA Mãe, filho do goleiro do Santos e babá morrem em Búzios",
+     "titulo": "TRAGÉDIAMãe, filho do goleiro do Santos e babá morrem em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028401/esporte/2026/12/mae-filho-do-goleiro-do-santos-e-baba-morrem-em-buzios"
     },
     {
@@ -694,27 +710,15 @@
     },
     {
      "titulo": "CORRIDA DE RUA São Silvestre reúne histórias de superação e paixão pela corrida",
-     "url": "https://sampi.net.br/jundiai/noticias/3028386/esporte/2026/12/sao-silvestre-reune-historias-de-superacao-e-paixao-pela-corrida"
+     "url": "https://sampi.net.br/jundiai/noticias/3028386/geral/2026/12/sao-silvestre-reune-historias-de-superacao-e-paixao-pela-corrida"
     },
     {
-     "titulo": "URGENTE Goleiro do Santos desaparece em acidente de lancha em Búzios",
+     "titulo": "URGENTEGoleiro do Santos desaparece em acidente de lancha em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028382/esporte/2026/12/goleiro-do-santos-desaparece-em-acidente-de-lancha-em-buzios"
-    },
-    {
-     "titulo": "Dom Arnaldo Um ano que se abre à esperança",
-     "url": "https://sampi.net.br/jundiai/noticias/3028374/opinioes/2026/12/um-ano-que-se-abre-a-esperanca"
-    },
-    {
-     "titulo": "Ariadne Gattolini O perigo dos 'salvadores'",
-     "url": "https://sampi.net.br/jundiai/noticias/3028372/opinioes/2026/12/o-perigo-dos-salvadores"
     },
     {
      "titulo": "ATAQUE Justificativa dos EUA contra Cuba é ficção, diz Brasil na ONU",
      "url": "https://sampi.net.br/jundiai/noticias/3028371/brasil-e-mundo/2026/12/justificativa-dos-eua-contra-cuba-e-ficcao-diz-brasil-na-onu"
-    },
-    {
-     "titulo": "José Renato Nalini Yerevan, jan!",
-     "url": "https://sampi.net.br/jundiai/noticias/3028370/opinioes/2026/12/yerevan-jan"
     },
     {
      "titulo": "Samuel Vidilli Essa é a cidade que a gente quer?",
@@ -735,10 +739,6 @@
     {
      "titulo": "TEMPORAL Torre de igreja histórica em Cuiabá desaba após fortes chuvas",
      "url": "https://sampi.net.br/jundiai/noticias/3028356/brasil-e-mundo/2026/12/torre-de-igreja-historica-em-cuiaba-desaba-apos-fortes-chuvas"
-    },
-    {
-     "titulo": "SÃO PAULO Deslizamento, furto de cabos e falha afetam três linhas de trens",
-     "url": "https://sampi.net.br/jundiai/noticias/3028354/brasil-e-mundo/2026/12/deslizamento-furto-de-cabos-e-falha-afetam-tres-linhas-de-trens"
     },
     {
      "titulo": "FIM DO ANO Confira o que abre e fecha em Jundiaí no feriado de Ano Novo",
@@ -781,7 +781,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028252/jundiai/2026/12/maxi-shopping-tem-pista-de-patinacao-no-gelo-ate-14-de-fevereiro"
     },
     {
-     "titulo": "LUTO NO FUTEBOL Morre esposa de Julián Quiñones, destaque do México na Copa",
+     "titulo": "LUTO NO FUTEBOLMorre esposa de Julián Quiñones, destaque do México na Copa",
      "url": "https://sampi.net.br/jundiai/noticias/3028248/geral/2026/12/morre-esposa-de-julian-quinones-destaque-do-mexico-na-copa"
     },
     {
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    },
+    {
+     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
+     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1216,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Corpo de goleiro do Santos é encontrado após acidente em Búzios Mãe, filho de 11 meses e babá do jogador também morreram no acidente.",
+     "titulo": "Calor extremo: Saúde publica orientações para proteger idosos Exposição prolongada ao calor pode provocar desidratação e exaustão térmica, além de evoluir para situações mais graves.",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo"
+    },
+    {
+     "titulo": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo"
+    },
+    {
+     "titulo": "Calor na cidade do Rio leva a 10 mil atendimentos médicos",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/calor-na-cidade-do-rio-leva-10-mil-atendimentos-medicos"
+    },
+    {
+     "titulo": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio"
+    },
+    {
+     "titulo": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios"
     },
     {
@@ -1254,22 +1327,6 @@
     {
      "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta"
-    },
-    {
-     "titulo": "Lula telefona para presidente de Cuba e presta solidariedade",
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade"
-    },
-    {
-     "titulo": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj"
-    },
-    {
-     "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp"
-    },
-    {
-     "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia"
     }
    ]
   },
@@ -2197,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-30T14:13:32",
+     "titulo": "De pool party a retiro budista: veja opções de festas de Réveillon em Sorocaba e Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/de-pool-party-a-retiro-budista-veja-opcoes-de-festas-de-reveillon-em-sorocaba-e-jundiai.ghtml"
+    },
+    {
      "data": "2026-12-30T13:16:32",
      "titulo": "Homem é preso após queimar a companheira com café quente em Itatiba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/homem-e-preso-apos-queimar-a-companheira-com-cafe-quente-em-itatiba.ghtml"
@@ -2390,17 +2452,27 @@
      "data": "2026-12-28T21:28:53",
      "titulo": "Com Kassab no governo Lula, ex-prefeito de Sorocaba diz que vai assumir secretaria do Ministério das Cidades em 2027",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/ex-prefeito-de-sorocaba-diz-que-vai-assumir-secretaria-do-ministerio-das-cidades-em-2027.ghtml"
-    },
-    {
-     "data": "2026-12-28T20:20:12",
-     "titulo": "VÍDEO: bebê engasgado de 1 ano e meio é socorrido por policiais militares em Sorocaba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/video-bebe-engasgado-de-1-ano-e-meio-e-socorrido-por-policiais-militares-em-sorocaba.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-30T11:43:08",
+     "titulo": "CPTM terá operação especial na Linha 10-Turquesa na virada do ano e no domingo (3)",
+     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/cptm-tera-operacao-especial-na-linha-10-turquesa-na-virada-do-ano-e-no-domingo-3/"
+    },
+    {
+     "data": "2026-12-30T10:58:00",
+     "titulo": "Investimento do Governo de SP redesenha o mapa da inovação em São Paulo",
+     "url": "https://www.agenciasp.sp.gov.br/ciencia-e-tecnologia/sp-quase-triplica-inovacao/"
+    },
+    {
+     "data": "2026-12-30T10:43:58",
+     "titulo": "Em três anos, Governo de SP repassa R$ 13,3 bilhões pela Tabela SUS Paulista",
+     "url": "https://www.agenciasp.sp.gov.br/saude/tabela-sus-paulista-13-bi/"
+    },
     {
      "data": "2026-12-30T10:17:14",
      "titulo": "Após intervenção em concessão das linhas 8-Diamante e 9-Esmeralda, Governo de SP define integrantes de comissão de acompanhamento",
@@ -2585,21 +2657,6 @@
      "data": "2026-12-29T07:00:00",
      "titulo": "Réveillon da Avenida Paulista terá cerca de 2 mil PMs e 10 torres de observação",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/reveillon-da-av-paulista-tera-cerca-de-2-mil-pms-e-10-torres-de-observacao/"
-    },
-    {
-     "data": "2026-12-28T19:34:01",
-     "titulo": "PM de SP resgata família e cachorro ilhados em alagamento na zona norte da capital",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-resgata-familia-e-cachorro-ilhados-em-alagamento-na-zona-norte-da-capital/"
-    },
-    {
-     "data": "2026-12-28T18:19:02",
-     "titulo": "Com novos radares e painel integrado, tempo para Defesa Civil de SP decidir alertas cai de 4 minutos para menos de 1",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/com-novos-radares-e-painel-integrado-tempo-para-defesa-civil-de-sp-decidir-alertas-cai-de-4-minutos-para-menos-de-1/"
-    },
-    {
-     "data": "2026-12-28T16:19:53",
-     "titulo": "Governo de SP entrega condomínio para idosos em situação de vulnerabilidade em Rio Claro",
-     "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-entrega-condominio-para-idosos-em-situacao-de-vulnerabilidade-em-rio-claro/"
     }
    ]
   },
@@ -2615,7 +2672,11 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "NA MIRA Operação da PM flagra presos descumprindo regras da saidinha em Cabreúva e região",
+     "titulo": "Deu sorte! Saiba quanto dinheiro saiu em prêmios das loterias em Cabreúva em 2026",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/saiba-quanto-dinheiro-saiu-em-premios-das-loterias-em-cabreuva-em-2026-0812"
+    },
+    {
+     "titulo": "NA MIRA Operação da PM flagra presos descumprindo regras da saidinha em Cabreúva e região Polícia Militar intensificou a fiscalização dos presos beneficiados pela saída temporária de fi...",
      "url": "https://cabreuva.portaldacidade.com/noticias/policial/operacao-da-pm-flagra-presos-descumprindo-regras-da-saidinha-em-cabreuva-e-regiao-0520"
     },
     {
@@ -2623,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gas-gratuito-386-vales-vencem-em-janeiro-em-cabreuva-3129"
     },
     {
-     "titulo": "Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora Operações logísticas de empresas ligadas às multinacionais e projetos de novos galpões no munic...",
+     "titulo": "5 Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/byd-e-mercado-livre-em-cabreuva-veja-o-que-se-sabe-ate-agora-4311"
     },
     {
@@ -2669,10 +2730,6 @@
     {
      "titulo": "ESPORTE Guardas da ROMU de Cabreúva sobem ao pódio no powerlifting e no fisiculturismo",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/guardas-da-romu-de-cabreuva-sobem-ao-podio-no-powerlifting-e-no-fisiculturismo-4907"
-    },
-    {
-     "titulo": "Autoestima Cabelo afinando e entradas aumentando? Hudson apresenta novidade em Cabreúva",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabelo-afinando-e-entradas-aumentando-hudson-apresenta-novidade-em-cabreuva-5317"
     }
    ]
   },
