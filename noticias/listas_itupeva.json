@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T08:47:38.615694+00:00",
+ "gerado_em": "2026-12-30T09:44:12.064581+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -661,6 +661,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028389/geral/2026/12/diogenes--goleiro-do-santos-desaparece-em-acidente-em-buzios"
     },
     {
+     "titulo": "CORRIDA DE RUA São Silvestre reúne histórias de superação e paixão pela corrida",
+     "url": "https://sampi.net.br/jundiai/noticias/3028386/geral/2026/12/sao-silvestre-reune-historias-de-superacao-e-paixao-pela-corrida"
+    },
+    {
      "titulo": "URGENTE Goleiro do Santos desaparece em acidente de lancha em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028382/esporte/2026/12/goleiro-do-santos-desaparece-em-acidente-de-lancha-em-buzios"
     },
@@ -679,6 +683,18 @@
     {
      "titulo": "José Renato Nalini Yerevan, jan!",
      "url": "https://sampi.net.br/jundiai/noticias/3028370/opinioes/2026/12/yerevan-jan"
+    },
+    {
+     "titulo": "Samuel Vidilli Essa é a cidade que a gente quer?",
+     "url": "https://sampi.net.br/jundiai/noticias/3028366/opinioes/2026/12/essa-e-a-cidade-que-a-gente-quer"
+    },
+    {
+     "titulo": "Rafael Porcari Pitacos derradeiros dos 4 grandes em 2026",
+     "url": "https://sampi.net.br/jundiai/noticias/3028365/opinioes/2026/12/pitacos-derradeiros-dos-4-grandes-em-2026-"
+    },
+    {
+     "titulo": "Rosângela Portela Seguir em frente, sempre!",
+     "url": "https://sampi.net.br/jundiai/noticias/3028364/opinioes/2026/12/seguir-em-frente-sempre"
     },
     {
      "titulo": "POLÍTICA Alcolumbre aumenta auxílio-moradia do Senado em 90%",
@@ -725,7 +741,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028279/policia/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
     },
     {
-     "titulo": "2 VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
+     "titulo": "1 VIOLÊNCIA Ladrões invadem casa, roubam e sequestram morador em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028279/geral/2026/12/ladroes-invadem-casa-roubam-e-sequestram-morador-em-jundiai"
     },
     {
@@ -771,22 +787,6 @@
     {
      "titulo": "PARA A INDÚSTRIA SP prorroga até fim de 2027 parte dos benefícios fiscais de ICMS",
      "url": "https://sampi.net.br/jundiai/noticias/3028189/jundiai/2026/12/sp-prorroga-ate-fim-de-2027-parte-dos-beneficios-fiscais-de-icms"
-    },
-    {
-     "titulo": "1 QUERIAM SE REFRESCAR Clube de campo é invadido e depredado por bando em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3028186/geral/2026/12/clube-de-campo-e-invadido-e-depredado-por-bando-em-jundiai"
-    },
-    {
-     "titulo": "ESPORTE São Silvestre antecipa largada devido ao calor; veja os horários",
-     "url": "https://sampi.net.br/jundiai/noticias/3028155/geral/2026/12/sao-silvestre-antecipa-largada-devido-ao-calor-veja-os-horarios"
-    },
-    {
-     "titulo": "SAÚDE O que é a 'febre do umidificador', que deixou Felipe Neto doente",
-     "url": "https://sampi.net.br/jundiai/noticias/3028141/celebridades/2026/12/o-que-e-a-febre-do-umidificador-que-deixou-felipe-neto-doente"
-    },
-    {
-     "titulo": "CORRIDASão Silvestre antecipa largada por causa do forte calor",
-     "url": "https://sampi.net.br/jundiai/noticias/3028140/esporte/2026/12/sao-silvestre-antecipa-largada-por-causa-do-forte-calor"
     }
    ]
   },
@@ -2254,6 +2254,26 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-30T05:00:43",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-itupeva-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-30T05:00:22",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-itatiba-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
+    },
+    {
+     "data": "2026-12-30T04:58:05",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite de céu limpo",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-capela-do-alto-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-de-ceu-limpo.ghtml"
+    },
+    {
+     "data": "2026-12-30T04:57:49",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
+    },
+    {
      "data": "2026-12-29T22:11:55",
      "titulo": "Grupo é detido suspeito de pichar muro de cemitério com mensagem política em Sorocaba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/grupo-e-detido-suspeito-de-pichar-muro-de-cemiterio-com-mensagem-politica-em-sorocaba.ghtml"
@@ -2432,26 +2452,6 @@
      "data": "2026-12-28T17:32:32",
      "titulo": "Caminhão desgovernado atinge carros estacionados e bate em poste no interior de SP",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/caminhao-atinge-carros-etacionados-em-avenida-de-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-28T17:16:41",
-     "titulo": "Nissan Jundiaí ganha novo endereço com a chegada da Luchini Nissan",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/especial-publicitario/valec-nissan/noticia/2026/12/28/nissan-jundiai-ganha-novo-endereco-com-a-chegada-da-luchini-nissan.ghtml"
-    },
-    {
-     "data": "2026-12-28T16:28:48",
-     "titulo": "Jovem de 26 anos morre após passeio de moto aquática na Represa de Jurumirim",
-     "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/28/jovem-morre-apos-passeio-de-moto-aquatica-na-represa-de-jurumirim.ghtml"
-    },
-    {
-     "data": "2026-12-28T16:00:37",
-     "titulo": "Câmera flagra momento em que jornalista é baleado em semáforo em Itu; vítima morreu no dia seguinte",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/28/camera-registra-momento-em-que-jornalista-e-baleado-em-semaforo-em-itu-veja.ghtml"
-    },
-    {
-     "data": "2026-12-28T15:45:06",
-     "titulo": "Após perder ação milionária por uso de imagem, Sérgio Reis é cobrado a pagar mais de R$ 560 mil em honorários advocatícios",
-     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/apos-perder-acao-milionaria-por-uso-de-imagem-sergio-reis-e-cobrado-a-pagar-mais-de-r-560-mil-em-honorarios-advocaticios.ghtml"
     }
    ]
   },
