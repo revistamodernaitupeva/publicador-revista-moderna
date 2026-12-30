@@ -13,11 +13,26 @@
   "foto_credito": "Arquivo PMJ",
   "licenca_verificada": false,
   "horario": "2026-12-30T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Ano Novo em Jundiaí: UBSs só reabrem dia 4, ônibus param às 21h na véspera e não há coleta de lixo no dia 1º",
     "texto": "A Prefeitura de Jundiaí divulgou como ficam os serviços públicos no feriado de Ano Novo. Nos dias 31 de dezembro e 1º de janeiro não há expediente nos setores administrativos do Paço Municipal, no Procon, no Fundo Social e nas secretarias externas. O atendimento volta ao normal na segunda-feira, 4 de janeiro.\n\nNa saúde, as UBSs, as Clínicas da Família, os ambulatórios e outras unidades encerram o expediente na quarta-feira (30) e reabrem na segunda (4). Os Prontos Atendimentos funcionam normalmente: Ponte São João e Retiro das 7h às 18h, e Hortolândia, PA Central e UPA Vetor Oeste 24 horas. O Hospital São Vicente de Paulo e o Hospital Universitário seguem com atendimento normal.\n\nNo transporte público, em 31 de dezembro os ônibus seguem horário de fim de semana e param de circular às 21h. Em 1º de janeiro operam com horário de domingos e feriados, com horários especiais em algumas linhas; as linhas 310 e 503 não circulam. A coleta de lixo em 31 de dezembro vai até as 20h, não há coleta em 1º de janeiro, e os serviços voltam no sábado (2).\n\nOs parques municipais fecham em 31 de dezembro, às 12h, e reabrem em 2 de janeiro, às 7h; o Parque do Trabalhador (Corrupira) fica fechado até 7 de janeiro para manutenção. Os centros esportivos não abrem em 31/12 e 1º/1, e não haverá feiras nem varejões noturnos nesses dias. A Guarda Municipal atende 24 horas pelo 153, e a Defesa Civil pelos telefones 199 ou (11) 4589-0199.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-30-1230-ano-novo-jundiai-abre-fecha-ubs-onibus-lixo-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17926348248459526",
+      "link": "https://www.instagram.com/p/Dhk9ifzILcc/"
+    },
+    "facebook": {
+      "id": "464166133630381_1733739578118447"
+    },
+    "site": {
+      "id": 13012,
+      "link": "https://arevistamoderna.com.br/ano-novo-em-jundiai-ubss-so-reabrem-dia-4-onibus-param-as-21h-na-vespera-e-nao-ha-coleta-de-lixo-no-dia-1o/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-30T15:21:22.758518+00:00"
 }
