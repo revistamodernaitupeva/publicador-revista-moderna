@@ -14,9 +14,16 @@
   "foto_credito": "Jornal Boa Vista",
   "licenca_verificada": false,
   "horario": "2026-12-30T14:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T06:01:03-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-30T06:01:03-03:00",
-  "teste_pergunta_final": true
+  "teste_pergunta_final": true,
+  "resultado": {
+    "instagram": {
+      "id": "18022326299985562",
+      "link": "https://www.instagram.com/p/DhlLQngIDrN/"
+    }
+  },
+  "movido_em": "2026-12-30T17:21:08.243116+00:00"
 }
