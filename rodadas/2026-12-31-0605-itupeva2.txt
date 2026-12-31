@@ -1,0 +1,32 @@
+Rodada itupeva2 - quinta 31/12/2026 (inicio 06:05)
+Conta: revistamodernaitupeva (instagram_id 17841402372000934) | plataformas do config: instagram, facebook, site (usadas como estao no config)
+Obs. git: clone estava em HEAD destacado igual a origin/main; main realinhada com origin/main.
+
+FONTES
+- Lista do robo (grupo itupeva) gerada 08:47 UTC pela rotina da @arevistamoderna: reaproveitada.
+  ok: J, TI (so loterias depois de 20/12), T, JJ, LV, TL, J2, G, TE (nada novo desde nov), TLV/TVP/TCL/TJA, G1 (so previsao do tempo e policiais), SP, PC, PT. Erro esperado: P e CB (403). TV nao veio.
+- Materias pedidas ao robo: 7, todas ok (gerado 09:08 UTC).
+- WebSearch/WebFetch: portal da Prefeitura de Itupeva (ultima noticia 30/12 Operacao Sossego = post da @arevistamoderna), Itupeva Agora (ianoticias.jor.br). Pagina itupeva.sp.gov.br/matricula-para-creche e employed.com.br nao abriram (permissao do WebFetch).
+
+FILA (instagram + facebook + site, colab @arevistamoderna)
+07:30 JSL abre 20+ vagas para motoristas em Jundiai (Tribuna de Jundiai; foto JSL/divulgacao via Tribuna, placa borrada) - regiao/emprego
+10:30 Creche em Itupeva: novas inscricoes pausadas ate 28/02, voltam 01/03/2027 + Plano de Expansao de Matriculas 2027-2028 (Decreto 4.408) (Prefeitura de Itupeva via Itupeva Agora; foto arquivo Prefeitura de Itupeva via Tribuna, recortada sem rostos) - Itupeva
+13:00 Retrospectiva 2026 em numeros - ja estava na fila (agendada pelo dono em 28/12), nao mexida
+16:00 PRF Operacao Ano Novo ate domingo (Agencia Brasil; foto arquivo Ag. Brasil) - Brasil/servico
+19:30 Coluna do Moderno (IA): 2026 em Itupeva, as boas noticias que eu levo para 2027 (IPS 10o lugar, dengue -98,8%, 1.017 castracoes, 4 mi refeicoes, 12 escolas Desperdicio Zero) - espaco roxo livre para o adesivo de enquete
+22:30 Provao Paulista: 62,2 mil vagas e resultado em 18/01/2027 (Agencia SP; foto Ag. SP recortada sem rostos) - estado/educacao
+Sem post proprio de "gente e conquistas": nenhum perfil/conquista novo com foto nos ultimos 3 dias (Larissa faixa preta Cabreuva ja saiu na @arevistamoderna 29/12; Amanda Veras e basquete Sub-16 sao da @arevistamoderna hoje).
+
+DESCARTES
+- Kuehne+Nagel assistente Itupeva R$ 2.518 (Itupeva Agora): anuncio de agregador (Employed) sem data nem prazo; nao confirmado.
+- Morcego com raiva Jundiai (reserva da @arevistamoderna), Festa da Uva, fiscalizacao de motos, recesso/coleta (da @arevistamoderna hoje).
+- Castracoes/merenda/Desperdicio Zero/acolhimento noturno Itupeva: de 17-20/12, ja publicados.
+- IPTU/ISS prazo 31/12 (ja saiu em 28/12). Concurso Itupeva (ja saiu 27/12). Mega da Virada (ja saiu 26/12).
+- Balanco desenvolvimento economico Jundiai (repete o post de 30/12 Jundiai Empreendedora), balanco Cultura Jundiai e Infantil 2 integral Jundiai (fracos/antigos).
+- BYD e Mercado Livre em Cabreuva (sem confirmacao das empresas).
+- Diogenes/Buzios (tragedia), policiais, politica (posse, Cuba, Campo Limpo), loterias.
+
+FOTOS (Baixar foto): it2-jsl, it2-merenda-itupeva, it2-prf2 (a 1a tentativa it2-prf deu 403; a URL "smart" da EBC funcionou), it2-provao. Baixadas e nao usadas: it2-itupeva-vista (Commons, estrada rural, nao combinava), it2-escolas-itupeva (medalhas). Todas as it2 desta rodada apagadas de fotos/.
+Simulacao: todos "publicaria no instagram/facebook/site".
+
+ONTEM (30/12): 13:00, 16:00, 19:30 (Bolso) e 22:30 publicados completos. 07:30 (PM-SP concurso) e 10:30 (Jundiai Empreendedora) sairam no Instagram e Facebook, mas o SITE falhou e foram para atrasados/ (igual a 29/12). Nenhum erro 2207051.
