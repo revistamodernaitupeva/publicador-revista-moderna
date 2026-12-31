@@ -10,8 +10,15 @@
   "horario": "2026-12-31T12:00:00-03:00",
   "origem": "2026-12-31-0830-altouruguai-fw-unimed-novos-horarios-coleta-exames-ate-9h30-e-16h30.json",
   "titulo": "Unimed muda horários em Frederico Westphalen: coleta de exames agora vai só até as 9h30 de manhã e às 16h30 à tarde",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T11:01:04.429057-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18102237953125524",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4064353103435975611"
+    }
+  },
+  "movido_em": "2026-12-31T14:51:14.360715+00:00"
 }
