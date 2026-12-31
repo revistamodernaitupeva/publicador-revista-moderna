@@ -14,9 +14,16 @@
   "foto_credito": "Reprodução/O Alto Uruguai",
   "licenca_verificada": false,
   "horario": "2026-12-31T08:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-31T06:15:00-03:00",
-  "teste_pergunta_final": true
+  "teste_pergunta_final": true,
+  "resultado": {
+    "instagram": {
+      "id": "17918588904605454",
+      "link": "https://www.instagram.com/p/DhnG5-uDGXE/"
+    }
+  },
+  "movido_em": "2026-12-31T11:21:34.483825+00:00"
 }
