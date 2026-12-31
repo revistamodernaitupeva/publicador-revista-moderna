@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T21:43:00.740348+00:00",
+ "gerado_em": "2026-12-31T23:43:30.477515+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,18 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "PÓS-TEMPORAL No RS, mais de 300 mil unidades seguem sem energia nesta quinta",
+     "url": "https://sampi.net.br/jundiai/noticias/3028807/brasil-e-mundo/2026/12/no-rs-mais-de-300-mil-unidades-seguem-sem-energia-nesta-quinta"
+    },
+    {
+     "titulo": "MORTO EM ACIDENTE Santos manterá contrato de Diógenes ativo até 2028",
+     "url": "https://sampi.net.br/jundiai/noticias/3028803/esporte/2026/12/santos-mantera-contrato-de-diogenes-ativo-ate-2028"
+    },
+    {
+     "titulo": "FIM DE ANO Acesso às cachoeiras da Serra do Japi terá fiscalização contínua",
+     "url": "https://sampi.net.br/jundiai/noticias/3028801/jundiai/2026/12/acesso-as-cachoeiras-da-serra-do-japi-tera-fiscalizacao-continua"
+    },
+    {
      "titulo": "NOVO VALOR Desoneração da gasolina é prorrogada até 31 de janeiro",
      "url": "https://sampi.net.br/jundiai/noticias/3028800/jundiai/2026/12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro"
     },
@@ -665,10 +677,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028758/brasil-e-mundo/2026/12/funerarias-tem-sobrecarga-em-sepultamentos-durante-onda-de-calor"
     },
     {
-     "titulo": "INVESTIGAÇÃO Homem é encontrado morto dentro de apartamento em Itatiba",
-     "url": "https://sampi.net.br/jundiai/noticias/3028728/policia/2026/12/homem-e-encontrado-morto-dentro-de-apartamento-em-itatiba"
-    },
-    {
      "titulo": "2026 Quenianos vencem as provas masculina e feminina da São Silvestre",
      "url": "https://sampi.net.br/jundiai/noticias/3028701/esporte/2026/12/quenianos-vencem-as-provas-masculina-e-feminina-da-sao-silvestre-"
     },
@@ -685,10 +693,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028689/brasil-e-mundo/2026/12/marina-rebate-lula-e-nega-que-esteja-cansada"
     },
     {
-     "titulo": "4º MANDATO Lula amplia número de ministérios, mas reduz presença de mulheres",
-     "url": "https://sampi.net.br/jundiai/noticias/3028686/brasil-e-mundo/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres"
-    },
-    {
      "titulo": "101ª EDIÇÃO São Silvestre antecipada pelo calor é dominada por quenianos",
      "url": "https://sampi.net.br/jundiai/noticias/3028683/esporte/2026/12/sao-silvestre-antecipada-pelo-calor-e-dominada-por-quenianos"
     },
@@ -701,7 +705,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028659/esporte/2026/12/na-vila-belmiro-santistas-lamentam-morte-de-diogenes"
     },
     {
-     "titulo": "TRAGÉDIA Imprensa mundial repercute morte do goleiro Diógenes",
+     "titulo": "TRAGÉDIAImprensa mundial repercute morte do goleiro Diógenes",
      "url": "https://sampi.net.br/jundiai/noticias/3028653/esporte/2026/12/imprensa-mundial-repercute-morte-do-goleiro-diogenes"
     },
     {
@@ -733,12 +737,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028528/esporte/2026/12/morto-em-buzios-goleiro-do-santos-tem-sonhos-interrompidos"
     },
     {
-     "titulo": "LUTOClubes e CBF lamentam morte do goleiro Diógenes",
-     "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
+     "titulo": "Adolescentes detidos traficando são liberados na delegacia",
+     "url": "https://sampi.net.br/jundiai/noticias/3028527/geral/2026/12/adolescentes-detidos-traficando-sao-liberados-na-delegacia"
     },
     {
-     "titulo": "VIAGENS 46 mil viajantes passarão pela Rodoviária de Jundiaí nas festas",
-     "url": "https://sampi.net.br/jundiai/noticias/3028520/jundiai/2026/12/46-mil-viajantes-passarao-pela-rodoviaria-de-jundiai-nas-festas"
+     "titulo": "LUTOClubes e CBF lamentam morte do goleiro Diógenes",
+     "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
     },
     {
      "titulo": "ATRAÇÕES Festa da Uva terá show de drones e cortejo de máscaras",
@@ -783,10 +787,6 @@
     {
      "titulo": "1 SEGURANÇA PÚBLICA Lei prevê que GM de Jundiaí passe a se chamar Polícia Municipal",
      "url": "https://sampi.net.br/jundiai/noticias/3028378/politica/2026/12/lei-preve-que-gm-de-jundiai-passe-a-se-chamar-policia-municipal"
-    },
-    {
-     "titulo": "Maria C. Castilho de Andrade Ausências e invisibilidade",
-     "url": "https://sampi.net.br/jundiai/noticias/3028377/opinioes/2026/12/ausencias-e-invisibilidade---"
     }
    ]
   },
@@ -800,64 +800,7 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": [
-    {
-     "titulo": "Esporte, Lazer e Juventude",
-     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
-    },
-    {
-     "titulo": "Fundo Social de Solidariedade",
-     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
-    },
-    {
-     "titulo": "Gestão de Projetos e Programas",
-     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
-    },
-    {
-     "titulo": "Dívidas Gestão 2021-2024",
-     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
-    },
-    {
-     "titulo": "",
-     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
-    },
-    {
-     "titulo": "Manutenção emergencial de água no bairro Bandeirantes",
-     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-de-agua-no-bairro-bandeirantes"
-    },
-    {
-     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
-     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
-    },
-    {
-     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
-     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
-    },
-    {
-     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
-     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
-    },
-    {
-     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
-    },
-    {
-     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
-     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
-    },
-    {
-     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
-     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
-    },
-    {
-     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
-     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    }
-   ]
+   "itens": []
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -2254,6 +2197,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-31T22:40:06",
+     "titulo": "Romaria de Aparecidinha em Sorocaba terá trânsito interditado, ônibus extras e pontos de água; confira",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/romaria-de-aparecidinha-em-sorocaba-tera-transito-interditado-onibus-extras-e-pontos-de-agua-confira.ghtml"
+    },
+    {
      "data": "2026-12-31T20:40:42",
      "titulo": "Mulher é socorrida pelo Águia após atropelamento em Votorantim; motorista fugiu sem prestar socorro",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/mulher-e-socorrida-pelo-aguia-apos-atropelamento-em-votorantim.ghtml"
@@ -2310,7 +2258,7 @@
     },
     {
      "data": "2026-12-31T05:06:56",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2320,7 +2268,7 @@
     },
     {
      "data": "2026-12-31T05:05:51",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2360,7 +2308,7 @@
     },
     {
      "data": "2026-12-31T05:00:50",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Dia de sol com aumento de nuvens a partir da tarde; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-jarinu-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
@@ -2390,12 +2338,12 @@
     },
     {
      "data": "2026-12-31T04:57:59",
-     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Cabreúva (SP): Dia de sol com aumento de nuvens a partir da tarde; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-cabreuva-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
      "data": "2026-12-31T04:57:50",
-     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Campo Limpo Paulista (SP): Dia de sol com aumento de nuvens a partir da tarde; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-campo-limpo-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
@@ -2447,11 +2395,6 @@
      "data": "2026-12-30T19:09:43",
      "titulo": "Homem é preso por violência doméstica e ameaça na Vila Aparecida, em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/homem-e-preso-por-violencia-domestica-e-ameaca-na-vila-aparecida-em-jundiai.ghtml"
-    },
-    {
-     "data": "2026-12-30T18:00:47",
-     "titulo": "Casal dorme em barraca montada no quintal para 'fugir' do calor no interior de SP",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/casal-dorme-em-barraca-montada-no-quintal-para-fugir-do-calor-no-interior-de-sp.ghtml"
     }
    ]
   },
