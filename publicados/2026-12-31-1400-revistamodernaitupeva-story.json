@@ -10,8 +10,15 @@
   "horario": "2026-12-31T14:00:00-03:00",
   "origem": "2026-12-31-1300-itupeva2-retrospectiva-2026-em-numeros.json",
   "titulo": "Retrospectiva 2026: a Revista Moderna em números",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T13:01:17.196153-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18105413570093638",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4064413423324099577"
+    }
+  },
+  "movido_em": "2026-12-31T16:51:04.664371+00:00"
 }
