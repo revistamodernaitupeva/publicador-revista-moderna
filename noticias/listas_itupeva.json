@@ -1,10 +1,15 @@
 {
- "gerado_em": "2026-12-31T17:43:51.416223+00:00",
+ "gerado_em": "2026-12-31T19:42:49.960325+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2026-12-31T16:09:35",
+     "titulo": "Jundiaí intensifica coleta de resíduos com força-tarefa nos bairros",
+     "url": "https://jundiai.sp.gov.br/noticias/2026/12/31/jundiai-intensifica-coleta-de-residuos-com-forca-tarefa-nos-bairros/"
+    },
     {
      "data": "2026-12-31T10:38:52",
      "titulo": "Jundiaí fortalece atuação regional da Vigilância em Saúde com capacitação de profissionais",
@@ -199,11 +204,6 @@
      "data": "2026-12-22T07:53:00",
      "titulo": "Casa da Família completa um ano de acolhimento para vítimas de extremos climáticos",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/casa-da-familia-completa-um-ano-de-acolhimento-para-vitimas-de-extremos-climaticos/"
-    },
-    {
-     "data": "2026-12-21T18:23:34",
-     "titulo": "Balanço 2026: DAE amplia infraestrutura de saneamento, beneficia mais de 28 mil famílias e antecipa metas de universalização",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/21/balanco-2026-dae-amplia-infraestrutura-de-saneamento-beneficia-mais-de-28-mil-familias-e-antecipa-metas-de-universalizacao/"
     }
    ]
   },
@@ -629,12 +629,24 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
-     "titulo": "EM JUNDIAÍ Procurado por stalking e ameaça é preso após tentar invadir esco",
-     "url": "https://sampi.net.br/jundiai/noticias/3028775/policia/2026/12/-procurado-por-stalking-e-ameaca-e-preso-apos-tentar-invadir-esco"
+     "titulo": "SUL DEBAIXO D'ÁGUA Temporais atingem 63 cidades gaúchas e provocam estragos",
+     "url": "https://sampi.net.br/jundiai/noticias/3028791/brasil-e-mundo/2026/12/temporais-atingem-63-cidades-gauchas-e-provocam-estragos-"
+    },
+    {
+     "titulo": "ERA PROCURADO Criminoso procurado por sequestro-relâmpago é preso pela Romu",
+     "url": "https://sampi.net.br/jundiai/noticias/3028789/policia/2026/12/criminoso-procurado-por-sequestrorelampago-e-preso-pela-romu"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Procurado por stalking é preso após tentar invadir escola",
+     "url": "https://sampi.net.br/jundiai/noticias/3028775/policia/2026/12/-procurado-por-stalking-e-preso-apos-tentar-invadir-escola"
     },
     {
      "titulo": "TRAGÉDIA Homem é encontrado morto no Centro de Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3028766/esporte/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
+     "url": "https://sampi.net.br/jundiai/noticias/3028766/policia/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
+    },
+    {
+     "titulo": "Homem é encontrado morto no Centro de Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028766/geral/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
     },
     {
      "titulo": "QUENTE DEMAIS Funerárias têm sobrecarga em sepultamentos durante onda de calor",
@@ -651,10 +663,6 @@
     {
      "titulo": "EM JUNDIAÍ Operação de combate à perturbação do sossego público em bairros",
      "url": "https://sampi.net.br/jundiai/noticias/3028718/policia/2026/12/operacao-de-combate-a-perturbacao-do-sossego-publico-em-bairros"
-    },
-    {
-     "titulo": "EM JUNDIAÍ Guarda Municipal prende suspeito de roubo e dois receptadores",
-     "url": "https://sampi.net.br/jundiai/noticias/3028713/policia/2026/12/guarda-municipal-prende-suspeito-de-roubo-e-dois-receptadores-"
     },
     {
      "titulo": "2026 Quenianos vencem as provas masculina e feminina da São Silvestre",
@@ -683,10 +691,6 @@
     {
      "titulo": "INTERNACIONAL Após ataque à Cuba, Trump reúne apoio de aliados latino-americano",
      "url": "https://sampi.net.br/jundiai/noticias/3028664/brasil-e-mundo/2026/12/apos-ataque-a-cuba-trump-reune-apoio-de-aliados-latinoamericano"
-    },
-    {
-     "titulo": "LOTERIA Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bi",
-     "url": "https://sampi.net.br/jundiai/noticias/3028663/brasil-e-mundo/2026/12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bi"
     },
     {
      "titulo": "CORRIDA Mudança de horário da São Silvestre vai favorecer, diz corredora",
@@ -783,10 +787,6 @@
     {
      "titulo": "Maria C. Castilho de Andrade Ausências e invisibilidade",
      "url": "https://sampi.net.br/jundiai/noticias/3028377/opinioes/2026/12/ausencias-e-invisibilidade---"
-    },
-    {
-     "titulo": "Marcelo Silva Souza Mais você e menos política",
-     "url": "https://sampi.net.br/jundiai/noticias/3028376/opinioes/2026/12/mais-voce-e-menos-politica"
     }
    ]
   },
@@ -826,6 +826,10 @@
      "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
     },
     {
+     "titulo": "Manutenção emergencial de água no bairro Bandeirantes",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-de-agua-no-bairro-bandeirantes"
+    },
+    {
      "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
      "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
     },
@@ -852,10 +856,6 @@
     {
      "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
      "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
-    },
-    {
-     "titulo": "Louveira registra mais de 330 mm de chuva acumulada nesta 1ª quinzena de dezembro: Prefeitura segue com equipes de plantão",
-     "url": "https://louveira.sp.gov.br/conteudo/louveira-registra-mais-de-330-mm-de-chuva-acumulada-nesta-1-quinzena-de-dezembro-prefeitura-segue-com-equipes-de-plantao"
     }
    ]
   },
@@ -1273,7 +1273,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "ONS prepara novas medidas para controlar excedente de energia Distribuidoras deverão encaminhar planos de implantação até 15 de janeiro. A conclusão está prevista para até 31 de março.",
+     "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado Cadastro biométrico passará a ser cobrado após junho de 2027",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado"
+    },
+    {
+     "titulo": "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027"
+    },
+    {
+     "titulo": "Parte de Porto Alegre pode passar virada do ano sem água e luz",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz"
+    },
+    {
+     "titulo": "ONS prepara novas medidas para controlar excedente de energia",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia"
     },
     {
@@ -1315,18 +1327,6 @@
     {
      "titulo": "Aéreas dos EUA pedem para Trump não taxar aeronaves brasileiras",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/aereas-dos-eua-pedem-para-trump-nao-taxar-aeronaves-brasileiras"
-    },
-    {
-     "titulo": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
-     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos"
-    },
-    {
-     "titulo": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira",
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira"
-    },
-    {
-     "titulo": "Mega da Virada recebe apostas até as 22h de hoje; prêmio é R$ 1 bilhão",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2026-12-31T19:25:29",
+     "titulo": "Com problemas no abastecimento e escassez hídrica, Salto decreta estado de emergência",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/estado-de-emergencia-em-salto.ghtml"
+    },
+    {
+     "data": "2026-12-31T17:59:39",
+     "titulo": "Estudante de medicina é encontrada morta em São Roque; família suspeita de mal súbito pelo calor",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/estudante-de-medicina-e-encontrada-morta-em-sao-roque.ghtml"
+    },
+    {
      "data": "2026-12-31T17:23:10",
      "titulo": "Morador de residencial de luxo aciona Justiça 3 vezes para passar Ano Novo com convidados na própria casa",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/morador-de-residencial-de-luxo-aciona-justica-para-para-passar-ano-novo-com-convidados-na-propria-casa.ghtml"
@@ -2290,7 +2300,7 @@
     },
     {
      "data": "2026-12-31T05:06:45",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam no decorrer da tarde",
+     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Dia de sol com aumento de nuvens a partir da tarde; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-varzea-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
     },
     {
@@ -2305,7 +2315,7 @@
     },
     {
      "data": "2026-12-31T05:04:20",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2442,22 +2452,27 @@
      "data": "2026-12-30T13:16:32",
      "titulo": "Homem é preso após queimar a companheira com café quente em Itatiba",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/homem-e-preso-apos-queimar-a-companheira-com-cafe-quente-em-itatiba.ghtml"
-    },
-    {
-     "data": "2026-12-30T12:10:50",
-     "titulo": "Ano Novo: confira o que abre e o que fecha durante o feriado prolongado em Sorocaba",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/ano-novo-confira-o-que-abre-e-o-que-fecha-durante-o-feriado-prolongado-em-sorocaba.ghtml"
-    },
-    {
-     "data": "2026-12-30T10:24:37",
-     "titulo": "Parque Tecnológico de Sorocaba vive maior expansão da história e projeta mil pessoas trabalhando no local em seis meses",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/30/parque-tecnologico-de-sorocaba-vive-maior-expansao-da-historia-e-projeta-mil-pessoas-trabalhando-no-local-em-seis-meses.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2026-12-31T16:13:00",
+     "titulo": "Roubos caem 17% em SP e atingem o menor patamar desde 2001",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/roubos-caem-17-em-sp-e-atingem-o-menor-patamar-desde-2001/"
+    },
+    {
+     "data": "2026-12-31T16:08:00",
+     "titulo": "Feminicídios caem 38,5% no estado de SP em novembro",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/feminicidios-caem-385-no-estado-de-sp-em-novembro/"
+    },
+    {
+     "data": "2026-12-31T15:28:11",
+     "titulo": "Com R$ 104 bilhões em quatro anos, Governo de SP consolida ciclo histórico de investimentos",
+     "url": "https://www.agenciasp.sp.gov.br/governo/com-r-104-bilhoes-em-quatro-anos-governo-de-sp-consolida-ciclo-historico-de-investimentos/"
+    },
     {
      "data": "2026-12-31T13:39:10",
      "titulo": "Força-tarefa do Governo de SP monitora abastecimento de água em tempo real e reforça fiscalização no Réveillon",
@@ -2642,21 +2657,6 @@
      "data": "2026-12-29T18:30:38",
      "titulo": "Polícia Civil prende suspeito de matar comerciante durante assalto a hamburgueria em Taboão da Serra",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-prende-suspeito-de-matar-comerciante-durante-assalto-a-hamburgueria-em-taboao-da-serra/"
-    },
-    {
-     "data": "2026-12-29T18:14:48",
-     "titulo": "Defesa Civil de SP monitora onda de calor e alerta para possibilidade de novo recorde histórico de temperatura na capital",
-     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-monitora-onda-de-calor-e-alerta-para-possibilidade-de-novo-recorde-historico-de-temperatura-na-capital/"
-    },
-    {
-     "data": "2026-12-29T17:05:38",
-     "titulo": "Secretaria de Estado da Saúde libera mais 200 frascos de vacina contra a mpox para a capital paulista",
-     "url": "https://www.agenciasp.sp.gov.br/saude/secretaria-de-estado-da-saude-libera-mais-200-frascos-de-vacina-contra-a-mpox-para-a-capital-paulista/"
-    },
-    {
-     "data": "2026-12-29T14:58:43",
-     "titulo": "Governo de SP emite alerta e reforça mobilização da rede de saúde para enfrentar onda de calor",
-     "url": "https://www.agenciasp.sp.gov.br/saude/mobilizacao-saude-onda-de-calor/"
     }
    ]
   },
@@ -2672,7 +2672,7 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "MEMÓRIA Imagens raras da TV Tupi mostram como era Cabreúva há mais de 70 anos (Veja vídeo)",
+     "titulo": "#TBT Imagens raras da TV Tupi mostram como era Cabreúva há mais de 70 anos (Veja vídeo)",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/imagens-raras-da-tv-tupi-mostram-como-era-cabreuva-ha-mais-de-70-anos-veja-video-3226"
     },
     {
@@ -2736,6 +2736,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2026-12-31T14:59:12",
+     "titulo": "Homem é encontrado morto dentro de veículo estacionado no Jardim Paulista, em Várzea Paulista",
+     "url": "https://poptvweb.com.br/homem-e-encontrado-morto-dentro-de-veiculo-estacionado-no-jardim-paulista-em-varzea-paulista/"
+    },
     {
      "data": "2026-12-31T13:14:22",
      "titulo": "Secretários do ex-prefeito Adeildo relatam que Prefeitura gastou mais do que arrecadou e chega ao fim de 2026 sem dinheiro em caixa",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-23T08:32:33",
      "titulo": "Com a moto da mãe, irmãos tentam fugir da PM e acabam detidos com veículo sem placa e simulacro",
      "url": "https://poptvweb.com.br/com-a-moto-da-mae-irmaos-tentam-fugir-da-pm-e-acabam-detidos-com-veiculo-sem-placa-e-simulacro/"
-    },
-    {
-     "data": "2026-12-23T07:23:23",
-     "titulo": "Após investigação da DIG de Jundiaí, PM prende “Amapoa”, uma das suspeitas do assassinato da travesti Alice",
-     "url": "https://poptvweb.com.br/apos-investigacao-da-dig-de-jundiai-pm-prende-amapoa-uma-das-suspeitas-do-assassinato-da-travesti-alice/"
     }
    ]
   }
