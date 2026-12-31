@@ -10,8 +10,15 @@
   "horario": "2026-12-31T19:00:00-03:00",
   "origem": "2026-12-31-1730-altouruguai-servico-erechim-vale-transporte-estudantil-2027-inscricoes-4-janeiro.json",
   "titulo": "Vale-transporte estudantil 2027 em Erechim: inscrições vão de 4 de janeiro a 26 de fevereiro, com 30 vales por mês",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T18:01:21.676310-03:00",
   "criado_por": "stories_auto",
-  "conta": "altouruguai"
+  "conta": "altouruguai",
+  "resultado": {
+    "instagram": {
+      "id": "18101160926170466",
+      "link": "https://www.instagram.com/stories/revistamoderna.altouruguai/4064564469019853362"
+    }
+  },
+  "movido_em": "2026-12-31T21:51:16.342147+00:00"
 }
