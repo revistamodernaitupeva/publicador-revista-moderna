@@ -13,9 +13,17 @@
   "foto_credito": "PM Aratiba",
   "licenca_verificada": false,
   "horario": "2026-12-31T20:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-31T06:15:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "17885872590632843",
+      "link": "https://www.instagram.com/reel/DhoZPKzAgAX/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2026-12-31T23:21:22.664667+00:00"
 }

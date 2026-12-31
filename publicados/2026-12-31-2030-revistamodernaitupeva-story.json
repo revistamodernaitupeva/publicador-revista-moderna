@@ -10,8 +10,15 @@
   "horario": "2026-12-31T20:30:00-03:00",
   "origem": "2026-12-31-1930-itupeva2-colunista-moderno-boas-noticias-2026.json",
   "titulo": "2026 em Itupeva: as boas notícias que eu levo para 2027",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T19:31:01.199631-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18024519584805002",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4064609927724610920"
+    }
+  },
+  "movido_em": "2026-12-31T23:21:36.328836+00:00"
 }
