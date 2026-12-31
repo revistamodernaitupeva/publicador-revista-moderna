@@ -10,8 +10,15 @@
   "horario": "2026-12-31T09:00:00-03:00",
   "origem": "2026-12-31-0730-itupeva2-jsl-vagas-motoristas-jundiai.json",
   "titulo": "JSL abre mais de 20 vagas para motoristas em Jundiaí",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T08:01:03.278950-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "17985911850077228",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4064264913152763486"
+    }
+  },
+  "movido_em": "2026-12-31T11:56:07.583059+00:00"
 }
