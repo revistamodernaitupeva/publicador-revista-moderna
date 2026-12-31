@@ -16,7 +16,7 @@
   "foto_credito": "Fotógrafos PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-30T22:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-30T06:14:07-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2026-12-30T06:14:07-03:00",
@@ -39,7 +39,13 @@
     },
     "facebook": {
       "id": "1048345461884189_1838759041587859"
+    },
+    "site": {
+      "id": 13043,
+      "link": "https://arevistamoderna.com.br/natal-encantado-de-jundiai-arrecada-mais-de-5-toneladas-de-alimentos-para-familias/",
+      "status": "publish"
     }
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "movido_em": "2026-12-31T01:25:54.370414+00:00"
 }
