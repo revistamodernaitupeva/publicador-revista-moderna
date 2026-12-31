@@ -1,0 +1,44 @@
+Rodada Alto Uruguai - 31/12/2026 (montada às 05:41-06:20, rotina diária automática)
+
+Checagens: sem PAUSA; sem atrasados (2207051) de 30 ou 31/12; nenhum post de hoje já na fila. Último post de ontem: 22:00 Rádio Aratiba -> primeira matéria de hoje (08:30) é de O Alto Uruguai.
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias (listas 31/12 08:43 UTC + 2 rodadas de materias): Jornal Boa Vista, Jornal Bom Dia (1ª tentativa falhou, 2ª ok), O Alto Uruguai, Rádio Aratiba, Rádio Comunidade FM 105.9 (lista vazia).
+- Serviço: gov.br/inss "INSS 2027: conheça as novas regras para se aposentar" (lido hoje); release da Prefeitura de Erechim (Comunicação PME) sobre o vale-transporte estudantil 2027, reproduzido pelo Jornal Boa Vista, + menu "Vale Transporte Estudantil" no site pmerechim.rs.gov.br.
+
+GRADE NA FILA (pergunta final = teste de engajamento)
+07:00 SERVIÇO  INSS              - Aposentadoria 2027: idade mínima e pontos sobem (tipo: o que muda)
+08:30 MATÉRIA  O Alto Uruguai    - Unimed muda horários em FW: coleta até 9h30 e 16h30  [PERGUNTA]
+11:30 MATÉRIA  Jornal Boa Vista  - Erechim fecha 248 vagas em novembro (Caged)
+13:00 REEL     O Alto Uruguai    - Primeiro bebê de 2027 em Seberi ganha ipê-roxo (Hospital Pio XII)
+14:30 MATÉRIA  Rádio Aratiba     - Troca Consciente: morador ganha Fiat Mobi, 19 prêmios  [PERGUNTA]
+16:00 MATÉRIA  Jornal Bom Dia    - Temporal derruba árvores; queda de pinus mata mulher na ERS-331 (crime/acidente do dia)
+17:30 SERVIÇO  Prefeitura Erechim- Vale-transporte estudantil 2027: inscrições 4/1 a 26/2 (tipo: prazos/calendário)
+19:00 MATÉRIA  O Alto Uruguai    - FW lidera doações de sangue na região: 584 doações  [PERGUNTA]
+20:30 REEL     Rádio Aratiba     - Chuva de +100 mm estraga estradas em seis comunidades de Aratiba
+22:00 MATÉRIA  Jornal Bom Dia    - Três Arroios: recorde de 145 mil cautelas, 31 prêmios
+Pergunta final em: 08:30, 14:30, 19:00 (teste_pergunta_final true no JSON).
+
+DESCARTADAS
+- Licenciamento RS 2027 (fim da taxa): informação oficial desatualizada/contraditória e tema político (veto/derrubada).
+- Concursos/processos seletivos de Erechim: só editais antigos ou com inscrições encerradas.
+- Funcionamento de serviços no Ano Novo (estado.rs.gov.br): página encontrada era de 2025.
+- Previsão do tempo como serviço: tipo usado ontem.
+- Falta de energia afeta água em 12 municípios / torre derrubada em Planalto / Estação após chuvas: já normalizados ou cobertos pelo post do temporal.
+- Fogos com barulho (Boa Vista/Bom Dia): tema já postado em 25 e 28/12.
+- Barra do Rio Azul aviário 42 mil aves: assunto parecido com o de Severiano (29/12) e foto com autoridades.
+- Redações LDN (Bom Dia): sem foto utilizável e matéria de novembro.
+- Sicoob juros ao capital, Famurs ICMS, Santo Expedito ensiladeiras, veículos de Barracão/Erebango: institucional.
+- Expofred 2027 (matéria de agosto), calor extremo (matéria de 25/12), Humaniza (postado ontem), Diocese (postado ontem), receitas/saúde da Rádio Aratiba (conteúdo de marca).
+- Política: Paparico Bacchi/Consepro, rombo federal, posse do governador.
+
+FOTOS
+- Acidente ERS-331: fotos da fonte mostravam o carro esmagado e o resgate -> arte só com texto (fundo_texto.py).
+- Doações de sangue (foto com o prefeito) e Três Arroios (foto de grupo com prefeito/vice) -> arte só com texto.
+- INSS e vale-transporte: arte só com texto (fundo_texto.py).
+- Troca Consciente: foto ampla do palco com carro e moto (pessoas pequenas, não identificáveis).
+- Wikimedia Commons não abriu nesta sessão (url_not_found), por isso os fundos de texto.
+- Fotos baixadas por esta rodada removidas de fotos/.
+
+REELS: ffmpeg 6.1.1 disponível; 2 vídeos 1080x1920, 10 s, 0,5 e 0,9 MB; quadro aos 5 s conferido (título inteiro).
+SIMULACAO=true publicar.py (com horário ajustado na cópia): os 10 posts aceitos ("publicaria no instagram").
