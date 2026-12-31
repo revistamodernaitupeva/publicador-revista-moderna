@@ -10,7 +10,14 @@
   "horario": "2026-12-31T21:00:00-03:00",
   "origem": "2026-12-31-1900-fiscalizacao-motos-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T20:00:59.268766-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18143716846649175",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4064624798277124983"
+    }
+  },
+  "movido_em": "2026-12-31T23:51:07.691621+00:00"
 }
