@@ -1,18 +1,265 @@
 {
- "gerado_em": "2026-12-30T08:59:17.501280+00:00",
+ "gerado_em": "2026-12-31T08:59:21.413853+00:00",
  "grupo": "valinhosvinhedo",
  "fontes": {
   "TV": {
    "fonte": "Jornal Terceira Visão",
    "itens": [
     {
-     "erro": "<urlopen error [Errno 101] Network is unreachable>"
+     "data": "2026-12-21T18:00:00",
+     "titulo": "Valinhos pode ganhar praças adaptadas para crianças com autismo",
+     "url": "https://jtv.com.br/camara-valinhos-aprova-projeto-praca-inclusiva-espaco-multissensorial-tea/"
+    },
+    {
+     "data": "2026-12-21T12:00:00",
+     "titulo": "Valinhos abre 949 vagas para cursos gratuitos no Centro Cultural Vicente Musseli",
+     "url": "https://jtv.com.br/cursos-gratuitos-centro-cultural-vicente-musselli-valinhos-2027/"
+    },
+    {
+     "data": "2026-12-21T12:00:00",
+     "titulo": "Verão começa nesta segunda-feira (21) com previsão de calor acima da média em Valinhos e região",
+     "url": "https://jtv.com.br/verao-comeca-segunda-previsao-calor-acima-media-valinhos/"
+    },
+    {
+     "data": "2026-12-21T09:00:00",
+     "titulo": "Vinhedo terá semana quente, com máximas de até 32°C e chuvas passageiras",
+     "url": "https://jtv.com.br/previsao-do-tempo-vinhedo-21-a-27-de-dezembro/"
+    },
+    {
+     "data": "2026-12-21T09:00:00",
+     "titulo": "Verão começa nesta segunda (21) com calor acima da média em Valinhos",
+     "url": "https://jtv.com.br/verao-comeca-valinhos-previsao-tempo-semana-natal-2026/"
+    },
+    {
+     "data": "2026-12-20T20:00:00",
+     "titulo": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; texto segue para o Senado",
+     "url": "https://jtv.com.br/camara-aprova-projeto-cnh-16-anos-regras-senado/"
+    },
+    {
+     "data": "2026-12-20T18:00:00",
+     "titulo": "Estudante de Vinhedo é selecionada para intercâmbio de três semanas nos Estados Unidos",
+     "url": "https://jtv.com.br/estudante-vinhedo-intercambio-estados-unidos-sesi-2027/"
+    },
+    {
+     "data": "2026-12-20T17:00:00",
+     "titulo": "Atleta de Valinhos conquista título sul-americano de karatê na categoria Master",
+     "url": "https://jtv.com.br/sensei-edson-jose-cremasco-valinhos-campeao-sul-americano-karate-7-dan/"
+    },
+    {
+     "data": "2026-12-20T14:00:00",
+     "titulo": "Hopi Hari lança promoção 2 por 1 e oferece entrada gratuita para crianças até 12 anos",
+     "url": "https://jtv.com.br/hopi-hari-promocao-2-por-1-ingressos-gratis-criancas/"
+    },
+    {
+     "data": "2026-12-20T12:00:00",
+     "titulo": "Equipe de natação de Vinhedo soma mais de 280 medalhas e conquista 4º lugar na ARN",
+     "url": "https://jtv.com.br/natacao-vinhedo-conquista-quarto-lugar-geral-arn/"
+    },
+    {
+     "data": "2026-12-20T09:00:00",
+     "titulo": "Esporte Clube Castelo celebra 70 anos de história em Valinhos",
+     "url": "https://jtv.com.br/esporte-clube-castelo-comemora-70-anos-homenagem-antonio-caceffo-valinhos/"
+    },
+    {
+     "data": "2026-12-19T18:00:00",
+     "titulo": "Aos 14 anos, atleta de Valinhos conquista títulos no tênis de mesa e recebe homenagem na Câmara",
+     "url": "https://jtv.com.br/felipe-fantin-santos-valinhos-destaque-tenis-de-mesa-homenagem-camara/"
+    },
+    {
+     "data": "2026-12-19T18:00:00",
+     "titulo": "Maternidade além do cuidado: projeto M.A.M. acolhe mulheres e fortalece redes de apoio em Vinhedo",
+     "url": "https://jtv.com.br/projeto-mam-mulheres-alem-da-maternidade-vinhedo/"
+    },
+    {
+     "data": "2026-12-19T15:00:00",
+     "titulo": "Natação de Valinhos conquista 2º lugar geral em competição regional",
+     "url": "https://jtv.com.br/natacao-valinhos-conquista-vice-campeonato-geral-arn-2026/"
+    },
+    {
+     "data": "2026-12-19T12:00:00",
+     "titulo": "Atleta de 13 anos conquista título do vôlei pela equipe Adelbras MB5 em Vinhedo",
+     "url": "https://jtv.com.br/atleta-camille-da-rocha-pereira-conquista-titulo-volei-vinhedo/"
+    },
+    {
+     "data": "2026-12-19T12:00:00",
+     "titulo": "Alunas de Valinhos alcançam 6ª posição no ranking nacional em competição de foguetes",
+     "url": "https://jtv.com.br/estudantes-valinhos-emeb-luiz-antoniazzi-ranking-nacional-competicao-foguetes/"
+    },
+    {
+     "data": "2026-12-19T09:00:00",
+     "titulo": "Coleta de lixo terá horários e datas alterados durante o Natal e Ano Novo em Vinhedo",
+     "url": "https://jtv.com.br/coleta-lixo-vinhedo-alteracoes-natal-ano-novo/"
+    },
+    {
+     "data": "2026-12-19T09:00:00",
+     "titulo": "Orquestra Filarmônica de Valinhos apresenta concerto de Natal nesta segunda-feira (21)",
+     "url": "https://jtv.com.br/grande-concerto-natal-orquestra-filarmonica-valinhos-teatro-darci-rossi/"
+    },
+    {
+     "data": "2026-12-18T20:00:00",
+     "titulo": "Nayla destina R$ 40 mil para projetos de acolhimento e inclusão em Vinhedo",
+     "url": "https://jtv.com.br/emendas-nayla-acolhimento-inclusao-vinhedo/"
+    },
+    {
+     "data": "2026-12-18T20:00:00",
+     "titulo": "Projeto usa bicicletas duplas para promover inclusão de pessoas com deficiência visual em Valinhos",
+     "url": "https://jtv.com.br/projeto-kb2-olhos-que-guiam-ciclismo-inclusivo-bicicletas-duplas-valinhos/"
+    },
+    {
+     "data": "2026-12-18T18:00:00",
+     "titulo": "Cia Jovem de Vinhedo conquista prêmio de Melhor Espetáculo em festival de teatro",
+     "url": "https://jtv.com.br/cia-jovem-vinhedo-melhor-espetaculo-festival-curta-cenas/"
+    },
+    {
+     "data": "2026-12-18T18:00:00",
+     "titulo": "Espetáculo de luzes da Igreja Matriz de Valinhos acontece nos próximos dias; confira as datas",
+     "url": "https://jtv.com.br/projecao-mapeada-igreja-matriz-sao-sebastiao-programacao-natal-valinhos/"
+    },
+    {
+     "data": "2026-12-18T16:00:00",
+     "titulo": "Valinhos registra volume de chuva 111% acima da média histórica na primavera de 2026",
+     "url": "https://jtv.com.br/valinhos-chuva-111-acima-media-primavera-2026-cemaden/"
+    },
+    {
+     "data": "2026-12-18T16:00:00",
+     "titulo": "Moradora da Av. Independência, Ana Fagnani, lidera concurso de decoração natalina de Valinhos",
+     "url": "https://jtv.com.br/tradicao-familiar-leva-moradora-primeiro-lugar-preliminar-natal-luz-valinhos/"
+    },
+    {
+     "data": "2026-12-18T15:00:00",
+     "titulo": "Márcio Melle passa a integrar Galeria dos Presidentes da Câmara de Vinhedo",
+     "url": "https://jtv.com.br/marcio-melle-galeria-presidentes-camara-vinhedo/"
+    },
+    {
+     "data": "2026-12-18T14:00:00",
+     "titulo": "Prefeitura cede duas áreas públicas no bairro Capuava para obras do Trem Intercidades",
+     "url": "https://jtv.com.br/prefeitura-valinhos-cede-area-bairro-capuava-tic-trens-obras-trem-intercidades/"
+    },
+    {
+     "data": "2026-12-18T11:58:01",
+     "titulo": "Novo RG será exigido para benefícios do INSS a partir de 2027? Veja quem precisa emitir a carteira",
+     "url": "https://jtv.com.br/novo-rg-cin-inss-regras-biometria-2027-bloqueio/"
+    },
+    {
+     "data": "2026-12-18T11:48:21",
+     "titulo": "Vai ao shopping neste fim de ano? Confira os horários especiais em Campinas para o Natal e Ano Novo",
+     "url": "https://jtv.com.br/horarios-especiais-shoppings-campinas-natal-ano-novo-2026/"
+    },
+    {
+     "data": "2026-12-18T10:00:00",
+     "titulo": "Projeto Natal Encantado prepara kits de doces para presentear 4 mil crianças em Valinhos",
+     "url": "https://jtv.com.br/natal-encantado-valinhos-distribui-4-mil-kits-doces-domingo/"
+    },
+    {
+     "data": "2026-12-18T09:00:00",
+     "titulo": "Natal by Expoflora chega ao último fim de semana de programação em Holambra",
+     "url": "https://jtv.com.br/natal-by-expoflora-ultimo-fim-de-semana-holambra-2026/"
+    },
+    {
+     "data": "2026-12-18T09:00:00",
+     "titulo": "UBS da Vila Santana abre neste sábado (19) para última multivacinação e coleta de papanicolau do ano em Valinhos",
+     "url": "https://jtv.com.br/curso-gratuito-iniciacao-programacao-fundo-social-valinhos-2/"
+    },
+    {
+     "data": "2026-12-17T21:00:00",
+     "titulo": "Mecânico é preso por embriaguez ao volante no São Marcos, em Valinhos",
+     "url": "https://jtv.com.br/homem-preso-embriaguez-ao-volante-bairro-sao-marcos-valinhos/"
+    },
+    {
+     "data": "2026-12-17T20:00:00",
+     "titulo": "Retrospectiva 2026: Câmara de Vinhedo destaca ações de acessibilidade e segurança do trabalho",
+     "url": "https://jtv.com.br/camara-vinhedo-retrospectiva-2026-acessibilidade-seguranca/"
+    },
+    {
+     "data": "2026-12-17T18:00:00",
+     "titulo": "Vereador Edinho Garcia propõe reduzir valor do estacionamento da Festa do Figo para R$ 10",
+     "url": "https://jtv.com.br/vereador-valinhos-propoe-reduzir-estacionamento-festa-do-figo-10-reais/"
+    },
+    {
+     "data": "2026-12-17T18:00:00",
+     "titulo": "Vinhedo reforça proibição de fogos de artifício com barulho durante as festas de fim de ano",
+     "url": "https://jtv.com.br/vinhedo-proibicao-fogos-artificio-estampido/"
+    },
+    {
+     "data": "2026-12-17T16:00:00",
+     "titulo": "Aos 14 anos, estudante de Valinhos conquista 2º lugar no vestibulinho do COTUCA",
+     "url": "https://jtv.com.br/estudante-valinhos-isadora-ferrari-pinheiro-2-lugar-cotuca-jovem-tec/"
+    },
+    {
+     "data": "2026-12-17T15:00:00",
+     "titulo": "Vinhedo anuncia horários de funcionamento dos serviços municipais no fim de ano",
+     "url": "https://jtv.com.br/recesso-fim-de-ano-servicos-publicos-vinhedo-2026/"
+    },
+    {
+     "data": "2026-12-17T14:00:00",
+     "titulo": "Natal Solidário Auto Company percorrerá bairros de Valinhos com distribuição de doces neste sábado (19)",
+     "url": "https://jtv.com.br/natal-solidario-auto-company-leva-doces-alegria-bairros-valinhos-sabado/"
+    },
+    {
+     "data": "2026-12-17T12:05:40",
+     "titulo": "O ÚLTIMO INDIGNADO QUE APAGUE A LUZ",
+     "url": "https://jtv.com.br/artigo-corrupcao-impunidade-brasil-roubaram-nossa-indignacao/"
+    },
+    {
+     "data": "2026-12-17T12:02:52",
+     "titulo": "Feiras livres de Vinhedo terão pausa durante as festas de fim de ano",
+     "url": "https://jtv.com.br/feiras-livres-vinhedo-recesso-fim-de-ano/"
     }
    ]
   },
   "FV": {
    "fonte": "Folha de Valinhos",
    "itens": [
+    {
+     "data": "2026-12-30T15:24:22",
+     "titulo": "Maria Rita Ferreira Venturelli",
+     "url": "https://www.folhadevalinhos.com.br/sem-categoria/maria-rita-ferreira-venturelli/"
+    },
+    {
+     "data": "2026-12-30T11:42:27",
+     "titulo": "Caminhão com 18 toneladas de batata congelada pega fogo na Rodovia D. Pedro I",
+     "url": "https://www.folhadevalinhos.com.br/destaque/caminhao-com-18-toneladas-de-batata-congelada-pega-fogo-na-rodovia-d-pedro-i/"
+    },
+    {
+     "data": "2026-12-30T09:08:38",
+     "titulo": "Feiras livres têm agenda especial no Ano Novo em Valinhos",
+     "url": "https://www.folhadevalinhos.com.br/destaque/feiras-livres-tem-agenda-especial-no-ano-novo-em-valinhos/"
+    },
+    {
+     "data": "2026-12-30T08:48:10",
+     "titulo": "Camilo do Carmo Moreira",
+     "url": "https://www.folhadevalinhos.com.br/destaque/camilo-do-carmo-moreira/"
+    },
+    {
+     "data": "2026-12-30T08:46:04",
+     "titulo": "Ronaldo Aparecido da Silva",
+     "url": "https://www.folhadevalinhos.com.br/obituario/ronaldo-aparecido-da-silva/"
+    },
+    {
+     "data": "2026-12-30T08:44:38",
+     "titulo": "Adriana Kelly Scatolini Nogueira",
+     "url": "https://www.folhadevalinhos.com.br/obituario/adriana-kelly-scatolini-nogueira/"
+    },
+    {
+     "data": "2026-12-30T08:43:28",
+     "titulo": "Ilda Benedita Rossate Raizer",
+     "url": "https://www.folhadevalinhos.com.br/obituario/ilda-benedita-rossate-raizer/"
+    },
+    {
+     "data": "2026-12-30T08:42:10",
+     "titulo": "Maria Eunice Gomes Homem",
+     "url": "https://www.folhadevalinhos.com.br/obituario/maria-eunice-gomes-homem/"
+    },
+    {
+     "data": "2026-12-30T08:08:11",
+     "titulo": "JovemTEC prorroga inscrições gratuitas até 10 de janeiro",
+     "url": "https://www.folhadevalinhos.com.br/terceiro-setor/jovemtec-prorroga-inscricoes-gratuitas-ate-10-de-janeiro/"
+    },
+    {
+     "data": "2026-12-30T07:56:21",
+     "titulo": "Defesa Civil de Valinhos orienta cuidados para o calor",
+     "url": "https://www.folhadevalinhos.com.br/destaque/defesa-civil-de-valinhos-orienta-cuidados-para-o-calor/"
+    },
     {
      "data": "2026-12-29T23:06:59",
      "titulo": "Às véspera da Mega da Virada Valinhos também busca 1º prêmio bilionário",
@@ -104,11 +351,6 @@
      "url": "https://www.folhadevalinhos.com.br/opniao/a-paz-que-excede-o-ruido-o-sentido-do-natal/"
     },
     {
-     "data": "2026-12-28T09:08:38",
-     "titulo": "Feiras livres têm agenda especial no Ano Novo em Valinhos",
-     "url": "https://www.folhadevalinhos.com.br/destaque/feiras-livres-tem-agenda-especial-no-ano-novo-em-valinhos/"
-    },
-    {
      "data": "2026-12-28T08:51:30",
      "titulo": "Trem Intercidades avança com obras em cinco municípios da região",
      "url": "https://www.folhadevalinhos.com.br/destaque/trem-intercidades-avanca-com-obras-em-cinco-municipios-da-regiao/"
@@ -167,57 +409,17 @@
      "data": "2026-12-24T14:44:33",
      "titulo": "“Aprovação traz cobrança redobrada”, diz Franklin em entrevista",
      "url": "https://www.folhadevalinhos.com.br/destaque/aprovacao-traz-cobranca-redobrada-diz-franklin-em-entrevista/"
-    },
-    {
-     "data": "2026-12-24T14:03:36",
-     "titulo": "Onda de calor põe Valinhos em alerta até segunda-feira (28)",
-     "url": "https://www.folhadevalinhos.com.br/destaque/onda-de-calor-poe-valinhos-em-alerta-ate-segunda-feira-28/"
-    },
-    {
-     "data": "2026-12-24T10:32:06",
-     "titulo": "Trem Intercidades Eixo Norte tem novas desapropriações ao longo da ferrovia entre Campinas, Valinhos e Vinhedo",
-     "url": "https://www.folhadevalinhos.com.br/destaque/trem-intercidades-eixo-norte-tem-novas-desapropriacoes-ao-longo-da-ferrovia-entre-campinas-valinhos-e-vinhedo/"
-    },
-    {
-     "data": "2026-12-24T09:55:10",
-     "titulo": "Obras do Trem Intercidades avançam em 2026 e chegam a Valinhos e Louveira",
-     "url": "https://www.folhadevalinhos.com.br/destaque/obras-do-trem-intercidades-avancam-em-2026-e-chegam-a-valinhos-e-louveira/"
-    },
-    {
-     "data": "2026-12-24T09:19:38",
-     "titulo": "Americana: menina de 9 anos forma 130 guardiões ambientais",
-     "url": "https://www.folhadevalinhos.com.br/rmc/americana-menina-de-9-anos-forma-130-guardioes-ambientais/"
-    },
-    {
-     "data": "2026-12-23T16:41:45",
-     "titulo": "JOMI rende ouro e bronze para atletas valinhenses",
-     "url": "https://www.folhadevalinhos.com.br/destaque/jomi-rende-ouro-e-bronze-para-atletas-valinhenses/"
-    },
-    {
-     "data": "2026-12-23T14:48:16",
-     "titulo": "Seis cidades aderem à Unidade Regional de Saneamento Básico",
-     "url": "https://www.folhadevalinhos.com.br/destaque/seis-cidades-aderem-a-unidade-regional-de-saneamento-basico/"
-    },
-    {
-     "data": "2026-12-23T14:43:15",
-     "titulo": "Voluntários levam Natal a mais de 300 crianças do São Bento",
-     "url": "https://www.folhadevalinhos.com.br/destaque/voluntarios-levam-natal-a-mais-de-300-criancas-do-sao-bento/"
-    },
-    {
-     "data": "2026-12-23T11:17:33",
-     "titulo": "Prefeitura conclui pavimentação em trecho de erosão no Jardim Samambaia",
-     "url": "https://www.folhadevalinhos.com.br/destaque/prefeitura-conclui-pavimentacao-em-trecho-de-erosao-no-jardim-samambaia/"
-    },
-    {
-     "data": "2026-12-23T10:38:10",
-     "titulo": "Secretária estadual entrega prêmio ao DAEV por obra de modernização da rede no São Cristóvão",
-     "url": "https://www.folhadevalinhos.com.br/destaque/secretaria-estadual-entrega-premio-ao-daev-por-obra-de-modernizacao-da-rede-no-sao-cristovao/"
     }
    ]
   },
   "PF": {
    "fonte": "Pé de Figo",
    "itens": [
+    {
+     "data": "2026-12-30T16:23:56",
+     "titulo": "Valinhos tem orçamento bilionário. Quanto dessa riqueza se transforma em qualidade de vida?",
+     "url": "https://pedefigo.com/2026/12/30/valinhos-tem-orcamento-bilionario-quanto-dessa-riqueza-se-transforma-em-qualidade-de-vida/"
+    },
     {
      "data": "2026-12-27T07:21:43",
      "titulo": "IPS 2026: Valinhos é destaque nacional em qualidade ambiental, mas está entre as piores cidades em inclusão social",
@@ -412,11 +614,6 @@
      "data": "2026-10-24T16:57:19",
      "titulo": "A Orquestra Jazz Sinfônica de Valinhos merece aplausos, não uma despedida!",
      "url": "https://pedefigo.com/2026/10/24/a-orquestra-jazz-sinfonica-de-valinhos-merece-aplausos-nao-uma-despedida/"
-    },
-    {
-     "data": "2026-10-22T19:08:02",
-     "titulo": "Prefeitura propõe extinguir Orquestra Jazz Sinfônica de Valinhos e surpreende músicos com votação de urgência na Câmara",
-     "url": "https://pedefigo.com/2026/10/22/prefeitura-propoe-extinguir-orquestra-jazz-sinfonica-de-valinhos-e-surpreende-musicos-com-votacao-de-urgencia-na-camara/"
     }
    ]
   },
@@ -424,15 +621,15 @@
    "fonte": "Prefeitura de Valinhos",
    "itens": [
     {
-     "titulo": "Há 15 horas DEZ 29 Segurança Pública Defesa Civil de Valinhos orienta população sobre cuidados durante períodos de calor intenso Campanha alerta para os riscos das altas temperaturas, reforça medidas de proteção à saúde e incentiva o consumo consciente de água",
+     "titulo": "Ontem DEZ 29 Segurança Pública Defesa Civil de Valinhos orienta população sobre cuidados durante períodos de calor intenso Campanha alerta para os riscos das altas temperaturas, reforça medidas de proteção à saúde e incentiva o consumo consciente de água",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60378/defesa-civil-de-valinhos-orienta-populacao-sobre-cuidados-durante-periodos-de-calor-intenso/"
     },
     {
-     "titulo": "Há 6 dias DEZ 23 Esportes e Lazer Valinhos encerra ano esportivo de 2026 com resultados expressivos na melhor idade Cidade celebra pódios no JOMI e desempenho de destaque na Natação Master, com dezenas de medalhas e atletas entre os melhores do Estado",
+     "titulo": "23 DEZ 2026 - 15h10 DEZ 23 Esportes e Lazer Valinhos encerra ano esportivo de 2026 com resultados expressivos na melhor idade Cidade celebra pódios no JOMI e desempenho de destaque na Natação Master, com dezenas de medalhas e atletas entre os melhores do Estado",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60377/valinhos-encerra-ano-esportivo-de-2026-com-resultados-expressivos-na-melhor-idade/"
     },
     {
-     "titulo": "Há 6 dias DEZ 23 Obras Prefeitura conclui pavimentação em trecho afetado por erosão no Jardim Samambaia Obra de contenção na Rua Anna Formágio atende a uma reivindicação de 13 anos dos moradores; via permanece interditada nos próximos dias para a execução dos serviços finais",
+     "titulo": "23 DEZ 2026 - 10h57 DEZ 23 Obras Prefeitura conclui pavimentação em trecho afetado por erosão no Jardim Samambaia Obra de contenção na Rua Anna Formágio atende a uma reivindicação de 13 anos dos moradores; via permanece interditada nos próximos dias para a execução dos serviços finais",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60376/prefeitura-conclui-pavimentacao-em-trecho-afetado-por-erosao-no-jardim-samambaia/"
     },
     {
@@ -553,7 +750,204 @@
    "fonte": "Jornal de Vinhedo",
    "itens": [
     {
-     "erro": "<urlopen error [Errno 101] Network is unreachable>"
+     "data": "2026-12-30T19:23:50",
+     "titulo": "Telonas: os filmes mais aguardados de 2027",
+     "url": "https://jornaldevinhedo.com.br/telonas-os-filmes-mais-aguardados-de-2027/"
+    },
+    {
+     "data": "2026-12-30T18:55:33",
+     "titulo": "Panda lidera músicas mais ouvidas no Spotify Brasil em 2026; funk também domina ranking",
+     "url": "https://jornaldevinhedo.com.br/panda-lidera-musicas-mais-ouvidas-no-spotify-brasil-em-2026-funk-tambem-domina-ranking/"
+    },
+    {
+     "data": "2026-12-30T18:36:37",
+     "titulo": "Copa do Mundo, eleições e até meme: veja o que os brasileiros mais pesquisaram no Google em 2026",
+     "url": "https://jornaldevinhedo.com.br/copa-do-mundo-eleicoes-e-ate-meme-veja-o-que-os-brasileiros-mais-pesquisaram-no-google-em-2026/"
+    },
+    {
+     "data": "2026-12-30T18:19:18",
+     "titulo": "Suspense lidera lista dos livros mais vendidos no Brasil em 2026; veja o ranking",
+     "url": "https://jornaldevinhedo.com.br/suspense-lidera-lista-dos-livros-mais-vendidos-no-brasil-em-2026-veja-o-ranking/"
+    },
+    {
+     "data": "2026-12-30T18:12:50",
+     "titulo": "Homem-Aranha lidera ranking das maiores bilheterias do cinema mundial em 2026",
+     "url": "https://jornaldevinhedo.com.br/homem-aranha-lidera-ranking-das-maiores-bilheterias-do-cinema-mundial-em-2026/"
+    },
+    {
+     "data": "2026-12-30T17:51:54",
+     "titulo": "Calor extremo: Saúde publica orientações para proteger idosos",
+     "url": "https://jornaldevinhedo.com.br/calor-extremo-saude-publica-orientacoes-para-proteger-idosos/"
+    },
+    {
+     "data": "2026-12-30T12:58:47",
+     "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
+     "url": "https://jornaldevinhedo.com.br/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-a-la-nina/"
+    },
+    {
+     "data": "2026-12-30T12:51:40",
+     "titulo": "IPVA 2027 já pode ser consultado em São Paulo; pagamento começa em 11 de janeiro",
+     "url": "https://jornaldevinhedo.com.br/ipva-2027-ja-pode-ser-consultado-em-sao-paulo-pagamento-comeca-em-11-de-janeiro/"
+    },
+    {
+     "data": "2026-12-29T12:11:02",
+     "titulo": "Anhanguera e Bandeirantes esperam 2,25 milhões de veículos",
+     "url": "https://jornaldevinhedo.com.br/anhanguera-e-bandeirantes-esperam-225-milhoes-de-veiculos/"
+    },
+    {
+     "data": "2026-12-28T18:09:43",
+     "titulo": "Louveira altera coleta de lixo na semana do Réveillon",
+     "url": "https://jornaldevinhedo.com.br/louveira-altera-coleta-de-lixo-na-semana-do-reveillon/"
+    },
+    {
+     "data": "2026-12-28T14:48:40",
+     "titulo": "Vinhedo tem alerta vermelho para onda de calor e previsão de temporais nos próximos dias",
+     "url": "https://jornaldevinhedo.com.br/vinhedo-tem-alerta-vermelho-para-onda-de-calor-e-previsao-de-temporais-nos-proximos-dias/"
+    },
+    {
+     "data": "2026-12-22T18:04:22",
+     "titulo": "Obras do trem avançam em Vinhedo e outras quatro cidades",
+     "url": "https://jornaldevinhedo.com.br/obras-do-trem-avancam-em-vinhedo-e-outras-quatro-cidades/"
+    },
+    {
+     "data": "2026-12-22T17:57:15",
+     "titulo": "Valinhos inicia produção de doces para a Festa do Figo",
+     "url": "https://jornaldevinhedo.com.br/valinhos-inicia-producao-de-doces-para-a-festa-do-figo/"
+    },
+    {
+     "data": "2026-12-22T12:23:39",
+     "titulo": "Bancos terão horários especiais de funcionamento no fim do ano",
+     "url": "https://jornaldevinhedo.com.br/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano/"
+    },
+    {
+     "data": "2026-12-22T12:06:52",
+     "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
+     "url": "https://jornaldevinhedo.com.br/receita-abre-consulta-a-lote-da-malha-fina-do-imposto-de-renda/"
+    },
+    {
+     "data": "2026-12-22T11:51:48",
+     "titulo": "Verão começou com previsão de calor e pancadas de chuva em Vinhedo",
+     "url": "https://jornaldevinhedo.com.br/verao-comecou-com-previsao-de-calor-e-pancadas-de-chuva-em-vinhedo/"
+    },
+    {
+     "data": "2026-12-18T19:13:42",
+     "titulo": "Serviços municipais retomam atendimento em 4 de janeiro; veja o que funciona no recesso",
+     "url": "https://jornaldevinhedo.com.br/servicos-municipais-retomam-atendimento-em-4-de-janeiro-veja-o-que-funciona-no-recesso/"
+    },
+    {
+     "data": "2026-12-18T18:45:57",
+     "titulo": "Homem é preso por tráfico de drogas após entrar em banheiro público",
+     "url": "https://jornaldevinhedo.com.br/homem-e-preso-por-trafico-de-drogas-apos-entrar-em-banheiro-publico/"
+    },
+    {
+     "data": "2026-12-18T18:30:15",
+     "titulo": "Vinhedo terá mudanças na coleta de lixo durante as festas de fim de ano",
+     "url": "https://jornaldevinhedo.com.br/vinhedo-tera-mudancas-na-coleta-de-lixo-durante-as-festas-de-fim-de-ano/"
+    },
+    {
+     "data": "2026-12-16T23:30:14",
+     "titulo": "Natal na Expoflora entra no último fim de semana em Holambra",
+     "url": "https://jornaldevinhedo.com.br/natal-na-expoflora-entra-no-ultimo-fim-de-semana-em-holambra/"
+    },
+    {
+     "data": "2026-12-16T23:21:54",
+     "titulo": "Vinhedo reforça proibição de fogos de artifício com estampido",
+     "url": "https://jornaldevinhedo.com.br/vinhedo-reforca-proibicao-de-fogos-de-artificio-com-estampido/"
+    },
+    {
+     "data": "2026-12-16T23:11:24",
+     "titulo": "Valinhos terá último sábado de vacinação do ano",
+     "url": "https://jornaldevinhedo.com.br/valinhos-tera-ultimo-sabado-de-vacinacao-do-ano/"
+    },
+    {
+     "data": "2026-12-16T23:00:13",
+     "titulo": "Atleta faz história no taekwondo de Louveira",
+     "url": "https://jornaldevinhedo.com.br/atleta-faz-historia-no-taekwondo-de-louveira/"
+    },
+    {
+     "data": "2026-12-16T22:48:55",
+     "titulo": "Ceia de Natal: preços de alimentos variam até 141% na região",
+     "url": "https://jornaldevinhedo.com.br/ceia-de-natal-precos-de-alimentos-variam-ate-141-na-regiao/"
+    },
+    {
+     "data": "2026-12-15T20:04:33",
+     "titulo": "Câmara elege primeira mulher para a Presidência do Legislativo",
+     "url": "https://jornaldevinhedo.com.br/camara-elege-primeira-mulher-para-a-presidencia-do-legislativo/"
+    },
+    {
+     "data": "2026-12-15T17:13:42",
+     "titulo": "Valinhos recebe Grande Concerto de Natal com orquestra, coral e espetáculo cênico",
+     "url": "https://jornaldevinhedo.com.br/valinhos-recebe-grande-concerto-de-natal-com-orquestra-coral-e-espetaculo-cenico/"
+    },
+    {
+     "data": "2026-12-15T15:17:49",
+     "titulo": "Feira do Produtor de Valinhos terá chegada do Trenó do Noel e música ao vivo",
+     "url": "https://jornaldevinhedo.com.br/feira-do-produtor-de-valinhos-tera-chegada-do-treno-do-noel-e-musica-ao-vivo/"
+    },
+    {
+     "data": "2026-12-15T14:41:49",
+     "titulo": "Venda de livros supera 49,5 milhões de exemplares no Brasil em 2026",
+     "url": "https://jornaldevinhedo.com.br/venda-de-livros-supera-495-milhoes-de-exemplares-no-brasil-em-2026/"
+    },
+    {
+     "data": "2026-12-15T14:32:58",
+     "titulo": "Beber água é essencial para o bom funcionamento do corpo",
+     "url": "https://jornaldevinhedo.com.br/beber-agua-e-essencial-para-o-bom-funcionamento-do-corpo/"
+    },
+    {
+     "data": "2026-12-15T14:27:01",
+     "titulo": "Meu INSS ganha ferramenta de inteligência artificial",
+     "url": "https://jornaldevinhedo.com.br/meu-inss-ganha-ferramenta-de-inteligencia-artificial/"
+    },
+    {
+     "data": "2026-12-15T14:16:35",
+     "titulo": "Polícia Federal lança novo formulário para solicitação de passaporte integrado ao Gov.br",
+     "url": "https://jornaldevinhedo.com.br/policia-federal-lanca-novo-formulario-para-solicitacao-de-passaporte-integrado-ao-gov-br/"
+    },
+    {
+     "data": "2026-12-15T13:56:00",
+     "titulo": "Ingressos promocionais para “O Corcunda de Notre Dame” vão até esta terça",
+     "url": "https://jornaldevinhedo.com.br/ingressos-promocionais-para-o-corcunda-de-notre-dame-vao-ate-esta-terca/"
+    },
+    {
+     "data": "2026-12-15T13:47:13",
+     "titulo": "Boteco do Babu conquista o título do Campeonato de Futebol Sênior de Vinhedo",
+     "url": "https://jornaldevinhedo.com.br/boteco-do-babu-conquista-o-titulo-do-campeonato-de-futebol-senior-de-vinhedo/"
+    },
+    {
+     "data": "2026-12-15T13:43:45",
+     "titulo": "Natação máster de Vinhedo conquista 36 medalhas no Campeonato Paulista de Verão",
+     "url": "https://jornaldevinhedo.com.br/natacao-master-de-vinhedo-conquista-36-medalhas-no-campeonato-paulista-de-verao/"
+    },
+    {
+     "data": "2026-12-15T13:36:35",
+     "titulo": "Craque de Bola A e Belletti Academy B são campeões do Futsal de Base 2026",
+     "url": "https://jornaldevinhedo.com.br/craque-de-bola-a-e-belletti-academy-b-sao-campeoes-do-futsal-de-base-2026/"
+    },
+    {
+     "data": "2026-12-15T13:24:38",
+     "titulo": "Prazo para renegociar dívidas com o município termina nesta sexta-feira",
+     "url": "https://jornaldevinhedo.com.br/prazo-para-renegociar-dividas-com-o-municipio-termina-nesta-sexta-feira/"
+    },
+    {
+     "data": "2026-12-15T13:15:41",
+     "titulo": "Férias escolares: brincadeiras, jogos e filmes para transformar o tempo livre",
+     "url": "https://jornaldevinhedo.com.br/ferias-escolares-brincadeiras-jogos-e-filmes-para-transformaro-tempo-livre/"
+    },
+    {
+     "data": "2026-12-15T12:43:41",
+     "titulo": "Cidade pode registrar 31°C e tem previsão de temporais nesta terça-feira",
+     "url": "https://jornaldevinhedo.com.br/cidade-pode-registrar-33c-e-tem-previsao-de-temporais-nesta-terca-feira/"
+    },
+    {
+     "data": "2026-12-15T12:31:07",
+     "titulo": "Presépio Vivo ocupa jardins de Jundiaí em oito noites gratuitas",
+     "url": "https://jornaldevinhedo.com.br/presepio-vivo-ocupa-jardins-de-jundiai-em-oito-noites-gratuitas/"
+    },
+    {
+     "data": "2026-12-14T12:52:08",
+     "titulo": "Filhote de girafa nasce em Itatiba e ganha repercussão",
+     "url": "https://jornaldevinhedo.com.br/filhote-de-girafa-nasce-em-itatiba-e-ganha-repercussao/"
     }
    ]
   },
@@ -561,79 +955,79 @@
    "fonte": "Canal Vinhedo (Canal Estado)",
    "itens": [
     {
-     "titulo": "VinhedoGCM prende homem por tráfico de drogas após encontrar entorpecentes em banheiro público de VinhedoSuspeito tentou deixar banheiro ao perceber aproximação da viatura; agentes apreenderam entorpecentes e R$ 100 em dinheiro.Por Amanda Mendes · há 12 dias · 1 min de leitura",
+     "titulo": "VinhedoGCM prende homem por tráfico de drogas após encontrar entorpecentes em banheiro público de VinhedoSuspeito tentou deixar banheiro ao perceber aproximação da viatura; agentes apreenderam entorpecentes e R$ 100 em dinheiro.Por Amanda Mendes · há 13 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/gcm-prende-homem-por-trafico-de-drogas-apos-encontrar-entorpecentes-em-banheiro-publico-de-vinhedo-d736e362"
     },
     {
-     "titulo": "VinhedoRecesso de fim de ano altera funcionamento dos serviços públicos em VinhedoPor Luís A. Coelho · há 13 dias · 4 min de leitura",
+     "titulo": "VinhedoRecesso de fim de ano altera funcionamento dos serviços públicos em VinhedoPor Luís A. Coelho · há 14 dias · 4 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/recesso-de-fim-de-ano-altera-funcionamento-dos-servicos-publicos-em-vinhedo-1a7de0a5"
     },
     {
-     "titulo": "VinhedoRocinhense e Craque de Bola conquistam títulos em VinhedoPor Amanda Mendes · há 14 dias · 1 min de leitura",
+     "titulo": "VinhedoRocinhense e Craque de Bola conquistam títulos em VinhedoPor Amanda Mendes · há 15 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/rocinhense-e-craque-de-bola-conquistam-titulos-em-vinhedo-08e65ae3"
     },
     {
-     "titulo": "EntretenimentoCorcunda de Notre Dame tem lote promocional até esta terçaO último dia para compra de ingressos promocionais do musical O Corcunda de Notre Dame é nesta terça-feira (15). As apresentações acontecem nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em Vinhedo.Por Amanda Mendes · há 15 dias · 2 min de leitura",
+     "titulo": "EntretenimentoCorcunda de Notre Dame tem lote promocional até esta terçaO último dia para compra de ingressos promocionais do musical O Corcunda de Notre Dame é nesta terça-feira (15). As apresentações acontecem nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em Vinhedo.Por Amanda Mendes · há 16 dias · 2 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/corcunda-de-notre-dame-tem-lote-promocional-ate-esta-terca-a5345f27"
     },
     {
-     "titulo": "ClimaCalor e temporais em Vinhedo nesta terça-feiraVinhedo deve ter terça-feira (15) de calor e instabilidade, com temperaturas entre 22°C e 33°C e possibilidade de pancadas de chuva, trovoadas e temporais, principalmente entre a tarde e a noite. O Inmet emitiu alerta de perigo potencial para tempestades em áreas do Estado de São Paulo.Por Amanda Mendes · há 15 dias · 1 min de leitura",
+     "titulo": "ClimaCalor e temporais em Vinhedo nesta terça-feiraVinhedo deve ter terça-feira (15) de calor e instabilidade, com temperaturas entre 22°C e 33°C e possibilidade de pancadas de chuva, trovoadas e temporais, principalmente entre a tarde e a noite. O Inmet emitiu alerta de perigo potencial para tempestades em áreas do Estado de São Paulo.Por Amanda Mendes · há 16 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/calor-e-temporais-em-vinhedo-nesta-terca-feira-8b0af38a"
     },
     {
-     "titulo": "VinhedoPrazo para adesão ao Refis termina nesta sexta em VinhedoCom descontos de até 95% sobre juros e multas e parcelamento em até 72 vezes, o prazo para adesão ao Refis de Vinhedo termina nesta sexta-feira (18), às 12h. A negociação contempla pessoas físicas e jurídicas com débitos municipais.Por Amanda Mendes · há 16 dias · 2 min de leitura",
+     "titulo": "VinhedoPrazo para adesão ao Refis termina nesta sexta em VinhedoCom descontos de até 95% sobre juros e multas e parcelamento em até 72 vezes, o prazo para adesão ao Refis de Vinhedo termina nesta sexta-feira (18), às 12h. A negociação contempla pessoas físicas e jurídicas com débitos municipais.Por Amanda Mendes · há 17 dias · 2 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/prazo-para-adesao-ao-refis-termina-nesta-sexta-em-vinhedo-250d5179"
     },
     {
-     "titulo": "VinhedoVinhedo destina 120 kits de Natal a mães atípicas e famílias em vulnerabilidadeDoação da COIM Brasil reuniu panetones e sucos em campanha pelo Dia Internacional do Voluntário.Por Amanda Mendes · há 19 dias · 1 min de leitura",
+     "titulo": "VinhedoVinhedo destina 120 kits de Natal a mães atípicas e famílias em vulnerabilidadeDoação da COIM Brasil reuniu panetones e sucos em campanha pelo Dia Internacional do Voluntário.Por Amanda Mendes · há 20 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-destina-120-kits-de-natal-a-maes-atipicas-e-familias-em-vulnerabilidade-6d0f57f8"
     },
     {
-     "titulo": "VinhedoMusical ‘O Corcunda de Notre Dame’ terá duas sessões em São PedroO musical O Corcunda de Notre Dame será apresentado nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em São Pedro. A montagem do Centro Artístico Sylvia Prado reúne alunos e artistas selecionados em audição aberta. Os ingressos do lote promocional estão à venda até 15 de dezembro.Por Amanda Mendes · há 19 dias · 1 min de leitura",
+     "titulo": "VinhedoMusical ‘O Corcunda de Notre Dame’ terá duas sessões em São PedroO musical O Corcunda de Notre Dame será apresentado nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em São Pedro. A montagem do Centro Artístico Sylvia Prado reúne alunos e artistas selecionados em audição aberta. Os ingressos do lote promocional estão à venda até 15 de dezembro.Por Amanda Mendes · há 20 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/musical-o-corcunda-de-notre-dame-tera-duas-sessoes-em-sao-pedro-265832ee"
     },
     {
-     "titulo": "EconomiaUnilever anuncia R$ 1 bilhão; Vinhedo é beneficiadaA Unilever anunciou aporte de R$ 1 bilhão para ampliar a capacidade produtiva de sua divisão de cuidados com a casa no Brasil, com Vinhedo entre os quatro municípios contemplados. Os recursos serão aplicados até o fim de 2027.Por Amanda Mendes · há 21 dias · 1 min de leitura",
+     "titulo": "EconomiaUnilever anuncia R$ 1 bilhão; Vinhedo é beneficiadaA Unilever anunciou aporte de R$ 1 bilhão para ampliar a capacidade produtiva de sua divisão de cuidados com a casa no Brasil, com Vinhedo entre os quatro municípios contemplados. Os recursos serão aplicados até o fim de 2027.Por Amanda Mendes · há 22 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/unilever-anuncia-r-1-bilhao-vinhedo-e-beneficiada-9d1f51c2"
     },
     {
-     "titulo": "EsporteNatação máster de Vinhedo conquista sete troféusA equipe de natação máster de Vinhedo encerrou o Circuito UNAMI 2026 com sete troféus individuais e a 12ª colocação geral. Tiago Bernal venceu a categoria 45+ e foi um dos destaques da equipe.Por Amanda Mendes · há 21 dias · 1 min de leitura",
+     "titulo": "EsporteNatação máster de Vinhedo conquista sete troféusA equipe de natação máster de Vinhedo encerrou o Circuito UNAMI 2026 com sete troféus individuais e a 12ª colocação geral. Tiago Bernal venceu a categoria 45+ e foi um dos destaques da equipe.Por Amanda Mendes · há 22 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/natacao-master-de-vinhedo-conquista-sete-trofeus-648ad5b6"
     },
     {
-     "titulo": "VinhedoCarateca de Vinhedo conquista ouro no Mundial EscolarA carateca Yasmin Antunes de Souza, de Vinhedo, conquistou neste domingo (6) a medalha de ouro no Campeonato Mundial Escolar de Karatê, no Rio de Janeiro. Representando o Brasil e o SESI Campinas, ela venceu a marroquina por 3 a 2 na final da categoria júnior acima de 66 kg.Por Amanda Mendes · há 23 dias · 1 min de leitura",
+     "titulo": "VinhedoCarateca de Vinhedo conquista ouro no Mundial EscolarA carateca Yasmin Antunes de Souza, de Vinhedo, conquistou neste domingo (6) a medalha de ouro no Campeonato Mundial Escolar de Karatê, no Rio de Janeiro. Representando o Brasil e o SESI Campinas, ela venceu a marroquina por 3 a 2 na final da categoria júnior acima de 66 kg.Por Amanda Mendes · há 24 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/carateca-de-vinhedo-conquista-ouro-no-mundial-escolar-d37a30f5"
     },
     {
-     "titulo": "VinhedoVinhedo precisa de 200 respostas para ter relatório sobre turismo localMoradores de Vinhedo podem participar até 24 de janeiro de 2027 de uma pesquisa do Governo de São Paulo sobre o turismo na cidade e na região. A consulta é gratuita e feita pela internet. Para receber um relatório com dados próprios, o município precisa reunir ao menos 200 respostas.Por Amanda Mendes · há 23 dias · 1 min de leitura",
+     "titulo": "VinhedoVinhedo precisa de 200 respostas para ter relatório sobre turismo localMoradores de Vinhedo podem participar até 24 de janeiro de 2027 de uma pesquisa do Governo de São Paulo sobre o turismo na cidade e na região. A consulta é gratuita e feita pela internet. Para receber um relatório com dados próprios, o município precisa reunir ao menos 200 respostas.Por Amanda Mendes · há 24 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-precisa-de-200-respostas-para-ter-relatorio-sobre-turismo-local-5d2e1f6c"
     },
     {
-     "titulo": "VinhedoVinhedo tem até 18 de dezembro para negociar débitos com a SanebaviMoradores de Vinhedo com débitos junto à Sanebavi têm até 18 de dezembro para negociar a dívida. O programa oferece 95% de desconto sobre juros e multas para pagamentos à vista e permite parcelamento em até 72 vezes. O atendimento presencial deve ser agendado pelo site da autarquia.Por Amanda Mendes · há 26 dias · 1 min de leitura",
+     "titulo": "VinhedoVinhedo tem até 18 de dezembro para negociar débitos com a SanebaviMoradores de Vinhedo com débitos junto à Sanebavi têm até 18 de dezembro para negociar a dívida. O programa oferece 95% de desconto sobre juros e multas para pagamentos à vista e permite parcelamento em até 72 vezes. O atendimento presencial deve ser agendado pelo site da autarquia.Por Amanda Mendes · há 27 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-tem-ate-18-de-dezembro-para-negociar-debitos-com-a-sanebavi-9bd407c8"
     },
     {
-     "titulo": "VinhedoExposição reúne até 40 presépios na Igreja Matriz de VinhedoA sexta edição da mostra terá obras brasileiras e estrangeiras e marcará os 800 anos da morte de São Francisco de Assis.Por Amanda Mendes · há 26 dias · 1 min de leitura",
+     "titulo": "VinhedoExposição reúne até 40 presépios na Igreja Matriz de VinhedoA sexta edição da mostra terá obras brasileiras e estrangeiras e marcará os 800 anos da morte de São Francisco de Assis.Por Amanda Mendes · há 27 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/exposicao-reune-ate-40-presepios-na-igreja-matriz-de-vinhedo-010f5ee7"
     },
     {
-     "titulo": "EducaçãoVinhedo terá programa Guri nas Escolas a partir de 2027Vinhedo receberá o programa Guri nas Escolas a partir de 2027, com implantação na Escola Municipal André Franco Montoro. A iniciativa amplia a formação musical gratuita para estudantes da rede pública, somando-se às atividades do Polo Guri.Por Amanda Mendes · há 27 dias · 1 min de leitura",
+     "titulo": "EducaçãoVinhedo terá programa Guri nas Escolas a partir de 2027Vinhedo receberá o programa Guri nas Escolas a partir de 2027, com implantação na Escola Municipal André Franco Montoro. A iniciativa amplia a formação musical gratuita para estudantes da rede pública, somando-se às atividades do Polo Guri.Por Amanda Mendes · há 28 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-tera-programa-guri-nas-escolas-a-partir-de-2027-e36923e5"
     },
     {
-     "titulo": "VinhedoVacina contra a Covid-19 em Vinhedo: veja quem pode receber as dosesMoradores de Vinhedo que fazem parte dos grupos prioritários podem procurar uma Unidade Básica de Saúde (UBS) para conferir se precisam atualizar a vacinação contra a Covid-19. A vacina é gratuita pelo SUS e faz parte do calendário de rotina para crianças de 6 meses a menores de 5 anos, gestantes e pessoas com 60 anos ou mais.Por Amanda Mendes · há 27 dias · 2 min de leitura",
+     "titulo": "VinhedoVacina contra a Covid-19 em Vinhedo: veja quem pode receber as dosesMoradores de Vinhedo que fazem parte dos grupos prioritários podem procurar uma Unidade Básica de Saúde (UBS) para conferir se precisam atualizar a vacinação contra a Covid-19. A vacina é gratuita pelo SUS e faz parte do calendário de rotina para crianças de 6 meses a menores de 5 anos, gestantes e pessoas com 60 anos ou mais.Por Amanda Mendes · há 28 dias · 2 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vacina-contra-a-covid-19-em-vinhedo-veja-quem-pode-receber-as-doses-ec39a8de"
     },
     {
-     "titulo": "EntretenimentoNatal Fantástico 2026 começa em VinhedoA cidade de Vinhedo dará início ao Natal Fantástico 2026 nesta sexta-feira, trazendo uma série de atividades para a população.Por Amanda Mendes · há 29 dias · 1 min de leitura",
+     "titulo": "EntretenimentoNatal Fantástico 2026 começa em VinhedoA cidade de Vinhedo dará início ao Natal Fantástico 2026 nesta sexta-feira, trazendo uma série de atividades para a população.Por Amanda Mendes · há 30 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/natal-fantastico-2026-comeca-em-vinhedo-3e3897de"
     },
     {
-     "titulo": "ClimaVinhedo em alerta para chuvas fortesA Defesa Civil alerta para chuvas intensas em Vinhedo. Moradores devem ficar atentos às condições climáticas.Por Amanda Mendes · há 29 dias · 1 min de leitura",
+     "titulo": "ClimaVinhedo em alerta para chuvas fortesA Defesa Civil alerta para chuvas intensas em Vinhedo. Moradores devem ficar atentos às condições climáticas.Por Amanda Mendes · há 30 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-em-alerta-para-chuvas-fortes-59433ae2"
     },
     {
-     "titulo": "VinhedoPalmares vence Canudos nos pênaltis e conquista a Copa VinhedoO Palmares F.C. conquistou o título da Copa Vinhedo de Futebol 2026 ao derrotar o E.C. Canudos nos pênaltis, neste domingo (29). A final foi disputada no Estádio Nelo Bracalente, no bairro Aquário, em Vinhedo.Por Amanda Mendes · há 30 dias · 1 min de leitura",
+     "titulo": "VinhedoPalmares vence Canudos nos pênaltis e conquista a Copa VinhedoO Palmares F.C. conquistou o título da Copa Vinhedo de Futebol 2026 ao derrotar o E.C. Canudos nos pênaltis, neste domingo (29). A final foi disputada no Estádio Nelo Bracalente, no bairro Aquário, em Vinhedo.Por Amanda Mendes · há 1 mês · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/palmares-vence-canudos-nos-penaltis-e-conquista-a-copa-vinhedo-6d6001d5"
     },
     {
