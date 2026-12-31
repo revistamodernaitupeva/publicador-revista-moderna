@@ -13,9 +13,17 @@
   "foto_credito": "Divulgação/Hospital Pio XII (via O Alto Uruguai)",
   "licenca_verificada": false,
   "horario": "2026-12-31T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-31T06:15:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2026-12-31T06:15:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18113429654633365",
+      "link": "https://www.instagram.com/reel/DhnlvPMO2J7/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2026-12-31T15:51:20.053603+00:00"
 }
