@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T08:38:23.337717+00:00",
+ "gerado_em": "2026-12-31T08:38:53.979305+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
@@ -211,14 +211,14 @@
    "fonte": "Destaque Regional",
    "itens": [
     {
+     "data": "2026-12-30T08:10:00",
+     "titulo": "Cajamar abriu 12 empresas por dia em 2026",
+     "url": "https://destaqueregional.com.br/cajamar-abriu-12-empresas-por-dia-em-2026/"
+    },
+    {
      "data": "2026-12-29T19:34:37",
      "titulo": "Vazamento faz Sabesp desligar água em Santana de Parnaíba e Pirapora",
      "url": "https://destaqueregional.com.br/vazamento-faz-sabesp-desligar-agua-em-santana-de-parnaiba-e-pirapora/"
-    },
-    {
-     "data": "2026-12-29T11:10:32",
-     "titulo": "Cajamar abriu 12 empresas por dia em 2026",
-     "url": "https://destaqueregional.com.br/cajamar-abriu-12-empresas-por-dia-em-2026/"
     },
     {
      "data": "2026-12-29T10:53:48",
@@ -461,7 +461,11 @@
    "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
    "itens": [
     {
-     "titulo": "Geral Valdeir falece em acidente de moto Um acidente fatal foi registrado na manhã de hoje, em Jundiaí. 😢 Infelizmente, Valdeir da Silva, de apenas 26 anos, não resistiu e foi a óbito. 🖤 ... 29/12/2026, 18:32",
+     "titulo": "Geral Goleiro do Santos morre em acidente de lancha O goleiro Diógenes Vinicius, de 25 anos, morreu após um acidente com uma lancha em Armação dos Búzios, no Rio de Janeiro. O corpo do jogador foi enc... 30/12/2026, 13:00",
+     "url": "https://www.cajamargerais.com.br/news/goleiro-do-santos-morre-em-acidente-de-lancha"
+    },
+    {
+     "titulo": "Geral Valdeir falece em acidente de moto 29/12/2026, 18:32",
      "url": "https://www.cajamargerais.com.br/news/valdeir-falece-em-acidente-de-moto"
     },
     {
@@ -615,16 +619,17 @@
     {
      "titulo": "Geral Lula cria novos impostos sobre investimentos imobiliário e agrário 10/12/2026, 16:44",
      "url": "https://www.cajamargerais.com.br/news/lula-cria-novos-impostos-sobre-investimentos-imobiliario-e-agrario"
-    },
-    {
-     "titulo": "Geral Deputada do PSOL é contra a redução da maioridade penal 10/12/2026, 13:21",
-     "url": "https://www.cajamargerais.com.br/news/deputada-do-psol-e-contra-a-reducao-da-maioridade-penal"
     }
    ]
   },
   "RN": {
    "fonte": "RNews",
    "itens": [
+    {
+     "data": "2026-12-30T12:59:37",
+     "titulo": "Bancos fecham hoje e só reabrem na segunda-feira; veja o que pagar antes da virada",
+     "url": "https://rnews.com.br/bancos-fechados-horario-funcionamento-reveillon-2027/"
+    },
     {
      "data": "2026-12-22T15:19:48",
      "titulo": "Rodízio suspenso em SP: veja até quando carros podem circular sem restrição de placa",
@@ -819,17 +824,17 @@
      "data": "2026-11-13T13:33:31",
      "titulo": "Franco da Rocha terá carreata de Natal e atrações gratuitas neste sábado, 14",
      "url": "https://rnews.com.br/franco-da-rocha-carreata-de-natal-atracoes-gratuitas/"
-    },
-    {
-     "data": "2026-11-13T12:33:30",
-     "titulo": "Covid-19 volta a crescer em São Paulo; Fiocruz alerta para casos graves",
-     "url": "https://rnews.com.br/covid-19-volta-a-crescer-em-sao-paulo-casos-graves/"
     }
    ]
   },
   "JRG": {
    "fonte": "Jornal da Região – Cajamar",
    "itens": [
+    {
+     "data": "2026-12-30T16:59:34",
+     "titulo": "Acidente na Rodovia dos Bandeirantes envolve 10 carros",
+     "url": "https://jr.jor.br/2026/12/30/acidente-na-rodovia-dos-bandeirantes-envolve-10-carros/"
+    },
     {
      "data": "2026-12-29T10:00:58",
      "titulo": "Bolsa Família: Prefeitura de Cajamar convoca famílias",
@@ -1024,11 +1029,6 @@
      "data": "2026-08-28T10:03:26",
      "titulo": "Bandidos roubam carga de R$ 745 mil em remédios oncológicos",
      "url": "https://jr.jor.br/2026/08/28/bandidos-roubam-carga-de-r-745-mil-em-remedios-oncologicos/"
-    },
-    {
-     "data": "2026-08-24T18:33:50",
-     "titulo": "Prefeito Kauãn abraça campanha de Danilo Joan para deputado estadual",
-     "url": "https://jr.jor.br/2026/08/24/prefeito-kauan-abraca-campanha-de-danilo-joan-para-deputado-estadual/"
     }
    ]
   },
@@ -1351,6 +1351,11 @@
    "fonte": "Jornal Digital da Região Oeste (reserva; repete a Prefeitura)",
    "itens": [
     {
+     "data": "2026-12-30T08:02:56",
+     "titulo": "Kauãn destaca avanços em Cajamar ao celebrar dois anos do Complexo de Saúde",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-destaca-avancos-em-cajamar-ao-celebrar-dois-anos-do-complexo-de-saude/"
+    },
+    {
      "data": "2026-12-26T08:04:26",
      "titulo": "Megaoperação contra motos barulhentas recolhe cinco guinchos lotados na noite de Natal em Cajamar",
      "url": "https://jornaldigitaldaregiaooeste.com.br/megaoperacao-contra-motos-barulhentas-recolhe-cinco-guinchos-lotados-na-noite-de-natal-em-cajamar/"
@@ -1544,11 +1549,6 @@
      "data": "2026-11-13T08:08:46",
      "titulo": "Cajamar abre inscrições para a 2ª edição do Concurso Natal Iluminado, com prêmios de até R$ 8 mil",
      "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-abre-inscricoes-para-a-2a-edicao-do-concurso-natal-iluminado-com-premios-de-ate-r-8-mil/"
-    },
-    {
-     "data": "2026-11-12T19:15:39",
-     "titulo": "Rodrigo França apresenta o solo “Eu Sou Um Hamlet” em Cajamar (SP), no dia 21 de novembro",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/rodrigo-franca-apresenta-o-solo-eu-sou-um-hamlet-em-cajamar-sp-no-dia-21-de-novembro/"
     }
    ]
   },
