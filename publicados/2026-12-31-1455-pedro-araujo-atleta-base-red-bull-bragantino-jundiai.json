@@ -21,7 +21,7 @@
     "revistamodernaitupeva"
   ],
   "horario": "2026-12-31T14:55:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovacao": "aprovado pelo usuario (postar agora 31/12 14:36)",
   "site": {
     "titulo": "Conheça Pedro Araújo, jovem atleta da base do Red Bull Bragantino",
@@ -31,5 +31,20 @@
     "tags": [
       "Conheça"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18100390055193517",
+      "link": "https://www.instagram.com/p/Dhny8IDnX-R/"
+    },
+    "facebook": {
+      "id": "464166133630381_1734958934663178"
+    },
+    "site": {
+      "id": 13055,
+      "link": "https://arevistamoderna.com.br/conheca-pedro-araujo-jovem-atleta-da-base-do-red-bull-bragantino/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-31T17:46:43.466670+00:00"
 }
