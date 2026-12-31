@@ -13,11 +13,26 @@
   "foto_credito": "Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2026-12-30T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Jundiaí regulamenta lei que proíbe fogos com estampido: Guarda Municipal poderá multar e apreender artefatos",
     "texto": "Às vésperas das comemorações de Ano Novo, a Prefeitura de Jundiaí regulamentou a Lei Municipal 9.454/2020, que proíbe o manuseio, a utilização e a soltura de fogos de artifício com estampido. Aprovada pela Câmara em 2020, a lei ainda não tinha regras claras de fiscalização, que agora foram definidas em decreto.\n\nA proibição vale em todo o território do município, em áreas urbanas e rurais, em espaços públicos e privados. Constatada a irregularidade, a Guarda Municipal poderá autuar os responsáveis, apreender os artefatos e, nos casos previstos no decreto, interditar espetáculos pirotécnicos.\n\nAs denúncias podem ser feitas pelos canais oficiais da Guarda Municipal, informando o local da ocorrência e, sempre que possível, enviando fotos ou vídeos que ajudem a identificar o infrator. A identidade de quem denuncia é mantida em sigilo. Os infratores terão 30 dias para pagar a multa ou apresentar defesa administrativa.\n\nSegundo a Prefeitura, a medida busca respeitar pessoas com sensibilidade auditiva, famílias atípicas, idosos e animais. A campanha “Festa Legal Não Tem Rojão”, do vereador Faouaz Taha, aborda o tema desde 2018.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2026-12-30-2200-fogos-estampido-jundiai-regulamentacao-multa-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17919289689575324",
+      "link": "https://www.instagram.com/p/Dhl-wpfjc6H/"
+    },
+    "facebook": {
+      "id": "464166133630381_1734126101413128"
+    },
+    "site": {
+      "id": 13041,
+      "link": "https://arevistamoderna.com.br/jundiai-regulamenta-lei-que-proibe-fogos-com-estampido-guarda-municipal-podera-multar-e-apreender-artefatos/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2026-12-31T00:51:19.483932+00:00"
 }
