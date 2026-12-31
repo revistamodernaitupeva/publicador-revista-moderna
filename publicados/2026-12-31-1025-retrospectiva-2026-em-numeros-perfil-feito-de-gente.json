@@ -17,6 +17,16 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2026-12-31T10:25:00-03:00",
-  "status": "aprovado",
-  "aprovacao": "aprovado pelo usuario (postar agora 31/12 10:08)"
+  "status": "publicado",
+  "aprovacao": "aprovado pelo usuario (postar agora 31/12 10:08)",
+  "resultado": {
+    "instagram": {
+      "id": "17980876968187681",
+      "link": "https://www.instagram.com/p/DhnUEHBEg8F/"
+    },
+    "facebook": {
+      "id": "464166133630381_1734674874691584"
+    }
+  },
+  "movido_em": "2026-12-31T13:16:52.022861+00:00"
 }
