@@ -1,10 +1,15 @@
 {
- "gerado_em": "2027-01-01T13:43:20.786906+00:00",
+ "gerado_em": "2027-01-01T15:43:46.606334+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2027-01-01T11:37:00",
+     "titulo": "Espaços culturais ganham rampas de acessibilidade e Jundiaí avança na democratização do acesso à cultura",
+     "url": "https://jundiai.sp.gov.br/noticias/2027/01/01/espacos-culturais-ganham-rampas-de-acessibilidade-e-jundiai-avanca-na-democratizacao-do-acesso-a-cultura/"
+    },
     {
      "data": "2027-01-01T10:13:00",
      "titulo": "Férias em Jundiaí: programação cultural, centros esportivos e parques são opções de lazer em janeiro",
@@ -199,11 +204,6 @@
      "data": "2026-12-22T09:10:41",
      "titulo": "Hospital São Vicente celebra 124 anos de história, caridade e compromisso com a vida",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/hospital-sao-vicente-celebra-124-anos-de-historia-caridade-e-compromisso-com-a-vida/"
-    },
-    {
-     "data": "2026-12-22T08:56:00",
-     "titulo": "Parques municipais terão horários especiais de funcionamento durante as festas de fim de ano",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/parques-municipais-terao-horarios-especiais-de-funcionamento-durante-as-festas-de-fim-de-ano/"
     }
    ]
   },
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2027-01-01T12:12:53",
+     "titulo": "Novos impostos e cortes de incentivos fiscais entram em vigor em 2027; veja o que muda",
+     "url": "https://tribunadejundiai.com.br/economia/impostos-2027-pacote-fiscal-novas-regras/"
+    },
+    {
+     "data": "2027-01-01T11:46:51",
+     "titulo": "Jovem morre afogado em lago do Vale Azul, em Jundiaí, durante a madrugada",
+     "url": "https://tribunadejundiai.com.br/policia/jovem-morre-afogado-lago-vale-azul-jundiai/"
+    },
+    {
+     "data": "2027-01-01T11:33:18",
+     "titulo": "Férias em Jundiaí: programação cultural, centros esportivos e parques são opções de lazer em janeiro",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/ferias-em-jundiai-programacao-cultural-centros-esportivos-e-parques-sao-opcoes-de-lazer-em-janeiro/"
+    },
+    {
+     "data": "2027-01-01T11:31:24",
+     "titulo": "Mega da Virada 2026: confira as dezenas sorteadas para o prêmio de R$ 905 milhões",
+     "url": "https://tribunadejundiai.com.br/loterias/mega-da-virada-2026-resultado/"
+    },
+    {
      "data": "2027-01-01T10:08:11",
      "titulo": "Homem é suspeito de ameaçar matar a própria irmã e é abordado com arma de airsoft em Campo Limpo Paulista",
      "url": "https://tribunadejundiai.com.br/policia/homem-suspeito-ameacar-irma-arma-airsoft-campo-limpo-paulista/"
@@ -594,26 +614,6 @@
      "data": "2026-12-31T09:01:07",
      "titulo": "Moraes mantém penas de Bolsonaro e outros 25 condenados pela trama golpista",
      "url": "https://tribunadejundiai.com.br/politica/moraes-mantem-penas-bolsonaro-trama-golpista/"
-    },
-    {
-     "data": "2026-12-31T08:56:11",
-     "titulo": "Diógenes projetava 2027 vitorioso no Santos: “Orgulhoso de tudo que vivi, mas longe de estar satisfeito”",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/diogenes-projetava-2027-vitorioso-no-santos-orgulhoso-de-tudo-que-vivi-mas-longe-de-estar-satisfeito/"
-    },
-    {
-     "data": "2026-12-31T08:33:58",
-     "titulo": "Guarda Municipal de Jundiaí poderá fiscalizar motos barulhentas, ‘rolezinhos’ e manobras perigosas",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/guarda-municipal-fiscalizacao-motos-barulhentas-jundiai/"
-    },
-    {
-     "data": "2026-12-31T08:19:24",
-     "titulo": "São Paulo enxuga elenco para 2027 e segue novela com Lucas",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-enxuga-elenco-para-2027-e-segue-novela-com-lucas/"
-    },
-    {
-     "data": "2026-12-31T07:07:40",
-     "titulo": "Mega da Virada será sorteada somente em 2027: confira o horário e o que muda",
-     "url": "https://tribunadejundiai.com.br/loterias/mega-da-virada-2026-premio-data-sorteio-2/"
     }
    ]
   },
@@ -628,6 +628,22 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "VALE AZUL Jovem de 19 anos morre afogado ao tentar atravessar represa",
+     "url": "https://sampi.net.br/jundiai/noticias/3028871/jundiai/2027/01/jovem-de-19-anos-morre-afogado-ao-tentar-atravessar-represa-"
+    },
+    {
+     "titulo": "SANTOS Família e amigos se despedem do goleiro Diógenes",
+     "url": "https://sampi.net.br/jundiai/noticias/3028866/brasil-e-mundo/2027/01/familia-e-amigos-se-despedem-do-goleiro-diogenes"
+    },
+    {
+     "titulo": "EM JUNDIAÍ Venda de uvas em bancas de rua mantém tradição de fim de ano",
+     "url": "https://sampi.net.br/jundiai/noticias/3028859/jundiai/2027/01/-venda-de-uvas-em-bancas-de-rua-mantem-tradicao-de-fim-de-ano-"
+    },
+    {
+     "titulo": "PRÊMIO BILIONÁRIO Mega da Virada 2026: Confira os números sorteados",
+     "url": "https://sampi.net.br/jundiai/noticias/3028833/brasil-e-mundo/2027/01/mega-da-virada-2026-confira-os-numeros-sorteados"
+    },
     {
      "titulo": "ABC PAULISTA Explosão de artefato improvisado mata 3 pessoas",
      "url": "https://sampi.net.br/jundiai/noticias/3028831/brasil-e-mundo/2027/01/explosao-de-artefato-improvisado-mata-3-pessoas"
@@ -657,6 +673,10 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028811/brasil-e-mundo/2026/12/novo-salario-minimo-de-r1743-comeca-a-valer-nesta-sexta"
     },
     {
+     "titulo": "CAMPO LIMPO PAULISTA Após denúncia de ameaça, PM apreende arma de fogo falsa",
+     "url": "https://sampi.net.br/jundiai/noticias/3028808/policia/2027/01/apos-denuncia-de-ameaca-pm-apreende-arma-de-fogo-falsa"
+    },
+    {
      "titulo": "PÓS-TEMPORAL No RS, mais de 300 mil unidades seguem sem energia nesta quinta",
      "url": "https://sampi.net.br/jundiai/noticias/3028807/brasil-e-mundo/2026/12/no-rs-mais-de-300-mil-unidades-seguem-sem-energia-nesta-quinta"
     },
@@ -673,20 +693,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028800/jundiai/2026/12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro"
     },
     {
-     "titulo": "VEM, CHUVA! Réveillon deve ter calor intenso e risco de chuva em 17 capitais",
-     "url": "https://sampi.net.br/jundiai/noticias/3028799/brasil-e-mundo/2026/12/reveillon-deve-ter-calor-intenso-e-risco-de-chuva-em-17-capitais"
-    },
-    {
      "titulo": "SETE INTEGRANTES Quatro motocicletas depois, PM prende quadrilha de furtos",
      "url": "https://sampi.net.br/jundiai/noticias/3028798/jundiai/2026/12/quatro-motocicletas-depois-pm-prende-quadrilha-de-furtos"
-    },
-    {
-     "titulo": "FIM DE 2026 SP registra 8 mortes por afogamento em rios e represas",
-     "url": "https://sampi.net.br/jundiai/noticias/3028792/brasil-e-mundo/2026/12/sp-registra-8-mortes-por-afogamento-em-rios-e-represas"
-    },
-    {
-     "titulo": "ERA PROCURADO Criminoso procurado por sequestro-relâmpago é preso pela Romu",
-     "url": "https://sampi.net.br/jundiai/noticias/3028789/policia/2026/12/criminoso-procurado-por-sequestrorelampago-e-preso-pela-romu"
     },
     {
      "titulo": "2 EM JUNDIAÍ Procurado por stalking é preso após tentar invadir escola",
@@ -734,7 +742,7 @@
     },
     {
      "titulo": "IMPULSO NAS VENDAS Veja datas importantes para o Comércio no 1º semestre de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3028533/jundiai/2026/12/veja-datas-importantes-para-o-comercio-no-1-semestre-de-2027"
+     "url": "https://sampi.net.br/jundiai/noticias/3028533/jundiai/2027/01/veja-datas-importantes-para-o-comercio-no-1-semestre-de-2027"
     },
     {
      "titulo": "TRAGÉDIAPai de primeira viagem, Diógenes faria 26 anos na próxima semana",
@@ -743,10 +751,6 @@
     {
      "titulo": "AOS 25 ANOSMorto em Búzios, goleiro do Santos tem sonhos interrompidos",
      "url": "https://sampi.net.br/jundiai/noticias/3028528/esporte/2026/12/morto-em-buzios-goleiro-do-santos-tem-sonhos-interrompidos"
-    },
-    {
-     "titulo": "Adolescentes detidos traficando são liberados na delegacia",
-     "url": "https://sampi.net.br/jundiai/noticias/3028527/geral/2026/12/adolescentes-detidos-traficando-sao-liberados-na-delegacia"
     },
     {
      "titulo": "LUTOClubes e CBF lamentam morte do goleiro Diógenes",
@@ -783,10 +787,6 @@
     {
      "titulo": "TRAGÉDIAMãe, filho do goleiro do Santos e babá morrem em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028401/esporte/2026/12/mae-filho-do-goleiro-do-santos-e-baba-morrem-em-buzios"
-    },
-    {
-     "titulo": "PREOCUPAÇÃO Diógenes , goleiro do Santos, desaparece em acidente em Búzios",
-     "url": "https://sampi.net.br/jundiai/noticias/3028389/geral/2026/12/diogenes--goleiro-do-santos-desaparece-em-acidente-em-buzios"
     }
    ]
   },
@@ -1273,7 +1273,35 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda O período de afastamento será ampliado gradualmente, conforme as condições previstas em lei. Para ter direito, o segurado precisa se afastar do trabalho ou de outras atividades remuneradas durante o benefício.",
+     "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste Na região Sul, as precipitações devem ocorrer de forma irregular, enquanto no Norte são esperados volumes abaixo da média.",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste"
+    },
+    {
+     "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro"
+    },
+    {
+     "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula"
+    },
+    {
+     "titulo": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-festas-pela"
+    },
+    {
+     "titulo": "Confira os números sorteados na Mega da Virada",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/confira-os-numeros-sorteados-na-mega-da-virada"
+    },
+    {
+     "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
+    },
+    {
+     "titulo": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
+     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury"
+    },
+    {
+     "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda"
     },
     {
@@ -1299,34 +1327,6 @@
     {
      "titulo": "Porto Alegre decreta situação de emergência após temporal",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal"
-    },
-    {
-     "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado"
-    },
-    {
-     "titulo": "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027"
-    },
-    {
-     "titulo": "Parte de Porto Alegre pode passar virada do ano sem água e luz",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz"
-    },
-    {
-     "titulo": "ONS prepara novas medidas para controlar excedente de energia",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia"
-    },
-    {
-     "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta"
-    },
-    {
-     "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025"
-    },
-    {
-     "titulo": "Governo anuncia R$ 100 milhões para combate a queimadas no Pará",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2027-01-01T14:50:54",
+     "titulo": "Homem de 41 anos é encontrado morto em Várzea Paulista",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/homem-e-encontrado-morto-em-varzea-paulista.ghtml"
+    },
+    {
+     "data": "2027-01-01T14:07:48",
+     "titulo": "Jundiaí bate recorde de temperatura e registra 39,7°C em meio à onda de calor",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/recorde-temperatura-jundiai.ghtml"
+    },
+    {
      "data": "2027-01-01T13:27:22",
      "titulo": "VÍDEOS 2027: veja as reportagens dos telejornais da TV TEM nas regiões de Sorocaba, Jundiaí e Itapetininga",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/edicao/2027/01/01/videos-2027-veja-as-reportagens-dos-telejornais-da-tv-tem-nas-regioes-de-sorocaba-jundiai-e-itapetininga.ghtml"
@@ -2442,22 +2452,17 @@
      "data": "2026-12-31T05:05:51",
      "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-31T05:05:48",
-     "titulo": "Previsão do tempo hoje para São Roque (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-roque-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-31T05:04:20",
-     "titulo": "Previsão do tempo hoje para Salto de Pirapora (SP): Sol com algumas nuvens; não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-salto-de-pirapora-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2027-01-01T11:28:00",
+     "titulo": "Templo do atletismo brasileiro renasce: SP investe R$ 90 milhões e devolve ao país o histórico Estádio do Ibirapuera",
+     "url": "https://www.agenciasp.sp.gov.br/esportes/templo-do-atletismo-90-milhoes/"
+    },
     {
      "data": "2027-01-01T10:11:00",
      "titulo": "Roubos caem 14,8% na capital e atingem o menor patamar desde 2001; latrocínios caem 22,2% em 2026",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-30T08:36:00",
      "titulo": "Provão Paulista é porta de acesso ao ensino superior com 62,2 mil vagas para alunos da rede pública",
      "url": "https://www.agenciasp.sp.gov.br/educacao/provao-paulista-622-mil-vagas/"
-    },
-    {
-     "data": "2026-12-30T08:11:19",
-     "titulo": "Turismo de verão deve movimentar R$ 45,2 bilhões em São Paulo e atrair 17,3 milhões de visitantes",
-     "url": "https://www.agenciasp.sp.gov.br/turismo/turismo-de-verao-deve-movimentar-r-452-bilhoes-em-sao-paulo-e-atrair-173-milhoes-de-visitantes/"
     }
    ]
   },
@@ -2672,27 +2672,27 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "#TBT Imagens raras da TV Tupi mostram como era Cabreúva há mais de 70 anos (Veja vídeo)",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/imagens-raras-da-tv-tupi-mostram-como-era-cabreuva-ha-mais-de-70-anos-veja-video-3226"
+     "titulo": "5 Luto Cabreúva se despede do servidor público Messias Silva, aos 57 anos",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-do-servidor-publico-messias-silva-aos-57-anos-5234"
+    },
+    {
+     "titulo": "NA MIRA Operação da PM flagra presos descumprindo regras da saidinha em Cabreúva e região Polícia Militar intensificou a fiscalização dos presos beneficiados pela saída temporária de fi...",
+     "url": "https://cabreuva.portaldacidade.com/noticias/policial/operacao-da-pm-flagra-presos-descumprindo-regras-da-saidinha-em-cabreuva-e-regiao-0520"
     },
     {
      "titulo": "INTOLERÂNCIA Mulher denuncia ataques racistas de vizinho, que acaba preso em Cabreúva Mulher relatou sofrer ofensas frequentes relacionadas à cor da pele; testemunha confirmou ter o...",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/mulher-denuncia-ataques-racistas-de-vizinho-que-acaba-preso-em-cabreuva-5934"
     },
     {
-     "titulo": "Conta de luz Cabreúva registra 11 cortes de energia por dia por falta de pagamento Município contabilizou 4.028 suspensões no fornecimento de energia elétrica em 12 meses, com ín...",
-     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-registra-11-cortes-de-energia-por-dia-por-falta-de-pagamento-3825"
-    },
-    {
-     "titulo": "4 NA MIRA Operação da PM flagra presos descumprindo regras da saidinha em Cabreúva e região",
-     "url": "https://cabreuva.portaldacidade.com/noticias/policial/operacao-da-pm-flagra-presos-descumprindo-regras-da-saidinha-em-cabreuva-e-regiao-0520"
-    },
-    {
      "titulo": "2 Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/byd-e-mercado-livre-em-cabreuva-veja-o-que-se-sabe-ate-agora-4311"
     },
     {
-     "titulo": "5 ATENÇÃO Gás gratuito: 386 vales vencem em janeiro em Cabreúva",
+     "titulo": "Conta de luz Cabreúva registra 11 cortes de energia por dia por falta de pagamento",
+     "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-registra-11-cortes-de-energia-por-dia-por-falta-de-pagamento-3825"
+    },
+    {
+     "titulo": "6 ATENÇÃO Gás gratuito: 386 vales vencem em janeiro em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gas-gratuito-386-vales-vencem-em-janeiro-em-cabreuva-3129"
     },
     {
@@ -2736,6 +2736,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2027-01-01T12:10:53",
+     "titulo": "Morre homem que foi esfaqueado por travesti na região central de Jundiaí",
+     "url": "https://poptvweb.com.br/morre-homem-que-foi-esfaqueado-por-travesti-na-regiao-central-de-jundiai/"
+    },
     {
      "data": "2027-01-01T10:12:06",
      "titulo": "Jovem de aproximadamente 19 anos morre afogado no lago do Vale Azul, em Jundiaí",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-24T08:37:10",
      "titulo": "Em meio ao desespero, motociclista presta ajuda a caminhoneiro vítima de assalto na Bandeirantes em Jundiaí",
      "url": "https://poptvweb.com.br/em-meio-ao-desespero-motociclista-presta-ajuda-a-caminhoneiro-vitima-de-assalto-na-bandeirantes-em-jundiai/"
-    },
-    {
-     "data": "2026-12-23T19:54:15",
-     "titulo": "Boa noite da PM! PM vai conferir se presos da “saidinha” estão em casa durante a noite",
-     "url": "https://poptvweb.com.br/boa-noite-da-pm-pm-vai-conferir-se-presos-da-saidinha-estao-em-casa-durante-a-noite/"
     }
    ]
   }
