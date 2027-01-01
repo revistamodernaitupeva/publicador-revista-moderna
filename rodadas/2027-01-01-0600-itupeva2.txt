@@ -1,0 +1,18 @@
+Rodada itupeva2 - 01/01/2027 (sexta, feriado de Ano Novo) - inicio 06:05 BRT
+Obs.: o clone local estava com historico divergente do remoto (historico reescrito); alinhado com origin/main (conteudo local ja existia no remoto).
+Config: contas.revistamodernaitupeva.plataformas = instagram, facebook, site (Facebook ja ligado no config) -> posts com as 3 plataformas.
+
+BUSCA (robo, listas itupeva, gerado 09:06 UTC): J ok (40) | TI ok (40; nada novo de Itupeva desde 20/12) | T ok | P erro/403 | JJ ok | CB erro/403 | LV ok | TL ok (falecimentos) | J2 ok | G ok | TE ok (nada recente) | TLV/TVP/TCL/TJA ok (nada novo util) | G1 ok (so previsao do tempo) | SP ok | PC ok | PT ok (quase tudo policial).
+Materias (robo, 16 URLs) ok. WebSearch/WebFetch: Prefeitura de Itupeva sem noticias novas encontradas; Olhar Itupeva (conta de agua), Itupeva Agora/ianoticias (vaga Kuehne+Nagel via Google Forms - descartada, sem prazo/fonte oficial), Tribuna (Sesc Verao 2027, reajuste Sabesp), Semil (Sabesp atende Itupeva).
+
+FILA:
+07:30 Guarda de Jundiai fiscaliza motos barulhentas/rolezinhos (Prefeitura de Jundiai; foto PMJ) - regiao
+10:30 Desoneracao da gasolina prorrogada ate 31/1 (Agencia Brasil; foto Tomaz Silva/ABr) - Brasil
+13:00 Reajuste Sabesp 6,2% a partir de hoje em Itupeva (Tribuna; foto Tribuna; Semil confirma Sabesp em Itupeva) - Itupeva
+16:00 Larissa faixa preta karate Kyokushin, Cabreuva (Portal da Cidade; foto arquivo pessoal) - gente e conquistas (materia de 24/12: excecao aos 3 dias por falta de outra de gente)
+19:30 Coluna do Pop: Sesc Verao Jundiai com Flavia Saraiva, Gabrielzinho, Luisa Baptista (Tribuna 28/12) - mascote
+22:30 Morcego com raiva no Caxambu, Jundiai (Prefeitura de Jundiai; foto Commons Little_Brown_Bat_FWS.jpg, USFWS, dominio publico - licenca nao conferida na pagina) - regiao
+
+DESCARTES: salario minimo (ja na coluna do Bolso 30/12); MEI, escolas Desperdicio Zero, castracao, Serra do Japi, Festa da Uva (AR hoje/ontem); biometria (limite 1 Brasil/dia); Parque Capivari Louveira e panetone Varzea (antigas); BYD/Mercado Livre Cabreuva (especulativo); Gas do Povo Cabreuva (so dados de Cabreuva, foto sem origem); policiais/luto (proibidos); concurso Itupeva (inscricoes encerradas 27/12); Wet'n Wild fim de semana (data vencida).
+Fotos: it2-gasolina (URL ABr original) falhou no 1o pedido; ok com imagens.ebc.com.br.
+Itupeva: so 1 de 6 sobre Itupeva (feriado, sem noticias novas da cidade nas fontes).
