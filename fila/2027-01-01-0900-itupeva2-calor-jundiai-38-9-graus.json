@@ -6,9 +6,6 @@
   "facebook",
   "site"
  ],
- "colaboradores": [
-  "arevistamoderna"
- ],
  "imagens": [
   "2027-01-01-0900-itupeva2-calor-jundiai-38-9-graus.jpg"
  ],
@@ -25,5 +22,8 @@
  "foto_credito": "Prefeitura de Jundiaí (arquivo)",
  "licenca_verificada": false,
  "criado_em": "2027-01-01T01:47:00-03:00",
- "status": "rascunho"
+ "status": "aprovado",
+ "horario": "2027-01-01T02:01:00-03:00",
+ "aprovado_em": "2027-01-01T01:57:20-03:00",
+ "aprovacao": "aprovado pelo dono: 'Postar'"
 }
