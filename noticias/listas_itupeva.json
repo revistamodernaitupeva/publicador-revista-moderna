@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T19:43:28.910138+00:00",
+ "gerado_em": "2027-01-01T21:46:48.246308+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,21 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2027-01-01T17:36:47",
+     "titulo": "São Paulo negocia a rescisão de atacante",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-negocia-a-rescisao-de-atacante/"
+    },
+    {
+     "data": "2027-01-01T17:14:31",
+     "titulo": "Raphael Veiga está de volta ao Palmeiras, anuncia o clube",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/raphael-veiga-esta-de-volta-ao-palmeiras-anuncia-o-clube/"
+    },
+    {
+     "data": "2027-01-01T16:44:11",
+     "titulo": "Presidente do Santos confirma que pagará salários de Diógenes",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/presidente-do-santos-confirma-que-pagara-salarios-de-diogenes/"
+    },
+    {
      "data": "2027-01-01T14:23:05",
      "titulo": "Gêmeos Noah e Apollo são os primeiros bebês de 2027 do Hospital Universitário de Jundiaí",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/gemeos-noah-e-apollo-sao-os-primeiros-bebes-de-2027-do-hospital-universitario-de-jundiai/"
@@ -599,21 +614,6 @@
      "data": "2026-12-31T11:39:52",
      "titulo": "Corinthians oficializa venda de André",
      "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-oficializa-venda-de-andre/"
-    },
-    {
-     "data": "2026-12-31T11:21:16",
-     "titulo": "Operação contra perturbação do sossego mobiliza forças de segurança em quatro bairros de Jundiaí",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/operacao-perturbacao-sossego-quatro-bairros-jundiai/"
-    },
-    {
-     "data": "2026-12-31T10:58:37",
-     "titulo": "Abel Ferreira leva Rei da América de 2026 como melhor técnico",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/abel-ferreira-leva-rei-da-america-de-2026-como-melhor-tecnico/"
-    },
-    {
-     "data": "2026-12-31T10:40:27",
-     "titulo": "Guarda de Jundiaí poderá autuar descarte irregular de entulho, desmatamento e loteamentos clandestinos",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/guarda-municipal-jundiai-fiscalizacao-ambiental/"
     }
    ]
   },
@@ -628,6 +628,26 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "DESCASO Mais de 40 mil imóveis iniciam 2027 sem luz no Rio de Janeiro",
+     "url": "https://sampi.net.br/jundiai/noticias/3028914/brasil-e-mundo/2027/01/mais-de-40-mil-imoveis-iniciam-2027-sem-luz-no-rio-de-janeiro"
+    },
+    {
+     "titulo": "MOCHILA RECHEADA Suspeito de tráfico corre bastante, mas é alcançado por guardas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028913/policia/2027/01/suspeito-de-trafico-corre-bastante-mas-e-alcancado-por-guardas"
+    },
+    {
+     "titulo": "DEMOCRATIZAÇÃO Espaços culturais de Jundiaí ganham rampas de acessibilidade",
+     "url": "https://sampi.net.br/jundiai/noticias/3028911/jundiai/2027/01/espacos-culturais-de-jundiai-ganham-rampas-de-acessibilidade"
+    },
+    {
+     "titulo": "JANEIRO Cultura, Esporte e Lazer são opções para as férias em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028910/jundiai/2027/01/cultura-esporte-e-lazer-sao-opcoes-para-as-ferias-em-jundiai"
+    },
+    {
+     "titulo": "CUIDADO Entrar na água fria com o corpo quente pode dar choque térmico",
+     "url": "https://sampi.net.br/jundiai/noticias/3028903/brasil-e-mundo/2027/01/entrar-na-agua-fria-com-o-corpo-quente-pode-dar-choque-termico"
+    },
     {
      "titulo": "SORTEIO Sete apostas acertam os seis números da Mega da Virada 2026",
      "url": "https://sampi.net.br/jundiai/noticias/3028902/brasil-e-mundo/2027/01/sete-apostas-acertam-os-seis-numeros-da-mega-da-virada-2026"
@@ -653,7 +673,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028889/geral/2027/01/morre-arthur-sales-jogador-brasileiro-do-mamelodi-sundowns-"
     },
     {
-     "titulo": "3 VALE AZUL Jovem de 19 anos morre afogado ao tentar atravessar represa",
+     "titulo": "1 VALE AZUL Jovem de 19 anos morre afogado ao tentar atravessar represa",
      "url": "https://sampi.net.br/jundiai/noticias/3028871/jundiai/2027/01/jovem-de-19-anos-morre-afogado-ao-tentar-atravessar-represa-"
     },
     {
@@ -685,20 +705,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028816/brasil-e-mundo/2026/12/marinheiro-alertou-sobre-risco-de-morte-em-passeio-de-lancha"
     },
     {
-     "titulo": "RÉVEILLON CANCELADO Porto Alegre decreta emergência após temporal",
-     "url": "https://sampi.net.br/jundiai/noticias/3028815/brasil-e-mundo/2026/12/porto-alegre-decreta-emergencia-apos-temporal"
-    },
-    {
      "titulo": "RETROSPECTIVA Jovens atletas de Jundiaí encerram ano de conquistas e novos desa",
-     "url": "https://sampi.net.br/jundiai/noticias/3028813/esporte/2027/01/jovens-atletas-de-jundiai-encerram-ano-de-conquistas-e-novos-desa"
-    },
-    {
-     "titulo": "DINHEIRO Novo salário mínimo de R$1.743 começa a valer nesta sexta",
-     "url": "https://sampi.net.br/jundiai/noticias/3028811/brasil-e-mundo/2026/12/novo-salario-minimo-de-r1743-comeca-a-valer-nesta-sexta"
-    },
-    {
-     "titulo": "CAMPO LIMPO PAULISTA Após denúncia de ameaça, PM apreende arma de fogo falsa",
-     "url": "https://sampi.net.br/jundiai/noticias/3028808/policia/2027/01/apos-denuncia-de-ameaca-pm-apreende-arma-de-fogo-falsa"
+     "url": "https://sampi.net.br/jundiai/noticias/3028813/geral/2026/12/jovens-atletas-de-jundiai-encerram-ano-de-conquistas-e-novos-desa"
     },
     {
      "titulo": "MORTO EM ACIDENTE Santos manterá contrato de Diógenes ativo até 2028",
@@ -721,7 +729,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028775/geral/2026/12/-procurado-por-stalking-e-preso-apos-tentar-invadir-escola"
     },
     {
-     "titulo": "1 TRAGÉDIA Homem é encontrado morto no Centro de Jundiaí",
+     "titulo": "3 TRAGÉDIA Homem é encontrado morto no Centro de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028766/geral/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
     },
     {
@@ -769,10 +777,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
     },
     {
-     "titulo": "COMPORTAMENTO Ano-Novo sem álcool ganha espaço e muda forma de celebrar",
-     "url": "https://sampi.net.br/jundiai/noticias/3028513/jundiai/2026/12/anonovo-sem-alcool-ganha-espaco-e-muda-forma-de-celebrar"
-    },
-    {
      "titulo": "Guaraci Alvarenga Novo Ano Novo",
      "url": "https://sampi.net.br/jundiai/noticias/3028451/opinioes/2027/01/novo-ano-novo"
     },
@@ -783,10 +787,6 @@
     {
      "titulo": "Rafael Cervone Indústria paulista pode e deve exportar mais",
      "url": "https://sampi.net.br/jundiai/noticias/3028449/opinioes/2027/01/industria-paulista-pode-e-deve-exportar-mais"
-    },
-    {
-     "titulo": "TRAGÉDIABuscas por goleiro do Santos seguem durante a noite em Búzios",
-     "url": "https://sampi.net.br/jundiai/noticias/3028414/esporte/2026/12/buscas-por-goleiro-do-santos-seguem-durante-a-noite-em-buzios"
     }
    ]
   },
@@ -1273,7 +1273,27 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Paulista reúne milhares com queima de fogos de 16 minutos Antes, a Virada Cristã, com programação religiosa, também teve espaço na Paulista. O local recebeu cantores de gospel e católicos, como Flavio Vitor, Frei Gilson e o Padre Marcelo Rossi, o primeiro a se apresentar. Os shows foram marcados por mensagens de fé e gratidão dos artistas.",
+     "titulo": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza A noite da virada (31) e a madrugada desta quinta-feira (1º) foram marcadas pela diversidade musical, com apresentações de artistas locais, como Marcos Lessa, e de nomes consagrados, como Martinho da Vila, Mart’nália, Diogo Nogueira, Luísa Sonza e Natazinho.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza"
+    },
+    {
+     "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar"
+    },
+    {
+     "titulo": "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos"
+    },
+    {
+     "titulo": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america"
+    },
+    {
+     "titulo": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
+    },
+    {
+     "titulo": "Paulista reúne milhares com queima de fogos de 16 minutos",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos"
     },
     {
@@ -1307,26 +1327,6 @@
     {
      "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste"
-    },
-    {
-     "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro"
-    },
-    {
-     "titulo": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula"
-    },
-    {
-     "titulo": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-orla"
-    },
-    {
-     "titulo": "Confira os números sorteados na Mega da Virada",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/confira-os-numeros-sorteados-na-mega-da-virada"
-    },
-    {
-     "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
     }
    ]
   },
@@ -2254,6 +2254,21 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2027-01-01T21:19:44",
+     "titulo": "Jovem morre afogado após ingerir bebida alcoólica em confraternização e tentar atravessar represa em Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/jovem-morre-afogado-apos-ingerir-bebida-alcoolica-em-confraternizacao-e-tentar-atravessar-represa-em-jundiai.ghtml"
+    },
+    {
+     "data": "2027-01-01T20:55:57",
+     "titulo": "Apaixonada por esportes e dedicada: quem era a estudante de medicina encontrada morta em São Roque",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/apaixonada-por-esportes-e-dedicada-quem-era-a-estudante-de-medicina-encontrada-morta-em-sao-roque.ghtml"
+    },
+    {
+     "data": "2027-01-01T19:57:32",
+     "titulo": "Vídeo mostra momento em que mulher é atropelada em avenida de Votorantim; motorista fugiu sem prestar socorro",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/video-mostra-momento-em-que-mulher-e-atropelada-em-avenida-de-votorantim-motorista-fugiu-sem-prestar-socorro.ghtml"
+    },
+    {
      "data": "2027-01-01T17:55:30",
      "titulo": "Mega da Virada: apostas de Sorocaba, Jundiaí e Itapetininga faturam prêmios de até R$ 81 mil na quina",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/mega-da-virada-apostas-de-sorocaba-jundiai-e-regiao-faturam-premios-na-quina.ghtml"
@@ -2437,27 +2452,17 @@
      "data": "2026-12-31T13:03:51",
      "titulo": "Marido de secretária da Cidadania de Sorocaba suspeito de violência doméstica é solto após audiência de custódia",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/soltura-marido-secretaria-cidadania-violencia-domestica-sorocaba.ghtml"
-    },
-    {
-     "data": "2026-12-31T13:00:37",
-     "titulo": "Ano-Novo com pets: veja cuidados para proteger cães e gatos de fogos e alimentos tóxicos",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/31/ano-novo-com-pets-veja-cuidados-para-proteger-caes-e-gatos-de-fogos-e-alimentos-toxicos.ghtml"
-    },
-    {
-     "data": "2026-12-31T12:04:50",
-     "titulo": "Corpo decomposição é encontrado em apartamento no interior de SP",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/encontra-corpo-itatiba.ghtml"
-    },
-    {
-     "data": "2026-12-31T10:00:00",
-     "titulo": "Helena e Miguel lideram ranking de nomes mais registrados em Sorocaba e no estado de São Paulo em 2026",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/helena-e-miguel-lideram-ranking-de-nomes-mais-registrados-em-sorocaba-e-no-estado-de-sao-paulo-em-2026.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2027-01-01T16:49:01",
+     "titulo": "Defesa Civil monitora ocorrência de raios e pancadas de chuva em diferentes regiões do Estado de São Paulo nesta sexta-feira (1)",
+     "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-monitora-ocorrencia-de-raios-e-pancadas-de-chuva-em-diferentes-regioes-do-estado-de-sao-paulo-nesta-sexta-feira-1/"
+    },
     {
      "data": "2027-01-01T15:52:00",
      "titulo": "Sabor de SP transforma a gastronomia em caminho para descobrir 342 municípios paulistas",
@@ -2652,11 +2657,6 @@
      "data": "2026-12-30T10:43:58",
      "titulo": "Em três anos, Governo de SP repassa R$ 13,3 bilhões pela Tabela SUS Paulista",
      "url": "https://www.agenciasp.sp.gov.br/saude/tabela-sus-paulista-13-bi/"
-    },
-    {
-     "data": "2026-12-30T10:17:14",
-     "titulo": "Após intervenção em concessão das linhas 8-Diamante e 9-Esmeralda, Governo de SP define integrantes de comissão de acompanhamento",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/apos-intervencao-em-concessao-das-linhas-8-diamante-e-9-esmeralda-governo-de-sp-define-integrantes-de-comissao-de-acompanhamento/"
     }
    ]
   },
@@ -2692,7 +2692,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-registra-11-cortes-de-energia-por-dia-por-falta-de-pagamento-3825"
     },
     {
-     "titulo": "6 ATENÇÃO Gás gratuito: 386 vales vencem em janeiro em Cabreúva",
+     "titulo": "ATENÇÃO Gás gratuito: 386 vales vencem em janeiro em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gas-gratuito-386-vales-vencem-em-janeiro-em-cabreuva-3129"
     },
     {
@@ -2736,6 +2736,11 @@
   "PT": {
    "fonte": "Pop TV (muita matéria policial: só usar serviço, gente e cidade)",
    "itens": [
+    {
+     "data": "2027-01-01T17:48:59",
+     "titulo": "Exemplo vem de cima! Coronel Hugo Araújo Santos, comandante da PM Rodoviária, vai às ruas patrulhar com a tropa",
+     "url": "https://poptvweb.com.br/exemplo-vem-de-cima-coronel-hugo-araujo-santos-comandante-da-pm-rodoviaria-vai-as-ruas-patrulhar-com-a-tropa/"
+    },
     {
      "data": "2027-01-01T12:10:53",
      "titulo": "Morre homem que foi esfaqueado por travesti na região central de Jundiaí",
@@ -2930,11 +2935,6 @@
      "data": "2026-12-24T09:12:20",
      "titulo": "A dois dias do Natal, homem é preso em flagrante após agredir a mãe em Itupeva",
      "url": "https://poptvweb.com.br/a-dois-dias-do-natal-homem-e-preso-em-flagrante-apos-agredir-a-mae-em-itupeva/"
-    },
-    {
-     "data": "2026-12-24T08:37:10",
-     "titulo": "Em meio ao desespero, motociclista presta ajuda a caminhoneiro vítima de assalto na Bandeirantes em Jundiaí",
-     "url": "https://poptvweb.com.br/em-meio-ao-desespero-motociclista-presta-ajuda-a-caminhoneiro-vitima-de-assalto-na-bandeirantes-em-jundiai/"
     }
    ]
   }
