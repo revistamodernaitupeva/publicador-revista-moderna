@@ -10,7 +10,14 @@
   "horario": "2027-01-01T21:00:00-03:00",
   "origem": "2027-01-01-1900-serra-do-japi-fiscalizacao-jundiai.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T20:01:23.793137-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18008621483808621",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4065349642761341307"
+    }
+  },
+  "movido_em": "2027-01-01T23:51:15.900323+00:00"
 }
