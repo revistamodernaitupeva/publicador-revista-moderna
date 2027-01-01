@@ -13,11 +13,26 @@
   "foto_credito": "Equipes PMJ / Prefeitura de Jundiaí",
   "licenca_verificada": false,
   "horario": "2027-01-01T19:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Serra do Japi terá fiscalização constante contra o acesso às cachoeiras neste fim de ano",
     "texto": "A Prefeitura de Jundiaí reforçou as operações de fiscalização ao acesso à Serra do Japi, por meio da Guarda Municipal e da Secretaria de Mobilidade e Transporte. Com as altas temperaturas dos últimos dias, cresce a procura por cachoeiras, mas o acesso é proibido na região, área de preservação ambiental.\n\nEquipes do Departamento de Trânsito monitoram a área diariamente, sinalizam o local e orientam os motoristas. A proposta é manter a fluidez do trânsito, garantir o direito de ir e vir dos moradores dos bairros ao pé da Serra e o acesso ao transporte público, além de reforçar a segurança.\n\nAlém das irregularidades de trânsito, o descarte incorreto de lixo e as infrações ambientais são pontos de atenção, o que reforça a necessidade de patrulhamento nas trilhas e áreas de cachoeiras. As ações de fiscalização serão contínuas neste período, com foco na preservação ambiental e no respeito às normas de proteção da Serra do Japi, remanescente da Mata Atlântica em Jundiaí.\n\nFonte: Prefeitura de Jundiaí | Texto de Revista Moderna",
     "imagem": "2027-01-01-1900-serra-do-japi-fiscalizacao-jundiai-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18139049974756528",
+      "link": "https://www.instagram.com/p/Dhqz2NQj4D3/"
+    },
+    "facebook": {
+      "id": "464166133630381_1736332211192517"
+    },
+    "site": {
+      "id": 13093,
+      "link": "https://arevistamoderna.com.br/serra-do-japi-tera-fiscalizacao-constante-contra-o-acesso-as-cachoeiras-neste-fim-de-ano/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-01T21:52:15.455447+00:00"
 }
