@@ -30,5 +30,8 @@
  "foto_credito": "Agência Brasil",
  "licenca_verificada": true,
  "criado_em": "2027-01-01T10:30:00-03:00",
- "status": "rascunho"
+ "status": "aprovado",
+ "horario": "2027-01-01T10:22:00-03:00",
+ "aprovado_em": "2027-01-01T10:18:41-03:00",
+ "aprovacao": "aprovado pelo dono: 'Postar agora' 01/01/2027"
 }
