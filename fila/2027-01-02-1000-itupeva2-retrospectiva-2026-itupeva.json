@@ -30,5 +30,8 @@
  "foto_credito": "Prefeitura de Itupeva",
  "licenca_verificada": false,
  "criado_em": "2027-01-01T11:30:00-03:00",
- "status": "rascunho"
+ "status": "aprovado",
+ "horario": "2027-01-02T10:00:00-03:00",
+ "aprovado_em": "2027-01-01T11:21:00-03:00",
+ "aprovacao": "Dono no chat: Agendar para amanhã às 10:00"
 }
