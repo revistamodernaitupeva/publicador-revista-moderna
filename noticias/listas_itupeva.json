@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T17:43:42.724548+00:00",
+ "gerado_em": "2027-01-01T19:43:28.910138+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2027-01-01T14:23:05",
+     "titulo": "Gêmeos Noah e Apollo são os primeiros bebês de 2027 do Hospital Universitário de Jundiaí",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/gemeos-noah-e-apollo-sao-os-primeiros-bebes-de-2027-do-hospital-universitario-de-jundiai/"
+    },
+    {
+     "data": "2027-01-01T13:24:37",
+     "titulo": "São Paulo oficializa a contratação de Rafael Guanaes",
+     "url": "https://tribunadejundiai.com.br/noticias/sao-paulo-oficializa-a-contratacao-de-rafael-guanaes/"
+    },
+    {
+     "data": "2027-01-01T13:07:58",
+     "titulo": "São Paulo anuncia contratação de Cícero Souza",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-anuncia-contratacao-de-cicero-souza/"
+    },
+    {
+     "data": "2027-01-01T12:59:09",
+     "titulo": "Mega da Virada: sete apostas de Jundiaí ganham R$ 264 mil na quina",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/mega-da-virada-2026-jundiai-apostas-premiadas/"
+    },
+    {
      "data": "2027-01-01T12:12:53",
      "titulo": "Novos impostos e cortes de incentivos fiscais entram em vigor em 2027; veja o que muda",
      "url": "https://tribunadejundiai.com.br/economia/impostos-2027-pacote-fiscal-novas-regras/"
@@ -594,26 +614,6 @@
      "data": "2026-12-31T10:40:27",
      "titulo": "Guarda de Jundiaí poderá autuar descarte irregular de entulho, desmatamento e loteamentos clandestinos",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/guarda-municipal-jundiai-fiscalizacao-ambiental/"
-    },
-    {
-     "data": "2026-12-31T10:17:39",
-     "titulo": "Com mais de 25 mil atendimentos em 2026, Jundiaí prevê ampliar rede de assistência social em 2027",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/assistencia-social-jundiai-balanco-2026-projetos-2027/"
-    },
-    {
-     "data": "2026-12-31T10:11:19",
-     "titulo": "Copinha 2027: Veja como retirar ingressos gratuitamente",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-como-retirar-ingressos-gratuitamente/"
-    },
-    {
-     "data": "2026-12-31T09:40:44",
-     "titulo": "Rei da América: Paredes supera dupla do Palmeiras e vence o prêmio",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/rei-da-america-paredes-supera-dupla-do-palmeiras-e-vence-o-premio/"
-    },
-    {
-     "data": "2026-12-31T09:01:07",
-     "titulo": "Moraes mantém penas de Bolsonaro e outros 25 condenados pela trama golpista",
-     "url": "https://tribunadejundiai.com.br/politica/moraes-mantem-penas-bolsonaro-trama-golpista/"
     }
    ]
   },
@@ -629,12 +629,20 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "SORTEIO Sete apostas acertam os seis números da Mega da Virada 2026",
+     "url": "https://sampi.net.br/jundiai/noticias/3028902/brasil-e-mundo/2027/01/sete-apostas-acertam-os-seis-numeros-da-mega-da-virada-2026"
+    },
+    {
      "titulo": "SEGURANÇA GM prende homem por furto em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028899/policia/2027/01/gm-prende-homem-por-furto-em-jundiai-"
     },
     {
      "titulo": "NASCIMENTO Gêmeos são os primeiros bebês de 2027 no HU",
      "url": "https://sampi.net.br/jundiai/noticias/3028896/jundiai/2027/01/gemeos-sao-os-primeiros-bebes-de-2027-no-hu"
+    },
+    {
+     "titulo": "SANTOS EM LUTO Neymar vai ao velório do goleiro Diógenes",
+     "url": "https://sampi.net.br/jundiai/noticias/3028893/esporte/2027/01/neymar-vai-ao-velorio-do-goleiro-diogenes"
     },
     {
      "titulo": "PANCADA NO TREINO Morre Arthur Sales, ex-Vasco e Bahia, aos 24 anos",
@@ -645,7 +653,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028889/geral/2027/01/morre-arthur-sales-jogador-brasileiro-do-mamelodi-sundowns-"
     },
     {
-     "titulo": "VALE AZUL Jovem de 19 anos morre afogado ao tentar atravessar represa",
+     "titulo": "3 VALE AZUL Jovem de 19 anos morre afogado ao tentar atravessar represa",
      "url": "https://sampi.net.br/jundiai/noticias/3028871/jundiai/2027/01/jovem-de-19-anos-morre-afogado-ao-tentar-atravessar-represa-"
     },
     {
@@ -693,10 +701,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028808/policia/2027/01/apos-denuncia-de-ameaca-pm-apreende-arma-de-fogo-falsa"
     },
     {
-     "titulo": "PÓS-TEMPORAL No RS, mais de 300 mil unidades seguem sem energia nesta quinta",
-     "url": "https://sampi.net.br/jundiai/noticias/3028807/brasil-e-mundo/2026/12/no-rs-mais-de-300-mil-unidades-seguem-sem-energia-nesta-quinta"
-    },
-    {
      "titulo": "MORTO EM ACIDENTE Santos manterá contrato de Diógenes ativo até 2028",
      "url": "https://sampi.net.br/jundiai/noticias/3028803/esporte/2026/12/santos-mantera-contrato-de-diogenes-ativo-ate-2028"
     },
@@ -713,12 +717,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028798/jundiai/2026/12/quatro-motocicletas-depois-pm-prende-quadrilha-de-furtos"
     },
     {
-     "titulo": "3 EM JUNDIAÍ Procurado por stalking é preso após tentar invadir escola",
+     "titulo": "Procurado por stalking é preso após tentar invadir escola",
      "url": "https://sampi.net.br/jundiai/noticias/3028775/geral/2026/12/-procurado-por-stalking-e-preso-apos-tentar-invadir-escola"
     },
     {
      "titulo": "1 TRAGÉDIA Homem é encontrado morto no Centro de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028766/geral/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
+    },
+    {
+     "titulo": "Homem é encontrado morto dentro de apartamento em Itatiba",
+     "url": "https://sampi.net.br/jundiai/noticias/3028728/geral/2026/12/homem-e-encontrado-morto-dentro-de-apartamento-em-itatiba"
     },
     {
      "titulo": "2026 Quenianos vencem as provas masculina e feminina da São Silvestre",
@@ -729,7 +737,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028683/esporte/2026/12/sao-silvestre-antecipada-pelo-calor-e-dominada-por-quenianos"
     },
     {
-     "titulo": "CORRIDA Mudança de horário da São Silvestre vai favorecer, diz corredora",
+     "titulo": "CORRIDAMudança de horário da São Silvestre vai favorecer, diz corredora",
      "url": "https://sampi.net.br/jundiai/noticias/3028662/esporte/2026/12/mudanca-de-horario-da-sao-silvestre-vai-favorecer-diz-corredora"
     },
     {
@@ -743,10 +751,6 @@
     {
      "titulo": "ACIDENTES FATAISTorino, United e Chapecoense: relembre tragédias no futebol",
      "url": "https://sampi.net.br/jundiai/noticias/3028646/esporte/2026/12/torino-united-e-chapecoense-relembre-tragedias-no-futebol"
-    },
-    {
-     "titulo": "Mecânico tem prejuízo com furto e tenta desvendar o crime",
-     "url": "https://sampi.net.br/jundiai/noticias/3028566/geral/2026/12/mecanico-tem-prejuizo-com-furto-e-tenta-desvendar-o-crime"
     },
     {
      "titulo": "IMPULSO NAS VENDAS Veja datas importantes para o Comércio no 1º semestre de 2027",
@@ -783,10 +787,6 @@
     {
      "titulo": "TRAGÉDIABuscas por goleiro do Santos seguem durante a noite em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028414/esporte/2026/12/buscas-por-goleiro-do-santos-seguem-durante-a-noite-em-buzios"
-    },
-    {
-     "titulo": "TRAGÉDIA EM BÚZIOS'Aparece, meu parceiro': Neymar faz apelo por Diógenes",
-     "url": "https://sampi.net.br/jundiai/noticias/3028410/esporte/2026/12/aparece-meu-parceiro-neymar-faz-apelo-por-diogenes"
     }
    ]
   },
@@ -1273,12 +1273,28 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde A megaoperação especial de limpeza na cidade removeu 1.623 toneladas de resíduos nos pontos que receberam festejos pela chegada de 2027, sendo 753 toneladas somente em Copacabana, na zona sul.",
+     "titulo": "Paulista reúne milhares com queima de fogos de 16 minutos Antes, a Virada Cristã, com programação religiosa, também teve espaço na Paulista. O local recebeu cantores de gospel e católicos, como Flavio Vitor, Frei Gilson e o Padre Marcelo Rossi, o primeiro a se apresentar. Os shows foram marcados por mensagens de fé e gratidão dos artistas.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos"
+    },
+    {
+     "titulo": "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/apos-alta-hospitalar-vorcaro-passa-ano-novo-na-papudinha"
+    },
+    {
+     "titulo": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido"
+    },
+    {
+     "titulo": "Jogador brasileiro morre na África do Sul após acidente em treino",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino"
+    },
+    {
+     "titulo": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde"
     },
     {
-     "titulo": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-alerta-para-riscos-de-queda-de-energia-durante-ondas-de-calor"
+     "titulo": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude"
     },
     {
      "titulo": "Notificações de multas passam a ser digitais a partir desta sexta",
@@ -1302,7 +1318,7 @@
     },
     {
      "titulo": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-festas-pela"
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-orla"
     },
     {
      "titulo": "Confira os números sorteados na Mega da Virada",
@@ -1311,22 +1327,6 @@
     {
      "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta"
-    },
-    {
-     "titulo": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury"
-    },
-    {
-     "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda"
-    },
-    {
-     "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira"
-    },
-    {
-     "titulo": "Brasileiros 60+ fazem planos para 2027 e muitos outros anos",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2027-01-01T17:55:30",
+     "titulo": "Mega da Virada: apostas de Sorocaba, Jundiaí e Itapetininga faturam prêmios de até R$ 81 mil na quina",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/mega-da-virada-apostas-de-sorocaba-jundiai-e-regiao-faturam-premios-na-quina.ghtml"
+    },
+    {
      "data": "2027-01-01T16:12:22",
      "titulo": "É um menino! Levi é primeiro bebê nascido em Sorocaba em 2027",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/bebe-sorocaba-2027.ghtml"
@@ -2447,17 +2452,22 @@
      "data": "2026-12-31T10:00:00",
      "titulo": "Helena e Miguel lideram ranking de nomes mais registrados em Sorocaba e no estado de São Paulo em 2026",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/helena-e-miguel-lideram-ranking-de-nomes-mais-registrados-em-sorocaba-e-no-estado-de-sao-paulo-em-2026.ghtml"
-    },
-    {
-     "data": "2026-12-31T05:06:56",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens; não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2027-01-01T15:52:00",
+     "titulo": "Sabor de SP transforma a gastronomia em caminho para descobrir 342 municípios paulistas",
+     "url": "https://www.agenciasp.sp.gov.br/turismo/sabor-de-sp-descobrir-342-cidades/"
+    },
+    {
+     "data": "2027-01-01T14:55:18",
+     "titulo": "PM de SP prende condutor de moto aquática envolvido em acidente fatal no Guarujá",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-prende-condutor-de-moto-aquatica-envolvido-em-acidente-fatal-no-guaruja/"
+    },
     {
      "data": "2027-01-01T14:37:00",
      "titulo": "Esquiadores do Time São Paulo, Cristian Ribera e Aline Rocha protagonizam temporada histórica no paradesporto de inverno",
@@ -2475,7 +2485,7 @@
     },
     {
      "data": "2027-01-01T10:11:00",
-     "titulo": "Roubos caem 14,8% na capital e atingem o menor patamar desde 2001; latrocínios caem 22,2% em 2026",
+     "titulo": "Roubos caem 14,8% na capital paulista e atingem o menor patamar desde 2001; latrocínios caem 22,2% em 2026",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/roubos-caem-148-na-capital-e-atingem-o-menor-patamar-desde-2001-latrocinios-caem-222-em-2026/"
     },
     {
@@ -2647,16 +2657,6 @@
      "data": "2026-12-30T10:17:14",
      "titulo": "Após intervenção em concessão das linhas 8-Diamante e 9-Esmeralda, Governo de SP define integrantes de comissão de acompanhamento",
      "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/apos-intervencao-em-concessao-das-linhas-8-diamante-e-9-esmeralda-governo-de-sp-define-integrantes-de-comissao-de-acompanhamento/"
-    },
-    {
-     "data": "2026-12-30T09:57:06",
-     "titulo": "Vai viajar no Ano Novo? Confira os melhores horários para pegar as rodovias de SP e o esquema especial para os motoristas",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/vai-viajar-no-ano-novo-confira-os-melhores-horarios-para-pegar-as-rodovias-de-sp-e-o-esquema-especial-para-os-motoristas/"
-    },
-    {
-     "data": "2026-12-30T09:56:32",
-     "titulo": "Em quatro anos, Governo de SP entrega 63 obras no estado com investimento de R$ 50 milhões do FID",
-     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/em-quatro-anos-governo-de-sp-entrega-63-obras-no-estado-com-investimento-de-r-50-milhoes-do-fid/"
     }
    ]
   },
