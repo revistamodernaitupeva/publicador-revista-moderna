@@ -13,11 +13,26 @@
   "foto_credito": "",
   "licenca_verificada": false,
   "horario": "2027-01-01T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Dívidas previdenciárias de MEIs com a União começam a ser perdoadas nesta sexta; teto do MEI sobe para R$ 110 mil",
     "texto": "Microempreendedores Individuais (MEIs) com dívidas previdenciárias com a União passam a ter os débitos perdoados automaticamente a partir desta sexta-feira (1º de janeiro de 2027). A medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais.\n\nA remissão vale para débitos vencidos até 13 de outubro de 2026 e inclui valores originais, multas, juros e encargos. Segundo a Procuradoria-Geral da Fazenda Nacional (PGFN), cerca de 4 milhões de contribuintes podem ser beneficiados. Os débitos inscritos na Dívida Ativa podem ser consultados no Portal Regularize, e a presença do código de receita 1573 indica que a dívida será extinta.\n\nComo a atualização dos sistemas pode levar alguns dias, a recomendação é aguardar até 10 de janeiro para conferir se a baixa foi feita. A PGFN alerta que nenhum pagamento é exigido para liberar o perdão e que é preciso atenção a tentativas de fraude.\n\nTambém a partir desta sexta, o teto de enquadramento no MEI sobe de R$ 81 mil para R$ 110 mil de faturamento anual. Em 2028, o limite chega a R$ 140 mil.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
     "imagem": "2027-01-01-0700-mei-dividas-perdoadas-brasil-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18152211070580068",
+      "link": "https://www.instagram.com/p/DhphYI_mG7o/"
+    },
+    "facebook": {
+      "id": "464166133630381_1735770794581992"
+    },
+    "site": {
+      "id": 13071,
+      "link": "https://arevistamoderna.com.br/dividas-previdenciarias-de-meis-com-a-uniao-comecam-a-ser-perdoadas-nesta-sexta-teto-do-mei-sobe-para-r-110-mil/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-01T09:51:31.073762+00:00"
 }
