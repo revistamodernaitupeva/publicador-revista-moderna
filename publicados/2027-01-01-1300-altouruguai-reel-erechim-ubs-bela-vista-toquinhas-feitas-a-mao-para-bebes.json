@@ -13,9 +13,17 @@
   "foto_credito": "Comunicação PME (via Jornal Boa Vista)",
   "licenca_verificada": false,
   "horario": "2027-01-01T13:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T05:58:26-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2027-01-01T05:58:26-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18122366774180857",
+      "link": "https://www.instagram.com/reel/DhqKjMLtrdb/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2027-01-01T15:51:32.187374+00:00"
 }
