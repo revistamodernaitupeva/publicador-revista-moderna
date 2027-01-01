@@ -1,0 +1,45 @@
+Rodada Alto Uruguai - 01/01/2027 (montada às 05:41-06:25, rotina diária automática)
+
+Checagens: sem PAUSA; sem atrasados (2207051) de 31/12 ou 01/01; nenhum post de hoje já na fila. Último post de ontem: 22:00 Jornal Bom Dia -> primeira matéria de hoje (08:30) é do Jornal Boa Vista.
+Dia reduzido para 9 postagens (5 matérias em vez de 6): feriado com pouca matéria nova nas fontes; a 6ª opção seria assunto fraco (balanço do 39º BPM / apreensão de caminhão de 28/12). Horário cortado: 22:00.
+
+FONTES CONSULTADAS
+- Workflow Buscar noticias (listas 01/01 08:42 UTC + 1 rodada de materias com 20 URLs): Jornal Boa Vista, Jornal Bom Dia, O Alto Uruguai, Rádio Aratiba, Rádio Comunidade FM 105.9 (lista vazia).
+- Serviço: fhste.com.br (lista de seleções: Seleção Simplificada 05/2026 "Aberto", aberta em 16/12/2026) + detalhes do edital reproduzidos por PCI Concursos e Folha Qconcursos (inscrições até 08/01/2027, presencial no RH, salários, vale-refeição); metsul.com "Como será o clima em janeiro de 2027 com o El Niño no seu auge" (31/12/2026).
+
+GRADE NA FILA (pergunta final = teste de engajamento)
+07:00 SERVIÇO  FHSTE            - Hospital Santa Terezinha: seleção sem prova, cozinheiro + cadastro reserva, inscrições até 8/1 (tipo: concursos/vagas)
+08:30 MATÉRIA  Jornal Boa Vista - PRF lança canal no WhatsApp com bloqueios/interdições nas rodovias federais  [PERGUNTA]
+11:30 MATÉRIA  Jornal Bom Dia   - Morador de Erechim notificado por fogos com estampido; reincidência = multa de ~R$ 6 mil
+13:00 REEL     Jornal Boa Vista - UBS Bela Vista dá toquinhas feitas à mão para bebês
+14:30 MATÉRIA  Jornal Bom Dia   - Erechim abriu 11 empresas por dia em 2026; metade das de 2021 chegou ao 5º ano  [PERGUNTA]
+16:00 MATÉRIA  O Alto Uruguai   - FW tem 2 casos de dengue no novo período; 43 mil visitas dos agentes
+17:30 SERVIÇO  MetSul           - Janeiro no RS: calor perto da média, temporais isolados de tarde/noite (tipo: previsão do tempo)
+19:00 MATÉRIA  Jornal Boa Vista - Casas de apoio do SUS de Erechim em POA, Passo Fundo e Ijuí: 664 pacientes em 2026  [PERGUNTA]
+20:30 REEL     Jornal Bom Dia   - Barracão vira oficialmente Capital das Cascatas do RS (Lei 16.628)
+Pergunta final em: 08:30, 14:30, 19:00 (teste_pergunta_final true no JSON).
+
+DESCARTADAS
+- Erechim fecha 583 postos no trimestre (Bom Dia): mesmo assunto do Caged postado ontem (248 vagas).
+- Defesa Civil 20 ocorrências/marquise (Boa Vista), queda de árvore na ERS-331 e vítima identificada: cobertos pelo post do temporal de ontem.
+- Corsan normaliza água em FW/Planalto/Alpestre: situação de 31/12, já deve estar resolvida.
+- 39º BPM balanço 2026, PRF caminhão com placas clonadas (28/12), Bombeiros interditam imóvel (29/12): fracos/institucionais ou antigos.
+- Perotti (Rodeio Bonito) na Série A: matéria de 16/12, contratação não oficializada, foto de atleta.
+- Mega da Virada, Réveillon de Mariano Moro, Natal em Caiçara: eventos já passados.
+- Ipiranga do Sul, Câmara de FW, Centenário (transmissão de cargo), Famurs, Cooperalfa, Sicoob: institucional/político.
+- Ministros do novo governo, rombo federal, posse do governador: política.
+- Colunas/crônicas do Bom Dia, receitas e saúde genérica da Rádio Aratiba: sem notícia regional.
+- Serviço "previsão dos próximos dias" específica para Erechim: INMET só abre com JavaScript e a página de previsão lida era cópia de 29/12 -> usada a previsão climática de janeiro da MetSul.
+- Sesc Erechim férias (pago), Analista Projetista PME (inscrições encerradas em 16/12).
+
+FOTOS
+- PRF: foto de divulgação (policial de costas, viatura).
+- Fogos: foto ilustrativa do Bom Dia. Empresas: vista aérea de Erechim (Bom Dia). Dengue: agente de endemias (O Alto Uruguai).
+- UBS Bela Vista: equipe com recém-nascido (contexto positivo, publicada pela Prefeitura); recortada para tirar o homem à esquerda.
+- Casas de apoio: foto com três homens (provável secretário) na frente de ônibus de empresa -> arte só com texto (fundo_texto.py).
+- Serviços (FHSTE e MetSul): arte só com texto (fundo_texto.py).
+- Barracão: colagem de cascatas divulgada com a matéria (1º download falhou, 2º ok).
+- Fotos baixadas por esta rodada removidas de fotos/ (só as desta rodada; as de outras contas ficaram).
+
+REELS: ffmpeg 6.1.1 disponível; 2 vídeos 1080x1920, 10 s, 0,4 e 0,7 MB; quadro aos 5 s conferido (título inteiro).
+SIMULACAO=true publicar.py (com horário ajustado na cópia): os 9 posts aceitos ("publicaria no instagram").
