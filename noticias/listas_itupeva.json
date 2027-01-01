@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T09:43:09.140856+00:00",
+ "gerado_em": "2027-01-01T11:43:19.445824+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2027-01-01T08:40:57",
+     "titulo": "Diógenes, filho, mãe e babá são velados e sepultados nesta sexta-feira",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/diogenes-filho-mae-e-baba-sao-velados-e-sepultados-nesta-sexta-feira/"
+    },
+    {
+     "data": "2027-01-01T08:13:49",
+     "titulo": "Confira todos os campeões da Copinha: veja a lista dos maiores vencedores",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/confira-todos-os-campeoes-da-copinha-veja-a-lista-dos-maiores-vencedores/"
+    },
+    {
+     "data": "2027-01-01T07:53:27",
+     "titulo": "Copinha 2027: Veja quando os grandes clubes de SP estreiam",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-quando-os-grandes-clubes-de-sp-estreiam/"
+    },
+    {
+     "data": "2027-01-01T07:40:48",
+     "titulo": "Copinha 2027: Veja qual é o primeiro jogo e como assistir",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/copinha-2027-veja-qual-e-o-primeiro-jogo-e-como-assistir/"
+    },
+    {
      "data": "2026-12-31T17:57:05",
      "titulo": "Jundiaí beira os 39°C no último dia de 2026 e supera previsão de calor para o Réveillon",
      "url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-registra-38-9-graus-ultimo-dia-2026-onda-calor/"
@@ -594,26 +614,6 @@
      "data": "2026-12-31T06:49:23",
      "titulo": "Resultado da +Milionária 420: prêmio acumula para R$ 133 milhões e aposta ganha R$ 410 mil",
      "url": "https://tribunadejundiai.com.br/loterias/resultado-mais-milionaria-concurso-420/"
-    },
-    {
-     "data": "2026-12-31T06:47:24",
-     "titulo": "Resultado da Lotofácil 3867: duas apostas dividem R$ 1,55 milhão; Jundiaí tem jogo premiado",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotofacil-concurso-3867/"
-    },
-    {
-     "data": "2026-12-31T06:45:26",
-     "titulo": "Resultado da Lotomania 3017: aposta de Natal ganha R$ 9 milhões após dez concursos acumulados",
-     "url": "https://tribunadejundiai.com.br/loterias/resultado-lotomania-concurso-3017/"
-    },
-    {
-     "data": "2026-12-31T06:43:56",
-     "titulo": "Corinthians: 9 contratos se encerram nesta quinta-feira (31); veja os detalhes",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-9-contratos-se-encerram-nesta-quinta-feira-31-veja-os-detalhes/"
-    },
-    {
-     "data": "2026-12-31T06:36:59",
-     "titulo": "Réveillon em Jundiaí terá calor de até 36°C e virada de ano sem previsão de chuva",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-31-dezembro-2026/"
     }
    ]
   },
@@ -629,12 +629,20 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "SOBRECARGA Desabamento no Réveillon mata médica e deixa 12 feridos",
+     "url": "https://sampi.net.br/jundiai/noticias/3028829/brasil-e-mundo/2027/01/desabamento-no-reveillon-mata-medica-e-deixa-12-feridos"
+    },
+    {
      "titulo": "'SENTENÇA DE MORTE' Marinheiro alertou sobre risco de morte em passeio de lancha",
      "url": "https://sampi.net.br/jundiai/noticias/3028816/brasil-e-mundo/2026/12/marinheiro-alertou-sobre-risco-de-morte-em-passeio-de-lancha"
     },
     {
      "titulo": "RÉVEILLON CANCELADO Porto Alegre decreta emergência após temporal",
      "url": "https://sampi.net.br/jundiai/noticias/3028815/brasil-e-mundo/2026/12/porto-alegre-decreta-emergencia-apos-temporal"
+    },
+    {
+     "titulo": "RETROSPECTIVA Jovens atletas de Jundiaí encerram ano de conquistas e novos desa",
+     "url": "https://sampi.net.br/jundiai/noticias/3028813/geral/2026/12/jovens-atletas-de-jundiai-encerram-ano-de-conquistas-e-novos-desa"
     },
     {
      "titulo": "DINHEIRO Novo salário mínimo de R$1.743 começa a valer nesta sexta",
@@ -681,16 +689,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028775/policia/2026/12/-procurado-por-stalking-e-preso-apos-tentar-invadir-escola"
     },
     {
-     "titulo": "Procurado por stalking é preso após tentar invadir escola",
+     "titulo": "3 EM JUNDIAÍ Procurado por stalking é preso após tentar invadir escola",
      "url": "https://sampi.net.br/jundiai/noticias/3028775/geral/2026/12/-procurado-por-stalking-e-preso-apos-tentar-invadir-escola"
     },
     {
-     "titulo": "2 TRAGÉDIA Homem é encontrado morto no Centro de Jundiaí",
+     "titulo": "1 TRAGÉDIA Homem é encontrado morto no Centro de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028766/geral/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
-    },
-    {
-     "titulo": "QUENTE DEMAIS Funerárias têm sobrecarga em sepultamentos durante onda de calor",
-     "url": "https://sampi.net.br/jundiai/noticias/3028758/brasil-e-mundo/2026/12/funerarias-tem-sobrecarga-em-sepultamentos-durante-onda-de-calor"
     },
     {
      "titulo": "Homem é encontrado morto dentro de apartamento em Itatiba",
@@ -725,7 +729,7 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028588/jundiai/2026/12/morcego-com-raiva-e-identificado-no-bairro-caxambu-em-jundiai"
     },
     {
-     "titulo": "3 EM JUNDIAÍ Mecânico tem prejuízo com furto e tenta desvendar o crime",
+     "titulo": "2 EM JUNDIAÍ Mecânico tem prejuízo com furto e tenta desvendar o crime",
      "url": "https://sampi.net.br/jundiai/noticias/3028566/geral/2026/12/mecanico-tem-prejuizo-com-furto-e-tenta-desvendar-o-crime"
     },
     {
@@ -733,8 +737,8 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028543/jundiai/2026/12/cijun-encerra-2026-com-inovacao-para-saude-e-educacao-em-jundiai"
     },
     {
-     "titulo": "SINCOMERCIO Saldão de janeiro pode reforçar o caixa do comércio",
-     "url": "https://sampi.net.br/jundiai/noticias/3028530/jundiai/2026/12/saldao-de-janeiro-pode-reforcar-o-caixa-do-comercio"
+     "titulo": "IMPULSO NAS VENDAS Veja datas importantes para o Comércio no 1º semestre de 2027",
+     "url": "https://sampi.net.br/jundiai/noticias/3028533/jundiai/2026/12/veja-datas-importantes-para-o-comercio-no-1-semestre-de-2027"
     },
     {
      "titulo": "TRAGÉDIAPai de primeira viagem, Diógenes faria 26 anos na próxima semana",
@@ -745,12 +749,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028528/esporte/2026/12/morto-em-buzios-goleiro-do-santos-tem-sonhos-interrompidos"
     },
     {
-     "titulo": "LUTOClubes e CBF lamentam morte do goleiro Diógenes",
-     "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
+     "titulo": "Adolescentes detidos traficando são liberados na delegacia",
+     "url": "https://sampi.net.br/jundiai/noticias/3028527/geral/2026/12/adolescentes-detidos-traficando-sao-liberados-na-delegacia"
     },
     {
-     "titulo": "ATRAÇÕES Festa da Uva terá show de drones e cortejo de máscaras",
-     "url": "https://sampi.net.br/jundiai/noticias/3028518/jundiai/2026/12/festa-da-uva-tera-show-de-drones-e-cortejo-de-mascaras"
+     "titulo": "LUTOClubes e CBF lamentam morte do goleiro Diógenes",
+     "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
     },
     {
      "titulo": "PROMESSAS Entre planos e desistências, metas de Ano-Novo ficam pelo caminho",
@@ -783,10 +787,6 @@
     {
      "titulo": "TRAGÉDIAMãe, filho do goleiro do Santos e babá morrem em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028401/esporte/2026/12/mae-filho-do-goleiro-do-santos-e-baba-morrem-em-buzios"
-    },
-    {
-     "titulo": "PREOCUPAÇÃO Diógenes , goleiro do Santos, desaparece em acidente em Búzios",
-     "url": "https://sampi.net.br/jundiai/noticias/3028389/geral/2026/12/diogenes--goleiro-do-santos-desaparece-em-acidente-em-buzios"
     }
    ]
   },
@@ -1273,7 +1273,19 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha Serviços poderão ser concluídos até 30 de abril de 2027",
+     "titulo": "Brasileiros 60+ fazem planos para 2027 e muitos outros anos Muitos planejam viajar, estudar e até mudar de cidade.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos"
+    },
+    {
+     "titulo": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao"
+    },
+    {
+     "titulo": "Hoje é Dia: datas, fatos e feriados de janeiro de 2027",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/hoje-e-dia-datas-fatos-e-feriados-de-janeiro-de-2027"
+    },
+    {
+     "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha"
     },
     {
@@ -1315,18 +1327,6 @@
     {
      "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
-    },
-    {
-     "titulo": "Chuvas no RS causam duas mortes e deixam 16 feridos",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos"
-    },
-    {
-     "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
-    },
-    {
-     "titulo": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes"
     }
    ]
   },
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2027-01-01T10:00:00",
+     "titulo": "Tradição em Jundiaí, venda de uvas em bancas de rua movimenta safra de verão",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/tradicao-de-fim-de-ano-em-jundiai-venda-de-uvas-em-bancas-de-rua-movimenta-safra-de-verao.ghtml"
+    },
+    {
      "data": "2027-01-01T05:06:11",
      "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-varzea-paulista-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
@@ -2270,7 +2275,7 @@
     },
     {
      "data": "2027-01-01T05:05:15",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2280,17 +2285,17 @@
     },
     {
      "data": "2027-01-01T05:03:35",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-salto-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
      "data": "2027-01-01T05:03:06",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2027-01-01T05:03:03",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml"
     },
     {
@@ -2300,7 +2305,7 @@
     },
     {
      "data": "2027-01-01T05:00:32",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
@@ -2310,7 +2315,7 @@
     },
     {
      "data": "2027-01-01T05:00:04",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-itu-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2320,12 +2325,12 @@
     },
     {
      "data": "2027-01-01T04:59:39",
-     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Itupeva (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-itupeva-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
      "data": "2027-01-01T04:59:21",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-ipero-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2345,7 +2350,7 @@
     },
     {
      "data": "2027-01-01T04:55:41",
-     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Araçoiaba da Serra (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-aracoiaba-da-serra-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     },
     {
@@ -2447,17 +2452,27 @@
      "data": "2026-12-31T05:04:15",
      "titulo": "Previsão do tempo hoje para Salto (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-salto-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
-    },
-    {
-     "data": "2026-12-31T05:03:50",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Dia de sol com névoa fraca ao amanhecer e à noite",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-porto-feliz-sp-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2027-01-01T08:41:00",
+     "titulo": "Estado amplia reparação de danos ambientais com o SP+Verde",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/estado-amplia-reparacao-de-danos-ambientais-com-o-spverde/"
+    },
+    {
+     "data": "2027-01-01T07:34:00",
+     "titulo": "Com investimento superior a R$ 1 bilhão, Vivaleite distribui quase 195 milhões de litros nos 645 municípios de SP",
+     "url": "https://www.agenciasp.sp.gov.br/social/com-investimento-superior-a-r-1-bilhao-vivaleite-distribui-quase-195-milhoes-de-litros-nos-645-municipios-de-sp/"
+    },
+    {
+     "data": "2027-01-01T06:55:00",
+     "titulo": "Prisões por violência doméstica aumentam 40,4% na capital e feminicídios caem 17,8%",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/prisoes-por-violencia-domestica-aumentam-404-na-capital-e-feminicidios-caem-178/"
+    },
     {
      "data": "2026-12-31T16:13:00",
      "titulo": "Roubos caem 17% em SP e atingem o menor patamar desde 2001",
@@ -2642,21 +2657,6 @@
      "data": "2026-12-30T07:40:00",
      "titulo": "Saúde da mulher: SP realiza, em média, seis exames preventivos por minuto e supera 12,5 milhões na gestão",
      "url": "https://www.agenciasp.sp.gov.br/saude/saude-mulher-12-mi/"
-    },
-    {
-     "data": "2026-12-30T07:24:35",
-     "titulo": "Governo de SP monta força-tarefa para fiscalizar o abastecimento de água durante o Réveillon",
-     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/governo-de-sp-monta-forca-tarefa-para-fiscalizar-o-abastecimento-de-agua-durante-o-reveillon-2/"
-    },
-    {
-     "data": "2026-12-30T07:15:00",
-     "titulo": "Estoque da Fundação Pró-Sangue cai no período de festas e férias; veja como doar neste final de ano",
-     "url": "https://www.agenciasp.sp.gov.br/saude/estoque-da-fundacao-pro-sangue-cai-no-periodo-de-festas-e-ferias-veja-como-doar-neste-final-de-ano/"
-    },
-    {
-     "data": "2026-12-29T18:30:38",
-     "titulo": "Polícia Civil prende suspeito de matar comerciante durante assalto a hamburgueria em Taboão da Serra",
-     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-prende-suspeito-de-matar-comerciante-durante-assalto-a-hamburgueria-em-taboao-da-serra/"
     }
    ]
   },
