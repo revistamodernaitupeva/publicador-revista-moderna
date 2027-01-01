@@ -1,0 +1,55 @@
+{
+  "tipo": "carrossel",
+  "conta": "revistamodernaitupeva",
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "imagens": [
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-2.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-3.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-4.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-5.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-6.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-7.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-8.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-9.jpg",
+    "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-10.jpg"
+  ],
+  "legenda": "🌍 2026 não deu descanso ao planeta. Arraste e relembre os fatos que mais mexeram com o mundo.\n\n⚽ Espanha campeã da Copa com 48 seleções\n⚔️ Guerra no Irã e crise no petróleo\n🇻🇪 Captura de Nicolás Maduro\n🌋 Terremotos na Venezuela e enchentes no Nepal\n🗳️ Virada democrata no Congresso dos EUA\n🌕 Astronautas de volta ao redor da Lua\n🦠 Surto recorde de ebola no Congo\n🔎 E as notícias que mais cresceram no Google\n\nQual desses fatos mais marcou o seu ano? Conte nos comentários 👇\n\nSiga: @arevistamoderna\n\n#Retrospectiva2026 #Mundo #Noticias #Itupeva #RevistaModerna\n\nFotos: Agência Brasil, NASA, CDC, U.S. Marine Corps e Wikimedia Commons | Fontes: Google, CFR, UN News, Agência Brasil | texto de Revista Moderna",
+  "titulo": "Retrospectiva 2026: os fatos que mais mexeram com o mundo",
+  "site": {
+    "titulo": "Retrospectiva 2026: os fatos que mais mexeram com o mundo",
+    "texto": "Guerra, eleições, tragédias e uma viagem ao redor da Lua: 2026 foi um ano intenso. Não existe um ranking único das reportagens mais lidas do planeta, por isso a Revista Moderna reuniu os acontecimentos de maior repercussão internacional e a lista de notícias que mais cresceram nas buscas do Google.\n\nNo esporte, a primeira Copa do Mundo com 48 seleções, disputada nos Estados Unidos, no Canadá e no México, terminou em julho com a Espanha campeã sobre a Argentina.\n\nEm fevereiro, Estados Unidos e Israel atacaram o Irã. O bloqueio do estreito de Ormuz, por onde passa cerca de 20% do petróleo mundial, pressionou os combustíveis em vários países. Na América Latina, uma operação militar americana capturou em janeiro o presidente da Venezuela, Nicolás Maduro.\n\nA natureza também marcou o ano. Dois terremotos mataram mais de 6.500 pessoas na Venezuela em junho, segundo dados oficiais, e o colapso de uma geleira provocou enchentes devastadoras no Nepal em agosto. Na República Democrática do Congo, o pior surto de ebola da história do país passou de 14 mil casos confirmados e 7 mil mortes.\n\nNos Estados Unidos, o Partido Democrata conquistou a maioria na Câmara e no Senado nas eleições de novembro. Já em abril, os quatro astronautas da missão Artemis II contornaram a Lua, na primeira viagem tripulada até lá desde 1972.\n\nNo Google, as notícias que mais cresceram no mundo foram: preço do ouro, Irã, hantavírus, resultados de eleições, arquivos Epstein, preço da prata, caso Nancy Guthrie, disputa ao Senado no Mississippi, alerta de tempestade de inverno e Nepal.",
+    "imagem": "2027-01-01-1400-itupeva2-retrospectiva-2026-mundo-site.jpg",
+    "status": "publish"
+  },
+  "fonte": "Google Year in Search; CFR; UN News; Agência Brasil",
+  "foto_credito": "Marcelo Camargo/Agência Brasil; NASA; CDC/Cynthia Goldsmith; U.S. Marine Corps; Wilfredo Rodríguez (CC0) e Martin Falbisoner (CC BY-SA 3.0)/Wikimedia Commons",
+  "licenca_verificada": true,
+  "criado_em": "2027-01-01T10:45:00-03:00",
+  "status": "publicado",
+  "horario": "2027-01-01T14:00:00-03:00",
+  "aprovado_em": "2027-01-01T10:41:00-03:00",
+  "aprovacao": "Dono no chat: Agendar para as 14:00",
+  "resultado": {
+    "instagram": {
+      "id": "18130944839052773",
+      "link": "https://www.instagram.com/p/DhqRgGCGnR9/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1840996708030759"
+    },
+    "site": {
+      "id": 13085,
+      "link": "https://arevistamoderna.com.br/retrospectiva-2026-os-fatos-que-mais-mexeram-com-o-mundo/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-01T16:52:30.659013+00:00"
+}
