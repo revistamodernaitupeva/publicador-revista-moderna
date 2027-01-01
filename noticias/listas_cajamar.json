@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-31T08:38:53.979305+00:00",
+ "gerado_em": "2027-01-01T08:38:53.206206+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
    "fonte": "Prefeitura de Cajamar",
    "itens": [
+    {
+     "data": "2026-12-31T15:15:00",
+     "titulo": "Cajamar conquista Selo FNAS pelo segundo ano consecutivo",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/31/cajamar-conquista-selo-fnas-pelo-segundo-ano-consecutivo/"
+    },
+    {
+     "data": "2026-12-29T15:14:38",
+     "titulo": "CPF passa a ser obrigatório para atendimento na rede municipal de saúde de Cajamar a partir de janeiro de 2027",
+     "url": "https://cajamar.sp.gov.br/noticias/2026/12/29/cpf-passa-a-ser-obrigatorio-para-atendimento-na-rede-municipal-de-saude-de-cajamar-a-partir-de-janeiro-de-2027/"
+    },
     {
      "data": "2026-12-29T09:00:00",
      "titulo": "Bolsa Família: Prefeitura de Cajamar convoca famílias para regularizar pendências de frequência escolar",
@@ -194,22 +204,17 @@
      "data": "2026-12-01T16:11:50",
      "titulo": "Prazo para regularizar débitos pelo REFIS 2026 de Cajamar termina em 18 de dezembro",
      "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/prazo-para-regularizar-debitos-pelo-refis-2026-de-cajamar-termina-em-18-de-dezembro/"
-    },
-    {
-     "data": "2026-12-01T13:19:03",
-     "titulo": "Cajamar realiza premiação do 10º Concurso Literário neste sábado (5)",
-     "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/cajamar-realiza-premiacao-do-10o-concurso-literario-neste-sabado-5/"
-    },
-    {
-     "data": "2026-12-01T09:04:00",
-     "titulo": "Fim de semana cultural em Cajamar reúne música, teatro e valorização dos talentos locais",
-     "url": "https://cajamar.sp.gov.br/noticias/2026/12/01/fim-de-semana-cultural-em-cajamar-reune-musica-teatro-e-valorizacao-dos-talentos-locais/"
     }
    ]
   },
   "DR": {
    "fonte": "Destaque Regional",
    "itens": [
+    {
+     "data": "2026-12-31T09:36:11",
+     "titulo": "Normalização da água só em 2027 em Santana de Parnaíba e Pirapora",
+     "url": "https://destaqueregional.com.br/normalizacao-da-agua-so-em-2027-em-santana-de-parnaiba-e-pirapora/"
+    },
     {
      "data": "2026-12-30T08:10:00",
      "titulo": "Cajamar abriu 12 empresas por dia em 2026",
@@ -404,17 +409,36 @@
      "data": "2026-12-14T07:07:11",
      "titulo": "20º BPM/M realiza Operação Impacto em Santana de Parnaíba, Barueri e região",
      "url": "https://destaqueregional.com.br/20o-bpm-m-realiza-operacao-impacto-em-santana-de-parnaiba-barueri-e-regiao/"
-    },
-    {
-     "data": "2026-12-13T08:25:00",
-     "titulo": "Ao vivo – Avenida Tenente Marques em Cajamar",
-     "url": "https://destaqueregional.com.br/ao-vivo-avenida-tenente-marques-em-cajamar-4k-1/"
     }
    ]
   },
   "MR": {
    "fonte": "Metrópole Regional",
    "itens": [
+    {
+     "titulo": "Kauãn anuncia início de megaoperação de Réveillon com efetivo ampliado em Cajamar",
+     "url": "https://www.metropoleregional.com.br/noticia/1170/cajamar/policia/kauan-anuncia-inicio-de-megaoperacao-de-reveillon-com-efetivo-ampliado-em-cajamar.html"
+    },
+    {
+     "titulo": "Ken Farma mantém atendimento 24 horas durante o Réveillon em Jordanésia",
+     "url": "https://www.metropoleregional.com.br/noticia/1169/cajamar/noticias/ken-farma-mantem-atendimento-24-horas-durante-o-reveillon-em-jordanesia.html"
+    },
+    {
+     "titulo": "Transporte público em Cajamar terá horários de sábado nesta quinta-feira e escala de domingo no feriado de Ano-Novo",
+     "url": "https://www.metropoleregional.com.br/noticia/1168/cajamar/noticias/transporte-publico-em-cajamar-tera-horarios-de-sabado-nesta-quinta-feira-e-escala-de-domingo-no-feriado-de-ano-novo.html"
+    },
+    {
+     "titulo": "Último dia de 2026 será de calor intenso em Cajamar, com máxima acima dos 37°C e possibilidade de chuva na virada",
+     "url": "https://www.metropoleregional.com.br/noticia/1167/cajamar/noticias/ultimo-dia-de-2026-sera-de-calor-intenso-em-cajamar-com-maxima-acima-dos-37-deg-c-e-possibilidade-de-chuva-na-virada.html"
+    },
+    {
+     "titulo": "Após megaoperação de Natal, Kauãn reforça segurança para o Ano Novo em Cajamar",
+     "url": "https://www.metropoleregional.com.br/noticia/1166/cajamar/policia/apos-megaoperacao-de-natal-kauan-reforca-seguranca-para-o-ano-novo-em-cajamar.html"
+    },
+    {
+     "titulo": "Saulo Anderson encerra 2026 eleito presidente da Câmara e com atuação voltada à saúde e às demandas dos bairros de Cajamar",
+     "url": "https://www.metropoleregional.com.br/noticia/1165/cajamar/camara-cajamar/saulo-anderson-encerra-2026-eleito-presidente-da-camara-e-com-atuacao-voltada-a-saude-e-as-demandas-dos-bairros-de-cajamar.html"
+    },
     {
      "titulo": "Ano Novo em Cajamar: veja o que abre e fecha nos serviços municipais",
      "url": "https://www.metropoleregional.com.br/noticia/1164/cajamar/noticias/ano-novo-em-cajamar-veja-o-que-abre-e-fecha-nos-servicos-municipais.html"
@@ -430,30 +454,6 @@
     {
      "titulo": "Falta de água afeta bairros de Cajamar nesta segunda-feira (28)",
      "url": "https://www.metropoleregional.com.br/noticia/1161/cajamar/noticias/falta-de-agua-afeta-bairros-de-cajamar-nesta-segunda-feira-28.html"
-    },
-    {
-     "titulo": "Adriano Tica encerra 2026 com atuação nos bairros e propostas voltadas à proteção das mulheres, dos idosos e à mobilidade em Cajamar",
-     "url": "https://www.metropoleregional.com.br/noticia/1160/cajamar/camara-cajamar/adriano-tica-encerra-2026-com-atuacao-nos-bairros-e-propostas-voltadas-a-protecao-das-mulheres-dos-idosos-e-a-mobilidade-em-cajamar.html"
-    },
-    {
-     "titulo": "Prefeitura de Cajamar mantém equipes nas ruas para atender ocorrências após temporal de domingo (27)",
-     "url": "https://www.metropoleregional.com.br/noticia/1159/cajamar/noticias/prefeitura-de-cajamar-mantem-equipes-nas-ruas-para-atender-ocorrencias-apos-temporal-de-domingo-27.html"
-    },
-    {
-     "titulo": "Última segunda-feira do ano começa com sol e calor em Cajamar, mas previsão indica temporais à tarde",
-     "url": "https://www.metropoleregional.com.br/noticia/1158/cajamar/noticias/ultima-segunda-feira-do-ano-comeca-com-sol-e-calor-em-cajamar-mas-previsao-indica-temporais-a-tarde.html"
-    },
-    {
-     "titulo": "Cajamar integra região que recebeu 14 frascos de vacina contra Mpox para cinco municípios",
-     "url": "https://www.metropoleregional.com.br/noticia/1157/cajamar/noticias/cajamar-integra-regiao-que-recebeu-14-frascos-de-vacina-contra-mpox-para-cinco-municipios.html"
-    },
-    {
-     "titulo": "Cajamar abre inscrições para o concurso Rainha de Cajamar 2027 com R$ 25 mil em premiações",
-     "url": "https://www.metropoleregional.com.br/noticia/1156/cajamar/noticias/cajamar-abre-inscricoes-para-o-concurso-rainha-de-cajamar-2027-com-r-25-mil-em-premiacoes.html"
-    },
-    {
-     "titulo": "Prefeitura de Cajamar abre seleção de estágio para seis cursos superiores com bolsa de R$ 1,5 mil",
-     "url": "https://www.metropoleregional.com.br/noticia/1155/cajamar/noticias/prefeitura-de-cajamar-abre-selecao-de-estagio-para-seis-cursos-superiores-com-bolsa-de-r-1-5-mil.html"
     }
    ]
   },
@@ -461,7 +461,15 @@
    "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
    "itens": [
     {
-     "titulo": "Geral Goleiro do Santos morre em acidente de lancha O goleiro Diógenes Vinicius, de 25 anos, morreu após um acidente com uma lancha em Armação dos Búzios, no Rio de Janeiro. O corpo do jogador foi enc... 30/12/2026, 13:00",
+     "titulo": "Geral Gleisi Hoffmann luta contra o câncer A parlamentar enfrenta um momento delicado, e neste momento de luta, nossas orações se unem em uma só corrente de fé. 🙏 A Bíblia nos ensina que “a ... 31/12/2026, 22:55",
+     "url": "https://www.cajamargerais.com.br/news/gleisi-hoffmann-luta-contra-o-cancer"
+    },
+    {
+     "titulo": "Geral Casal é encontrado morto em apartamento 31/12/2026, 10:50",
+     "url": "https://www.cajamargerais.com.br/news/casal-e-encontrado-morto-em-apartamento"
+    },
+    {
+     "titulo": "Geral Goleiro do Santos morre em acidente de lancha 30/12/2026, 13:00",
      "url": "https://www.cajamargerais.com.br/news/goleiro-do-santos-morre-em-acidente-de-lancha"
     },
     {
@@ -611,14 +619,6 @@
     {
      "titulo": "Geral Irani foi morta pelo próprio filho 10/12/2026, 21:56",
      "url": "https://www.cajamargerais.com.br/news/irani-foi-morta-pelo-proprio-filho"
-    },
-    {
-     "titulo": "Geral Policial sofre acidente de carro na Anhanguera 10/12/2026, 19:13",
-     "url": "https://www.cajamargerais.com.br/news/policial-sofre-acidente-de-carro-na-anhanguera"
-    },
-    {
-     "titulo": "Geral Lula cria novos impostos sobre investimentos imobiliário e agrário 10/12/2026, 16:44",
-     "url": "https://www.cajamargerais.com.br/news/lula-cria-novos-impostos-sobre-investimentos-imobiliario-e-agrario"
     }
    ]
   },
@@ -831,6 +831,16 @@
    "fonte": "Jornal da Região – Cajamar",
    "itens": [
     {
+     "data": "2026-12-31T19:01:44",
+     "titulo": "CPF passa a ser obrigatório para atendimento na rede municipal de saúde de Cajamar",
+     "url": "https://jr.jor.br/2026/12/31/cpf-passa-a-ser-obrigatorio-para-atendimento-na-rede-municipal-de-saude/"
+    },
+    {
+     "data": "2026-12-31T19:01:35",
+     "titulo": "Cajamar conquista Selo FNAS pelo segundo ano consecutivo",
+     "url": "https://jr.jor.br/2026/12/31/cajamar-conquista-selo-fnas-pelo-segundo-ano-consecutivo/"
+    },
+    {
      "data": "2026-12-30T16:59:34",
      "titulo": "Acidente na Rodovia dos Bandeirantes envolve 10 carros",
      "url": "https://jr.jor.br/2026/12/30/acidente-na-rodovia-dos-bandeirantes-envolve-10-carros/"
@@ -1019,16 +1029,6 @@
      "data": "2026-09-10T14:49:42",
      "titulo": "Motociclista morre em acidente na rodovia dos Bandeirantes",
      "url": "https://jr.jor.br/2026/09/10/motociclista-morre-em-acidente-na-rodovia-dos-bandeirantes/"
-    },
-    {
-     "data": "2026-09-09T15:22:43",
-     "titulo": "Enel abre cadastro para troca de geladeiras em Cajamar",
-     "url": "https://jr.jor.br/2026/09/09/enel-abre-cadastro-para-troca-de-geladeiras-em-cajamar/"
-    },
-    {
-     "data": "2026-08-28T10:03:26",
-     "titulo": "Bandidos roubam carga de R$ 745 mil em remédios oncológicos",
-     "url": "https://jr.jor.br/2026/08/28/bandidos-roubam-carga-de-r-745-mil-em-remedios-oncologicos/"
     }
    ]
   },
@@ -1351,6 +1351,11 @@
    "fonte": "Jornal Digital da Região Oeste (reserva; repete a Prefeitura)",
    "itens": [
     {
+     "data": "2026-12-31T16:32:44",
+     "titulo": "Kauãn reforça segurança para o Ano Novo em Cajamar",
+     "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-reforca-seguranca-para-o-ano-novo-em-cajamar/"
+    },
+    {
      "data": "2026-12-30T08:02:56",
      "titulo": "Kauãn destaca avanços em Cajamar ao celebrar dois anos do Complexo de Saúde",
      "url": "https://jornaldigitaldaregiaooeste.com.br/kauan-destaca-avancos-em-cajamar-ao-celebrar-dois-anos-do-complexo-de-saude/"
@@ -1544,17 +1549,17 @@
      "data": "2026-11-15T11:34:37",
      "titulo": "LFA consagra Natalia Alves e João Paulo Silva campeões mundiais em noite de casa cheia em Cajamar",
      "url": "https://jornaldigitaldaregiaooeste.com.br/lfa-246-consagra-natalia-alves-e-joao-paulo-silva-campeoes-mundiais-em-noite-de-casa-cheia-em-cajamar/"
-    },
-    {
-     "data": "2026-11-13T08:08:46",
-     "titulo": "Cajamar abre inscrições para a 2ª edição do Concurso Natal Iluminado, com prêmios de até R$ 8 mil",
-     "url": "https://jornaldigitaldaregiaooeste.com.br/cajamar-abre-inscricoes-para-a-2a-edicao-do-concurso-natal-iluminado-com-premios-de-ate-r-8-mil/"
     }
    ]
   },
   "SPC": {
    "fonte": "Agência SP – busca Cajamar (reserva)",
    "itens": [
+    {
+     "data": "2026-12-31T10:26:29",
+     "titulo": "Fundação CASA encerra 2026 com 149 municípios pactuados para apoiar adolescentes após saída da instituição",
+     "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/fundacao-casa-pactuado/"
+    },
     {
      "data": "2026-12-20T12:00:45",
      "titulo": "R$ 230 milhões, moradias e ajuda humanitária: veja o apoio do Governo de SP às cidades do Alto Tietê atingidas pelas chuvas",
@@ -1749,11 +1754,6 @@
      "data": "2026-06-01T13:02:00",
      "titulo": "Governo de SP faz seleção para 100 vagas de emprego na área logística em Cajamar nesta terça (2)",
      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/governo-de-sp-faz-selecao-para-100-vagas-de-emprego-na-area-logistica-em-cajamar-nesta-terca-2/"
-    },
-    {
-     "data": "2026-06-01T08:33:00",
-     "titulo": "Governo de SP começa período de vazio sanitário da soja nesta segunda-feira (1)",
-     "url": "https://www.agenciasp.sp.gov.br/agro/governo-de-sp-comeca-periodo-de-vazio-sanitario-da-soja-nesta-segunda-feira-1/"
     }
    ]
   },
