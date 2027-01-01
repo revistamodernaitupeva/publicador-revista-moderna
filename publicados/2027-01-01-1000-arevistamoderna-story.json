@@ -10,7 +10,14 @@
   "horario": "2027-01-01T10:00:00-03:00",
   "origem": "2027-01-01-0700-mei-dividas-perdoadas-brasil.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T09:01:05.212971-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18094385921299541",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4065017436764495181"
+    }
+  },
+  "movido_em": "2027-01-01T12:51:15.731703+00:00"
 }
