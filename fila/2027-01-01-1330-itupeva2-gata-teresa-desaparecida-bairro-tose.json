@@ -21,5 +21,8 @@
  "foto_credito": "Arquivo da família",
  "licenca_verificada": false,
  "criado_em": "2027-01-01T12:49:00-03:00",
- "status": "rascunho"
+ "status": "aprovado",
+ "horario": "2027-01-01T12:53:04-03:00",
+ "aprovado_em": "2027-01-01T12:49:04-03:00",
+ "aprovacao": "Dono no chat: 'Postar agora'"
 }
