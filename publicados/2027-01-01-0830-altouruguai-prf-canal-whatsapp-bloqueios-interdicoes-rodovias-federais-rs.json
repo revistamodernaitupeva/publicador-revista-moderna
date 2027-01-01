@@ -14,9 +14,16 @@
   "foto_credito": "Divulgação/PRF (via Jornal Boa Vista)",
   "licenca_verificada": false,
   "horario": "2027-01-01T08:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T05:58:26-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2027-01-01T05:58:26-03:00",
-  "teste_pergunta_final": true
+  "teste_pergunta_final": true,
+  "resultado": {
+    "instagram": {
+      "id": "18405895633160134",
+      "link": "https://www.instagram.com/p/DhprqtGFnpU/"
+    }
+  },
+  "movido_em": "2027-01-01T11:21:17.265459+00:00"
 }
