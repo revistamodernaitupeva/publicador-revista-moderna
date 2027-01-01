@@ -1,0 +1,47 @@
+{
+  "tipo": "feed",
+  "conta": "revistamodernaitupeva",
+  "plataformas": [
+    "instagram",
+    "facebook",
+    "site"
+  ],
+  "imagens": [
+    "2027-01-01-0900-itupeva2-calor-jundiai-38-9-graus.jpg"
+  ],
+  "legenda": "Siga: @arevistamoderna\n\n🌡️ 38,9°C: Jundiaí fechou 2026 com calor acima do previsto\n\nO termômetro marcou 38,9°C às 16h20 de quinta-feira (31), na estação Jundiaí–ETEC. A previsão para a data era de 36°C, e o número ficou só 0,1°C abaixo dos 39°C registrados no Natal.\n\nPara esta sexta (1º), a previsão é de máxima de 34°C, com chance de pancadas de chuva. O alívio deve vir aos poucos: na segunda-feira (4), a máxima esperada é de 29°C.\n\n⚠️ O alerta vermelho de onda de calor do Inmet vai até as 23h59 de sábado (2). Beba bastante água, evite o sol forte e redobre a atenção com crianças, idosos, pessoas com doenças crônicas e animais.\n\nComo você passou a virada com esse calor? Conte nos comentários!\n\n#Calor #Jundiaí #Itupeva #OndaDeCalor #RevistaModerna\n\nFoto: Prefeitura de Jundiaí (arquivo) | Fonte: Tribuna de Jundiaí | Texto de Revista Moderna",
+  "titulo": "Jundiaí bate 38,9°C no último dia de 2026; alerta de calor segue até sábado",
+  "site": {
+    "titulo": "Jundiaí bate 38,9°C no último dia de 2026; alerta de calor segue até sábado",
+    "texto": "Jundiaí encerrou 2026 com calor acima do previsto. A temperatura chegou a 38,9°C às 16h20 de quinta-feira, 31 de dezembro, na estação Jundiaí–ETEC.\n\nO valor superou em 2,9°C a previsão de 36°C para a data e ficou apenas 0,1°C abaixo dos 39°C registrados no Natal. Até as 17h, a estação não havia registrado chuva.\n\nPara 1º de janeiro, a previsão é de máxima de 34°C, com possibilidade de pancadas de chuva. As temperaturas devem cair aos poucos nos primeiros dias do ano, com máxima esperada de 29°C na segunda-feira, dia 4.\n\nO alerta vermelho de onda de calor do Instituto Nacional de Meteorologia (Inmet) foi prorrogado até as 23h59 de sábado, 2 de janeiro. A orientação é se hidratar bem e evitar exposição prolongada ao sol. Idosos, crianças e pessoas com doenças crônicas são os grupos mais vulneráveis.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
+    "imagem": "2027-01-01-0900-itupeva2-calor-jundiai-38-9-graus-site.jpg",
+    "status": "publish"
+  },
+  "fonte": "Tribuna de Jundiaí",
+  "fonte_url": "https://tribunadejundiai.com.br/cidades/jundiai/jundiai-registra-38-9-graus-ultimo-dia-2026-onda-calor/",
+  "foto_credito": "Prefeitura de Jundiaí (arquivo)",
+  "licenca_verificada": false,
+  "criado_em": "2027-01-01T01:47:00-03:00",
+  "status": "publicado",
+  "horario": "2027-01-01T02:01:00-03:00",
+  "aprovado_em": "2027-01-01T01:57:20-03:00",
+  "aprovacao": "aprovado pelo dono: 'Postar'",
+  "resultado": {
+    "instagram": {
+      "id": "18183007744493247",
+      "link": "https://www.instagram.com/p/DhpAKp6FAAn/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1840352321428531"
+    },
+    "site": {
+      "id": 13069,
+      "link": "https://arevistamoderna.com.br/jundiai-bate-389c-no-ultimo-dia-de-2026-alerta-de-calor-segue-ate-sabado/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-01T05:01:34.237379+00:00"
+}
