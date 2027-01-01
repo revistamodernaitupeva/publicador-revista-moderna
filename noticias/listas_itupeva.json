@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T21:46:48.246308+00:00",
+ "gerado_em": "2027-01-01T23:43:43.073876+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,10 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "CASO DIÓGENES Mar agitado e um só colete: o que dizem depoimentos",
+     "url": "https://sampi.net.br/jundiai/noticias/3028923/brasil-e-mundo/2027/01/mar-agitado-e-um-so-colete-o-que-dizem-depoimentos-"
+    },
+    {
      "titulo": "DESCASO Mais de 40 mil imóveis iniciam 2027 sem luz no Rio de Janeiro",
      "url": "https://sampi.net.br/jundiai/noticias/3028914/brasil-e-mundo/2027/01/mais-de-40-mil-imoveis-iniciam-2027-sem-luz-no-rio-de-janeiro"
     },
@@ -699,10 +703,6 @@
     {
      "titulo": "SOBRECARGA Desabamento no Réveillon mata médica e deixa 12 feridos",
      "url": "https://sampi.net.br/jundiai/noticias/3028829/brasil-e-mundo/2027/01/desabamento-no-reveillon-mata-medica-e-deixa-12-feridos"
-    },
-    {
-     "titulo": "'SENTENÇA DE MORTE' Marinheiro alertou sobre risco de morte em passeio de lancha",
-     "url": "https://sampi.net.br/jundiai/noticias/3028816/brasil-e-mundo/2026/12/marinheiro-alertou-sobre-risco-de-morte-em-passeio-de-lancha"
     },
     {
      "titulo": "RETROSPECTIVA Jovens atletas de Jundiaí encerram ano de conquistas e novos desa",
@@ -2254,6 +2254,11 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2027-01-01T22:57:19",
+     "titulo": "Morre homem esfaqueado após briga por pagamento de programa sexual em Jundiaí",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/morre-homem-esfaqueado-apos-briga-por-pagamento-de-programa-sexual-em-jundiai.ghtml"
+    },
+    {
      "data": "2027-01-01T21:19:44",
      "titulo": "Jovem morre afogado após ingerir bebida alcoólica em confraternização e tentar atravessar represa em Jundiaí",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/jovem-morre-afogado-apos-ingerir-bebida-alcoolica-em-confraternizacao-e-tentar-atravessar-represa-em-jundiai.ghtml"
@@ -2447,17 +2452,22 @@
      "data": "2026-12-31T16:04:02",
      "titulo": "Morre uma das cinco vítimas de atropelamento que ocorreu após briga em Várzea Paulista",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/morre-uma-das-vitimas-de-atropelamento-apos-briga-em-varzea-paulista.ghtml"
-    },
-    {
-     "data": "2026-12-31T13:03:51",
-     "titulo": "Marido de secretária da Cidadania de Sorocaba suspeito de violência doméstica é solto após audiência de custódia",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/31/soltura-marido-secretaria-cidadania-violencia-domestica-sorocaba.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2027-01-01T19:43:01",
+     "titulo": "Força-tarefa do Governo de SP monitora o abastecimento de água e alinha ações para a alta temporada",
+     "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/forca-tarefa-do-governo-de-sp-monitora-o-abastecimento-de-agua-e-alinha-acoes-para-a-alta-temporada/"
+    },
+    {
+     "data": "2027-01-01T18:56:48",
+     "titulo": "Condenado pelo caso Eloá é recapturado em Bertioga após descumprir saída temporária",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/condenado-pelo-caso-eloa-e-recapturado-em-bertioga-apos-descumprir-saida-temporaria/"
+    },
     {
      "data": "2027-01-01T16:49:01",
      "titulo": "Defesa Civil monitora ocorrência de raios e pancadas de chuva em diferentes regiões do Estado de São Paulo nesta sexta-feira (1)",
@@ -2647,16 +2657,6 @@
      "data": "2026-12-30T11:43:08",
      "titulo": "CPTM terá operação especial na Linha 10-Turquesa na virada do ano e no domingo (3)",
      "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/cptm-tera-operacao-especial-na-linha-10-turquesa-na-virada-do-ano-e-no-domingo-3/"
-    },
-    {
-     "data": "2026-12-30T10:58:00",
-     "titulo": "Investimento do Governo de SP redesenha o mapa da inovação em São Paulo",
-     "url": "https://www.agenciasp.sp.gov.br/ciencia-e-tecnologia/sp-quase-triplica-inovacao/"
-    },
-    {
-     "data": "2026-12-30T10:43:58",
-     "titulo": "Em três anos, Governo de SP repassa R$ 13,3 bilhões pela Tabela SUS Paulista",
-     "url": "https://www.agenciasp.sp.gov.br/saude/tabela-sus-paulista-13-bi/"
     }
    ]
   },
