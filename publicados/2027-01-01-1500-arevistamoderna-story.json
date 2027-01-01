@@ -10,7 +10,14 @@
   "horario": "2027-01-01T15:00:00-03:00",
   "origem": "2027-01-01-1230-escolas-desperdicio-zero-itupeva.json",
   "titulo": "",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T14:01:07.037902-03:00",
-  "criado_por": "stories_auto"
+  "criado_por": "stories_auto",
+  "resultado": {
+    "instagram": {
+      "id": "18108374546387511",
+      "link": "https://www.instagram.com/stories/arevistamoderna/4065168598322077529"
+    }
+  },
+  "movido_em": "2027-01-01T17:51:29.174286+00:00"
 }
