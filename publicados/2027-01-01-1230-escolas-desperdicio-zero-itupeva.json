@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2027-01-01T12:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva premia 12 escolas e creches da rede municipal pelo Projeto Desperdício Zero",
     "texto": "O combate ao desperdício de alimentos virou motivo de reconhecimento em 12 unidades da rede municipal de ensino de Itupeva. As escolas foram premiadas em 17 de dezembro pelas iniciativas desenvolvidas ao longo de 2026 no Projeto Desperdício Zero.\n\nA proposta busca transformar hábitos dentro das escolas, do planejamento e preparo das refeições à conscientização dos estudantes sobre a importância de valorizar os alimentos. Segundo a Prefeitura, mais de 4 milhões de refeições escolares devem ter sido servidas em 2026.\n\nAs unidades foram avaliadas em duas categorias. Na quantitativa, foram reconhecidas as creches CEMEB Iracema Pessini Raymundo e CEMEB Renato Foga, e as escolas CEMEB Catarina Reinholz Sabó e CEMEB Professora Thereza Angelina Lourençón. Na qualitativa, foram premiadas dez unidades.\n\nDurante a cerimônia, representantes de cinco escolas compartilharam experiências e resultados do projeto, e gestores e profissionais do preparo da merenda também receberam homenagens.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2027-01-01-1230-escolas-desperdicio-zero-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18580504213077694",
+      "link": "https://www.instagram.com/p/DhqHHSRj0K6/"
+    },
+    "facebook": {
+      "id": "464166133630381_1736045084554563"
+    },
+    "site": {
+      "id": 13079,
+      "link": "https://arevistamoderna.com.br/itupeva-premia-12-escolas-e-creches-da-rede-municipal-pelo-projeto-desperdicio-zero/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-01T15:21:13.293242+00:00"
 }
