@@ -1,10 +1,45 @@
 {
- "gerado_em": "2026-12-31T08:43:09.106125+00:00",
+ "gerado_em": "2027-01-01T08:42:54.436488+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2026-12-31T10:45:32",
+     "titulo": "Defesa Civil atende 20 ocorrências após temporal em Erechim; queda de árvores e alagamentos estão entre os registros",
+     "url": "https://jornalboavista.com.br/defesa-civil-atende-20-ocorrencias-apos-temporal-em-erechim-queda-de-arvores-e-alagamentos-estao-entre-os-registros/"
+    },
+    {
+     "data": "2026-12-31T09:39:04",
+     "titulo": "Mega da Virada promete prêmio histórico de R$ 1 bilhão; apostas podem ser feitas até esta noite",
+     "url": "https://jornalboavista.com.br/mega-da-virada-promete-premio-historico-de-r-1-bilhao-apostas-podem-ser-feitas-ate-esta-noite/"
+    },
+    {
+     "data": "2026-12-31T08:49:40",
+     "titulo": "Lula define equipe de ministros para novo mandato; veja quem assume as principais pastas",
+     "url": "https://jornalboavista.com.br/lula-define-equipe-de-ministros-para-novo-mandato-veja-quem-assume-as-principais-pastas/"
+    },
+    {
+     "data": "2026-12-31T08:37:53",
+     "titulo": "Temporais deixam duas vítimas fatais no RS, provoca estragos e milhares ficam sem energia",
+     "url": "https://jornalboavista.com.br/temporais-deixam-duas-vitimas-fatais-no-rs-provoca-estragos-e-milhares-ficam-sem-energia/"
+    },
+    {
+     "data": "2026-12-31T08:31:05",
+     "titulo": "PFR lança canal no WhatsApp para informar motoristas sobre as condições das rodovias federais no RS",
+     "url": "https://jornalboavista.com.br/pfr-lanca-canal-no-whatsapp-para-informar-motoristas-sobre-as-condicoes-das-rodovias-federais-no-rs/"
+    },
+    {
+     "data": "2026-12-31T08:26:22",
+     "titulo": "Campanha Compre e Concorra atinge este ano o maior número de cautelas distribuídas",
+     "url": "https://jornalboavista.com.br/campanha-compre-e-concorra-atinge-este-ano-o-maior-numero-de-cautelas-distribuidas/"
+    },
+    {
+     "data": "2026-12-31T07:58:32",
+     "titulo": "Ypiranga vence o São Luiz e encerra preparação para o Gauchão com resultado positivo",
+     "url": "https://jornalboavista.com.br/ypiranga-vence-o-sao-luiz-e-encerra-preparacao-para-o-gauchao-com-resultado-positivo/"
+    },
     {
      "data": "2026-12-30T16:41:05",
      "titulo": "Arvore de grande porte cai sobre carro na ERS-331 e deixa uma vítima fatal e outra ferida entre Erechim e Gaurama",
@@ -169,41 +204,6 @@
      "data": "2026-12-27T08:29:37",
      "titulo": "Tráfico de drogas leva homem à prisão em Erechim",
      "url": "https://jornalboavista.com.br/trafico-de-drogas-leva-homem-a-prisao-em-erechim-11/"
-    },
-    {
-     "data": "2026-12-26T22:48:50",
-     "titulo": "Grave acidente de trânsito deixa vítimas fatais e bloqueia totalmente a ERS-135 em Getúlio Vargas",
-     "url": "https://jornalboavista.com.br/grave-acidente-de-transito-deixa-vitimas-fatais-e-bloqueia-totalmente-a-ers-135-em-getulio-vargas/"
-    },
-    {
-     "data": "2026-12-26T13:14:10",
-     "titulo": "Nova regra da LRF pode restringir benefícios e gastos públicos a partir de 2027",
-     "url": "https://jornalboavista.com.br/nova-regra-da-lrf-pode-restringir-beneficios-e-gastos-publicos-a-partir-de-2027/"
-    },
-    {
-     "data": "2026-12-26T12:54:10",
-     "titulo": "Onda de calor continua, mas frente fria traz temporais ao Sul",
-     "url": "https://jornalboavista.com.br/onda-de-calor-continua-mas-frente-fria-traz-temporais-ao-sul/"
-    },
-    {
-     "data": "2026-12-26T10:05:38",
-     "titulo": "Tecnologia e agronegócio: Senac Erechim prepara duas novas formações técnicas para 2027",
-     "url": "https://jornalboavista.com.br/tecnologia-e-agronegocio-senac-erechim-prepara-duas-novas-formacoes-tecnicas-para-2027/"
-    },
-    {
-     "data": "2026-12-26T10:00:26",
-     "titulo": "Bombeiros seguem nas buscas por jovem que desapareceu nas águas do Rio Uruguai no Goio-ên",
-     "url": "https://jornalboavista.com.br/bombeiros-seguem-nas-buscas-por-jovem-que-desapareceu-nas-aguas-do-rio-uruguai-no-goio-en/"
-    },
-    {
-     "data": "2026-12-25T07:01:39",
-     "titulo": "Natal: muito além dos presentes, uma oportunidade de renovar o amor, a paz e a solidariedade",
-     "url": "https://jornalboavista.com.br/natal-muito-alem-dos-presentes-uma-oportunidade-de-renovar-o-amor-a-paz-e-a-solidariedade/"
-    },
-    {
-     "data": "2026-12-24T14:52:53",
-     "titulo": "PRF intensifica fiscalização para período de férias e festas de fim de ano",
-     "url": "https://jornalboavista.com.br/prf-intensifica-fiscalizacao-para-periodo-de-ferias-e-festas-de-fim-de-ano/"
     }
    ]
   },
@@ -211,9 +211,29 @@
    "fonte": "Rádio Aratiba",
    "itens": [
     {
-     "data": "2026-12-30T22:21:47",
+     "data": "2026-12-31T09:45:46",
+     "titulo": "Mariano Moro celebra a chegada de 2027 com o tradicional Réveillon na Praça nesta quinta-feira",
+     "url": "https://www.radioaratiba.com.br/mariano-moro-celebra-a-chegada-de-2027-com-o-tradicional-reveillon-na-praca-nesta-quinta-feira/"
+    },
+    {
+     "data": "2026-12-31T09:44:47",
      "titulo": "Troca Consciente 2026 encerra edição com sorteio de carro, moto e outros 17 prêmios em Aratiba",
      "url": "https://www.radioaratiba.com.br/troca-consciente-2026-encerra-edicao-com-sorteio-de-carro-moto-e-outros-17-premios-em-aratiba/"
+    },
+    {
+     "data": "2026-12-31T09:44:16",
+     "titulo": "Três Arroios realiza sorteio da campanha Compre e Concorra, edição de maior número de cautelas distribuídas",
+     "url": "https://www.radioaratiba.com.br/tres-arroios-realiza-sorteio-da-campanha-compre-e-concorra-edicao-de-maior-numero-de-cautelas-distribuidas/"
+    },
+    {
+     "data": "2026-12-31T09:23:20",
+     "titulo": "Barra do Rio Azul realiza entrega técnica de novo aviário",
+     "url": "https://www.radioaratiba.com.br/barra-do-rio-azul-realiza-entrega-tecnica-de-novo-aviario/"
+    },
+    {
+     "data": "2026-12-31T08:21:03",
+     "titulo": "15 ações saudáveis para realizar no ano novo",
+     "url": "https://www.radioaratiba.com.br/15-acoes-saudaveis-para-realizar-no-ano-novo/"
     },
     {
      "data": "2026-12-30T18:00:56",
@@ -389,32 +409,32 @@
      "data": "2026-12-16T11:28:14",
      "titulo": "Aratiba celebra os 100 anos de Antônio Piekas, um dos pioneiros da comunidade de Linha Polonesa",
      "url": "https://www.radioaratiba.com.br/aratiba-celebra-os-100-anos-de-antonio-piekas-um-dos-pioneiros-da-comunidade-de-linha-polonesa/"
-    },
-    {
-     "data": "2026-12-16T10:51:52",
-     "titulo": "Aluno de Barra do Rio Azul conquista título estadual no atletismo dos JERGS",
-     "url": "https://www.radioaratiba.com.br/aluno-de-barra-do-rio-azul-conquista-titulo-estadual-no-atletismo-dos-jergs/"
-    },
-    {
-     "data": "2026-12-16T08:23:46",
-     "titulo": "Consumir tomate in natura é melhor do que suplementos de licopeno",
-     "url": "https://www.radioaratiba.com.br/consumir-tomate-in-natura-e-melhor-do-que-suplementos-de-licopeno/"
-    },
-    {
-     "data": "2026-12-15T09:31:17",
-     "titulo": "Receita de Rocambole Salgado",
-     "url": "https://www.radioaratiba.com.br/receita-de-rocambole-salgado/"
-    },
-    {
-     "data": "2026-12-15T09:14:28",
-     "titulo": "Uilliam Campagna é eleito presidente da Câmara de Vereadores de Aratiba para o biênio 2027/2028",
-     "url": "https://www.radioaratiba.com.br/uilliam-campagna-e-eleito-presidente-da-camara-de-vereadores-de-aratiba-para-o-bienio-2027-2028/"
     }
    ]
   },
   "B": {
    "fonte": "Jornal Bom Dia",
    "itens": [
+    {
+     "titulo": "Morador de Erechim é notificado por soltar fogos com estampido",
+     "url": "https://www.jornalbomdia.com.br/noticia/94638/morador-de-erechim-e-notificado-por-soltar-fogos-com-estampido"
+    },
+    {
+     "titulo": "Ipiranga do Sul encerra 2026 com contas em dia e R$ 6 milhões em emendas parlamentares",
+     "url": "https://www.jornalbomdia.com.br/noticia/94637/ipiranga-do-sul-encerra-2026-com-contas-em-dia-e-r-6-milhoes-em-emendas-parlamentares"
+    },
+    {
+     "titulo": "Centenário realiza transmissão de cargo e vice-prefeito assume o Executivo em janeiro",
+     "url": "https://www.jornalbomdia.com.br/noticia/94636/centenario-realiza-transmissao-de-cargo-e-viceprefeito-assume-o-executivo-em-janeiro"
+    },
+    {
+     "titulo": "Barracão recebe título oficial de Capital das Cascatas do Rio Grande do Sul",
+     "url": "https://www.jornalbomdia.com.br/noticia/94635/barracao-recebe-titulo-oficial-de-capital-das-cascatas-do-rio-grande-do-sul"
+    },
+    {
+     "titulo": "2027: Seis caminhos para viver melhor",
+     "url": "https://www.jornalbomdia.com.br/noticia/94634/2027-seis-caminhos-para-viver-melhor"
+    },
     {
      "titulo": "Identificada vítima de queda de árvore na ERS-331, entre Erechim e Gaurama",
      "url": "https://www.jornalbomdia.com.br/noticia/94633/identificada-vitima-de-queda-de-arvore-na-ers331-entre-erechim-e-gaurama"
@@ -424,8 +444,48 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94632/tres-arroios-bate-recorde-de-cautelas-no-sorteio-da-campanha-compre-e-concorra-2026"
     },
     {
+     "titulo": "Erechim fecha 583 postos de trabalho no último trimestre",
+     "url": "https://www.jornalbomdia.com.br/noticia/94631/erechim-fecha-583-postos-de-trabalho-no-ultimo-trimestre"
+    },
+    {
+     "titulo": "Retrospectiva 2026 da Coluna Pente Fino",
+     "url": "https://www.jornalbomdia.com.br/noticia/94630/retrospectiva-2026-da-coluna-pente-fino"
+    },
+    {
+     "titulo": "Pensar",
+     "url": "https://www.jornalbomdia.com.br/noticia/94629/pensar"
+    },
+    {
+     "titulo": "A panela com o sapo continua a ferver (As negociatas em curso e o povo inerte)",
+     "url": "https://www.jornalbomdia.com.br/noticia/94628/a-panela-com-o-sapo-continua-a-ferver-as-negociatas-em-curso-e-o-povo-inerte-"
+    },
+    {
+     "titulo": "Somos círculo, linha e espiral: feliz Ano-Novo!",
+     "url": "https://www.jornalbomdia.com.br/noticia/94627/somos-circulo-linha-e-espiral-feliz-anonovo-"
+    },
+    {
+     "titulo": "O que esperar de janeiro",
+     "url": "https://www.jornalbomdia.com.br/noticia/94626/o-que-esperar-de-janeiro"
+    },
+    {
+     "titulo": "Os ensinamentos do jardineiro",
+     "url": "https://www.jornalbomdia.com.br/noticia/94625/os-ensinamentos-do-jardineiro"
+    },
+    {
+     "titulo": "Tempos diferentes",
+     "url": "https://www.jornalbomdia.com.br/noticia/94624/tempos-diferentes"
+    },
+    {
      "titulo": "Árvore cai, atinge carro e provoca uma morte na ERS-331, em Gaurama",
      "url": "https://www.jornalbomdia.com.br/noticia/94619/arvore-cai-atinge-carro-e-provoca-uma-morte-na-ers331-em-gaurama"
+    },
+    {
+     "titulo": "Atividade física pode ajudar a reduzir a ansiedade",
+     "url": "https://www.jornalbomdia.com.br/noticia/94618/atividade-fisica-pode-ajudar-a-reduzir-a-ansiedade"
+    },
+    {
+     "titulo": "Sol pode beneficiar os ossos, o humor e a saúde cardiovascular",
+     "url": "https://www.jornalbomdia.com.br/noticia/94617/sol-pode-beneficiar-os-ossos-o-humor-e-a-saude-cardiovascular"
     },
     {
      "titulo": "Santo Expedito do Sul conclui entrega de mais duas ensiladeiras novas e soma seis equipamentos doados em 2026",
@@ -436,32 +496,8 @@
      "url": "https://www.jornalbomdia.com.br/noticia/94613/barra-do-rio-azul-realiza-entrega-tecnica-de-novo-aviario-com-capacidade-para-42-mil-aves"
     },
     {
-     "titulo": "Barracão adquire dois veículos zero-quilômetro para as secretarias de Saúde e Assistência Social",
-     "url": "https://www.jornalbomdia.com.br/noticia/94612/barracao-adquire-dois-veiculos-zeroquilometro-para-as-secretarias-de-saude-e-assistencia-social"
-    },
-    {
-     "titulo": "Erebango entrega novo veículo para uso exclusivo da Unidade Básica de Saúde",
-     "url": "https://www.jornalbomdia.com.br/noticia/94611/erebango-entrega-novo-veiculo-para-uso-exclusivo-da-unidade-basica-de-saude"
-    },
-    {
-     "titulo": "Estação mobiliza equipes e Defesa Civil após fortes chuvas na noite de terça-feira",
-     "url": "https://www.jornalbomdia.com.br/noticia/94610/estacao-mobiliza-equipes-e-defesa-civil-apos-fortes-chuvas-na-noite-de-tercafeira"
-    },
-    {
      "titulo": "Conquista municipalista: Famurs garante antecipação de R$ 179,6 milhões em ICMS e divulga valores por município",
      "url": "https://www.jornalbomdia.com.br/noticia/94609/conquista-municipalista-famurs-garante-antecipacao-de-r-179-6-milhoes-em-icms-e-divulga-valores-por-municipio"
-    },
-    {
-     "titulo": "Fogos com barulho podem causar sofrimento a crianças, autistas e animais",
-     "url": "https://www.jornalbomdia.com.br/noticia/94608/fogos-com-barulho-podem-causar-sofrimento-a-criancas-autistas-e-animais"
-    },
-    {
-     "titulo": "Equipes realizam ação de orientação sobre as obras do Humaniza Erechim com moradores e comerciantes",
-     "url": "https://www.jornalbomdia.com.br/noticia/94606/equipes-realizam-acao-de-orientacao-sobre-as-obras-do-humaniza-erechim-com-moradores-e-comerciantes"
-    },
-    {
-     "titulo": "Santo Expedito do Sul entrega quinta ensiladeira nova de 2026 à associação de produtores",
-     "url": "https://www.jornalbomdia.com.br/noticia/94605/santo-expedito-do-sul-entrega-quinta-ensiladeira-nova-de-2026-a-associacao-de-produtores"
     },
     {
      "titulo": "Sicoob Crediauc distribui mais R$ 17 milhões em Juros ao Capital; em 2026, o capital rendeu mais de 170% da inflação",
@@ -470,14 +506,6 @@
     {
      "titulo": "CDL Erechim entrega prêmios do último sorteio da campanha Comprar em Erechim é Mais Legal 2026",
      "url": "https://www.jornalbomdia.com.br/noticia/94602/cdl-erechim-entrega-premios-do-ultimo-sorteio-da-campanha-comprar-em-erechim-e-mais-legal-2026"
-    },
-    {
-     "titulo": "Casas de Apoio da Secretaria Municipal de Saúde atendem 664 pessoas em 2026",
-     "url": "https://www.jornalbomdia.com.br/noticia/94598/casas-de-apoio-da-secretaria-municipal-de-saude-atendem-664-pessoas-em-2026"
-    },
-    {
-     "titulo": "UBS Bela Vista presenteia bebês recém-nascidos com toquinhas feitas com carinho",
-     "url": "https://www.jornalbomdia.com.br/noticia/94595/ubs-bela-vista-presenteia-bebes-recemnascidos-com-toquinhas-feitas-com-carinho"
     },
     {
      "titulo": "Leia as 12 redações vencedoras do Concurso de Redação da LDN - Núcleo de Erechim",
@@ -510,10 +538,6 @@
     {
      "titulo": "Multas de trânsito crescem 44,5% de 2025 para 2026 em Erechim",
      "url": "https://www.jornalbomdia.com.br/noticia/94569/multas-de-transito-crescem-44-5-de-2025-para-2026-em-erechim"
-    },
-    {
-     "titulo": "Calor impulsiona procura por ar-condicionado e movimenta o comércio em Erechim",
-     "url": "https://www.jornalbomdia.com.br/noticia/94567/calor-impulsiona-procura-por-arcondicionado-e-movimenta-o-comercio-em-erechim"
     },
     {
      "titulo": "CRPM Norte recebe reforço de 55 novos soldados para a região",
@@ -550,30 +574,6 @@
     {
      "titulo": "Atlântico anuncia primeiro reforço para 2027",
      "url": "https://www.jornalbomdia.com.br/noticia/94516/atlantico-anuncia-primeiro-reforco-para-2027"
-    },
-    {
-     "titulo": "Famurs alerta municípios sobre aplicação do Fundeb no encerramento de 2026",
-     "url": "https://www.jornalbomdia.com.br/noticia/94504/famurs-alerta-municipios-sobre-aplicacao-do-fundeb-no-encerramento-de-2026"
-    },
-    {
-     "titulo": "CAPS Infantojuvenil de Erechim promove tarde de brincadeiras e valoriza o direito de ser criança",
-     "url": "https://www.jornalbomdia.com.br/noticia/94499/caps-infantojuvenil-de-erechim-promove-tarde-de-brincadeiras-e-valoriza-o-direito-de-ser-crianca"
-    },
-    {
-     "titulo": "CAPSad de Erechim promove oficina de produção de chocotones e fortalece autonomia dos participantes",
-     "url": "https://www.jornalbomdia.com.br/noticia/94496/capsad-de-erechim-promove-oficina-de-producao-de-chocotones-e-fortalece-autonomia-dos-participantes"
-    },
-    {
-     "titulo": "AGER abre Consulta Pública sobre o plano de regulação da água e do esgoto para os próximos dois anos",
-     "url": "https://www.jornalbomdia.com.br/noticia/94495/ager-abre-consulta-publica-sobre-o-plano-de-regulacao-da-agua-e-do-esgoto-para-os-proximos-dois-anos"
-    },
-    {
-     "titulo": "Senac Erechim convida a descobrir a Itália por meio do idioma",
-     "url": "https://www.jornalbomdia.com.br/noticia/94488/senac-erechim-convida-a-descobrir-a-italia-por-meio-do-idioma"
-    },
-    {
-     "titulo": "Contingenciamento de recursos no Orçamento de 2027 coloca Transbrasiliana em alerta",
-     "url": "https://www.jornalbomdia.com.br/noticia/94485/contingenciamento-de-recursos-no-orcamento-de-2027-coloca-transbrasiliana-em-alerta"
     }
    ]
   },
@@ -589,10 +589,6 @@
      "url": "https://www.oaltouruguai.com.br/noticia/regiao-esta-sob-alerta-amarelo-para-tempestades-nesta-terca-feira/"
     },
     {
-     "titulo": "Carroceria de caminhão pega fogo na BR-386 entre Frederico Westphalen e Iraí",
-     "url": "https://www.oaltouruguai.com.br/noticia/carroceria-de-caminhao-pega-fogo-na-br-386-entre-frederico-westphalen-e-irai/"
-    },
-    {
      "titulo": "Criminosos levam todo o estoque de iPhones de loja em Rodeio Bonito 28/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/criminosos-levam-todo-o-estoque-de-iphones-de-loja-em-rodeio-bonito/"
     },
@@ -601,48 +597,40 @@
      "url": "https://www.oaltouruguai.com.br/noticia/natal-tem-maxima-de-397c-em-alpestre-e-sensacao-termica-de-quase-49c-em-irai/"
     },
     {
-     "titulo": "",
-     "url": "https://www.oaltouruguai.com.br/noticia/o-alto-uruguai-lanca-projeto-agua-limpa-futuro-sustentavel/"
+     "titulo": "Região Taquaruçu do Sul lidera ranking de desenvolvimento socioeconômico da região 26/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/taquarucu-do-sul-lidera-ranking-de-desenvolvimento-socioeconomico-da-regiao/"
     },
     {
-     "titulo": "Geral Temporal derruba torre de transmissão sobre residência em Planalto 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/temporal-derruba-torre-de-transmissao-sobre-residencia-em-planalto/"
+     "titulo": "Segurança Pública 39º BPM atende 6.863 ocorrências e registra 440 prisões em flagrante em 2026 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/39o-bpm-atende-6863-ocorrencias-e-registra-440-prisoes-em-flagrante-em-2026/"
     },
     {
-     "titulo": "Geral Falta de energia elétrica afeta abastecimento de água em 12 municípios 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/falta-de-energia-eletrica-afeta-abastecimento-de-agua-em-12-municipios/"
+     "titulo": "Região Câmara de Ametista do Sul aprovou 112 projetos do Executivo em 2026 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/camara-de-ametista-do-sul-aprovou-112-projetos-do-executivo-em-2026/"
     },
     {
-     "titulo": "Geral Defesa Civil coloca região em alerta laranja para temporais 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/defesa-civil-coloca-regiao-em-alerta-laranja-para-temporais/"
+     "titulo": "Geral Corsan trabalha para normalizar abastecimento de água em FW, Planalto e Alpestre 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/corsan-trabalha-para-normalizar-abastecimento-de-agua-em-fw-planalto-e-alpestre/"
     },
     {
-     "titulo": "Prefeitura Frederico Westphalen Frederico Westphalen registra dois casos de dengue no período epidemiológico 2026/2027 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-registra-dois-casos-de-dengue-no-periodo-epidemiologico-20262027/"
+     "titulo": "Geral Câmara de Frederico Westphalen economiza R$ 2,1 milhões em 2026 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/camara-de-frederico-westphalen-economiza-r-21-milhoes-em-2026/"
     },
     {
-     "titulo": "Geral Sicredi Conexão ultrapassa R$ 1 bilhão em crédito rural no Plano Safra 2026/2027 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/sicredi-conexao-ultrapassa-r-1-bilhao-em-credito-rural-no-plano-safra-20262027/"
-    },
-    {
-     "titulo": "DEZ 31 Hoje FW - Feira do Produtor Frederico Westphalen",
-     "url": "https://www.oaltouruguai.com.br/noticia/feira-do-produtor-de-fw-tera-atendimento-nas-vesperas-de-natal-e-ano-novo/"
+     "titulo": "Geral Morre Ignácio Zanella, ex-vereador de Frederico Westphalen, aos 86 anos 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/morre-ignacio-zanella-ex-vereador-de-frederico-westphalen-aos-86-anos/"
     },
     {
      "titulo": "NOV 11 — NOV 15 Expofred 2027 Frederico Westphalen",
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
     },
     {
-     "titulo": "geral Frederico Westphalen lidera doações de sangue na região em 2026 30/12/2026",
+     "titulo": "Frederico Westphalen registra dois casos de dengue no período epidemiológico 2026/2027 30/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-registra-dois-casos-de-dengue-no-periodo-epidemiologico-20262027/"
+    },
+    {
+     "titulo": "Frederico Westphalen lidera doações de sangue na região em 2026 30/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-lidera-doacoes-de-sangue-na-regiao-em-2026/"
-    },
-    {
-     "titulo": "Unimed altera horários de atendimento em Frederico Westphalen 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/unimed-altera-horarios-de-atendimento-em-frederico-westphalen-1/"
-    },
-    {
-     "titulo": "Consórcio Lar São Francisco aprova orçamento de R$ 2,1 milhões para 2027 29/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/consorcio-lar-sao-francisco-aprova-orcamento-de-r-21-milhoes-para-2027/"
     },
     {
      "titulo": "Hospital Pio XII aguarda primeiro bebê de 2027 e prepara homenagem em Seberi 30/12/2026",
@@ -677,16 +665,16 @@
      "url": "https://www.oaltouruguai.com.br/noticia/deslizamento-de-terra-bloqueia-br-158-entre-irai-e-palmitos/"
     },
     {
+     "titulo": "Geral Temporal derruba torre de transmissão sobre residência em Planalto 30/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/temporal-derruba-torre-de-transmissao-sobre-residencia-em-planalto/"
+    },
+    {
      "titulo": "Jovem de 21 anos morre em incêndio que destruiu residência em Planalto 26/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/jovem-de-21-anos-morre-em-incendio-que-destruiu-residencia-em-planalto/"
     },
     {
      "titulo": "Brigada Militar apreende arma em Planalto 20/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/brigada-militar-apreende-arma-em-planalto/"
-    },
-    {
-     "titulo": "Chegada do Papai Noel marca abertura das festividades natalinas em Planalto 17/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/chegada-do-papai-noel-marca-abertura-das-festividades-natalinas-em-planalto/"
     },
     {
      "titulo": "BM apreende três adolescentes após furto de iPhones em Rodeio Bonito 28/12/2026",
@@ -717,16 +705,12 @@
      "url": "https://www.oaltouruguai.com.br/noticia/supermercado-dovigi-inaugura-segunda-unidade-e-gera-20-empregos-em-caicara/"
     },
     {
-     "titulo": "Câmara de Ametista do Sul define Mesa Diretora para 2027 28/12/2026",
+     "titulo": "Região Câmara de Ametista do Sul define Mesa Diretora para 2027 28/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/camara-de-ametista-do-sul-define-mesa-diretora-para-2027/"
     },
     {
      "titulo": "Prefeito de Ametista do Sul é escolhido pelo PDT para presidir a … 21/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-e-escolhido-pelo-pdt-para-presidir-a-famurs/"
-    },
-    {
-     "titulo": "Canta Ametista reúne 700 pessoas e anuncia vencedores das duas categorias 21/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/canta-ametista-reune-700-pessoas-e-anuncia-vencedores-das-duas-categorias/"
     },
     {
      "titulo": "Erval Seco registra caso de mpox 23/12/2026",
@@ -739,6 +723,22 @@
     {
      "titulo": "Corsan monitora condições da água no Lajeado Lambedor para retomar serviço em … 14/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/corsan-monitora-condicoes-da-agua-no-rio-fortaleza-para-retomar-servico-em-erval-seco/"
+    },
+    {
+     "titulo": "Chuvas atingem 20 residências e deixam 11 pessoas fora de casa em … 14/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/chuvas-atingem-20-residencias-e-deixam-11-pessoas-fora-de-casa-em-erval-seco/"
+    },
+    {
+     "titulo": "23/12/2026 Dança, teatro e emoção marcam os espetáculos “O Baú Mágico” e “O Presépio Vivo”",
+     "url": "https://www.oaltouruguai.com.br/noticia/danca-teatro-e-emocao-marcam-os-espetaculos-o-bau-magico-e-o-presepio-vivo/"
+    },
+    {
+     "titulo": "23/12/2026 28ª Região Tradicionalista empossa a coordenadoria em Frederico Westphalen",
+     "url": "https://www.oaltouruguai.com.br/noticia/28a-regiao-tradicionalista-empossa-diretoria-em-frederico-westphalen/"
+    },
+    {
+     "titulo": "23/12/2026 2027 será um ano de renovação e equilíbrio sob a força de Iemanjá",
+     "url": "https://www.oaltouruguai.com.br/noticia/2027-sera-um-ano-de-renovacao-e-equilibrio-sob-a-forca-de-iemanja/"
     }
    ]
   },
