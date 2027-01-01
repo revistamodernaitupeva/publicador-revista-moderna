@@ -1,0 +1,22 @@
+{
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "tipo": "feed",
+  "imagens": [
+    "2027-01-01-1730-altouruguai-servico-janeiro-2027-rs-calor-perto-da-media-temporais-isolados-metsul.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🌦️ Janeiro de 2027 deve ser um mês quente no Rio Grande do Sul, mas com temperaturas ao redor da média, segundo a previsão climática da MetSul Meteorologia. No estado, a tendência é de desvios menores de temperatura e, em alguns lugares, até marcas abaixo da média.\n\nO que esperar no mês:\n📌 Chuva irregular, com locais acima e abaixo da média\n📌 Pancadas e temporais isolados, principalmente da tarde para a noite\n📌 Temporais de verão que podem trazer granizo e vendaval\n📌 Dias quentes, mas sem repetir o longo período de calor extremo dos últimos dez dias de dezembro\n\nFonte: MetSul Meteorologia, com informações da previsão climática para janeiro de 2027. Foto: Ilustrativa.",
+  "titulo": "Janeiro no RS deve ter calor perto da média e temporais isolados de tarde e à noite, com risco de granizo, diz MetSul",
+  "fonte": "MetSul Meteorologia",
+  "fonte_url": "https://metsul.com/2026-12-31-clima-janeiro-2027-el-nino/",
+  "foto_credito": "Ilustrativa",
+  "licenca_verificada": true,
+  "horario": "2027-01-01T17:30:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2027-01-01T05:58:26-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2027-01-01T05:58:26-03:00",
+  "teste_pergunta_final": false
+}
