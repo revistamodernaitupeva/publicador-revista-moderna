@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T15:43:46.606334+00:00",
+ "gerado_em": "2027-01-01T17:43:42.724548+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,22 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "SEGURANÇA GM prende homem por furto em Jundiaí",
+     "url": "https://sampi.net.br/jundiai/noticias/3028899/policia/2027/01/gm-prende-homem-por-furto-em-jundiai-"
+    },
+    {
+     "titulo": "NASCIMENTO Gêmeos são os primeiros bebês de 2027 no HU",
+     "url": "https://sampi.net.br/jundiai/noticias/3028896/jundiai/2027/01/gemeos-sao-os-primeiros-bebes-de-2027-no-hu"
+    },
+    {
+     "titulo": "PANCADA NO TREINO Morre Arthur Sales, ex-Vasco e Bahia, aos 24 anos",
+     "url": "https://sampi.net.br/jundiai/noticias/3028892/esporte/2027/01/morre-arthur-sales-exvasco-e-bahia-aos-24-anos"
+    },
+    {
+     "titulo": "LUTO NO FUTEBOL Morre Arthur Sales, jogador brasileiro do Mamelodi Sundowns",
+     "url": "https://sampi.net.br/jundiai/noticias/3028889/geral/2027/01/morre-arthur-sales-jogador-brasileiro-do-mamelodi-sundowns-"
+    },
+    {
      "titulo": "VALE AZUL Jovem de 19 anos morre afogado ao tentar atravessar represa",
      "url": "https://sampi.net.br/jundiai/noticias/3028871/jundiai/2027/01/jovem-de-19-anos-morre-afogado-ao-tentar-atravessar-represa-"
     },
@@ -697,16 +713,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028798/jundiai/2026/12/quatro-motocicletas-depois-pm-prende-quadrilha-de-furtos"
     },
     {
-     "titulo": "2 EM JUNDIAÍ Procurado por stalking é preso após tentar invadir escola",
+     "titulo": "3 EM JUNDIAÍ Procurado por stalking é preso após tentar invadir escola",
      "url": "https://sampi.net.br/jundiai/noticias/3028775/geral/2026/12/-procurado-por-stalking-e-preso-apos-tentar-invadir-escola"
     },
     {
      "titulo": "1 TRAGÉDIA Homem é encontrado morto no Centro de Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028766/geral/2026/12/homem-e-encontrado-morto-no-centro-de-jundiai"
-    },
-    {
-     "titulo": "Homem é encontrado morto dentro de apartamento em Itatiba",
-     "url": "https://sampi.net.br/jundiai/noticias/3028728/geral/2026/12/homem-e-encontrado-morto-dentro-de-apartamento-em-itatiba"
     },
     {
      "titulo": "2026 Quenianos vencem as provas masculina e feminina da São Silvestre",
@@ -729,15 +741,11 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028653/esporte/2026/12/imprensa-mundial-repercute-morte-do-goleiro-diogenes"
     },
     {
-     "titulo": "ACIDENTES FATAIS Torino, United e Chapecoense: relembre tragédias no futebol",
+     "titulo": "ACIDENTES FATAISTorino, United e Chapecoense: relembre tragédias no futebol",
      "url": "https://sampi.net.br/jundiai/noticias/3028646/esporte/2026/12/torino-united-e-chapecoense-relembre-tragedias-no-futebol"
     },
     {
-     "titulo": "CASO CONFIRMADO Morcego com raiva é identificado no bairro Caxambu, em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3028588/jundiai/2026/12/morcego-com-raiva-e-identificado-no-bairro-caxambu-em-jundiai"
-    },
-    {
-     "titulo": "3 EM JUNDIAÍ Mecânico tem prejuízo com furto e tenta desvendar o crime",
+     "titulo": "Mecânico tem prejuízo com furto e tenta desvendar o crime",
      "url": "https://sampi.net.br/jundiai/noticias/3028566/geral/2026/12/mecanico-tem-prejuizo-com-furto-e-tenta-desvendar-o-crime"
     },
     {
@@ -755,10 +763,6 @@
     {
      "titulo": "LUTOClubes e CBF lamentam morte do goleiro Diógenes",
      "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
-    },
-    {
-     "titulo": "PROMESSAS Entre planos e desistências, metas de Ano-Novo ficam pelo caminho",
-     "url": "https://sampi.net.br/jundiai/noticias/3028516/jundiai/2026/12/entre-planos-e-desistencias-metas-de-anonovo-ficam-pelo-caminho"
     },
     {
      "titulo": "COMPORTAMENTO Ano-Novo sem álcool ganha espaço e muda forma de celebrar",
@@ -783,10 +787,6 @@
     {
      "titulo": "TRAGÉDIA EM BÚZIOS'Aparece, meu parceiro': Neymar faz apelo por Diógenes",
      "url": "https://sampi.net.br/jundiai/noticias/3028410/esporte/2026/12/aparece-meu-parceiro-neymar-faz-apelo-por-diogenes"
-    },
-    {
-     "titulo": "TRAGÉDIAMãe, filho do goleiro do Santos e babá morrem em Búzios",
-     "url": "https://sampi.net.br/jundiai/noticias/3028401/esporte/2026/12/mae-filho-do-goleiro-do-santos-e-baba-morrem-em-buzios"
     }
    ]
   },
@@ -1273,7 +1273,23 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste Na região Sul, as precipitações devem ocorrer de forma irregular, enquanto no Norte são esperados volumes abaixo da média.",
+     "titulo": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde A megaoperação especial de limpeza na cidade removeu 1.623 toneladas de resíduos nos pontos que receberam festejos pela chegada de 2027, sendo 753 toneladas somente em Copacabana, na zona sul.",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde"
+    },
+    {
+     "titulo": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-alerta-para-riscos-de-queda-de-energia-durante-ondas-de-calor"
+    },
+    {
+     "titulo": "Notificações de multas passam a ser digitais a partir desta sexta",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta"
+    },
+    {
+     "titulo": "Rio inicia 2027 com 40 mil casas sem energia e temperatura de 40ºC",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc"
+    },
+    {
+     "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste"
     },
     {
@@ -1311,22 +1327,6 @@
     {
      "titulo": "Brasileiros 60+ fazem planos para 2027 e muitos outros anos",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos"
-    },
-    {
-     "titulo": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao"
-    },
-    {
-     "titulo": "Hoje é Dia: datas, fatos e feriados de janeiro de 2027",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/hoje-e-dia-datas-fatos-e-feriados-de-janeiro-de-2027"
-    },
-    {
-     "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha"
-    },
-    {
-     "titulo": "Porto Alegre decreta situação de emergência após temporal",
-     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal"
     }
    ]
   },
@@ -2254,6 +2254,16 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2027-01-01T16:12:22",
+     "titulo": "É um menino! Levi é primeiro bebê nascido em Sorocaba em 2027",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/bebe-sorocaba-2027.ghtml"
+    },
+    {
+     "data": "2027-01-01T16:06:24",
+     "titulo": "‘A casa caiu’: quadrilha flagrada desmontando motocicletas furtadas é detida em Itupeva",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/a-casa-caiu-quadrilha-flagrada-desmontando-motocicletas-furtadas-e-detida-em-itupeva.ghtml"
+    },
+    {
      "data": "2027-01-01T14:50:54",
      "titulo": "Homem de 41 anos é encontrado morto em Várzea Paulista",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/homem-e-encontrado-morto-em-varzea-paulista.ghtml"
@@ -2442,22 +2452,22 @@
      "data": "2026-12-31T05:06:56",
      "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens; não chove",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
-    },
-    {
-     "data": "2026-12-31T05:06:45",
-     "titulo": "Previsão do tempo hoje para Várzea Paulista (SP): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-varzea-paulista-sp-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml"
-    },
-    {
-     "data": "2026-12-31T05:05:51",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens; não chove",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2027-01-01T14:37:00",
+     "titulo": "Esquiadores do Time São Paulo, Cristian Ribera e Aline Rocha protagonizam temporada histórica no paradesporto de inverno",
+     "url": "https://www.agenciasp.sp.gov.br/esportes/esquiadores-do-time-sao-paulo-cristian-ribera-e-aline-rocha-protagonizam-temporada-historica-no-paradesporto-de-inverno/"
+    },
+    {
+     "data": "2027-01-01T13:38:00",
+     "titulo": "Férias em São Paulo: veja opções de parques, praias, museus e passeios para crianças de todas as idades",
+     "url": "https://www.agenciasp.sp.gov.br/turismo/ferias-sao-paulo-todas-as-idades/"
+    },
     {
      "data": "2027-01-01T11:28:00",
      "titulo": "Templo do atletismo brasileiro renasce: SP investe R$ 90 milhões e devolve ao país o histórico Estádio do Ibirapuera",
@@ -2647,16 +2657,6 @@
      "data": "2026-12-30T09:56:32",
      "titulo": "Em quatro anos, Governo de SP entrega 63 obras no estado com investimento de R$ 50 milhões do FID",
      "url": "https://www.agenciasp.sp.gov.br/justica-e-cidadania/em-quatro-anos-governo-de-sp-entrega-63-obras-no-estado-com-investimento-de-r-50-milhoes-do-fid/"
-    },
-    {
-     "data": "2026-12-30T09:44:34",
-     "titulo": "DER-SP inicia construção de desvio emergencial para liberar tráfego na rodovia Geraldo de Barros (SP-191), em Santa Maria da Serra",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/der-sp-inicia-construcao-de-desvio-emergencial-para-liberar-trafego-na-rodovia-geraldo-de-barros-sp-191-em-santa-maria-da-serra/"
-    },
-    {
-     "data": "2026-12-30T08:36:00",
-     "titulo": "Provão Paulista é porta de acesso ao ensino superior com 62,2 mil vagas para alunos da rede pública",
-     "url": "https://www.agenciasp.sp.gov.br/educacao/provao-paulista-622-mil-vagas/"
     }
    ]
   },
@@ -2672,7 +2672,7 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "5 Luto Cabreúva se despede do servidor público Messias Silva, aos 57 anos",
+     "titulo": "2 Luto Cabreúva se despede do servidor público Messias Silva, aos 57 anos",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-do-servidor-publico-messias-silva-aos-57-anos-5234"
     },
     {
@@ -2684,7 +2684,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/mulher-denuncia-ataques-racistas-de-vizinho-que-acaba-preso-em-cabreuva-5934"
     },
     {
-     "titulo": "2 Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
+     "titulo": "3 Negócios BYD e Mercado Livre em Cabreúva? Veja o que se sabe até agora",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/byd-e-mercado-livre-em-cabreuva-veja-o-que-se-sabe-ate-agora-4311"
     },
     {
@@ -2696,7 +2696,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/gas-gratuito-386-vales-vencem-em-janeiro-em-cabreuva-3129"
     },
     {
-     "titulo": "3 Inusitado Deu ruim! Homem vai atrás de drogas e leva tiro no traseiro em Cabreúva",
+     "titulo": "4 Inusitado Deu ruim! Homem vai atrás de drogas e leva tiro no traseiro em Cabreúva",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/deu-ruim-homem-vai-atras-de-drogas-e-leva-tiro-no-bumbum-em-cabreuva-0226"
     },
     {
