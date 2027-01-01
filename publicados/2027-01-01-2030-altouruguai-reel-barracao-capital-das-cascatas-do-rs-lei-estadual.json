@@ -13,9 +13,17 @@
   "foto_credito": "Divulgação/Prefeitura de Barracão (via Jornal Bom Dia)",
   "licenca_verificada": false,
   "horario": "2027-01-01T20:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T05:58:26-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2027-01-01T05:58:26-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18123303554323448",
+      "link": "https://www.instagram.com/reel/Dhq-FWQSfjv/",
+      "colaboracao": {}
+    }
+  },
+  "movido_em": "2027-01-01T23:21:49.205092+00:00"
 }

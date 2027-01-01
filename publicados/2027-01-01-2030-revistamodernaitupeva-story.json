@@ -10,8 +10,15 @@
   "horario": "2027-01-01T20:30:00-03:00",
   "origem": "2027-01-01-1930-itupeva2-colunista-pop-sesc-verao-flavia-saraiva-gabrielzinho.json",
   "titulo": "Flávia Saraiva, Gabrielzinho e Luisa Baptista de graça no Sesc Jundiaí",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T19:31:11.231726-03:00",
   "criado_por": "stories_auto",
-  "conta": "revistamodernaitupeva"
+  "conta": "revistamodernaitupeva",
+  "resultado": {
+    "instagram": {
+      "id": "18516608269100873",
+      "link": "https://www.instagram.com/stories/revistamodernaitupeva/4065334928078273539"
+    }
+  },
+  "movido_em": "2027-01-01T23:22:01.800851+00:00"
 }
