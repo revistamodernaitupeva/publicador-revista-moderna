@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T23:43:30.477515+00:00",
+ "gerado_em": "2027-01-01T02:33:40.826605+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
@@ -629,6 +629,18 @@
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
     {
+     "titulo": "'SENTENÇA DE MORTE' Marinheiro alertou sobre risco de morte em passeio de lancha",
+     "url": "https://sampi.net.br/jundiai/noticias/3028816/brasil-e-mundo/2026/12/marinheiro-alertou-sobre-risco-de-morte-em-passeio-de-lancha"
+    },
+    {
+     "titulo": "RÉVEILLON CANCELADO Porto Alegre decreta emergência após temporal",
+     "url": "https://sampi.net.br/jundiai/noticias/3028815/brasil-e-mundo/2026/12/porto-alegre-decreta-emergencia-apos-temporal"
+    },
+    {
+     "titulo": "DINHEIRO Novo salário mínimo de R$1.743 começa a valer nesta sexta",
+     "url": "https://sampi.net.br/jundiai/noticias/3028811/brasil-e-mundo/2026/12/novo-salario-minimo-de-r1743-comeca-a-valer-nesta-sexta"
+    },
+    {
      "titulo": "PÓS-TEMPORAL No RS, mais de 300 mil unidades seguem sem energia nesta quinta",
      "url": "https://sampi.net.br/jundiai/noticias/3028807/brasil-e-mundo/2026/12/no-rs-mais-de-300-mil-unidades-seguem-sem-energia-nesta-quinta"
     },
@@ -677,20 +689,12 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028758/brasil-e-mundo/2026/12/funerarias-tem-sobrecarga-em-sepultamentos-durante-onda-de-calor"
     },
     {
+     "titulo": "Homem é encontrado morto dentro de apartamento em Itatiba",
+     "url": "https://sampi.net.br/jundiai/noticias/3028728/geral/2026/12/homem-e-encontrado-morto-dentro-de-apartamento-em-itatiba"
+    },
+    {
      "titulo": "2026 Quenianos vencem as provas masculina e feminina da São Silvestre",
      "url": "https://sampi.net.br/jundiai/noticias/3028701/esporte/2026/12/quenianos-vencem-as-provas-masculina-e-feminina-da-sao-silvestre-"
-    },
-    {
-     "titulo": "PICO PARANÁ Grávida aos 20, jovem do caso Betinho passa mal em trilha",
-     "url": "https://sampi.net.br/jundiai/noticias/3028693/brasil-e-mundo/2026/12/gravida-aos-20-jovem-do-caso-betinho-passa-mal-em-trilha"
-    },
-    {
-     "titulo": "ONDA DE CALOR Rio chega à véspera do Réveillon com 36 mil clientes sem luz",
-     "url": "https://sampi.net.br/jundiai/noticias/3028691/brasil-e-mundo/2026/12/rio-chega-a-vespera-do-reveillon-com-36-mil-clientes-sem-luz"
-    },
-    {
-     "titulo": "FORA DO 4º MANDATO Marina rebate Lula e nega que esteja cansada",
-     "url": "https://sampi.net.br/jundiai/noticias/3028689/brasil-e-mundo/2026/12/marina-rebate-lula-e-nega-que-esteja-cansada"
     },
     {
      "titulo": "101ª EDIÇÃO São Silvestre antecipada pelo calor é dominada por quenianos",
@@ -765,10 +769,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028410/esporte/2026/12/aparece-meu-parceiro-neymar-faz-apelo-por-diogenes"
     },
     {
-     "titulo": "LUTO Influenciador Filipe Catira morre após ser ferido por tiro",
-     "url": "https://sampi.net.br/jundiai/noticias/3028409/celebridades/2026/12/influenciador-filipe-catira-morre-apos-ser-ferido-por-tiro"
-    },
-    {
      "titulo": "TRAGÉDIAMãe, filho do goleiro do Santos e babá morrem em Búzios",
      "url": "https://sampi.net.br/jundiai/noticias/3028401/esporte/2026/12/mae-filho-do-goleiro-do-santos-e-baba-morrem-em-buzios"
     },
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial de água no bairro Bandeirantes",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-de-agua-no-bairro-bandeirantes"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
