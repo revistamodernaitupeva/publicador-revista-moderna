@@ -16,7 +16,7 @@
   "licenca_verificada": false,
   "criado_em": "2027-01-01T06:20:00-03:00",
   "horario": "2027-01-01T18:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-01T06:20:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "site": {
@@ -27,5 +27,17 @@
     "tags": [
       "Valinhos"
     ]
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18135127525859813",
+      "link": "https://www.instagram.com/p/Dhqs5TIDaY4/"
+    },
+    "site": {
+      "id": 13091,
+      "link": "https://arevistamoderna.com.br/valinhos-completa-72-anos-com-orcamento-de-r-1137-bilhao-para-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-01T20:51:22.449120+00:00"
 }
