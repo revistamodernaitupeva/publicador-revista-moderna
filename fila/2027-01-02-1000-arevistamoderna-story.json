@@ -1,0 +1,16 @@
+{
+  "tipo": "story",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2027-01-02-1000-arevistamoderna-story.jpg"
+  ],
+  "legenda": "",
+  "horario": "2027-01-02T10:00:00-03:00",
+  "origem": "2027-01-02-0700-inmet-tempestade-21-estados.json",
+  "titulo": "",
+  "status": "aprovado",
+  "aprovado_em": "2027-01-02T09:01:13.084694-03:00",
+  "criado_por": "stories_auto"
+}
