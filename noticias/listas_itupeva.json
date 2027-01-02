@@ -1,10 +1,15 @@
 {
- "gerado_em": "2027-01-02T09:43:48.663031+00:00",
+ "gerado_em": "2027-01-02T11:43:48.463646+00:00",
  "grupo": "itupeva",
  "fontes": {
   "J": {
    "fonte": "Prefeitura de Jundiaí",
    "itens": [
+    {
+     "data": "2027-01-02T08:00:00",
+     "titulo": "Jundiaí em 2027: conheça os projetos e investimentos previstos",
+     "url": "https://jundiai.sp.gov.br/noticias/2027/01/02/jundiai-em-2027-conheca-os-projetos-e-investimentos-previstos/"
+    },
     {
      "data": "2027-01-01T11:37:00",
      "titulo": "Espaços culturais ganham rampas de acessibilidade e Jundiaí avança na democratização do acesso à cultura",
@@ -199,11 +204,6 @@
      "data": "2026-12-22T11:16:00",
      "titulo": "Natal Encantado chega ao fim e destaca parceria com a TAM Aviação",
      "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/natal-encantado-chega-ao-fim-e-destaca-parceria-com-a-tam-aviacao/"
-    },
-    {
-     "data": "2026-12-22T09:10:41",
-     "titulo": "Hospital São Vicente celebra 124 anos de história, caridade e compromisso com a vida",
-     "url": "https://jundiai.sp.gov.br/noticias/2026/12/22/hospital-sao-vicente-celebra-124-anos-de-historia-caridade-e-compromisso-com-a-vida/"
     }
    ]
   },
@@ -416,6 +416,26 @@
    "fonte": "Tribuna de Jundiaí",
    "itens": [
     {
+     "data": "2027-01-02T08:41:31",
+     "titulo": "Artur: Bahia e Corinthians disputam ex-São Paulo",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/artur-bahia-e-corinthians-disputam-ex-sao-paulo/"
+    },
+    {
+     "data": "2027-01-02T07:58:12",
+     "titulo": "Jundiaí amanhece com chuva e tem alerta de tempestade para o primeiro fim de semana do ano",
+     "url": "https://tribunadejundiai.com.br/cidades/jundiai/previsao-tempo-jundiai-02-01-2027/"
+    },
+    {
+     "data": "2027-01-02T07:48:24",
+     "titulo": "Santos planeja incluir Diógenes no programa Ídolos Eternos após o fim do contrato",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/santos-planeja-incluir-diogenes-no-programa-idolos-eternos-apos-o-fim-do-contrato/"
+    },
+    {
+     "data": "2027-01-02T06:52:11",
+     "titulo": "São Paulo acerta saída de André Silva e chega a 11 jogadores negociados para 2027",
+     "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-acerta-saida-de-andre-silva-e-chega-a-11-jogadores-negociados-para-2027/"
+    },
+    {
      "data": "2027-01-01T17:36:47",
      "titulo": "São Paulo negocia a rescisão de atacante",
      "url": "https://tribunadejundiai.com.br/mais/esportes/sao-paulo-negocia-a-rescisao-de-atacante/"
@@ -594,26 +614,6 @@
      "data": "2026-12-31T12:04:07",
      "titulo": "Ano Novo leva 26 horas para chegar a todo o planeta; conheça 7 curiosidades sobre a virada",
      "url": "https://tribunadejundiai.com.br/curiosidades/ano-novo-26-horas-curiosidades-virada/"
-    },
-    {
-     "data": "2026-12-31T12:01:06",
-     "titulo": "André se despede do Corinthians e exalta formação e história no clube",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/andre-se-despede-do-corinthians-e-exalta-formacao-e-historia-no-clube/"
-    },
-    {
-     "data": "2026-12-31T11:52:13",
-     "titulo": "Áreas de acesso para as cachoeiras da Serra do Japi terão fiscalização constante neste fim de ano",
-     "url": "https://tribunadejundiai.com.br/cidades/jundiai/fiscalizacao-acesso-cachoeiras-serra-do-japi-jundiai/"
-    },
-    {
-     "data": "2026-12-31T11:42:07",
-     "titulo": "Já é 2027! Ilha do Pacífico recebe Ano Novo 17 horas antes de Jundiaí",
-     "url": "https://tribunadejundiai.com.br/mais/mundo/ja-e-2027-ilha-do-pacifico-recebe-ano-novo-17-horas-antes-de-jundiai/"
-    },
-    {
-     "data": "2026-12-31T11:39:52",
-     "titulo": "Corinthians oficializa venda de André",
-     "url": "https://tribunadejundiai.com.br/mais/esportes/corinthians-oficializa-venda-de-andre/"
     }
    ]
   },
@@ -628,6 +628,14 @@
   "JJ": {
    "fonte": "Jornal de Jundiaí (Sampi)",
    "itens": [
+    {
+     "titulo": "EM JUNDIAÍ Homem é abordado durante fiscalização com simulacro e dinheiro",
+     "url": "https://sampi.net.br/jundiai/noticias/3028944/policia/2027/01/homem-e-abordado-durante-fiscalizacao-com-simulacro-e-dinheiro"
+    },
+    {
+     "titulo": "ATAQUES Trump divulga mapa com 159 pontos atingidos no Irã",
+     "url": "https://sampi.net.br/jundiai/noticias/3028939/brasil-e-mundo/2027/01/trump-divulga-mapa-com-159-pontos-atingidos-no-ira"
+    },
     {
      "titulo": "EUA E ISRAEL X IRÃ Ataques atingem bunker atribuído a líder supremo do Irã",
      "url": "https://sampi.net.br/jundiai/noticias/3028932/brasil-e-mundo/2027/01/ataques-atingem-bunker-atribuido-a-lider-supremo-do-ira"
@@ -653,32 +661,16 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028923/brasil-e-mundo/2027/01/mar-agitado-e-um-so-colete-o-que-dizem-depoimentos-"
     },
     {
+     "titulo": "INVESTIMENTOS LCI e LCA passam a pagar IR de 5% em 2027; veja mudanças",
+     "url": "https://sampi.net.br/jundiai/noticias/3028922/jundiai/2027/01/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-mudancas"
+    },
+    {
      "titulo": "DESCASO Mais de 40 mil imóveis iniciam 2027 sem luz no Rio de Janeiro",
      "url": "https://sampi.net.br/jundiai/noticias/3028914/brasil-e-mundo/2027/01/mais-de-40-mil-imoveis-iniciam-2027-sem-luz-no-rio-de-janeiro"
     },
     {
-     "titulo": "MOCHILA RECHEADA Suspeito de tráfico corre bastante, mas é alcançado por guardas",
-     "url": "https://sampi.net.br/jundiai/noticias/3028913/policia/2027/01/suspeito-de-trafico-corre-bastante-mas-e-alcancado-por-guardas"
-    },
-    {
-     "titulo": "DEMOCRATIZAÇÃO Espaços culturais de Jundiaí ganham rampas de acessibilidade",
-     "url": "https://sampi.net.br/jundiai/noticias/3028911/jundiai/2027/01/espacos-culturais-de-jundiai-ganham-rampas-de-acessibilidade"
-    },
-    {
      "titulo": "JANEIRO Cultura, Esporte e Lazer são opções para as férias em Jundiaí",
      "url": "https://sampi.net.br/jundiai/noticias/3028910/jundiai/2027/01/cultura-esporte-e-lazer-sao-opcoes-para-as-ferias-em-jundiai"
-    },
-    {
-     "titulo": "CUIDADO Entrar na água fria com o corpo quente pode dar choque térmico",
-     "url": "https://sampi.net.br/jundiai/noticias/3028903/brasil-e-mundo/2027/01/entrar-na-agua-fria-com-o-corpo-quente-pode-dar-choque-termico"
-    },
-    {
-     "titulo": "SORTEIO Sete apostas acertam os seis números da Mega da Virada 2026",
-     "url": "https://sampi.net.br/jundiai/noticias/3028902/brasil-e-mundo/2027/01/sete-apostas-acertam-os-seis-numeros-da-mega-da-virada-2026"
-    },
-    {
-     "titulo": "SEGURANÇA GM prende homem por furto em Jundiaí",
-     "url": "https://sampi.net.br/jundiai/noticias/3028899/policia/2027/01/gm-prende-homem-por-furto-em-jundiai-"
     },
     {
      "titulo": "NASCIMENTO Gêmeos são os primeiros bebês de 2027 no HU",
@@ -703,6 +695,10 @@
     {
      "titulo": "EM JUNDIAÍ Venda de uvas em bancas de rua mantém tradição de fim de ano",
      "url": "https://sampi.net.br/jundiai/noticias/3028859/jundiai/2027/01/-venda-de-uvas-em-bancas-de-rua-mantem-tradicao-de-fim-de-ano-"
+    },
+    {
+     "titulo": "ABC PAULISTA Explosão de artefato improvisado mata 3 pessoas",
+     "url": "https://sampi.net.br/jundiai/noticias/3028831/brasil-e-mundo/2027/01/explosao-de-artefato-improvisado-mata-3-pessoas"
     },
     {
      "titulo": "RETROSPECTIVA Jovens atletas de Jundiaí encerram ano de conquistas e novos desa",
@@ -765,10 +761,6 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028561/colunistas-sampi/2027/01/ja-incluiu-a-seguranca-das-contas-bancarias-nas-metas-de-2027"
     },
     {
-     "titulo": "IMPULSO NAS VENDAS Veja datas importantes para o Comércio no 1º semestre de 2027",
-     "url": "https://sampi.net.br/jundiai/noticias/3028533/jundiai/2027/01/veja-datas-importantes-para-o-comercio-no-1-semestre-de-2027"
-    },
-    {
      "titulo": "TRAGÉDIAPai de primeira viagem, Diógenes faria 26 anos na próxima semana",
      "url": "https://sampi.net.br/jundiai/noticias/3028529/esporte/2026/12/pai-de-primeira-viagem-diogenes-faria-26-anos-na-proxima-semana"
     },
@@ -781,12 +773,20 @@
      "url": "https://sampi.net.br/jundiai/noticias/3028526/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes"
     },
     {
+     "titulo": "CLIMA El Niño deve perder força no primeiro semestre de 2027",
+     "url": "https://sampi.net.br/jundiai/noticias/3028492/jundiai/2027/01/el-nino-deve-perder-forca-no-primeiro-semestre-de-2027"
+    },
+    {
      "titulo": "Eduardo Pereira O que East Fishkill ensina à Serra do Japi",
      "url": "https://sampi.net.br/jundiai/noticias/3028452/opinioes/2027/01/o-que-east-fishkill-ensina-a-serra-do-japi"
     },
     {
      "titulo": "Guaraci Alvarenga Novo Ano Novo",
      "url": "https://sampi.net.br/jundiai/noticias/3028451/opinioes/2027/01/novo-ano-novo"
+    },
+    {
+     "titulo": "Alexandre Martin Não importa como a sua moeda caiu",
+     "url": "https://sampi.net.br/jundiai/noticias/3028450/opinioes/2027/01/nao-importa-como-a-sua-moeda-caiu"
     }
    ]
   },
@@ -800,7 +800,64 @@
   },
   "LV": {
    "fonte": "Prefeitura de Louveira",
-   "itens": []
+   "itens": [
+    {
+     "titulo": "Esporte, Lazer e Juventude",
+     "url": "https://louveira.sp.gov.br/secretaria/esporte-lazer-e-juventude"
+    },
+    {
+     "titulo": "Fundo Social de Solidariedade",
+     "url": "https://louveira.sp.gov.br/secretaria/fundo-social-de-solidariedade"
+    },
+    {
+     "titulo": "Gestão de Projetos e Programas",
+     "url": "https://louveira.sp.gov.br/secretaria/gestao-de-projetos-e-programas"
+    },
+    {
+     "titulo": "Dívidas Gestão 2021-2024",
+     "url": "https://louveira.sp.gov.br/dividas-gestao-2021-2024"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/prefeitura-informa-sobre-descarte-de-lixo-organico-coleta-seletiva-e-entulho-vamos-todos-ajudar-a-manter-nossa-cidade-limpa"
+    },
+    {
+     "titulo": "",
+     "url": "https://www.louveira.sp.gov.br/conteudo/fique-em-dia-com-a-cidade-consulte-se-voce-tem-debitos-com-a-prefeitura-e-garanta-um-futuro-tranquilo-para-voce-e-para-a-cidade"
+    },
+    {
+     "titulo": "Manutenção emergencial de água no bairro Bandeirantes",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-de-agua-no-bairro-bandeirantes"
+    },
+    {
+     "titulo": "Manutenção emergencial na rede de água no bairro Monterrey",
+     "url": "https://louveira.sp.gov.br/conteudo/manutencao-emergencial-na-rede-de-agua-no-bairro-monterrey"
+    },
+    {
+     "titulo": "Projeto prevê ampliação do Parque Capivari com novos espaços de lazer e turismo",
+     "url": "https://louveira.sp.gov.br/conteudo/projeto-preve-ampliacao-do-parque-capivari-com-novos-espacos-de-lazer-e-turismo"
+    },
+    {
+     "titulo": "Videomonitoramento 100% ativo de Louveira e GM recuperam moto roubada em Itatiba",
+     "url": "https://louveira.sp.gov.br/conteudo/videomonitoramento-100-ativo-de-louveira-e-gm-recuperam-moto-roubada-em-itatiba"
+    },
+    {
+     "titulo": "Prefeitura de Louveira informa alteração nos horários e na frequência da coleta de lixo orgânico durante as festas de fim de ano",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-informa-alteracao-nos-horarios-e-na-frequencia-da-coleta-de-lixo-organico-durante-as-festas-de-fim-de-ano"
+    },
+    {
+     "titulo": "RECESSO DE FIM DE ANO EM LOUVEIRA",
+     "url": "https://louveira.sp.gov.br/conteudo/recesso-de-fim-de-ano-em-louveira"
+    },
+    {
+     "titulo": "Fim de Ano Especial Louveira encerra programação neste fim de semana com música, dança e atrações natalinas no Parque Capivari",
+     "url": "https://louveira.sp.gov.br/conteudo/fim-de-ano-especial-louveira-encerra-programacao-neste-fim-de-semana-com-musica-danca-e-atracoes-natalinas-no-parque-capivari"
+    },
+    {
+     "titulo": "Prefeitura de Louveira promove confraternização para mais de 300 participantes da Melhor Idade",
+     "url": "https://louveira.sp.gov.br/conteudo/prefeitura-de-louveira-promove-confraternizacao-para-mais-de-300-participantes-da-melhor-idade"
+    }
+   ]
   },
   "TL": {
    "fonte": "Tribuna de Jundiaí – falecimentos e pesar",
@@ -1216,7 +1273,11 @@
    "fonte": "Agência Brasil",
    "itens": [
     {
-     "titulo": "EUA e Israel lançam novos ataques aéreos contra Irã após longa pausa Iranianos prometem responder à ofensiva. As Forças Armadas de Israel informaram que mísseis foram lançados do Irã em direção a Israel.",
+     "titulo": "Famílias reaproveitam material escolar para reduzir despesas Pesquisa mostra que 93% das famílias consideram esses gastos pesados e 52% dizem que o impacto financeiro da compra é grande.",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/familias-reaproveitam-material-escolar-para-reduzir-despesas"
+    },
+    {
+     "titulo": "EUA e Israel lançam novos ataques aéreos contra Irã após longa pausa",
      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2027-01/eua-e-israel-lancam-novos-ataques-aereos-contra-ira-apos-longa-pausa"
     },
     {
@@ -1266,10 +1327,6 @@
     {
      "titulo": "Notificações de multas passam a ser digitais a partir desta sexta",
      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta"
-    },
-    {
-     "titulo": "Rio inicia 2027 com 40 mil casas sem energia e temperatura de 40ºC",
-     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc"
     }
    ]
   },
@@ -2197,8 +2254,13 @@
    "fonte": "g1 Sorocaba e Jundiaí (só texto; fotos do g1 NÃO podem ser usadas)",
    "itens": [
     {
+     "data": "2027-01-02T11:00:01",
+     "titulo": "Orçamento de Sorocaba mais que dobra em dez anos e chega a R$ 6,4 bilhões para 2027; Cultura recua",
+     "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/02/orcamento-de-sorocaba-mais-que-dobra-em-dez-anos-e-chega-a-r-64-bilhoes-para-2027-cultura-recua.ghtml"
+    },
+    {
      "data": "2027-01-02T05:06:39",
-     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "titulo": "Previsão do tempo hoje para Votorantim (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-votorantim-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml"
     },
     {
@@ -2213,12 +2275,12 @@
     },
     {
      "data": "2027-01-02T05:05:30",
-     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "titulo": "Previsão do tempo hoje para Sorocaba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sorocaba-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml"
     },
     {
      "data": "2027-01-02T05:04:38",
-     "titulo": "Previsão do tempo hoje para Salto (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Salto (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-salto-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
@@ -2228,12 +2290,12 @@
     },
     {
      "data": "2027-01-02T05:03:39",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2027-01-02T05:02:55",
-     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
@@ -2243,7 +2305,7 @@
     },
     {
      "data": "2027-01-02T05:00:55",
-     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "titulo": "Previsão do tempo hoje para Jarinu (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-jarinu-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml"
     },
     {
@@ -2258,17 +2320,17 @@
     },
     {
      "data": "2027-01-02T05:00:37",
-     "titulo": "Previsão do tempo hoje para Itu (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Itu (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-itu-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
      "data": "2027-01-02T05:00:36",
-     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "titulo": "Previsão do tempo hoje para Itatiba (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-itatiba-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml"
     },
     {
      "data": "2027-01-02T05:00:09",
-     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+     "titulo": "Previsão do tempo hoje para Iperó (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-ipero-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
     },
     {
@@ -2283,7 +2345,7 @@
     },
     {
      "data": "2027-01-02T04:57:45",
-     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "titulo": "Previsão do tempo hoje para Capela do Alto (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-capela-do-alto-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
     },
     {
@@ -2390,17 +2452,22 @@
      "data": "2027-01-01T05:03:06",
      "titulo": "Previsão do tempo hoje para Piedade (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-piedade-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
-    },
-    {
-     "data": "2027-01-01T05:03:03",
-     "titulo": "Previsão do tempo hoje para Porto Feliz (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "url": "https://g1.globo.com/sp/sorocaba-jundiai/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-porto-feliz-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml"
     }
    ]
   },
   "SP": {
    "fonte": "Agência SP (Governo do Estado)",
    "itens": [
+    {
+     "data": "2027-01-02T07:31:00",
+     "titulo": "Com investimento de R$ 6 bilhões, Governo de SP prevê requalificação dos Campos Elíseos até 2031",
+     "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/6-bi-sp-campos-eliseos/"
+    },
+    {
+     "data": "2027-01-02T06:55:00",
+     "titulo": "Interior de SP registra primeiro novembro sem latrocínios desde 2001",
+     "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/interior-de-sp-registra-primeiro-novembro-sem-latrocinios-desde-2001/"
+    },
     {
      "data": "2027-01-01T19:43:01",
      "titulo": "Força-tarefa do Governo de SP monitora o abastecimento de água e alinha ações para a alta temporada",
@@ -2590,16 +2657,6 @@
      "data": "2026-12-30T14:17:54",
      "titulo": "PM de SP apreende celulares com registro de roubo e furto em galeria do centro da capital",
      "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/pm-de-sp-apreende-celulares-com-registro-de-roubo-e-furto-em-galeria-do-centro-da-capital/"
-    },
-    {
-     "data": "2026-12-30T13:24:13",
-     "titulo": "Centro TEA Paulista divulga cronograma de oficinas esportivas, pedagógicas e de arteterapia para o início de 2027",
-     "url": "https://www.agenciasp.sp.gov.br/social/centro-tea-paulista-divulga-cronograma-de-oficinas-esportivas-pedagogicas-e-de-arteterapia-para-o-inicio-de-2027/"
-    },
-    {
-     "data": "2026-12-30T11:43:08",
-     "titulo": "CPTM terá operação especial na Linha 10-Turquesa na virada do ano e no domingo (3)",
-     "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/cptm-tera-operacao-especial-na-linha-10-turquesa-na-virada-do-ano-e-no-domingo-3/"
     }
    ]
   },
@@ -2615,7 +2672,7 @@
      "url": "https://cabreuva.portaldacidade.com/fotos-de-cabre%C3%BAva-sp"
     },
     {
-     "titulo": "2 Luto Cabreúva se despede do servidor público Messias Silva, aos 57 anos",
+     "titulo": "1 Luto Cabreúva se despede do servidor público Messias Silva, aos 57 anos",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/cabreuva-se-despede-do-servidor-publico-messias-silva-aos-57-anos-5234"
     },
     {
@@ -2643,7 +2700,7 @@
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/deu-ruim-homem-vai-atras-de-drogas-e-leva-tiro-no-bumbum-em-cabreuva-0226"
     },
     {
-     "titulo": "1 Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização",
+     "titulo": "2 Na rodovia Bateu em capivara na Dom Gabriel: veja quanto motorista recebeu de indenização",
      "url": "https://cabreuva.portaldacidade.com/noticias/cidade/bateu-em-capivara-na-dom-gabriel-veja-quanto-motorista-recebeu-de-indenizacao-5006"
     },
     {
