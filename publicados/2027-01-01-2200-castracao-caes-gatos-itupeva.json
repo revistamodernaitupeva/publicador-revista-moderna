@@ -13,11 +13,26 @@
   "foto_credito": "Tribuna de Jundiaí",
   "licenca_verificada": false,
   "horario": "2027-01-01T22:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "site": {
     "titulo": "Itupeva fecha 2026 com 1.017 cães e gatos castrados e prevê novo ciclo de atendimentos em 2027",
     "texto": "A castração de cães e gatos em Itupeva chegou a 1.017 animais em 2026, segundo balanço divulgado pela Prefeitura em 19 de dezembro. O resultado foi consolidado após o terceiro mutirão do ano, realizado em outubro.\n\nDe acordo com a administração municipal, a cidade contabilizou 3.621 castrações entre 2024 e 2026: 1.116 em 2024, 1.488 em 2025 e 1.017 em 2026, uma queda de cerca de 31,7% no último ano em relação ao anterior. Mesmo assim, a Prefeitura prevê a continuidade das ações e um novo ciclo de atendimentos em 2027.\n\nAlém dos mutirões, o município oferece atendimento veterinário gratuito por meio do Vet Móvel, implantado em 2026. Segundo a diretora do Departamento de Fauna e Bem-Estar Animal, Cássia Ozelo Polli, a reprodução descontrolada pode aumentar o número de filhotes sem lar e favorecer o abandono.\n\nA Prefeitura destaca a importância da guarda responsável, da identificação dos animais e da adoção consciente. Informações sobre os serviços de proteção animal estão na página do Departamento de Fauna e Bem-Estar Animal de Itupeva.\n\nFonte: Tribuna de Jundiaí | Texto de Revista Moderna",
     "imagem": "2027-01-01-2200-castracao-caes-gatos-itupeva-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "17920209120282019",
+      "link": "https://www.instagram.com/p/DhrIWEqDCxW/"
+    },
+    "facebook": {
+      "id": "464166133630381_1736434274515644"
+    },
+    "site": {
+      "id": 13099,
+      "link": "https://arevistamoderna.com.br/itupeva-fecha-2026-com-1-017-caes-e-gatos-castrados-e-preve-novo-ciclo-de-atendimentos-em-2027/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-02T00:51:09.487837+00:00"
 }
