@@ -1,0 +1,22 @@
+{
+  "tipo": "feed",
+  "conta": "altouruguai",
+  "plataformas": [
+    "instagram"
+  ],
+  "imagens": [
+    "2027-01-02-0700-altouruguai-servico-ipva-2027-janeiro-desconto-22-4-parcelamento-6x.jpg"
+  ],
+  "legenda": "📲 Siga @revistamoderna.altouruguai e fique por dentro das notícias da região.\n\n🚗 Quem ainda não pagou o IPVA 2027 no Rio Grande do Sul tem até sexta-feira, 29 de janeiro, para quitar a cota única com 3% de desconto por antecipação. Somando os descontos do Bom Motorista e do Bom Cidadão, o abatimento para pessoa física pode chegar a 22,4%.\n\nComo funciona:\n📌 Até 29/01: 3% de desconto (até 22,4% no total)\n📌 Até 26/02: 2% (até 21,6%) | Até 31/03: 1% (até 20,8%)\n📌 Parcelamento em 6 vezes sem juros: adesão e 1ª parcela até 29/01, com opção de Pix Automático\n📌 Bom Motorista: até 15% para quem ficou sem multas; Bom Cidadão: até 5% para quem pediu CPF na nota\n📌 Vencimento final: 30 de abril, sem desconto de antecipação\n\nA guia e o Pix saem pelo site ipva.rs.gov.br ou pelo app IPVA RS, com placa e Renavam. O Estado não envia boleto por e-mail, SMS ou WhatsApp: antes de pagar, confira se o destinatário do Pix é IPVA SEFAZ/RS.\n\nFonte: Governo do Estado do RS, com informações da Secretaria da Fazenda (Receita Estadual). Foto: Arte/Revista Moderna.",
+  "titulo": "IPVA 2027 no RS: desconto de até 22,4% e parcelamento em seis vezes sem juros valem até 29 de janeiro",
+  "fonte": "Governo do Estado do RS",
+  "fonte_url": "https://estado.rs.gov.br/pagamento-do-ipva-2027-comeca-na-quarta-feira-16-com-estreia-do-pix-automatico-e-descontos-de-ate-26-21",
+  "foto_credito": "Arte/Revista Moderna",
+  "licenca_verificada": true,
+  "horario": "2027-01-02T07:00:00-03:00",
+  "status": "aprovado",
+  "aprovado_em": "2027-01-02T06:20:00-03:00",
+  "aprovacao": "automatica - rotina diaria autorizada pelo dono",
+  "criado_em": "2027-01-02T06:20:00-03:00",
+  "teste_pergunta_final": false
+}
