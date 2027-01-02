@@ -1,0 +1,26 @@
+Rodada Alto Uruguai - sábado, 02/01/2027 (rotina diária automática, disparo 05:41 BRT)
+
+Checagens: sem arquivo PAUSA; sem posts altouruguai de hoje na fila; nenhum post de ontem/hoje em atrasados/ (sem erro 2207051). Último post de ontem: reel 20:30 do Jornal Bom Dia -> primeira matéria de feed de hoje é do Jornal Boa Vista.
+
+Fontes consultadas (workflow Buscar noticias, modos listas e materias): Jornal Boa Vista, Rádio Aratiba, Jornal Bom Dia, O Alto Uruguai, Rádio Comunidade FM (lista veio vazia). Serviço/extra: estado.rs.gov.br (IPVA 2027), Agência Sebrae (MEI 2027), Jornal do Comércio (transporte de Erechim), NSC Total (confirmação do contrato de Perotti).
+
+GRADE (9 postagens; o dia ficou com 9 em vez de 10 por falta de pauta forte, já que o feriado deixou as fontes com pouca notícia nova):
+07:00 SERVIÇO  IPVA 2027 RS: desconto até 22,4% e parcelamento em 6x até 29/01 (Governo do RS/Receita Estadual) - arte de texto
+08:30 MATÉRIA  Dois apostadores de Erechim acertam a quina da Mega da Virada, R$ 20,3 mil cada (Jornal Boa Vista) - PERGUNTA FINAL
+11:30 MATÉRIA  Sicoob Crediauc: R$ 17 milhões em juros ao capital (Jornal Bom Dia)
+13:00 REEL     Menino de 3 anos que sobreviveu a acidente na BR-386 recebe alta (O Alto Uruguai)
+14:30 MATÉRIA  Ônibus de Erechim: estudo prevê passe livre aos domingos e passagem única (Jornal do Comércio) - PERGUNTA FINAL - arte de texto
+16:00 MATÉRIA  Perotti, de Rodeio Bonito, assina com o Novorizontino para a Série A (O Alto Uruguai + NSC) - arte de texto (atleta conhecido, sem foto)
+17:30 SERVIÇO  MEI 2027: teto de R$ 110 mil, dois empregados, prazos de janeiro (Agência Sebrae)
+19:00 MATÉRIA  Família de Barra do Rio Azul inaugura terceiro aviário, para 42 mil aves (Rádio Aratiba) - PERGUNTA FINAL
+20:30 REEL     Estudantes de Erechim têm redações premiadas no concurso da LDN (Jornal Bom Dia)
+22:00 cortado (sem pauta forte)
+
+TESTE DE ENGAJAMENTO: pergunta final em 08:30 (quina), 14:30 (ônibus) e 19:00 (aviário). Campo "teste_pergunta_final": true nos JSON.
+
+FOTOS: quina - foto da fonte era arte com marca da Mega-Sena e texto; troquei por arte de texto. Aviário - recortei a foto de grupo para tirar o prefeito. Sicoob - foto da diretoria com o logotipo. Menino - foto ilustrativa do carro da Saúde de Ametista do Sul (nenhuma imagem da criança e nenhum nome). LDN - foto do grupo de premiados (contexto positivo). As páginas do Wikimedia Commons não abriram para conferir licença, por isso usei o gerador de arte de texto (arte/fundo_texto.py) em vez de fotos livres.
+
+DESCARTADAS: Erechim fecha 583 vagas no trimestre (muito parecida com a de 248 vagas postada em 31/12); acidente na ERS-150 em FW e PRF apreende caminhão com placas clonadas (limite de 1 crime/acidente por dia, já ocupado pelo reel do menino); temporal derruba torre em Planalto e Corsan normaliza água em FW (fatos já resolvidos/passados); Famurs antecipa ICMS, balanço de Ipiranga do Sul, ensiladeiras de Santo Expedito e artigo da Cooperalfa (institucionais/administrativos); homem morto a tiros em Palmitinho (crime, evitado); caminhada x corrida (estudo antigo reciclado); Mariano Moro 51 matrículas (de 18/12, antiga); colunas e artigos de opinião; Mega da Virada nacional (usada dentro da matéria de Erechim).
+Serviço: ontem os tipos foram vagas (seleção do hospital) e previsão do tempo; hoje foram prazos (IPVA) e o que muda (MEI).
+
+Fila: 9 posts gravados em fila/ (7 feed/serviço com .jpg e 2 reels com .mp4 + capa), todos aceitos por SIMULACAO=true python3 publicar.py. Apaguei de fotos/ só as 6 fotos baixadas nesta rodada (as outras são de outras contas).
