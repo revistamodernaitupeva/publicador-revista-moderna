@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T08:38:53.206206+00:00",
+ "gerado_em": "2027-01-02T08:39:56.972342+00:00",
  "grupo": "cajamar",
  "fontes": {
   "PCJ": {
@@ -211,6 +211,11 @@
    "fonte": "Destaque Regional",
    "itens": [
     {
+     "data": "2027-01-01T12:47:22",
+     "titulo": "Após furto, criminoso é preso em Cajamar com ação da PM",
+     "url": "https://destaqueregional.com.br/apos-furto-criminoso-e-preso-em-cajamar-com-acao-da-pm/"
+    },
+    {
      "data": "2026-12-31T09:36:11",
      "titulo": "Normalização da água só em 2027 em Santana de Parnaíba e Pirapora",
      "url": "https://destaqueregional.com.br/normalizacao-da-agua-so-em-2027-em-santana-de-parnaiba-e-pirapora/"
@@ -404,17 +409,24 @@
      "data": "2026-12-14T14:12:35",
      "titulo": "Carrefour abre vagas para auxiliar de logística no CD Sam’s em Cajamar",
      "url": "https://destaqueregional.com.br/carrefour-abre-vagas-para-auxiliar-de-logistica-no-cd-sams-em-cajamar/"
-    },
-    {
-     "data": "2026-12-14T07:07:11",
-     "titulo": "20º BPM/M realiza Operação Impacto em Santana de Parnaíba, Barueri e região",
-     "url": "https://destaqueregional.com.br/20o-bpm-m-realiza-operacao-impacto-em-santana-de-parnaiba-barueri-e-regiao/"
     }
    ]
   },
   "MR": {
    "fonte": "Metrópole Regional",
    "itens": [
+    {
+     "titulo": "Cajamar registra 26 apostas premiadas na Mega da Virada e ultrapassa R$ 105 mil em prêmios",
+     "url": "https://www.metropoleregional.com.br/noticia/1173/cajamar/noticias/cajamar-registra-26-apostas-premiadas-na-mega-da-virada-e-ultrapassa-r-105-mil-em-premios.html"
+    },
+    {
+     "titulo": "Brayan é o primeiro bebê cajamarense a nascer em 2027",
+     "url": "https://www.metropoleregional.com.br/noticia/1172/cajamar/noticias/brayan-e-o-primeiro-bebe-cajamarense-a-nascer-em-2027.html"
+    },
+    {
+     "titulo": "Cajamar começa o primeiro dia de 2027 com calor de 28°C e previsão de chuva à tarde",
+     "url": "https://www.metropoleregional.com.br/noticia/1171/cajamar/noticias/cajamar-comeca-o-primeiro-dia-de-2027-com-calor-de-28-deg-c-e-previsao-de-chuva-a-tarde.html"
+    },
     {
      "titulo": "Kauãn anuncia início de megaoperação de Réveillon com efetivo ampliado em Cajamar",
      "url": "https://www.metropoleregional.com.br/noticia/1170/cajamar/policia/kauan-anuncia-inicio-de-megaoperacao-de-reveillon-com-efetivo-ampliado-em-cajamar.html"
@@ -442,18 +454,6 @@
     {
      "titulo": "Ano Novo em Cajamar: veja o que abre e fecha nos serviços municipais",
      "url": "https://www.metropoleregional.com.br/noticia/1164/cajamar/noticias/ano-novo-em-cajamar-veja-o-que-abre-e-fecha-nos-servicos-municipais.html"
-    },
-    {
-     "titulo": "Flávio Comajo encerra 2026 com atuação marcada pela inclusão, saúde, meio ambiente e presença nos bairros de Cajamar",
-     "url": "https://www.metropoleregional.com.br/noticia/1163/cajamar/camara-cajamar/flavio-comajo-encerra-2026-com-atuacao-marcada-pela-inclusao-saude-meio-ambiente-e-presenca-nos-bairros-de-cajamar.html"
-    },
-    {
-     "titulo": "Última terça-feira de 2026 será de muito sol e calor intenso em Cajamar, com máxima acima dos 35°C",
-     "url": "https://www.metropoleregional.com.br/noticia/1162/cajamar/noticias/ultima-terca-feira-de-2026-sera-de-muito-sol-e-calor-intenso-em-cajamar-com-maxima-acima-dos-35-deg-c.html"
-    },
-    {
-     "titulo": "Falta de água afeta bairros de Cajamar nesta segunda-feira (28)",
-     "url": "https://www.metropoleregional.com.br/noticia/1161/cajamar/noticias/falta-de-agua-afeta-bairros-de-cajamar-nesta-segunda-feira-28.html"
     }
    ]
   },
@@ -461,7 +461,27 @@
    "fonte": "Cajamar Gerais (muita notícia de fora: usar só Cajamar e região)",
    "itens": [
     {
-     "titulo": "Geral Gleisi Hoffmann luta contra o câncer A parlamentar enfrenta um momento delicado, e neste momento de luta, nossas orações se unem em uma só corrente de fé. 🙏 A Bíblia nos ensina que “a ... 31/12/2026, 22:55",
+     "titulo": "Geral Explosão no Ano-Novo mata três da mesma família em São Bernardo 🕯️ Pai, filho e genro morreram após a explosão de um artefato na virada do ano, no bairro dos Casa. As vítimas são Luís Henrique Gonçalves, Gabriel Ger... 01/01/2027, 22:01",
+     "url": "https://www.cajamargerais.com.br/news/explosao-no-ano-novo-mata-tres-da-mesma-familia-em-sao-bernardo"
+    },
+    {
+     "titulo": "Geral Lideranças de Cajamar: Kauãn Berto 01/01/2027, 20:42",
+     "url": "https://www.cajamargerais.com.br/news/liderancas-de-cajamar-kauan-berto"
+    },
+    {
+     "titulo": "Geral Jogador Arthur Sales falece aos 24 anos 01/01/2027, 18:27",
+     "url": "https://www.cajamargerais.com.br/news/jogador-arthur-sales-falece-aos-24-anos"
+    },
+    {
+     "titulo": "Geral Lula e Janja desejam feliz 2027 01/01/2027, 15:30",
+     "url": "https://www.cajamargerais.com.br/news/lula-e-janja-desejam-feliz-2027"
+    },
+    {
+     "titulo": "Geral Investimentos terão que pagar impostos para o governo Lula 01/01/2027, 15:14",
+     "url": "https://www.cajamargerais.com.br/news/investimentos-terao-que-pagar-impostos-para-o-governo-lula"
+    },
+    {
+     "titulo": "Geral Gleisi Hoffmann luta contra o câncer 31/12/2026, 22:55",
      "url": "https://www.cajamargerais.com.br/news/gleisi-hoffmann-luta-contra-o-cancer"
     },
     {
@@ -599,26 +619,6 @@
     {
      "titulo": "Geral Dona Jandira, descanse em paz 🕊️ 13/12/2026, 15:43",
      "url": "https://www.cajamargerais.com.br/news/dona-jandira-descanse-em-paz"
-    },
-    {
-     "titulo": "Geral GCM reforça segurança para final da Primeira Divisão 12/12/2026, 17:44",
-     "url": "https://www.cajamargerais.com.br/news/gcm-reforca-seguranca-para-final-da-primeira-divisao"
-    },
-    {
-     "titulo": "Geral Corpo esquartejado em Campo Limpo Paulista é identificado 12/12/2026, 11:15",
-     "url": "https://www.cajamargerais.com.br/news/corpo-esquartejado-em-campo-limpo-paulista-e-identificado"
-    },
-    {
-     "titulo": "Geral 🚨 Lula é diplomado para o quarto mandato e anuncia cobrança de novos impostos para O POVO BRASILEIRO 11/12/2026, 13:55",
-     "url": "https://www.cajamargerais.com.br/news/lula-e-diplomado-para-o-quarto-mandato-e-anuncia-cobranca-de-novos-impostos-par"
-    },
-    {
-     "titulo": "Geral 🚨 GCM salva mulher, impede feminicídio e prende homem em Cajamar 11/12/2026, 13:17",
-     "url": "https://www.cajamargerais.com.br/news/gcm-salva-mulher-impede-feminicidio-e-prende-homem-em-cajamar"
-    },
-    {
-     "titulo": "Geral Irani foi morta pelo próprio filho 10/12/2026, 21:56",
-     "url": "https://www.cajamargerais.com.br/news/irani-foi-morta-pelo-proprio-filho"
     }
    ]
   },
