@@ -16,7 +16,7 @@
   "foto_credito": "Rafa Neddermeyer/Agência Brasil",
   "licenca_verificada": false,
   "horario": "2027-01-02T07:30:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-02T06:18:47-03:00",
   "aprovacao": "automatica - rotina diaria pedida pelo dono em 12/12/2026",
   "criado_em": "2027-01-02T06:18:47-03:00",
@@ -25,5 +25,23 @@
     "texto": "Desde sexta-feira (1º), as notificações de multas de trânsito passaram a ser enviadas por meio eletrônico em todo o Brasil. Proprietários de veículos e condutores foram vinculados automaticamente ao Sistema de Notificação Eletrônica (SNE), disponível no aplicativo CNH do Brasil e no Portal de Serviços da Secretaria Nacional de Trânsito (Senatran), inclusive quem nunca tinha aderido ao serviço.\n\nA mudança está prevista na Lei 14.440/2022, que fixou 1º de janeiro de 2027 como data de início da nova sistemática. Segundo o Ministério dos Transportes, o objetivo é ampliar a digitalização dos serviços públicos, dar mais agilidade às comunicações e reduzir custos administrativos. Os cidadãos são avisados da mudança pelo aplicativo e pelo e-mail cadastrado na conta Gov.br; quem já usa o SNE não precisa fazer nada.\n\nQuem preferir continuar recebendo as notificações por carta pode cancelar a adesão pelo aplicativo CNH do Brasil ou pelo Portal de Serviços da Senatran, opção que segue disponível. Quem pediu o cancelamento até 31 de dezembro de 2026 continua recebendo pelo Correio, sem precisar repetir o procedimento, e as notificações eletrônicas emitidas até a data do cancelamento continuam válidas.\n\nO ministério destacou que a mudança não altera o direito de apresentar defesa ou recurso, nem as condições para o desconto de 40% no pagamento da multa, concedido a quem reconhece a infração, não apresenta defesa prévia nem recurso e paga até o vencimento. A consulta às notificações eletrônicas é gratuita, com acesso pela conta Gov.br.\n\nFonte: Agência Brasil | Texto de Revista Moderna",
     "imagem": "2027-01-02-0730-itupeva2-multas-transito-notificacao-digital-site.jpg",
     "status": "publish"
-  }
+  },
+  "resultado": {
+    "instagram": {
+      "id": "18117841256182912",
+      "link": "https://www.instagram.com/p/DhsJlPJFjml/",
+      "colaboracao": {
+        "arevistamoderna": "aceito automaticamente"
+      }
+    },
+    "facebook": {
+      "id": "1048345461884189_1841728334624263"
+    },
+    "site": {
+      "id": 13105,
+      "link": "https://arevistamoderna.com.br/notificacoes-de-multas-de-transito-passam-a-ser-digitais-em-todo-o-pais/",
+      "status": "publish"
+    }
+  },
+  "movido_em": "2027-01-02T10:21:24.999109+00:00"
 }
