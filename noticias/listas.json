@@ -1,10 +1,20 @@
 {
- "gerado_em": "2027-01-01T08:42:54.436488+00:00",
+ "gerado_em": "2027-01-02T08:43:09.029108+00:00",
  "grupo": "altouruguai",
  "fontes": {
   "V": {
    "fonte": "Jornal Boa Vista",
    "itens": [
+    {
+     "data": "2027-01-01T19:11:59",
+     "titulo": "Dois apostadores de Erechim acertam a quina da Mega da Virada e levam mais de R$ 20 mil cada",
+     "url": "https://jornalboavista.com.br/dois-apostadores-de-erechim-acertam-a-quina-da-mega-da-virada-e-levam-mais-de-r-20-mil-cada/"
+    },
+    {
+     "data": "2027-01-01T11:43:15",
+     "titulo": "Mega da Virada: seis dezenas sorteadas podem transformar o primeiro dia de 2027 em um dia de milionários",
+     "url": "https://jornalboavista.com.br/mega-da-virada-seis-dezenas-sorteadas-podem-transformar-o-primeiro-dia-de-2027-em-um-dia-de-milionarios/"
+    },
     {
      "data": "2026-12-31T10:45:32",
      "titulo": "Defesa Civil atende 20 ocorrências após temporal em Erechim; queda de árvores e alagamentos estão entre os registros",
@@ -194,16 +204,6 @@
      "data": "2026-12-27T13:15:45",
      "titulo": "Alerta de calor extremo e temporais atinge diversos estados do Brasil",
      "url": "https://jornalboavista.com.br/alerta-de-calor-extremo-e-temporais-atinge-diversos-estados-do-brasil/"
-    },
-    {
-     "data": "2026-12-27T09:08:25",
-     "titulo": "Vítimas de grave acidente na ERS-135 são identificadas",
-     "url": "https://jornalboavista.com.br/vitimas-de-grave-acidente-na-ers-135-sao-identificadas/"
-    },
-    {
-     "data": "2026-12-27T08:29:37",
-     "titulo": "Tráfico de drogas leva homem à prisão em Erechim",
-     "url": "https://jornalboavista.com.br/trafico-de-drogas-leva-homem-a-prisao-em-erechim-11/"
     }
    ]
   },
@@ -581,8 +581,8 @@
    "fonte": "O Alto Uruguai",
    "itens": [
     {
-     "titulo": "Calor extremo tem data para perder força no Rio Grande do Sul",
-     "url": "https://www.oaltouruguai.com.br/noticia/calor-extremo-tem-data-para-perder-forca-no-rio-grande-do-sul/"
+     "titulo": "Segurança Pública Acidente na ERS-150 deixa quatro feridos na madrugada de Ano-Novo em FW 01/01/2027",
+     "url": "https://www.oaltouruguai.com.br/noticia/acidente-na-ers-150-deixa-quatro-feridos-na-madrugada-de-ano-novo-em-fw/"
     },
     {
      "titulo": "Região está sob alerta amarelo para tempestades nesta terça-feira",
@@ -593,44 +593,40 @@
      "url": "https://www.oaltouruguai.com.br/noticia/criminosos-levam-todo-o-estoque-de-iphones-de-loja-em-rodeio-bonito/"
     },
     {
-     "titulo": "Natal tem máxima de 39,7°C em Alpestre e sensação térmica de quase 49°C em Iraí",
-     "url": "https://www.oaltouruguai.com.br/noticia/natal-tem-maxima-de-397c-em-alpestre-e-sensacao-termica-de-quase-49c-em-irai/"
+     "titulo": "Segurança Pública Homem de 39 anos é morto a tiros em Palmitinho 01/01/2027",
+     "url": "https://www.oaltouruguai.com.br/noticia/homem-de-39-anos-e-morto-a-tiros-em-palmitinho/"
     },
     {
      "titulo": "Região Taquaruçu do Sul lidera ranking de desenvolvimento socioeconômico da região 26/12/2026",
      "url": "https://www.oaltouruguai.com.br/noticia/taquarucu-do-sul-lidera-ranking-de-desenvolvimento-socioeconomico-da-regiao/"
     },
     {
-     "titulo": "Segurança Pública 39º BPM atende 6.863 ocorrências e registra 440 prisões em flagrante em 2026 31/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/39o-bpm-atende-6863-ocorrencias-e-registra-440-prisoes-em-flagrante-em-2026/"
+     "titulo": "Geral Janeiro terá chuva irregular e risco de temporais na região 01/01/2027",
+     "url": "https://www.oaltouruguai.com.br/noticia/janeiro-tera-chuva-irregular-e-risco-de-temporais-na-regiao/"
     },
     {
-     "titulo": "Região Câmara de Ametista do Sul aprovou 112 projetos do Executivo em 2026 31/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/camara-de-ametista-do-sul-aprovou-112-projetos-do-executivo-em-2026/"
+     "titulo": "Geral Mega da Virada 2026 tem sete apostas vencedoras que dividem R$ 905 milhões 01/01/2027",
+     "url": "https://www.oaltouruguai.com.br/noticia/mega-da-virada-2026-tem-sete-apostas-vencedoras-que-dividem-r-905-milhoes/"
     },
     {
-     "titulo": "Geral Corsan trabalha para normalizar abastecimento de água em FW, Planalto e Alpestre 31/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/corsan-trabalha-para-normalizar-abastecimento-de-agua-em-fw-planalto-e-alpestre/"
-    },
-    {
-     "titulo": "Geral Câmara de Frederico Westphalen economiza R$ 2,1 milhões em 2026 31/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/camara-de-frederico-westphalen-economiza-r-21-milhoes-em-2026/"
-    },
-    {
-     "titulo": "Geral Morre Ignácio Zanella, ex-vereador de Frederico Westphalen, aos 86 anos 31/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/morre-ignacio-zanella-ex-vereador-de-frederico-westphalen-aos-86-anos/"
+     "titulo": "Geral Menino que sobreviveu a acidente em Seberi recebe alta 01/01/2027",
+     "url": "https://www.oaltouruguai.com.br/noticia/menino-que-sobreviveu-a-acidente-em-seberi-recebe-alta/"
     },
     {
      "titulo": "NOV 11 — NOV 15 Expofred 2027 Frederico Westphalen",
      "url": "https://www.oaltouruguai.com.br/noticia/expofred-2027-sera-realizada-em-novembro-e-tera-cinco-dias-de-programacao/"
     },
     {
-     "titulo": "Frederico Westphalen registra dois casos de dengue no período epidemiológico 2026/2027 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-registra-dois-casos-de-dengue-no-periodo-epidemiologico-20262027/"
+     "titulo": "Corsan trabalha para normalizar abastecimento de água em FW, Planalto e Alpestre 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/corsan-trabalha-para-normalizar-abastecimento-de-agua-em-fw-planalto-e-alpestre/"
     },
     {
-     "titulo": "Frederico Westphalen lidera doações de sangue na região em 2026 30/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-lidera-doacoes-de-sangue-na-regiao-em-2026/"
+     "titulo": "Geral Morre Ignácio Zanella, ex-vereador de Frederico Westphalen, aos 86 anos 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/morre-ignacio-zanella-ex-vereador-de-frederico-westphalen-aos-86-anos/"
+    },
+    {
+     "titulo": "Frederico Westphalen registra dois casos de dengue no período epidemiológico 2026/2027 30/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/frederico-westphalen-registra-dois-casos-de-dengue-no-periodo-epidemiologico-20262027/"
     },
     {
      "titulo": "Hospital Pio XII aguarda primeiro bebê de 2027 e prepara homenagem em Seberi 30/12/2026",
@@ -705,12 +701,12 @@
      "url": "https://www.oaltouruguai.com.br/noticia/supermercado-dovigi-inaugura-segunda-unidade-e-gera-20-empregos-em-caicara/"
     },
     {
-     "titulo": "Região Câmara de Ametista do Sul define Mesa Diretora para 2027 28/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/camara-de-ametista-do-sul-define-mesa-diretora-para-2027/"
+     "titulo": "Câmara de Ametista do Sul aprovou 112 projetos do Executivo em 2026 31/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/camara-de-ametista-do-sul-aprovou-112-projetos-do-executivo-em-2026/"
     },
     {
-     "titulo": "Prefeito de Ametista do Sul é escolhido pelo PDT para presidir a … 21/12/2026",
-     "url": "https://www.oaltouruguai.com.br/noticia/prefeito-de-ametista-do-sul-e-escolhido-pelo-pdt-para-presidir-a-famurs/"
+     "titulo": "Região Câmara de Ametista do Sul define Mesa Diretora para 2027 28/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/camara-de-ametista-do-sul-define-mesa-diretora-para-2027/"
     },
     {
      "titulo": "Erval Seco registra caso de mpox 23/12/2026",
@@ -739,6 +735,10 @@
     {
      "titulo": "23/12/2026 2027 será um ano de renovação e equilíbrio sob a força de Iemanjá",
      "url": "https://www.oaltouruguai.com.br/noticia/2027-sera-um-ano-de-renovacao-e-equilibrio-sob-a-forca-de-iemanja/"
+    },
+    {
+     "titulo": "Natal Filmes para assistir no Natal: 8 indicações para entrar no clima da data 18/12/2026",
+     "url": "https://www.oaltouruguai.com.br/noticia/filmes-para-assistir-no-natal-8-indicacoes-para-entrar-no-clima-da-data/"
     }
    ]
   },
