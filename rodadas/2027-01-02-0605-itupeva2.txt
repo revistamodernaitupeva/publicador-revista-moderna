@@ -1,0 +1,38 @@
+Rodada itupeva2 - sábado 02/01/2027, início 06:04 (BRT)
+
+Situação inicial
+- Clone local estava com HEAD destacado e main antiga (histórico raso); alinhado com origin/main (nada local se perdeu: os 5 arquivos "a mais" na main antiga já tinham sido publicados).
+- config.json > contas > revistamodernaitupeva: instagram_id 17841402372000934; plataformas = instagram, facebook, site (o Facebook está LIGADO no config; usado conforme a regra "usar exatamente o config").
+- Fila da conta hoje, agendada pelo dono em 01/01: Retrospectiva 2026 às 10:00 (Itupeva), 13:00 (famosos), 18:00 (gente), 20:00 (bolso). O horário das 13:00 foi pulado.
+- Sábado: sem quadro fixo.
+- Resultados de ontem (publicados/): todos os posts itupeva2 de 31/12 e 01/01 saíram no Instagram, no Facebook e no site. Nenhum erro 2207051.
+- atrasados/ ainda tem posts itupeva2 de 29 e 30/12 (reportagem especial top 10, PM-SP, Jundiaí Empreendedora, Marina/ACE, Bom Prato, BC Pix, Linha 7): não mexi.
+
+Fontes (listas_itupeva gerado 05:48; matérias 06:08)
+- ok: J, TI, T, JJ, LV (só páginas institucionais), TL, J2, G, TE (nada novo desde nov), TLV/TVP/TCL/TJA (nada novo), G1 (só previsão do tempo), SP, PC, PT (quase só polícia).
+- erro 403: P (Prefeitura de Itupeva) e CB. Usei WebSearch/WebFetch: a página de notícias da Prefeitura não tem nada novo desde 30/12 (Operação Sossego, que a @arevistamoderna já publicou em 31/12).
+- Louveira (2 URLs de matérias): o robô devolveu vazio.
+- Notícias de Itupeva achadas por WebSearch no Itupeva Agora (ianoticias.jor.br), citando a Prefeitura: Auxílio Viagem 2027 e IPTU 2027.
+
+Na fila
+- 07:30 Multas de trânsito: notificação digital em todo o país (Agência Brasil; foto Rafa Neddermeyer/ABr, placas borradas). Brasil.
+- 10:30 Gêmeos Noah e Apollo, primeiros bebês de 2027 do HU de Jundiaí (Tribuna; foto da Tribuna). Gente.
+- 16:00 Auxílio Viagem 2027: pedidos a partir de segunda (4) (Itupeva Agora/Prefeitura; imagem da Prefeitura, foto de banco de imagens, 883x638). Itupeva.
+- 19:30 IPTU 2027 de Itupeva: correção de 3,34%, cota única com 4% de desconto, vence em 10/03 (Itupeva Agora/Prefeitura; foto do Paço, Prefeitura, fotos/it2-iptu-prazo-itupeva.jpg, que já estava no repositório). Itupeva.
+- 22:30 Férias em Jundiaí: programação gratuita de janeiro (Prefeitura de Jundiaí; foto da Prefeitura, arquivo). Região.
+
+Descartes
+- Calor recorde no Réveillon (39,8°C): a conta já postou o 38,9°C ontem.
+- Cristian Ribera: a @arevistamoderna publica hoje às 19:00.
+- Inmet tempestade: a @arevistamoderna publica hoje às 07:00.
+- Mega da Virada (apostas de Jundiaí): sem Itupeva; assunto de loteria.
+- Novos impostos de 2027 (pacote fiscal): grande demais e parecido com a Retrospectiva do bolso das 20:00.
+- Rampas de acessibilidade em Jundiaí: mais fraco; fica como reserva.
+- Gás do Povo em Cabreúva (386 vales vencem em 09/01): bom, mas a imagem é só ilustração; fica como reserva.
+- Resenha FC campeão: matéria de junho.
+- Vôlei adaptado vice (Minobol, 05/12): antigo e sem foto.
+- Polícia, afogamento, mortes, cassação em Campo Limpo, Irã: temas proibidos ou fora da linha.
+- Horário da noite: tive só 5 bons assuntos para os 5 horários livres (13:00 é da Retrospectiva).
+
+Fotos baixadas e apagadas depois (it2-): multas-digitais-b, gemeos-hu, gemeos-hu-jj, ferias-jundiai, ferias-jundiai-jj, iptu-2027, auxilio-viagem. O original sem redimensionar da Agência Brasil falhou no robô; usei a versão de 1170x700.
+Simulação: os 5 posts "publicariam no instagram, no facebook e no site".
