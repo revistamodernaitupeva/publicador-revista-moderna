@@ -1,0 +1,14 @@
+Rodada Itupeva - 02/01/2027 (sabado) - inicio 05:46 BRT
+Obs.: clone local estava em HEAD destacado; alinhado com origin/main.
+
+BUSCA (robo, listas itupeva, gerado 08:48 UTC): J ok | TI ok (nada novo de Itupeva desde 20/12, so loterias) | T ok | P erro/403 | JJ ok | CB erro/403 | LV ok | TL ok (falecimentos) | J2 ok | G ok | TE ok (nada recente) | TLV/TVP/TCL/TJA ok (nada util) | G1 ok (so previsao) | SP ok | PC ok | PT ok (policial). Materias (robo, 11 URLs) ok. WebSearch: Prefeitura de Itupeva sem noticia nova (feriado).
+
+FILA (contas sem "conta"):
+07:00 Inmet: aviso de tempestade em 21 estados (Agencia Brasil) - Brasil; foto era Reuters -> arte sem foto (laranja)
+12:30 Acolhimento noturno em Itupeva por 60 dias (Tribuna de Jundiai; foto da propria materia) - Itupeva
+19:00 Cristian Ribera, prata paralimpica de inverno, radicado em Jundiai (Agencia SP) - gente e conquistas; atleta conhecido -> arte sem foto (azul)
+22:00 Merenda escolar de Itupeva, 4 milhoes de refeicoes (Tribuna de Jundiai) - Itupeva; foto da Tribuna mostrava criancas identificaveis -> arte sem foto (verde)
+
+DESCARTES: Lotofacil/Mega da Virada (loterias, ja cobertas em dias anteriores; Mega com texto so de Jundiai); gemeos primeiros bebes de 2027 (menores identificados); novos impostos 2027 (limite 1 Brasil/dia); ferias em Jundiai e rampas culturais (regiao, menos util); saude Itupeva 8 mil consultas (balanco antigo); vaga carreteiro (26/10, antiga); Festa da Uva, escolas Desperdicio Zero, castracao, motos, calor 38,9 (ja publicados); policiais, afogamento, luto (proibidos); Campo Limpo/politica (proibido).
+Fotos usadas: it-acolhimento (Tribuna). it-merenda baixada mas nao usada (menores).
+Observacao: materia de Itupeva escassa no feriado; 2 de 4 sobre Itupeva. As materias de merenda e acolhimento sao de 19-20/12 (excecao aos 3 dias por falta de noticia nova da cidade).
