@@ -14,9 +14,16 @@
   "foto_credito": "Arte/Revista Moderna",
   "licenca_verificada": true,
   "horario": "2027-01-02T07:00:00-03:00",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2027-01-02T06:20:00-03:00",
   "aprovacao": "automatica - rotina diaria autorizada pelo dono",
   "criado_em": "2027-01-02T06:20:00-03:00",
-  "teste_pergunta_final": false
+  "teste_pergunta_final": false,
+  "resultado": {
+    "instagram": {
+      "id": "18462099238120439",
+      "link": "https://www.instagram.com/p/DhsGJ0Hlz1v/"
+    }
+  },
+  "movido_em": "2027-01-02T09:51:15.719090+00:00"
 }
