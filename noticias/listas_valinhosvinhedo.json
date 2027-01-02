@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T08:59:13.974530+00:00",
+ "gerado_em": "2027-01-02T09:00:02.953570+00:00",
  "grupo": "valinhosvinhedo",
  "fontes": {
   "TV": {
@@ -211,6 +211,11 @@
    "fonte": "Folha de Valinhos",
    "itens": [
     {
+     "data": "2027-01-01T11:46:56",
+     "titulo": "Valinhos vive expectativa da 76ª Festa do Figo e 31ª Expogoiaba",
+     "url": "https://www.folhadevalinhos.com.br/destaque/valinhos-vive-expectativa-da-76a-festa-do-figo-e-31a-expogoiaba/"
+    },
+    {
      "data": "2026-12-31T10:39:46",
      "titulo": "Valinhos e RMC têm virada com 36 °C e sem chuva",
      "url": "https://www.folhadevalinhos.com.br/destaque/valinhos-e-rmc-tem-virada-com-36-c-e-sem-chuva/"
@@ -404,11 +409,6 @@
      "data": "2026-12-25T16:22:27",
      "titulo": "Eleição para conselhos do Valiprev será em fevereiro",
      "url": "https://www.folhadevalinhos.com.br/valinhos/eleicao-para-conselhos-do-valiprev-sera-em-fevereiro/"
-    },
-    {
-     "data": "2026-12-25T15:54:13",
-     "titulo": "Conselho da Criança muda regras de registro de entidades",
-     "url": "https://www.folhadevalinhos.com.br/destaque/conselho-da-crianca-muda-regras-de-registro-de-entidades/"
     }
    ]
   },
@@ -621,7 +621,7 @@
    "fonte": "Prefeitura de Valinhos",
    "itens": [
     {
-     "titulo": "Há 2 dias DEZ 29 Segurança Pública Defesa Civil de Valinhos orienta população sobre cuidados durante períodos de calor intenso Campanha alerta para os riscos das altas temperaturas, reforça medidas de proteção à saúde e incentiva o consumo consciente de água",
+     "titulo": "Há 3 dias DEZ 29 Segurança Pública Defesa Civil de Valinhos orienta população sobre cuidados durante períodos de calor intenso Campanha alerta para os riscos das altas temperaturas, reforça medidas de proteção à saúde e incentiva o consumo consciente de água",
      "url": "https://www.valinhos.sp.gov.br/portal/noticias/0/3/60378/defesa-civil-de-valinhos-orienta-populacao-sobre-cuidados-durante-periodos-de-calor-intenso/"
     },
     {
@@ -955,67 +955,67 @@
    "fonte": "Canal Vinhedo (Canal Estado)",
    "itens": [
     {
-     "titulo": "VinhedoGCM prende homem por tráfico de drogas após encontrar entorpecentes em banheiro público de VinhedoSuspeito tentou deixar banheiro ao perceber aproximação da viatura; agentes apreenderam entorpecentes e R$ 100 em dinheiro.Por Amanda Mendes · há 14 dias · 1 min de leitura",
+     "titulo": "VinhedoGCM prende homem por tráfico de drogas após encontrar entorpecentes em banheiro público de VinhedoSuspeito tentou deixar banheiro ao perceber aproximação da viatura; agentes apreenderam entorpecentes e R$ 100 em dinheiro.Por Amanda Mendes · há 15 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/gcm-prende-homem-por-trafico-de-drogas-apos-encontrar-entorpecentes-em-banheiro-publico-de-vinhedo-d736e362"
     },
     {
-     "titulo": "VinhedoRecesso de fim de ano altera funcionamento dos serviços públicos em VinhedoPor Luís A. Coelho · há 15 dias · 1 min de leitura",
+     "titulo": "VinhedoRecesso de fim de ano altera funcionamento dos serviços públicos em VinhedoPor Luís A. Coelho · há 16 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/recesso-de-fim-de-ano-altera-funcionamento-dos-servicos-publicos-em-vinhedo-1a7de0a5"
     },
     {
-     "titulo": "VinhedoRocinhense e Craque de Bola conquistam títulos em VinhedoPor Amanda Mendes · há 16 dias · 1 min de leitura",
+     "titulo": "VinhedoRocinhense e Craque de Bola conquistam títulos em VinhedoPor Amanda Mendes · há 17 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/rocinhense-e-craque-de-bola-conquistam-titulos-em-vinhedo-08e65ae3"
     },
     {
-     "titulo": "EntretenimentoCorcunda de Notre Dame tem lote promocional até esta terçaO último dia para compra de ingressos promocionais do musical O Corcunda de Notre Dame é nesta terça-feira (15). As apresentações acontecem nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em Vinhedo.Por Amanda Mendes · há 17 dias · 1 min de leitura",
+     "titulo": "EntretenimentoCorcunda de Notre Dame tem lote promocional até esta terçaO último dia para compra de ingressos promocionais do musical O Corcunda de Notre Dame é nesta terça-feira (15). As apresentações acontecem nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em Vinhedo.Por Amanda Mendes · há 18 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/corcunda-de-notre-dame-tem-lote-promocional-ate-esta-terca-a5345f27"
     },
     {
-     "titulo": "ClimaCalor e temporais em Vinhedo nesta terça-feiraVinhedo deve ter terça-feira (15) de calor e instabilidade, com temperaturas entre 22°C e 33°C e possibilidade de pancadas de chuva, trovoadas e temporais, principalmente entre a tarde e a noite. O Inmet emitiu alerta de perigo potencial para tempestades em áreas do Estado de São Paulo.Por Amanda Mendes · há 17 dias · 1 min de leitura",
+     "titulo": "ClimaCalor e temporais em Vinhedo nesta terça-feiraVinhedo deve ter terça-feira (15) de calor e instabilidade, com temperaturas entre 22°C e 33°C e possibilidade de pancadas de chuva, trovoadas e temporais, principalmente entre a tarde e a noite. O Inmet emitiu alerta de perigo potencial para tempestades em áreas do Estado de São Paulo.Por Amanda Mendes · há 18 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/calor-e-temporais-em-vinhedo-nesta-terca-feira-8b0af38a"
     },
     {
-     "titulo": "VinhedoPrazo para adesão ao Refis termina nesta sexta em VinhedoCom descontos de até 95% sobre juros e multas e parcelamento em até 72 vezes, o prazo para adesão ao Refis de Vinhedo termina nesta sexta-feira (18), às 12h. A negociação contempla pessoas físicas e jurídicas com débitos municipais.Por Amanda Mendes · há 18 dias · 1 min de leitura",
+     "titulo": "VinhedoPrazo para adesão ao Refis termina nesta sexta em VinhedoCom descontos de até 95% sobre juros e multas e parcelamento em até 72 vezes, o prazo para adesão ao Refis de Vinhedo termina nesta sexta-feira (18), às 12h. A negociação contempla pessoas físicas e jurídicas com débitos municipais.Por Amanda Mendes · há 19 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/prazo-para-adesao-ao-refis-termina-nesta-sexta-em-vinhedo-250d5179"
     },
     {
-     "titulo": "VinhedoVinhedo destina 120 kits de Natal a mães atípicas e famílias em vulnerabilidadeDoação da COIM Brasil reuniu panetones e sucos em campanha pelo Dia Internacional do Voluntário.Por Amanda Mendes · há 21 dias · 1 min de leitura",
+     "titulo": "VinhedoVinhedo destina 120 kits de Natal a mães atípicas e famílias em vulnerabilidadeDoação da COIM Brasil reuniu panetones e sucos em campanha pelo Dia Internacional do Voluntário.Por Amanda Mendes · há 22 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-destina-120-kits-de-natal-a-maes-atipicas-e-familias-em-vulnerabilidade-6d0f57f8"
     },
     {
-     "titulo": "VinhedoMusical ‘O Corcunda de Notre Dame’ terá duas sessões em São PedroO musical O Corcunda de Notre Dame será apresentado nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em São Pedro. A montagem do Centro Artístico Sylvia Prado reúne alunos e artistas selecionados em audição aberta. Os ingressos do lote promocional estão à venda até 15 de dezembro.Por Amanda Mendes · há 21 dias · 1 min de leitura",
+     "titulo": "VinhedoMusical ‘O Corcunda de Notre Dame’ terá duas sessões em São PedroO musical O Corcunda de Notre Dame será apresentado nos dias 17 e 18 de dezembro, às 19h30, no Teatro Municipal Sylvia de Alencar Matheus, em São Pedro. A montagem do Centro Artístico Sylvia Prado reúne alunos e artistas selecionados em audição aberta. Os ingressos do lote promocional estão à venda até 15 de dezembro.Por Amanda Mendes · há 22 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/musical-o-corcunda-de-notre-dame-tera-duas-sessoes-em-sao-pedro-265832ee"
     },
     {
-     "titulo": "EconomiaUnilever anuncia R$ 1 bilhão; Vinhedo é beneficiadaA Unilever anunciou aporte de R$ 1 bilhão para ampliar a capacidade produtiva de sua divisão de cuidados com a casa no Brasil, com Vinhedo entre os quatro municípios contemplados. Os recursos serão aplicados até o fim de 2027.Por Amanda Mendes · há 23 dias · 1 min de leitura",
+     "titulo": "EconomiaUnilever anuncia R$ 1 bilhão; Vinhedo é beneficiadaA Unilever anunciou aporte de R$ 1 bilhão para ampliar a capacidade produtiva de sua divisão de cuidados com a casa no Brasil, com Vinhedo entre os quatro municípios contemplados. Os recursos serão aplicados até o fim de 2027.Por Amanda Mendes · há 24 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/unilever-anuncia-r-1-bilhao-vinhedo-e-beneficiada-9d1f51c2"
     },
     {
-     "titulo": "EsporteNatação máster de Vinhedo conquista sete troféusA equipe de natação máster de Vinhedo encerrou o Circuito UNAMI 2026 com sete troféus individuais e a 12ª colocação geral. Tiago Bernal venceu a categoria 45+ e foi um dos destaques da equipe.Por Amanda Mendes · há 23 dias · 1 min de leitura",
+     "titulo": "EsporteNatação máster de Vinhedo conquista sete troféusA equipe de natação máster de Vinhedo encerrou o Circuito UNAMI 2026 com sete troféus individuais e a 12ª colocação geral. Tiago Bernal venceu a categoria 45+ e foi um dos destaques da equipe.Por Amanda Mendes · há 24 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/natacao-master-de-vinhedo-conquista-sete-trofeus-648ad5b6"
     },
     {
-     "titulo": "VinhedoCarateca de Vinhedo conquista ouro no Mundial EscolarA carateca Yasmin Antunes de Souza, de Vinhedo, conquistou neste domingo (6) a medalha de ouro no Campeonato Mundial Escolar de Karatê, no Rio de Janeiro. Representando o Brasil e o SESI Campinas, ela venceu a marroquina por 3 a 2 na final da categoria júnior acima de 66 kg.Por Amanda Mendes · há 25 dias · 1 min de leitura",
+     "titulo": "VinhedoCarateca de Vinhedo conquista ouro no Mundial EscolarA carateca Yasmin Antunes de Souza, de Vinhedo, conquistou neste domingo (6) a medalha de ouro no Campeonato Mundial Escolar de Karatê, no Rio de Janeiro. Representando o Brasil e o SESI Campinas, ela venceu a marroquina por 3 a 2 na final da categoria júnior acima de 66 kg.Por Amanda Mendes · há 26 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/carateca-de-vinhedo-conquista-ouro-no-mundial-escolar-d37a30f5"
     },
     {
-     "titulo": "VinhedoVinhedo precisa de 200 respostas para ter relatório sobre turismo localMoradores de Vinhedo podem participar até 24 de janeiro de 2027 de uma pesquisa do Governo de São Paulo sobre o turismo na cidade e na região. A consulta é gratuita e feita pela internet. Para receber um relatório com dados próprios, o município precisa reunir ao menos 200 respostas.Por Amanda Mendes · há 25 dias · 1 min de leitura",
+     "titulo": "VinhedoVinhedo precisa de 200 respostas para ter relatório sobre turismo localMoradores de Vinhedo podem participar até 24 de janeiro de 2027 de uma pesquisa do Governo de São Paulo sobre o turismo na cidade e na região. A consulta é gratuita e feita pela internet. Para receber um relatório com dados próprios, o município precisa reunir ao menos 200 respostas.Por Amanda Mendes · há 26 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-precisa-de-200-respostas-para-ter-relatorio-sobre-turismo-local-5d2e1f6c"
     },
     {
-     "titulo": "VinhedoVinhedo tem até 18 de dezembro para negociar débitos com a SanebaviMoradores de Vinhedo com débitos junto à Sanebavi têm até 18 de dezembro para negociar a dívida. O programa oferece 95% de desconto sobre juros e multas para pagamentos à vista e permite parcelamento em até 72 vezes. O atendimento presencial deve ser agendado pelo site da autarquia.Por Amanda Mendes · há 28 dias · 1 min de leitura",
+     "titulo": "VinhedoVinhedo tem até 18 de dezembro para negociar débitos com a SanebaviMoradores de Vinhedo com débitos junto à Sanebavi têm até 18 de dezembro para negociar a dívida. O programa oferece 95% de desconto sobre juros e multas para pagamentos à vista e permite parcelamento em até 72 vezes. O atendimento presencial deve ser agendado pelo site da autarquia.Por Amanda Mendes · há 29 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-tem-ate-18-de-dezembro-para-negociar-debitos-com-a-sanebavi-9bd407c8"
     },
     {
-     "titulo": "VinhedoExposição reúne até 40 presépios na Igreja Matriz de VinhedoA sexta edição da mostra terá obras brasileiras e estrangeiras e marcará os 800 anos da morte de São Francisco de Assis.Por Amanda Mendes · há 28 dias · 1 min de leitura",
+     "titulo": "VinhedoExposição reúne até 40 presépios na Igreja Matriz de VinhedoA sexta edição da mostra terá obras brasileiras e estrangeiras e marcará os 800 anos da morte de São Francisco de Assis.Por Amanda Mendes · há 29 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/exposicao-reune-ate-40-presepios-na-igreja-matriz-de-vinhedo-010f5ee7"
     },
     {
-     "titulo": "EducaçãoVinhedo terá programa Guri nas Escolas a partir de 2027Vinhedo receberá o programa Guri nas Escolas a partir de 2027, com implantação na Escola Municipal André Franco Montoro. A iniciativa amplia a formação musical gratuita para estudantes da rede pública, somando-se às atividades do Polo Guri.Por Amanda Mendes · há 29 dias · 1 min de leitura",
+     "titulo": "EducaçãoVinhedo terá programa Guri nas Escolas a partir de 2027Vinhedo receberá o programa Guri nas Escolas a partir de 2027, com implantação na Escola Municipal André Franco Montoro. A iniciativa amplia a formação musical gratuita para estudantes da rede pública, somando-se às atividades do Polo Guri.Por Amanda Mendes · há 30 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-tera-programa-guri-nas-escolas-a-partir-de-2027-e36923e5"
     },
     {
-     "titulo": "VinhedoVacina contra a Covid-19 em Vinhedo: veja quem pode receber as dosesMoradores de Vinhedo que fazem parte dos grupos prioritários podem procurar uma Unidade Básica de Saúde (UBS) para conferir se precisam atualizar a vacinação contra a Covid-19. A vacina é gratuita pelo SUS e faz parte do calendário de rotina para crianças de 6 meses a menores de 5 anos, gestantes e pessoas com 60 anos ou mais.Por Amanda Mendes · há 29 dias · 1 min de leitura",
+     "titulo": "VinhedoVacina contra a Covid-19 em Vinhedo: veja quem pode receber as dosesMoradores de Vinhedo que fazem parte dos grupos prioritários podem procurar uma Unidade Básica de Saúde (UBS) para conferir se precisam atualizar a vacinação contra a Covid-19. A vacina é gratuita pelo SUS e faz parte do calendário de rotina para crianças de 6 meses a menores de 5 anos, gestantes e pessoas com 60 anos ou mais.Por Amanda Mendes · há 30 dias · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vacina-contra-a-covid-19-em-vinhedo-veja-quem-pode-receber-as-doses-ec39a8de"
     },
     {
@@ -1075,11 +1075,11 @@
      "url": "https://www.canalestado.com.br/noticia/novo-forum-de-vinhedo-e-inaugurado-2c3a7f1a"
     },
     {
-     "titulo": "VinhedoVinhedo orienta gestantes sobre controle da glicose no pré-natalGestantes de Vinhedo receberam orientações sobre alimentação, controle da glicose e acompanhamento pré-natal durante uma ação sobre diabetes gestacional na segunda-feira (16), no Centro de Atenção à Saúde da Mulher (CASM). No encontro, foi apresentado o sensor de monitoramento contínuo da glicose que a Prefeitura oferece a gestantes com a condição que usam insulina.Por Amanda Mendes · há 1 mês · 1 min de leitura",
+     "titulo": "VinhedoVinhedo orienta gestantes sobre controle da glicose no pré-natalGestantes de Vinhedo receberam orientações sobre alimentação, controle da glicose e acompanhamento pré-natal durante uma ação sobre diabetes gestacional na segunda-feira (16), no Centro de Atenção à Saúde da Mulher (CASM). No encontro, foi apresentado o sensor de monitoramento contínuo da glicose que a Prefeitura oferece a gestantes com a condição que usam insulina.Por Amanda Mendes · há 2 meses · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-orienta-gestantes-sobre-controle-da-glicose-no-pre-natal-c56b6cf0"
     },
     {
-     "titulo": "VinhedoVinhedo define 11 finalistas para a Corte da Festa da Uva e do VinhoA Prefeitura de Vinhedo anunciou as 11 finalistas do concurso que vai escolher a Corte da 63ª Festa da Uva e da 15ª Festa do Vinho. A escolha e a coroação serão realizadas em um desfile na terça-feira (24), às 19h30, no Castelo dos Vinhais.Por Amanda Mendes · há 1 mês · 1 min de leitura",
+     "titulo": "VinhedoVinhedo define 11 finalistas para a Corte da Festa da Uva e do VinhoA Prefeitura de Vinhedo anunciou as 11 finalistas do concurso que vai escolher a Corte da 63ª Festa da Uva e da 15ª Festa do Vinho. A escolha e a coroação serão realizadas em um desfile na terça-feira (24), às 19h30, no Castelo dos Vinhais.Por Amanda Mendes · há 2 meses · 1 min de leitura",
      "url": "https://www.canalestado.com.br/noticia/vinhedo-define-11-finalistas-para-a-corte-da-festa-da-uva-e-do-vinho-62696518"
     },
     {
